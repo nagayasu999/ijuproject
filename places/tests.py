@@ -131,6 +131,17 @@ class ImportTests(TestCase):
         self.assertFalse(shienkin.exclude(municipality__prefecture__code="12").exists())
         self.assertEqual(Municipality.objects.get(code="12347").akiya_bank_url, "https://www.town.tako.chiba.jp/docs/2020042100061/")
 
+    def test_bundled_yamanashi_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="yamanashi-ijuu-shienkin-")
+        # 令和8年度は昭和町と丹波山村を除く25市町村
+        self.assertEqual(shienkin.count(), 25)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="19").exists())
+        self.assertFalse(shienkin.filter(municipality__name="昭和町").exists())
+        self.assertEqual(Municipality.objects.get(code="19201").official_ijuu_url, "http://kofu-iju.com/")
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

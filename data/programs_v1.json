@@ -15571,6 +15571,481 @@
       ],
       "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19201",
+      "scope": "municipality",
+      "municipality": "19201",
+      "category": "moving",
+      "title": "移住支援金（山梨県・甲府市）",
+      "summary": "山梨県と甲府市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は甲府市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず甲府市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19202",
+      "scope": "municipality",
+      "municipality": "19202",
+      "category": "moving",
+      "title": "移住支援金（山梨県・富士吉田市）",
+      "summary": "山梨県と富士吉田市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は富士吉田市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず富士吉田市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19204",
+      "scope": "municipality",
+      "municipality": "19204",
+      "category": "moving",
+      "title": "移住支援金（山梨県・都留市）",
+      "summary": "山梨県と都留市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は都留市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず都留市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19205",
+      "scope": "municipality",
+      "municipality": "19205",
+      "category": "moving",
+      "title": "移住支援金（山梨県・山梨市）",
+      "summary": "山梨県と山梨市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は山梨市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず山梨市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19206",
+      "scope": "municipality",
+      "municipality": "19206",
+      "category": "moving",
+      "title": "移住支援金（山梨県・大月市）",
+      "summary": "山梨県と大月市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は大月市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず大月市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19207",
+      "scope": "municipality",
+      "municipality": "19207",
+      "category": "moving",
+      "title": "移住支援金（山梨県・韮崎市）",
+      "summary": "山梨県と韮崎市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は韮崎市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず韮崎市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19208",
+      "scope": "municipality",
+      "municipality": "19208",
+      "category": "moving",
+      "title": "移住支援金（山梨県・南アルプス市）",
+      "summary": "山梨県と南アルプス市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は南アルプス市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず南アルプス市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19209",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "moving",
+      "title": "移住支援金（山梨県・北杜市）",
+      "summary": "山梨県と北杜市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は北杜市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず北杜市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19210",
+      "scope": "municipality",
+      "municipality": "19210",
+      "category": "moving",
+      "title": "移住支援金（山梨県・甲斐市）",
+      "summary": "山梨県と甲斐市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は甲斐市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず甲斐市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19211",
+      "scope": "municipality",
+      "municipality": "19211",
+      "category": "moving",
+      "title": "移住支援金（山梨県・笛吹市）",
+      "summary": "山梨県と笛吹市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は笛吹市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず笛吹市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19212",
+      "scope": "municipality",
+      "municipality": "19212",
+      "category": "moving",
+      "title": "移住支援金（山梨県・上野原市）",
+      "summary": "山梨県と上野原市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。上野原市は子育て世帯加算を実施していない。申請先は上野原市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず上野原市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19213",
+      "scope": "municipality",
+      "municipality": "19213",
+      "category": "moving",
+      "title": "移住支援金（山梨県・甲州市）",
+      "summary": "山梨県と甲州市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は甲州市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず甲州市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19214",
+      "scope": "municipality",
+      "municipality": "19214",
+      "category": "moving",
+      "title": "移住支援金（山梨県・中央市）",
+      "summary": "山梨県と中央市が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は中央市で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず中央市へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19346",
+      "scope": "municipality",
+      "municipality": "19346",
+      "category": "moving",
+      "title": "移住支援金（山梨県・市川三郷町）",
+      "summary": "山梨県と市川三郷町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は市川三郷町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず市川三郷町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19364",
+      "scope": "municipality",
+      "municipality": "19364",
+      "category": "moving",
+      "title": "移住支援金（山梨県・早川町）",
+      "summary": "山梨県と早川町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は早川町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず早川町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19365",
+      "scope": "municipality",
+      "municipality": "19365",
+      "category": "moving",
+      "title": "移住支援金（山梨県・身延町）",
+      "summary": "山梨県と身延町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は身延町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず身延町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19366",
+      "scope": "municipality",
+      "municipality": "19366",
+      "category": "moving",
+      "title": "移住支援金（山梨県・南部町）",
+      "summary": "山梨県と南部町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は南部町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず南部町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19368",
+      "scope": "municipality",
+      "municipality": "19368",
+      "category": "moving",
+      "title": "移住支援金（山梨県・富士川町）",
+      "summary": "山梨県と富士川町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は富士川町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず富士川町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19422",
+      "scope": "municipality",
+      "municipality": "19422",
+      "category": "moving",
+      "title": "移住支援金（山梨県・道志村）",
+      "summary": "山梨県と道志村が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は道志村で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず道志村へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19423",
+      "scope": "municipality",
+      "municipality": "19423",
+      "category": "moving",
+      "title": "移住支援金（山梨県・西桂町）",
+      "summary": "山梨県と西桂町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は西桂町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず西桂町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19424",
+      "scope": "municipality",
+      "municipality": "19424",
+      "category": "moving",
+      "title": "移住支援金（山梨県・忍野村）",
+      "summary": "山梨県と忍野村が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は忍野村で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず忍野村へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19425",
+      "scope": "municipality",
+      "municipality": "19425",
+      "category": "moving",
+      "title": "移住支援金（山梨県・山中湖村）",
+      "summary": "山梨県と山中湖村が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は山中湖村で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず山中湖村へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19429",
+      "scope": "municipality",
+      "municipality": "19429",
+      "category": "moving",
+      "title": "移住支援金（山梨県・鳴沢村）",
+      "summary": "山梨県と鳴沢村が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は鳴沢村で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず鳴沢村へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19430",
+      "scope": "municipality",
+      "municipality": "19430",
+      "category": "moving",
+      "title": "移住支援金（山梨県・富士河口湖町）",
+      "summary": "山梨県と富士河口湖町が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は富士河口湖町で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず富士河口湖町へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-ijuu-shienkin-19442",
+      "scope": "municipality",
+      "municipality": "19442",
+      "category": "moving",
+      "title": "移住支援金（山梨県・小菅村）",
+      "summary": "山梨県と小菅村が共同で支給する移住支援金（令和8年度は昭和町と丹波山村を除く県内25市町村で実施）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、県の移住支援・就業マッチングサイト掲載求人への就職、起業支援金の採択、テレワーク、専門人材、関係人口などの要件に当てはまると対象になる。基本の支給額は単身60万円、2人以上の世帯100万円。18歳未満の世帯員を連れて移住すると子育て世帯加算（県の資料では1人100万円。市町村によって額が異なる場合がある）がある。申請先は小菅村で、市町村ごとに年齢などの個別要件がある。県内で最初に転入した市町村が対象なので、移住前に必ず小菅村へ相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }

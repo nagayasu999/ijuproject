@@ -944,6 +944,144 @@
       "akiya_bank_url": "https://www.city.futtsu.lg.jp/0000005548.html",
       "verified_on": "2026-12-20",
       "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "19210",
+      "official_ijuu_url": "https://www.kai-iju.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19201",
+      "official_ijuu_url": "http://kofu-iju.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19384",
+      "official_ijuu_url": "https://www.town.showa.yamanashi.jp/life/3/24/127/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19214",
+      "official_ijuu_url": "https://www.city.chuo.yamanashi.jp/kurashi/8098.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19207",
+      "official_ijuu_url": "https://nirasaki-sonosakini.com",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19209",
+      "official_ijuu_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19208",
+      "official_ijuu_url": "https://www.city.minami-alps.yamanashi.jp/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19212",
+      "official_ijuu_url": "https://www.city.uenohara.yamanashi.jp/site/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19206",
+      "official_ijuu_url": "http://www.city.otsuki.yamanashi.jp/gyoumu/03kikakuzaisei/otsuki_ijyuu.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19204",
+      "official_ijuu_url": "http://kurashi.osusowake.life/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19422",
+      "official_ijuu_url": "https://www.doushi-village.net/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19429",
+      "official_ijuu_url": "https://www.vill.narusawa.yamanashi.jp/gyosei/kurashi_zei_tetsuzuki/sumai_iju/1675.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19423",
+      "official_ijuu_url": "http://www.town.nishikatsura.yamanashi.jp/info/663",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19430",
+      "official_ijuu_url": "https://www.town.fujikawaguchiko.lg.jp/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19202",
+      "official_ijuu_url": "http://you-fujiyoshida.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19346",
+      "official_ijuu_url": "http://www.town.ichikawamisato.yamanashi.jp/20life/32ijyuu/ichikawamisato/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19366",
+      "official_ijuu_url": "https://www.town.nanbu.yamanashi.jp/kakuka/kikaku/inakagurashi.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19364",
+      "official_ijuu_url": "https://hayakawa-life.net/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19368",
+      "official_ijuu_url": "https://www.town.fujikawa.yamanashi.jp/category/bunya/kurashi/ijuu/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19365",
+      "official_ijuu_url": "https://www.town.minobu.lg.jp/kurashi/teiju-sokushin/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19213",
+      "official_ijuu_url": "http://www.city.koshu.yamanashi.jp/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19211",
+      "official_ijuu_url": "https://www.city.fuefuki.yamanashi.jp/ijuteiju/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19205",
+      "official_ijuu_url": "https://www.city.yamanashi.yamanashi.jp/site/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
     }
   ]
 }
