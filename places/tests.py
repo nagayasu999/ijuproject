@@ -172,6 +172,16 @@ class ImportTests(TestCase):
         self.assertFalse(listed.exclude(municipality__prefecture__code="21").exists())
         self.assertFalse(listed.exclude(category="housing").exists())
 
+    def test_bundled_national_shienkin(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        national = SupportProgram.objects.filter(key__startswith="chisou-ijuu-shienkin-")
+        # 国の一覧（令和8年4月1日時点）から、県の資料で未登録の都道府県分
+        self.assertGreater(national.count(), 1000)
+        self.assertTrue(national.filter(municipality__code="01100").exists())  # 札幌市
+        self.assertFalse(national.filter(municipality__prefecture__code="13").exists())  # 東京都は対象外
+        self.assertFalse(national.filter(municipality__prefecture__code="20").exists())  # 長野県は県の資料で登録済み
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
