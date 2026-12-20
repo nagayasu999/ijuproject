@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>あなたが使える移住支援を、全国から。</h1>
+  <p>全国{{ municipality_count }}の市区町村の移住支援金・住まい・子育て支援を、家族構成や働き方で絞り込めます。</p>
+  <form class="search" action="{% url 'places:program_search' %}" method="get">
+    <select name="pref"><option value="">都道府県（すべて）</option>{% for p in prefectures %}<option value="{{ p.code }}">{{ p.name }}</option>{% endfor %}</select>
+    <select name="category"><option value="">分類（すべて）</option>{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
+    <select name="target"><option value="">対象（すべて）</option>{% for t in targets %}<option value="{{ t.slug }}">{{ t.label }}</option>{% endfor %}</select>
+    <input type="search" name="q" placeholder="キーワード（例: 空き家、子育て）">
+    <button type="submit">探す</button>
+  </form>
+  <p class="stat">登録済みの支援制度: {{ program_count }}件</p>
+</section>
+{% if recent_programs %}
+<section>
+  <h2>最近更新された制度</h2>
+  <div class="grid">{% for p in recent_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+</section>
+{% endif %}
+{% endblock %}

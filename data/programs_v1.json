@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "note": "支援制度の初期データ。金額や要件は年度や自治体で変わるため、公開前に出典で確認し verified_on を入れる。verified_on が null の制度は画面に『未確認』と出る。",
+  "targets": [
+    {"slug": "single", "label": "単身", "sort_order": 10},
+    {"slug": "household", "label": "2人以上の世帯", "sort_order": 20},
+    {"slug": "with-children", "label": "子育て世帯", "sort_order": 30},
+    {"slug": "telework", "label": "テレワーク", "sort_order": 40},
+    {"slug": "job-change", "label": "転職・就職", "sort_order": 50},
+    {"slug": "startup", "label": "起業", "sort_order": 60},
+    {"slug": "young", "label": "若者", "sort_order": 70},
+    {"slug": "farming", "label": "就農・林業・漁業", "sort_order": 80}
+  ],
+  "programs": [
+    {
+      "key": "national-ijuu-shienkin",
+      "scope": "national",
+      "category": "moving",
+      "title": "地方創生移住支援事業（移住支援金）",
+      "summary": "東京23区に在住または通勤していた人が、東京圏外などへ移住して就業・テレワーク・起業などをした場合に、移住先の都道府県と市町村が支給する支援金。国が費用を支援する。世帯・単身の別、18歳未満の子どもの人数による加算があり、実施の有無や金額・要件は移住先の自治体ごとに異なる。",
+      "max_amount_yen": null,
+      "targets": ["single", "household", "with-children", "telework", "job-change", "startup"],
+      "source_url": "https://www.chisou.go.jp/sousei/pdf/ijushien_gaiyo2.pdf",
+      "verified_on": null
+    }
+  ]
+}

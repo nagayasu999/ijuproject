@@ -1,0 +1,15 @@
+<article class="card program">
+  <div class="meta">
+    <span class="tag scope-{{ p.scope }}">{{ p.owner_label }}</span>
+    <span class="tag">{{ p.get_category_display }}</span>
+    {% for t in p.targets.all %}<span class="tag light">{{ t.label }}</span>{% endfor %}
+  </div>
+  <h3>{{ p.title }}</h3>
+  <p>{{ p.summary|linebreaksbr }}</p>
+  <dl class="facts">
+    {% if p.max_amount_yen %}<dt>上限</dt><dd>{{ p.max_amount_yen|floatformat:"0g" }}円</dd>{% endif %}
+    {% if p.valid_until %}<dt>受付期限</dt><dd>{{ p.valid_until|date:"Y年n月j日" }}</dd>{% endif %}
+    <dt>最終確認</dt><dd>{% if p.verified_on %}{{ p.verified_on|date:"Y年n月j日" }}{% else %}<span class="warn">未確認</span>{% endif %}</dd>
+  </dl>
+  <a class="source" href="{{ p.source_url }}" target="_blank" rel="noopener">出典を見る</a>
+</article>

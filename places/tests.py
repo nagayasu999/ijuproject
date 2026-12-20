@@ -1,0 +1,124 @@
+import datetime as dt
+import json
+import tempfile
+from pathlib import Path
+
+from django.core.management import call_command
+from django.db import IntegrityError
+from django.test import TestCase
+from django.urls import reverse
+
+from .models import Municipality, Prefecture, SupportProgram, Target
+
+
+class ImportTests(TestCase):
+    def test_import_municipalities_from_bundled_data(self):
+        call_command("import_municipalities", verbosity=0)
+        self.assertEqual(Prefecture.objects.count(), 47)
+        self.assertEqual(Municipality.objects.count(), 1741)
+        sapporo = Municipality.objects.get(code="01100")
+        self.assertEqual(sapporo.prefecture.name, "北海道")
+        self.assertEqual(sapporo.short_name, "札幌市")
+        # 2回流しても件数は変わらない
+        call_command("import_municipalities", verbosity=0)
+        self.assertEqual(Municipality.objects.count(), 1741)
+
+    def test_load_programs_from_bundled_data(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        p = SupportProgram.objects.get(key="national-ijuu-shienkin")
+        self.assertEqual(p.scope, "national")
+        self.assertIn("with-children", set(p.targets.values_list("slug", flat=True)))
+
+    def test_load_programs_rejects_unknown_target(self):
+        bad = {"targets": [], "programs": [{
+            "key": "x", "scope": "national", "category": "moving", "title": "t",
+            "summary": "s", "source_url": "https://example.com", "targets": ["nope"]}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(bad, f)
+        with self.assertRaisesMessage(Exception, "未定義の対象"):
+            call_command("load_programs", path=f.name, verbosity=0)
+        Path(f.name).unlink()
+
+
+class SiteTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.hokkaido = Prefecture.objects.create(code="01", name="北海道")
+        cls.aomori = Prefecture.objects.create(code="02", name="青森県")
+        cls.sapporo = Municipality.objects.create(code="01100", prefecture=cls.hokkaido, name="北海道札幌市", short_name="札幌市")
+        cls.hakodate = Municipality.objects.create(code="01202", prefecture=cls.hokkaido, name="北海道函館市", short_name="函館市")
+        cls.aomori_city = Municipality.objects.create(code="02201", prefecture=cls.aomori, name="青森県青森市", short_name="青森市")
+        cls.kids = Target.objects.create(slug="with-children", label="子育て世帯")
+        cls.national = SupportProgram.objects.create(
+            scope="national", category="moving", title="国の移住支援金", summary="国", source_url="https://example.com/n")
+        cls.national.targets.add(cls.kids)
+        cls.pref_prog = SupportProgram.objects.create(
+            scope="prefecture", prefecture=cls.hokkaido, category="housing", title="道の住宅補助", summary="道",
+            max_amount_yen=500000, source_url="https://example.com/p", verified_on=dt.date(2026, 12, 1))
+        cls.muni_prog = SupportProgram.objects.create(
+            scope="municipality", prefecture=cls.hokkaido, municipality=cls.hakodate, category="childcare",
+            title="函館の子育て支援", summary="函館", source_url="https://example.com/m")
+        cls.hidden = SupportProgram.objects.create(
+            scope="municipality", municipality=cls.sapporo, category="other", title="非公開の制度",
+            summary="x", source_url="https://example.com/h", is_published=False)
+
+    def test_applicable_programs_scopes(self):
+        self.assertEqual(set(self.hakodate.applicable_programs()), {self.national, self.pref_prog, self.muni_prog})
+        self.assertEqual(set(self.sapporo.applicable_programs()), {self.national, self.pref_prog})
+        self.assertEqual(set(self.aomori_city.applicable_programs()), {self.national})
+
+    def test_scope_constraint(self):
+        with self.assertRaises(IntegrityError):
+            SupportProgram.objects.create(scope="prefecture", category="other", title="県なし",
+                                          summary="x", source_url="https://example.com")
+
+    def test_pages_render(self):
+        for url in [reverse("places:home"), reverse("places:municipality_list"),
+                    reverse("places:program_search"), reverse("places:compare"),
+                    self.hakodate.get_absolute_url()]:
+            with self.subTest(url=url):
+                self.assertEqual(self.client.get(url).status_code, 200)
+
+    def test_detail_shows_programs_and_unverified_mark(self):
+        res = self.client.get(self.hakodate.get_absolute_url())
+        self.assertContains(res, "函館の子育て支援")
+        self.assertContains(res, "道の住宅補助")
+        self.assertContains(res, "未確認")
+        self.assertNotContains(res, "非公開の制度")
+
+    def test_search_filters(self):
+        url = reverse("places:program_search")
+        res = self.client.get(url, {"pref": "02"})
+        self.assertContains(res, "国の移住支援金")
+        self.assertNotContains(res, "道の住宅補助")
+        res = self.client.get(url, {"target": "with-children"})
+        self.assertContains(res, "国の移住支援金")
+        self.assertNotContains(res, "函館の子育て支援")
+        res = self.client.get(url, {"q": "函館"})
+        self.assertContains(res, "函館の子育て支援")
+
+    def test_municipality_list_filter(self):
+        res = self.client.get(reverse("places:municipality_list"), {"pref": "01"})
+        self.assertContains(res, "函館市")
+        self.assertNotContains(res, "青森市")
+
+    def test_compare_toggle_and_limit(self):
+        toggle = lambda m: self.client.post(reverse("places:compare_toggle", args=[m.code]))
+        toggle(self.hakodate)
+        toggle(self.aomori_city)
+        res = self.client.get(reverse("places:compare"))
+        self.assertContains(res, "北海道函館市")
+        self.assertContains(res, "上限 500,000円")
+        toggle(self.hakodate)
+        self.assertEqual(self.client.session["compare_codes"], ["02201"])
+        with self.settings(COMPARE_LIMIT=1):
+            res = self.client.post(reverse("places:compare_toggle", args=["01100"]), follow=True)
+            self.assertContains(res, "1件まで")
+        self.assertEqual(self.client.session["compare_codes"], ["02201"])
+
+    def test_compare_toggle_requires_post_and_safe_next(self):
+        url = reverse("places:compare_toggle", args=["01100"])
+        self.assertEqual(self.client.get(url).status_code, 405)
+        res = self.client.post(url, {"next": "//evil.example.com/"})
+        self.assertEqual(res["Location"], reverse("places:compare"))

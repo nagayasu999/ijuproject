@@ -1,0 +1,28 @@
+{% load static %}<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}移住ナビ{% endblock %} | 全国の移住支援を探して比べる</title>
+  <meta name="description" content="{% block description %}全国の自治体の移住支援金・住まい・子育て支援を、条件で探して比べられます。{% endblock %}">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{% url 'places:home' %}">移住ナビ</a>
+  <nav>
+    <a href="{% url 'places:program_search' %}">支援制度を探す</a>
+    <a href="{% url 'places:municipality_list' %}">自治体一覧</a>
+    <a href="{% url 'places:compare' %}">比較{% if compare_count %} <span class="badge">{{ compare_count }}</span>{% endif %}</a>
+  </nav>
+</header>
+<main>
+  {% if messages %}<ul class="messages">{% for m in messages %}<li class="{{ m.tags }}">{{ m }}</li>{% endfor %}</ul>{% endif %}
+  {% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <p>掲載内容は各自治体・省庁の公開情報をもとにしています。申請前に必ず出典元で最新の条件をご確認ください。</p>
+  <p>自治体の位置: Wikidata（CC0）、国土数値情報 行政区域データ（国土交通省）を加工</p>
+</footer>
+</body>
+</html>

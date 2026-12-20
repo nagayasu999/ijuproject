@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}自治体を比べる{% endblock %}
+{% block content %}
+<h1>自治体を比べる</h1>
+{% if munis %}
+<div class="table-wrap"><table class="compare">
+  <thead><tr><th></th>{% for m in munis %}<th><a href="{{ m.get_absolute_url }}">{{ m.name }}</a>
+    <form method="post" action="{% url 'places:compare_toggle' m.code %}">{% csrf_token %}<button type="submit" class="link">外す</button></form></th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for row in rows %}<tr><th>{{ row.label }}</th>{% for c in row.cells %}<td>{% if c.count %}{{ c.count }}件{% if c.max_amount %}<br><small>上限 {{ c.max_amount|floatformat:"0g" }}円</small>{% endif %}{% else %}－{% endif %}</td>{% endfor %}</tr>{% endfor %}
+  <tr><th>空き家バンク</th>{% for m in munis %}<td>{% if m.akiya_bank_url %}<a href="{{ m.akiya_bank_url }}" target="_blank" rel="noopener">あり</a>{% else %}－{% endif %}</td>{% endfor %}</tr>
+  <tr><th>お試し移住</th>{% for m in munis %}<td>{% if m.trial_stay_url %}<a href="{{ m.trial_stay_url }}" target="_blank" rel="noopener">あり</a>{% else %}－{% endif %}</td>{% endfor %}</tr>
+  </tbody>
+</table></div>
+{% else %}
+<p>比較リストは空です。<a href="{% url 'places:municipality_list' %}">自治体一覧</a>から追加してください（最大4件）。</p>
+{% endif %}
+{% endblock %}

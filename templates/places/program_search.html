@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}支援制度を探す{% endblock %}
+{% block content %}
+<h1>支援制度を探す</h1>
+<form class="search" method="get">
+  <select name="pref"><option value="">都道府県（すべて）</option>{% for p in prefectures %}<option value="{{ p.code }}"{% if p.code == f.pref %} selected{% endif %}>{{ p.name }}</option>{% endfor %}</select>
+  <select name="category"><option value="">分類（すべて）</option>{% for v, l in categories %}<option value="{{ v }}"{% if v == f.category %} selected{% endif %}>{{ l }}</option>{% endfor %}</select>
+  <select name="target"><option value="">対象（すべて）</option>{% for t in targets %}<option value="{{ t.slug }}"{% if t.slug == f.target %} selected{% endif %}>{{ t.label }}</option>{% endfor %}</select>
+  <input type="search" name="q" value="{{ f.q }}" placeholder="キーワード">
+  <button type="submit">絞り込む</button>
+</form>
+<p class="stat">{{ page.paginator.count }}件</p>
+<div class="grid">{% for p in page %}{% include "places/_program_card.html" %}{% empty %}<p>条件に合う制度は見つかりませんでした。</p>{% endfor %}</div>
+{% include "places/_pager.html" %}
+{% endblock %}

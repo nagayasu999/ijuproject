@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}自治体一覧{% endblock %}
+{% block content %}
+<h1>自治体一覧</h1>
+<form class="search" method="get">
+  <select name="pref"><option value="">都道府県（すべて）</option>{% for p in prefectures %}<option value="{{ p.code }}"{% if p.code == pref %} selected{% endif %}>{{ p.name }}</option>{% endfor %}</select>
+  <input type="search" name="q" value="{{ q }}" placeholder="市区町村名">
+  <button type="submit">絞り込む</button>
+</form>
+<p class="stat">{{ page.paginator.count }}件</p>
+<ul class="muni-list">
+{% for m in page %}<li><a href="{{ m.get_absolute_url }}">{{ m.name }}</a>{% if m.program_count %} <span class="badge">独自制度 {{ m.program_count }}</span>{% endif %}</li>{% empty %}<li>見つかりませんでした。</li>{% endfor %}
+</ul>
+{% include "places/_pager.html" %}
+{% endblock %}
