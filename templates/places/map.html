@@ -30,6 +30,7 @@
   var API = "{% url 'places:map_points' %}";
   var DETAIL = "{% url 'places:municipality_detail' '00000' %}";
   var form = document.getElementById("map-filter");
+  var auraBase = "";
   var yen = function (n) { return n ? "上限 " + n.toLocaleString("ja-JP") + "円" : ""; };
   var esc = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
 
@@ -67,6 +68,7 @@
     var q = new URLSearchParams(new FormData(form)).toString();
     return fetch(API + "?" + q).then(function (r) { return r.json(); }).then(function (data) {
       var items = data.items || [];
+      auraBase = data.aura_base || "";
       var withAny = items.filter(function (d) { return d.count > 0; }).length;
       document.getElementById("map-count").textContent = items.length + "市区町村のうち、独自制度あり " + withAny;
       renderRank(items);
@@ -92,7 +94,8 @@
         var html = "<strong>" + esc(p.name) + "</strong><br>独自制度 " + p.count + "件" +
           (p.max && p.max !== "null" ? "（" + yen(Number(p.max)) + "）" : "") +
           (p.akiya === true || p.akiya === "true" ? "<br>空き家バンクあり" : "") +
-          '<br><a href="' + DETAIL.replace("00000", p.code) + '">制度を見る</a>';
+          '<br><a href="' + DETAIL.replace("00000", p.code) + '">制度を見る</a>' +
+          (p.aura ? ' ・ <a href="' + auraBase + "/area/" + encodeURIComponent(p.aura) + '/" target="_blank" rel="noopener">AURAで見る</a>' : "");
         new maplibregl.Popup({ offset: 8 }).setLngLat(e.lngLat).setHTML(html).addTo(map);
       });
     });

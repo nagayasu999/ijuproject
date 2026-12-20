@@ -1,3 +1,4 @@
+from django.conf import settings
 from django.db import models
 from django.db.models import Q
 from django.urls import reverse
@@ -30,6 +31,7 @@ class Municipality(models.Model):
     akiya_bank_url = models.URLField("空き家バンク", blank=True)
     trial_stay_url = models.URLField("お試し移住", blank=True)
     intro = models.TextField("紹介文", blank=True)
+    aura_slug = models.CharField("AURA の slug", max_length=80, blank=True)
 
     class Meta:
         ordering = ["code"]
@@ -40,6 +42,13 @@ class Municipality(models.Model):
 
     def get_absolute_url(self):
         return reverse("places:municipality_detail", args=[self.code])
+
+    @property
+    def aura_url(self):
+        """AURA（姉妹サイト）の同じ自治体のページ。"""
+        if not self.aura_slug:
+            return ""
+        return f"{settings.AURA_BASE_URL.rstrip('/')}/area/{self.aura_slug}/"
 
     def applicable_programs(self):
         """この自治体へ移住する人が使える可能性のある制度（国・県・市町村）。"""

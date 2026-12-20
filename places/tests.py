@@ -19,6 +19,10 @@ class ImportTests(TestCase):
         sapporo = Municipality.objects.get(code="01100")
         self.assertEqual(sapporo.prefecture.name, "北海道")
         self.assertEqual(sapporo.short_name, "札幌市")
+        self.assertEqual(sapporo.aura_slug, "muni-hokkaido-sapporo")
+        self.assertEqual(Municipality.objects.filter(aura_slug="").count(), 0)
+        self.assertEqual(Municipality.objects.get(code="20202").aura_url,
+                         "https://aurapoetry.com/area/muni-nagano-matsumoto/")
         # 2回流しても件数は変わらない
         call_command("import_municipalities", verbosity=0)
         self.assertEqual(Municipality.objects.count(), 1741)
@@ -118,6 +122,15 @@ class SiteTests(TestCase):
         self.assertContains(res, "道の住宅補助")
         self.assertContains(res, "未確認")
         self.assertNotContains(res, "非公開の制度")
+
+    def test_detail_links_to_aura(self):
+        self.hakodate.aura_slug = "muni-hokkaido-hakodate"
+        self.hakodate.save()
+        with self.settings(AURA_BASE_URL="https://aura.example.com/"):
+            res = self.client.get(self.hakodate.get_absolute_url())
+            self.assertContains(res, 'href="https://aura.example.com/area/muni-hokkaido-hakodate/"')
+        # slug の無い自治体にはリンクを出さない
+        self.assertNotContains(self.client.get(self.sapporo.get_absolute_url()), "AURAで")
 
     def test_search_filters(self):
         url = reverse("places:program_search")

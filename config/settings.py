@@ -120,3 +120,6 @@ MAP_TILE_ATTRIBUTION = os.environ.get(
     "MAP_TILE_ATTRIBUTION",
     '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a>',
 )
+
+# 姉妹サイト AURA。自治体ページから AURA の同じ自治体のページへリンクする
+AURA_BASE_URL = os.environ.get("AURA_BASE_URL", "https://aurapoetry.com")

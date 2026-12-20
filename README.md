@@ -21,6 +21,7 @@ AURA の姉妹サイトとして独立して運用する（コード・Heroku �
 
 - `data/municipalities_v1.json` … 1,741 市区町村のコードと代表点。AURA の `data/culture/muni_point_v2.json` を複製
   （Wikidata P625、境界外は国土数値情報 N03 の重心）
+- `data/aura_slugs_v1.json` … 市区町村コード → AURA の自治体ページ（`/area/<slug>/`）。AURA の `search_index_v1.json` から作成。`import_municipalities` が一緒に取り込む（リンク先は環境変数 `AURA_BASE_URL`、既定は https://aurapoetry.com）
 - `data/programs_v1.json` … 制度と対象タグの初期データ。`key` で upsert する
 - `data/municipality_links_v1.json` … 自治体ごとの移住ページ・相談窓口・空き家バンク・お試し移住のURL。開いて確認できたものだけ書く
 

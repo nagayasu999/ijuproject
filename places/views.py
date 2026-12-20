@@ -176,7 +176,7 @@ def map_points(request):
     )
     items = []
     for m in Municipality.objects.filter(lat__isnull=False, lng__isnull=False).values(
-        "id", "code", "name", "lat", "lng", "prefecture_id", "akiya_bank_url"
+        "id", "code", "name", "lat", "lng", "prefecture_id", "akiya_bank_url", "aura_slug"
     ):
         mn, mmx = by_muni.get(m["id"], (0, None))
         pn, pmx = by_pref.get(m["prefecture_id"], (0, None))
@@ -190,5 +190,6 @@ def map_points(request):
             "local": mn,
             "max": max(amounts) if amounts else None,
             "akiya": bool(m["akiya_bank_url"]),
+            "aura": m["aura_slug"],
         })
-    return JsonResponse({"items": items}, json_dumps_params={"ensure_ascii": False})
+    return JsonResponse({"items": items, "aura_base": settings.AURA_BASE_URL.rstrip("/")}, json_dumps_params={"ensure_ascii": False})
