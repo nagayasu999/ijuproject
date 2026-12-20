@@ -2887,6 +2887,2672 @@
       ],
       "source_url": "http://www.vill.sakae.nagano.jp/docs/2671.html",
       "verified_on": null
+    },
+    {
+      "key": "gunma-pref-list-10201-00",
+      "scope": "municipality",
+      "municipality": "10201",
+      "category": "housing",
+      "title": "空き家対策補助制度：空き家活用リフォーム補助（前橋市）",
+      "summary": "対象：空き家を取得し自ら居住しようとする個人、空き家を取得し親族関係にある者に住宅として貸そうとする個人、空き家を親族関係にある者から借りて自ら居住しようとする個人。内容：交付金額は、対象となる工事費用の3分の1以内で、次の基本額と加算額の合計額とする。なお、加算額の上限は50万円とする。基本額 50万円加算額最大50万円①居住誘導区域加算居住誘導区域へ居住する場合、30万円②転入加算市外からの転入者1人につき、10万円③子育て世帯支援加算（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に前橋市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10204-00",
+      "scope": "municipality",
+      "municipality": "10204",
+      "category": "housing",
+      "title": "移住者支援空き家改修補助事業（伊勢崎市）",
+      "summary": "対象：市外から移住するために空き家を改修する人で、次の要件を満たすもの・申請日から起算して1年以上市外に居住している人又は、申請日前、おおむね1年以内に移住を目的として市内の共同住宅又は長屋へ転入した人で、転入日から起算して過去1年以上市外に居住していた人・補助対象空き家の所有権を有すること、又は実績報告書の提出日までに補助対象空き家の所有権を取得する見込みがあること・令和8年度内に本市に転入届を提出し、補助対象空き家への居住を開始すること・令和8年度内に…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に伊勢崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10204-01",
+      "scope": "municipality",
+      "municipality": "10204",
+      "category": "housing",
+      "title": "住宅リフォーム助成事業（伊勢崎市）",
+      "summary": "対象：・市内に住民登録のある人・対象住宅（平成28年以前に建築した住宅）に令和8年4月1日時点で2年以上継続して居住する個人住宅の所有者・市税を滞納していない人・令和7年の合計所得金額が700万円以下の人・令和6年度、令和7年度に本事業の助成を受けていない人。内容：居住環境の向上と地域経済の活性化を目的として、個人住宅のリフォーム工事を市内の施工業者に依頼して行う場合、その工事費用の一部を助成する。・助成金額助成対象経費の30％（千円未満切り捨て）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に伊勢崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10204-02",
+      "scope": "municipality",
+      "municipality": "10204",
+      "category": "work",
+      "title": "創業促進・事業承継サポート補助金（伊勢崎市）",
+      "summary": "対象：市内で新たに創業または事業承継をする人で次の要件を満たす人・市内において令和9年2月26日（金）までに創業または事業承継をする人・市税を滞納していない人・個人事業主の場合にあっては創業または事業承継までに伊勢崎市内に住民登録がある人。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に伊勢崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-00",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "housing",
+      "title": "住宅エコリフォーム支援事業（渋川市）",
+      "summary": "対象：市内在住者。内容：住宅のエコリフォームに対し補助金を交付。補助率：20万円以上の補助対象工事費に対し1/20を補助、限度額は10万円援（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-01",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "housing",
+      "title": "空家活用支援事業（渋川市）",
+      "summary": "対象：空家の所有者、または空家を取得し居住する目的でリフォームする者。内容：空家のリフォームに対し補助金交付補助率：20万円以上の補助対象工事費に対し1/10を補助、限度額は30万円市外転入者、若者夫婦世帯、子育て世帯、パートナーシップ宣誓世帯、居住誘導区域内にある空家をリフォームする者に該当する場合は、補助額に20万円を加算（加算額を含む最大50万円補助）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-02",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "housing",
+      "title": "移住者住宅支援事業（渋川市）",
+      "summary": "対象：住宅を取得して市外から転入する者。内容：助成額：一律5万円。下記要件を満たすことで加算（加算額を含む最大128万円）また、市内居住誘導区域に住宅を取得し、一定の条件を満たす方については下記加算額とは別に 100万円を加算・若者支援加算(10万円) ・新築市内業者利用加算(30万円) ・中古住宅取得加算(10万円、空き家バンク利用30万円) ・県外移住者支援加算（20万円）・県外被災者移住支援加算（30万円）・市内企業就職支援加算（10万円）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-03",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "housing",
+      "title": "空き家家財道具等片付け支援事業（渋川市）",
+      "summary": "対象：渋川市空き家バンクに登録した空き家内の家財道具等を処分する方。内容：家財道具処分費の3分の2、最大5万円を補助。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-04",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "work",
+      "title": "新規就農応援金支給事業（渋川市）",
+      "summary": "対象：新規就農者。内容：渋川市の農業を維持・発展させていくため、新たに就農した人に対し、就農時の年齢に応じて就農応援金を支給する。また、農家子弟による親元就農については加算を設けて支援する。応援金の額：就農時の年齢が50歳未満 50万円就農時の年齢が50歳以上60歳未満 30万円就農時の年齢が60歳以上65歳未満 20万円親元就農等の加算 10万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-05",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "work",
+      "title": "しぶかわde創業チャレンジ支援事業（渋川市）",
+      "summary": "対象：市内で新たに創業する者。内容：創業に要する費用について、改修費等の補助対象経費の1/2、上限額50万円・※都市機能誘導区域内で創業する者は、限度額を最大で10万円加算し、上限額60万円詳細は下記問合せ先までお問合せください。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-06",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "work",
+      "title": "新規学卒者就業定着奨励金（渋川市）",
+      "summary": "対象：大学院、大学、短期大学、専門学校、高等学校等を卒業後1年以内に市内で事業を営む事業者に常用雇用された新規学卒者であること等。内容：令和7年9月1日以降に市内事業所へ就職し、6カ月以上継続して勤務している新規学卒者に、5万円分相当の渋Ｐａｙポイントを付与する。※新規学卒者の内、申請日時点で市内に住所を有する場合は3万ポイント、Uターン後継続して市内に住所を有する場合は5万ポイントを追加する。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-07",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "moving",
+      "title": "居住誘導区域定住促進事業（渋川市）",
+      "summary": "対象：居住誘導区域内で住宅を取得する市民。内容：補助額：一律20万円。下記要件を満たすことで加算（加算額を含む最大60万円）・若者加算（申請者又は配偶者等が40歳未満5万円、30歳未満10万円）・子育て加算（同一世帯の15歳以下の子ども1人につき5万円）・区域外加算（5万円）・地区加算（10万円）・ハザード加算（10万円）・耐震加算（10万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10208-08",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "trial",
+      "title": "移住希望者お試し滞在費支援事業（渋川市）",
+      "summary": "対象：本市への移住検討中で移住に向けた準備として本市へ訪れて市内の宿泊施設に２連泊以上する者。内容：本市の宿泊に要した宿泊費について、大人（中学生以上）5,000円/人、こども（小学生）2,500円/人の補助をします。（1世帯あたり2万円上限）滞在期間初日の10日前までに補助金の交付申請書等の書類を提出してください。※未就学児は対象外です。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に渋川市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 20000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10344-00",
+      "scope": "municipality",
+      "municipality": "10344",
+      "category": "housing",
+      "title": "空き家リフォーム補助金（榛東村）",
+      "summary": "対象：空き家をリフォームする方で、次のいずれにも該当する方・リフォームした空き家の所在地に、10年以上、住所を定めていること。・村税に滞納がないこと。・暴力団等との関わりがないこと。内容：補助対象費用の2分の1（上限50万円、条件により定住加算有り）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に榛東村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10464-00",
+      "scope": "municipality",
+      "municipality": "10464",
+      "category": "housing",
+      "title": "空き家リフォーム補助金（空き家バンク登録物件に限る）（玉村町）",
+      "summary": "対象：空き家バンクを利用して、空き家バンクに登録された物件を購入または２年以上の賃貸借契約を締結し、リフォーム工事実施後２年以上住居や店舗、地域における社会貢献活動の場所として使用する予定で、契約後１年以内にリフォーム工事を行う人。内容：町内業者が施工する総額20万円以上のリフォーム工事で、住居または店舗としての機能を維持・向上させる工事費用の1/2以内で上限80万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に玉村町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 800000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10464-01",
+      "scope": "municipality",
+      "municipality": "10464",
+      "category": "housing",
+      "title": "空き家片付け補助金（空き家バンク登録物件に限る）（玉村町）",
+      "summary": "対象：空き家バンクに登録された空き家の所有者または空き家バンクを利用して、空き家バンクに登録された物を購入または２年以上の賃貸借契約を締結し、片付け実施後に、２年以上住居や店舗、地域における社会貢献活動の場所として使用する目的で、家財道具の片付けなどを行う人。内容：家財道具等の処分に要する費用の1/2以内で上限10万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に玉村町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10202-00",
+      "scope": "municipality",
+      "municipality": "10202",
+      "category": "housing",
+      "title": "空き家活用促進改修助成金（高崎市）",
+      "summary": "対象：居住目的で空き家を購入する人。内容：・高崎市内の戸建て住宅及び併用住宅で10年以上居住又は使用していない空き家を購入し、住居として活用する場合の改修費用に2分の1を乗じて得た額（上限額250万円）を助成。ただし、対象となる空き家が倉渕地域、榛名地域、吉井地域に立地する場合、上限額は500万円を助成。・共同住宅やシェアハウス等への改修は対象外。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 5000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10202-01",
+      "scope": "municipality",
+      "municipality": "10202",
+      "category": "housing",
+      "title": "定住促進空き家活用家賃助成金（高崎市）",
+      "summary": "対象：空き家を借りる人。内容：・倉渕地域、榛名地域、吉井地域に立地する空き家を定住を目的として借りること。原則入居予定者が対象。・月額家賃額に2分の1を乗じて得た額、上限額は月額2万円。・月額家賃額には、管理費や駐車場費等は含まない。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10202-02",
+      "scope": "municipality",
+      "municipality": "10202",
+      "category": "housing",
+      "title": "空き家事務所・店舗改修助成金（高崎市）",
+      "summary": "対象：事務所・店舗等の運営を予定している団体（高崎市内に本店や主たる事務所があること）及び個人（高崎市に住民登録があること）内容：・高崎市内の戸建て住宅及び併用住宅で5年以上居住又は使用していない空き家を事務所・店舗として活用する場合の改修費用に2分の1を乗じて得た額（上限額500万円）を助成。・ビルの空きテナントやマンションの空き室は対象外。・他人に貸し付け、売却するものでないこと。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 5000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10202-03",
+      "scope": "municipality",
+      "municipality": "10202",
+      "category": "work",
+      "title": "かがやけ新規就農者応援給付金【新規就農者応援コース】・【就農準備生応援コース】（高崎市）",
+      "summary": "対象：【新規就農者応援コース】・今年度、新たに農業経営を開始し、認定新規就農者等となった者またはそれと同程度と認められた者・給付金申請日において高崎市民である者・市内農地の耕作権を有し、営農を開始する者・税務署へ開業届を提出する者【就農準備生応援コース】・今年度、新たに下記内容の就農を開始した者・給付金申請日において高崎市民である者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10202-04",
+      "scope": "municipality",
+      "municipality": "10202",
+      "category": "work",
+      "title": "高崎市中小企業就職奨励金",
+      "summary": "対象：・学校卒業後1年以内に高崎市内に本社を置く中小企業に就職・就職の時点で29歳以下・同一企業の就業期間が6カ月を経過・市内に住所を有する等。内容：市内で使用できる電子地域通貨を10万円分支給（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高崎市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10209-00",
+      "scope": "municipality",
+      "municipality": "10209",
+      "category": "housing",
+      "title": "空き家リフォーム（藤岡市）",
+      "summary": "対象：・宅地建物業者を介して売買で取得した日から起算して1年を経過していない補助対象住宅を取得した者で、当該住宅の補助工事を行う者・当該空家を生活の拠点とし、申請時に当該空家に住所を移してから1年以内、又は、実績報告までに住所を移す見込みの者・実績報告をする日から5年間、補助対象住宅に継続して居住する見込みがあること・市町村税を滞納していない方・暴力団員等でない方。内容：藤岡市のホームページをご覧ください。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に藤岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10209-01",
+      "scope": "municipality",
+      "municipality": "10209",
+      "category": "moving",
+      "title": "ふるさとの木でつくる木造建築支援事業（転入者加算）（藤岡市）",
+      "summary": "対象：・地域材を使って、補助の要件（※1）を満たす住宅又は非住宅を藤岡市内に新築または増改築する者※1【主な補助の要件】①地域材を新築は8㎥以上、増改築は1㎥以上使用し、延床面積が80㎡以上280㎡以下の一戸建て住宅であること（住宅の増改築及び非住宅は面積の要件なし）②施工者が建築一式工事の許可を受けていること等・暴力団員等でない者・補助の要件を満たす住宅を新築または増改築し、市外から藤岡市に転入する者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に藤岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10209-02",
+      "scope": "municipality",
+      "municipality": "10209",
+      "category": "moving",
+      "title": "藤岡市過疎地域移住定住支援事業補助金",
+      "summary": "対象：・鬼石地域に住宅を新築する者または増改築しようとする者で、藤岡市ふるさとの木でつくる木造建築支援事業補助金転入者加算金の交付決定を受け、申請の日から5年以上、継続して居住する意思を有している者。内容：・補助金額 1件10万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に藤岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10210-00",
+      "scope": "municipality",
+      "municipality": "10210",
+      "category": "work",
+      "title": "若者人材確保支援奨励金（富岡市）",
+      "summary": "対象：●就職1年目の方（以下（1）～（6）の全てに該当する方）（1）就職時点で30歳以下であること（2）市内の中小企業に、正社員として勤務していること（3）同一企業の就業期間が、9カ月を経過していること（4）申請の時点で富岡市民であること（5）市税等の滞納がないこと●就職6年目の方（以下（1）～（7）の全てに該当する方）（1）就職時点で30歳以下であること（2）市内の中小企業に、正社員として勤務していること（3）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に富岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10210-01",
+      "scope": "municipality",
+      "municipality": "10210",
+      "category": "work",
+      "title": "親元新規就農者祝金（富岡市）",
+      "summary": "対象：以下のすべての要件を満たす方①令和3年度以降に農家の後継者として新たに就農し、農業に対し強い意欲を有していること②市内に住居を有し、市内に就農すること③年間の農業従事日数が150日以上であること④市税等を滞納していないこと⑤耕作用の農地及び機械（トラクター等）を所有していること。内容： 3万円の祝金を支給（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に富岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10210-02",
+      "scope": "municipality",
+      "municipality": "10210",
+      "category": "work",
+      "title": "新規就農者等住居支援事業補助金（富岡市）",
+      "summary": "対象：新規就農者・法人新規雇用者・就農研修者であって、諸要件を満たす方。内容：・賃貸住宅の賃借料の2分の1を交付・交付対象期間の上限は24箇月・交付対象額の上限は2万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に富岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10210-03",
+      "scope": "municipality",
+      "municipality": "10210",
+      "category": "trial",
+      "title": "富岡市まちなか移住体験住宅",
+      "summary": "対象：富岡市への移住・二地域居住を検討している、市外在住の方。内容：富岡市の風土や日常生活を体験できる「まちなか移住体験住宅」を一定期間貸し出す。※使用料…15日以下：20,000円 16日以上30日以下：30,000円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に富岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10210-04",
+      "scope": "municipality",
+      "municipality": "10210",
+      "category": "work",
+      "title": "創業者スタートアップ応援事業補助金（富岡市）",
+      "summary": "対象：（1）市内において新たに創業する者又は申請時に創業の日から2年を経過しない者（2）市内に新たに事業所を設置する法人又は個人（3）特定創業支援事業による支援を受けているもの（4）市税などを滞納していない者（5）許認可などを必要とする業種の創業にあっては、当該許認可などに係る登録・届出を行っている者 (6) 過去にこの補助金の同一区分での交付を受けていないこと。内容： (1) 備品購入費：1/2以内（上限10万円を補助）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に富岡市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10211-00",
+      "scope": "municipality",
+      "municipality": "10211",
+      "category": "housing",
+      "title": "空き家バンク登録物件リフォーム等補助事業（安中市）",
+      "summary": "対象：空き家バンクに登録された物件を売買又は賃貸借契約し、リフォーム工事または家財処分を行う者。内容：〇補助金額（受けられる補助金は、リフォーム工事または家財処分どちから一方のみ） (1)リフォーム工事補助：工事費用の2分の1（上限20万円） (2)若者加算：購入者またはその配偶者が40歳未満の場合、補助金上限額に20万円を加算※補助率変更なし（リフォーム工事のみ対象）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に安中市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10211-01",
+      "scope": "municipality",
+      "municipality": "10211",
+      "category": "work",
+      "title": "創業者サポート補助金（安中市）",
+      "summary": "対象：次のいずれにも該当する者・年度内に創業予定または申請時点で創業の日から6ヶ月を経過していない者・市内に本店若しくは主たる事務所を設置する法人または市内に住所を有し、かつ、主たる事務所を設置する個人・特定創業支援等事業による支援を受けた者・市税の滞納がない者・創業後も継続して市内で事業を行う予定である者※次のいずれかに該当する事業を行う者は交付対象外・安中市暴力団排除条例に規定する暴力団員等である者・宗教活動または政治活動を目的とした事業を開始する者・…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に安中市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 700000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10366-00",
+      "scope": "municipality",
+      "municipality": "10366",
+      "category": "housing",
+      "title": "住宅取得応援金（上野村）",
+      "summary": "対象：対象は、村に定住の意思のある満45歳以下の者。内容：住宅取得年の前年の所得金額（後継者及びその配偶者の合計）が300万円以内の後継者に対し、住宅取得により生じた不動産取得税相当額及び固定資産税相当額を助成する（最長5年）。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に上野村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10367-00",
+      "scope": "municipality",
+      "municipality": "10367",
+      "category": "moving",
+      "title": "Ｉ・Ｕターン者定住奨励事業（神流町）",
+      "summary": "対象：世帯員全員の年齢が50歳未満(50歳到達時まで)のI・Uターン者及び家族が、当町に定住するために、借家に入居した場合には、定住奨励金を5年間(60ヶ月)支給する。ただし、生活実態が無い場合は対象外とする。本事業は、転入日の翌月から支給対象とする。ただし、月の初日に転入した場合は、当月から対象とする。内容：家賃から住宅手当等を差し引いた後の金額を補助対象とし、月額1万円以内とする。ただし、対象額が2万円以内の場合は、その2分の1の額を支給する。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に神流町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10382-00",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "moving",
+      "title": "定住促進奨励金制度（下仁田町）",
+      "summary": "対象：・下仁田町内に定住を目的として新築した住宅を取得した方・租税および水道料金等の滞納がない方。内容：固定資産税が課税される当初の年度に30万円を一括交付（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に下仁田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10382-01",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "housing",
+      "title": "空き家等利活用支援事業補助金（下仁田町）",
+      "summary": "対象：下仁田町での定住及び起業、又は下仁田町を拠点とする二地域間居住を目的に町内の空家等を利用して実施する改修及び事業に付帯する設備、備品等の整備を行う空家等所有者、又は空家等所有者から空家等を借り受ける又は購入する個人、企業、地域自主組織、ＮＰＯ法人で、指定条件に該当する方※条件例・目的が定住の場合は、今後5年以上下仁田町に住民登録され、かつ、生活の本拠となる見込みのある方・起業が目的の場合は、5年以上下仁田町で事業を継続しようとする方・二地域居住が目的…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に下仁田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10382-02",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "housing",
+      "title": "空き家等利活用片付け支援事業補助金（下仁田町）",
+      "summary": "対象：諸条件に該当する個人、企業、地域自主組織、NPO法人で、申請時において市区町村民税等を滞納していない方。※条件例・空き家バンク制度を利用して、空き家等の購入又は2年以上の賃貸借の契約を締結した方（3親等以内の親族の購入又は賃借を除く。）・空き家バンク制度に登録又は登録を行おうとする空き家所有者。内容：補助対象事業の実施に要する経費とし、補助率は4分の3以内。ただし、１件当たりの補助金は15万円を限度額とする。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に下仁田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10382-03",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "housing",
+      "title": "空き家等利活用取得支援事業補助金（下仁田町）",
+      "summary": "対象：諸条件に該当する個人、企業、地域自主組織、NPO法人で、申請時において市区町村民税等を滞納していない方。※条件例・空き家バンク制度を利用して、空き家等を購入した方（3親等以内の親族の購を除く。）・目的が定住の場合は、今後5年以上下仁田町に住民登録され、かつ、生活の本拠となる見込みのある方・二地域居住が目的の場合は、今後5年以上下仁田町を拠点として活動することを誓約した方。内容：空き家等の取得費の10分の1以内。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に下仁田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10382-04",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "housing",
+      "title": "空き家等利活用家賃支援事業補助金（下仁田町）",
+      "summary": "対象：諸条件に該当する個人、企業、地域自主組織、NPO法人で、申請時において市区町村民税等を滞納していない方。※条件例・空き家バンク制度を利用して、空き家等を2年以上の賃貸借契約を締結した方（3親等以内の親族の購を除く。）内容： 15万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に下仁田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10382-05",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "moving",
+      "title": "移住促進奨励金制度（下仁田町）",
+      "summary": "対象：町外から移住した50歳未満の方で2人以上の世帯を要し、以下の条件を満たす方・5年以上継続して居住する意思を有する方・就業が決定している方（別途就業要件あり）など。内容：年内に転入された交付対象世帯に翌年の年度末までに一律50万円を交付。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に下仁田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10383-00",
+      "scope": "municipality",
+      "municipality": "10383",
+      "category": "moving",
+      "title": "転入奨励金の交付（南牧村）",
+      "summary": "対象：満15歳に達する日以後最初の3月31日までの間にある者及び保護者等が、新たに本村に住所を有し、現に居住し、かつ、生活の本拠地とすることとなったとき。居住日から引き続いて3年以上居住する意思があると認められるとき。内容：子育て支援の施策として子育てをしている者の転入に対する奨励金（転入児童等1人につき30,000円）の交付（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に南牧村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10383-01",
+      "scope": "municipality",
+      "municipality": "10383",
+      "category": "housing",
+      "title": "定住奨励金（新築等祝金）（南牧村）",
+      "summary": "対象：本村に住所を有し、現に居住している者。奨励金の支給を受けた後、引き続き10年以上にわたって本村の住民基本台帳に登録し、生活の本拠地とすること。同一世帯内で公租、公課の義務がある者にあっては、その義務を完全に履行していること。内容：本村への定住を促進するため、新築等の祝金を交付する。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に南牧村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10383-02",
+      "scope": "municipality",
+      "municipality": "10383",
+      "category": "housing",
+      "title": "空き家家財道具等処分費補助（南牧村）",
+      "summary": "対象：空き家バンクに登録、登録する予定の物件。内容：空き家内の不必要な物の処理等に関する経費を補助する［経費の２分の１の額・上限５万円］（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に南牧村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10383-03",
+      "scope": "municipality",
+      "municipality": "10383",
+      "category": "trial",
+      "title": "なんもく暮らし体験民家（南牧村）",
+      "summary": "対象：南牧村への移住希望者。内容：暮らし体験民家では、家具・電化製品などを備え、必要最低限の生活用具で移住生活を体験でき、使用期間は1箇月（30日）単位とし、最長で2箇月（60日）とする。寝具や日常消耗品などは使用者が持ち込むものとする。使用料は１箇月3万円、延長（1日毎）千円とする。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に南牧村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10384-00",
+      "scope": "municipality",
+      "municipality": "10384",
+      "category": "housing",
+      "title": "甘楽町空き家リフォーム補助金",
+      "summary": "対象：町内の空き家を取得して、その空き家へ転居または転入を予定している人。内容：個人住宅または併用住宅（個人住宅部分）並びに甘楽町に生活基盤を置くことを目的に取得した空き家へのリフォーム（修繕・改築・増築等）を開始する工事で、下記の要件を満たした者に補助する。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に甘楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10384-01",
+      "scope": "municipality",
+      "municipality": "10384",
+      "category": "housing",
+      "title": "甘楽町空き家片付け応援補助金概要",
+      "summary": "対象：補助対象空き家の所有者・補助対象空き家の購入者(賃借者)。内容：甘楽町の空き家バンクに登録された物件の家財道具等(可燃性粗大ごみ及び家電4品目)の処分費用の一部を補助する【補助対象経費】 1万円（消費税含む）以上の片付けに要した経費・可燃性粗大ごみの処理費・家電4品目の処理費・処理に係る運搬費【補助金額】片付けに要する経費の2分の1（上限10万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に甘楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10384-02",
+      "scope": "municipality",
+      "municipality": "10384",
+      "category": "moving",
+      "title": "甘楽町まちづくり定住応援金",
+      "summary": "対象：新たに住宅を取得した人。内容：応援金 7万円加算金：転入者・中学生以下同居世帯・土地取得者・町内業者施工・・各3万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に甘楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10384-03",
+      "scope": "municipality",
+      "municipality": "10384",
+      "category": "housing",
+      "title": "甘楽町住宅リフォーム促進事業補助金",
+      "summary": "対象：〇申請者の要件・町の住民基本台帳に記録されている人で、町の固定資産課税台帳に記録された翌年度の4月1日から起算して5年以上経過している住宅を所有しており、かつ、そこに居住している人〇申請者及び同居している共有者（住宅の共有名義の所有者）の要件・町税等を滞納していないこと・過去に、この補助金及び甘楽町空き家リフォーム補助金、甘楽町住環境改善交付金等の交付を受けていない人・暴力団員等でないこと。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に甘楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-00",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "housing",
+      "title": "住宅リフォーム補助金（中之条町）",
+      "summary": "対象：町内の住宅の改修等を行う町民。内容：経費の一部を予算の範囲内において補助する。・対象工事：工事金額が20万円以上、住宅の修繕・改築・増築等・補助金額：【町内業者】工事費の1/10、補助金額の最高額は30万円【町外業者】工事費の1/40、補助金額の最高額は10万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-01",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "housing",
+      "title": "住宅取得費補助金（中之条町）",
+      "summary": "対象：町内に住宅を取得する者。内容：予算の範囲内において補助する。・対象工事：住宅の新築、購入・基本補助金額：【新築（町内業者）】費用の1/20、上限100万円【新築（町外業者）】費用の1/40、上限50万円【中古】費用の1/40、上限25万円・加算補助金額：[子育て世帯]中学生以下1人あたり20万円、最大80万円 [若年層世帯]夫婦の合計年齢が80歳未満、20万円・要件：5年以上定住すること等（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-02",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "housing",
+      "title": "空き家対策補助金【空き家リフォーム補助金】（中之条町）",
+      "summary": "対象：該当建築物の所有者。内容：おおむね1年以上空家の建築物を、居住するための改修工事に係る費用に対し、予算の範囲内において補助する。・対象工事：空家の改修工事・基本補助金額：[町内業者]費用の1/2、上限100万円 [町外業者]費用の1/4、上限50万円・加算補助金額：[子育て世帯]中学生以下1人あたり10万円、最大40万円 [若年層世帯]夫婦の合計年齢が80歳未満、10万円・要件：10年以上定住すること。工事着手前に申請すること等（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-03",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "housing",
+      "title": "空家家財道具等片付け補助金（中之条町）",
+      "summary": "対象：該当建築物の所有者又は購入者等。内容：空家の片付けに係る費用に対し、予算の範囲内において補助する。・対象：空家の片付けに係る処分運搬費用・基本補助金額：費用の1/2、上限10万円（補助対象経費1万円以上）・要件：3年以上空家状態であること。2回目は交付後10年経過していること。着工前に申請すること等危機管理係》（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-04",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "work",
+      "title": "起業支援事業補助金（中之条町）",
+      "summary": "対象：町内で起業する事業者。内容：産業の振興・活性化を図るため、対象者に次の支援を行う。・補助金額：【事業所開設支援事業】事業所等開設に要する経費の1/2、上限100万円※町内業者への発注に限る。【雇用促進事業】事業実施に必要な直接人件費の1/2、限度額5万円/月、事業開始日から12か月以内、申請者及び役員を除く・要件：上記補助事業を組み合わせて実施する場合、補助金額の合計の上限は100万円とする。ただし、申請者が町民以外の場合は上限50万円とする。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-05",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "work",
+      "title": "新規就農者定住支援事業（中之条町）",
+      "summary": "対象：経営開始時の年齢が54歳以下の町内在住の認定新規就農者。内容：国の標記対策[就農準備資金][経営開始資金]の対象年齢を5歳引き上げ年間最大120万円交付。支（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 1200000,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-06",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "work",
+      "title": "新規就農者経営スタート支援事業（中之条町）",
+      "summary": "対象：経営開始から1年以内の町内在住の認定新規就農者（申請時年齢50歳以下）内容：経営開始時必要な補助事業で対応できない経費について、町定額補助金(上限30万円)を支給。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-07",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "work",
+      "title": "担い手後継新規就農奨励事業（中之条町）",
+      "summary": "対象：認定農業者等の担い手の後継者として農業経営に専従する者（就農時年齢50歳以下で就農後1年以上5年以下の者）内容：認定農業者等の後継者育成・確保のため奨励金30万円を支給。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-08",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "trial",
+      "title": "移住体験住宅（中之条町）",
+      "summary": "対象：移住希望者。内容：中之条町の気候・風土を感じていただくための古民家を改修した施設になります。また、移住・定住コーディネーターとの移住相談や現地案内もあり、移住希望者を手厚くサポート。使用希望者は事前に下記の電話番号へお問い合わせください。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10421-09",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "work",
+      "title": "中之条町サテライトオフィス開設支援補助金",
+      "summary": "対象：中之条町において新規にサテライトオフィスを設置した企業等であって、下記のいずれにも該当する事業者が対象。①中之条町外で3年以上継続して事業を行っている企業等であること。②中之条町内のサテライトオフィスにおいて3年以上継続して業務を行う計画を有すること。③開設したサテライトオフィスにおいて、従業員が1人以上就労している企業等であること。④風俗営業等の規制及び業務の適正化等に関する法律の適用を受ける営業又は公序良俗に反する営業を行う事業者でないこと。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に中之条町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10424-00",
+      "scope": "municipality",
+      "municipality": "10424",
+      "category": "childcare",
+      "title": "子育て世帯移住支援金（長野原町）",
+      "summary": "対象：・住民票を移す直前の10年のうち、通算して5年以上、町外に在住していたこと。・申請時において、転入の翌日から起算して1年以内であること。・申請日において、転入後5年以上継続して居住する意思を有していること。・町内に所在する住宅を取得又は賃貸等していること。・申請日時点で申請者が50歳未満であること。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に長野原町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10424-01",
+      "scope": "municipality",
+      "municipality": "10424",
+      "category": "housing",
+      "title": "住宅改修等助成金交付事業（長野原町）",
+      "summary": "対象：継続して1年以上住民登録があり助成対象建物の所有者であること世帯全員に税滞納及び、その他町への債務に遅滞がないこと所有者又は同一世帯員が当該住宅に居住又は居住見込みであること当該工事について、町の他の補助金や助成金等の交付がないこと。内容：・助成対象住宅は、対象者が町内に所有する個人住宅または併用住宅。・助成対象工事は、町内施工業者による増改築等工事とする。・助成金の額は、工事費用（消費税を除く）の100分の20とし、千円未満の端数は切り捨てる。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に長野原町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10424-02",
+      "scope": "municipality",
+      "municipality": "10424",
+      "category": "housing",
+      "title": "移住者向け住宅改修等助成金交付事業（長野原町）",
+      "summary": "対象：移住者で今後2年以上使用すること。税金の滞納がないこと。当該工事で他の補助金等の交付がないこと。内容：空き家バンクに登録されている専用住宅、併用住宅、店舗、事務所を町内施工業者が増改築工事すること。総額の1／2で上限は20万円。 1棟につき1回限りとする。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に長野原町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10424-03",
+      "scope": "municipality",
+      "municipality": "10424",
+      "category": "work",
+      "title": "起業支援事業補助金（長野原町）",
+      "summary": "対象：・町内で起業する者又は1年以内に起業したもののうち下記に該当すること。 (1)代表者又は1名以上の従業員が町内に住所を有する者又は見込みがある者 (2)町内に事業所を設置し5年以上継続して事業を行う見込みがある者。内容：産業の振興及び活性化を図るとともに、移住及び定住に寄与することを目的とし、町内で起業する事業者を支援する。・事業所開設支援事業（補助率1／2 上限100万円）・事業所等賃借事業（補助率1／2 月額5万円）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に長野原町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10425-00",
+      "scope": "municipality",
+      "municipality": "10425",
+      "category": "housing",
+      "title": "住宅改修等助成金交付事業（嬬恋村）",
+      "summary": "対象：・嬬恋村に1年以上継続して住民登録をしているか、工事終了後1年以上継続して居住し住民登録をすること・本人および同一世帯の税金や料金などに延滞がない人・嬬恋村内の事業者が請け負い、10万円以上の経費がかかる工事であること・村から別の補助金や助成金を受けていないこと。内容：・助成の対象となる住宅は、助成を受けようとする者が村内に所有又は新築する住宅等とする。・助成対象となる工事は、村内施工業者による村内で施工される新増改築等工事（太陽温水設備も対象）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に嬬恋村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10425-01",
+      "scope": "municipality",
+      "municipality": "10425",
+      "category": "housing",
+      "title": "嬬恋村空家対策総合支援事業補助金",
+      "summary": "対象：特定空家等・不良住宅に該当する空き家を解体、または空き家を移住者向けの体験施設や賃貸物件として利活用するために改修する者で、次の各号のいずれにも該当する者。 (1) 次のいずれかに該当する者であること。解体工事にあっては、特定空家等又は不良住宅の所有者又はその法定相続人（相続人が複数の場合は、その代表者）である者。改修工事にあっては、空き家等の所有者又はその法定相続人（相続人が複数の場合は、その代表者）である者。 (2) 村税等を滞納していない者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に嬬恋村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10425-02",
+      "scope": "municipality",
+      "municipality": "10425",
+      "category": "work",
+      "title": "創業・第二創業支援推進事業（嬬恋村）",
+      "summary": "対象：・代表者又は1名以上の従業員が村内に住所を有する者又は見込みがある者・村内に事業所を設置し5年以上継続して事業を行う見込みがある者・村内に住所を有している者を新規で1年以上雇用する見込みがある者。ただし、雇用保険法(昭和49年法律第116号)第4条第1項に規定する被保険者である者に限る。内容：村内で創業・第二創業する事業者に対する事業所開設支援、事業所等賃貸、雇用促進の補助金（補助限度額、補助率は対象事業よるが合計の上限は100万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に嬬恋村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10425-03",
+      "scope": "municipality",
+      "municipality": "10425",
+      "category": "trial",
+      "title": "移住希望者滞在費補助金（嬬恋村）",
+      "summary": "対象：嬬恋村への移住活動の一環として、村内宿泊施設に滞在する方。内容：基本宿泊料金の1／2以内で、1人あたり4,000円を上限に支給小学生以下は2,000円が上限（宿泊料金が徴収されない場合には、対象外） 1世帯当たり同一年度内につき2回以内とし、初回の申請の日から起算して3年間が限度（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に嬬恋村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10426-00",
+      "scope": "municipality",
+      "municipality": "10426",
+      "category": "trial",
+      "title": "移住体験住宅（草津町）",
+      "summary": "対象：草津町への移住希望者。内容：町で用意した家具備え付けの体験住宅にて、草津での暮らしや地域の文化、気候、生活環境などを体験できます。利用期間は、移住希望者のニーズに合わせ、１～６か月（１か月単位）の間で選択いただけます。詳細は下記相談窓口までお問い合せください。※家賃や光熱費、食費等は利用者の負担となります。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に草津町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10428-00",
+      "scope": "municipality",
+      "municipality": "10428",
+      "category": "housing",
+      "title": "住宅取得等補助（高山村）",
+      "summary": "対象：住宅等を取得する若年層世帯の方（夫婦の合計年齢が90歳未満）内容：①新築住宅補助率 1/10、上限額 200万円②中古住宅補助率 1/10、上限額 100万円③取得する中古住宅の改修補助率 1/2、上限額 100万円※加算補助として子ども1人につき30万円（最大2人まで）※②と③は併用可（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高山村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10428-01",
+      "scope": "municipality",
+      "municipality": "10428",
+      "category": "housing",
+      "title": "住宅リフォーム補助（高山村）",
+      "summary": "対象：・高山村の住民基本台帳に登録されており、引き続き5年以上村内に生活基盤を置く意思がある方。内容：・工事金額200,000円（税込）以上の工事に対して20％の補助（上限500,000円）※施工業者は村内業者であること※他の制度による住宅改造・補修に係る助成を受けていないこと※世帯全員が市町村税及び使用料を完納していること（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高山村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10428-02",
+      "scope": "municipality",
+      "municipality": "10428",
+      "category": "work",
+      "title": "創業支援事業補助金（高山村）",
+      "summary": "対象：村内で創業する事業者で給付要件を満たす事業者。内容：各種経費の補助・事業所開設支援事業（事業所等開設に要する経費）雇用有り：2分の1以内 500,000円雇用無し：2分の1以内 300,000円・事業所等賃借事業（事業所等の賃借に要する経費）雇用有り：2分の1以内月額50,000円雇用無し：2分の1以内月額30,000円対象期間：事業開始日から12ヵ月以内・雇用促進事業（事業所等の雇用促進を目的とする経費）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高山村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10428-03",
+      "scope": "municipality",
+      "municipality": "10428",
+      "category": "trial",
+      "title": "お試し住宅（高山村）",
+      "summary": "対象：高山村に移住を検討されている方。内容：高山村の気候・風土を感じていただくためお試し住宅を設置。移住・定住コーディネーターとの移住相談や現地案内もあり、手厚くサポートします。利用料：1,000円/日（最大90日まで）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に高山村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10429-00",
+      "scope": "municipality",
+      "municipality": "10429",
+      "category": "housing",
+      "title": "住宅新築改修等補助事業(住宅の新築・改修・修繕・増築等）（東吾妻町）",
+      "summary": "対象：・町内に建築された住居の所有者または使用者・町内に本社・本店を有する事業者に依頼して、自ら居住するための住宅の新築・改修・修繕・補修・増築工事を行う方・町税の滞納のない世帯に属している方・東吾妻町に住民登録を行っている方。内容：○補助対象工事・対象者が自ら居住するための主たる住宅の新築・改修・修繕・補修・増築工事で、その工事費用（補助対象事業費）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に東吾妻町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10429-01",
+      "scope": "municipality",
+      "municipality": "10429",
+      "category": "housing",
+      "title": "定住促進事業住宅取得奨励補助金（東吾妻町）",
+      "summary": "対象： 40歳未満の人、またはどちらかが40歳未満の夫婦で下記の（1）～（3）に該当する人（1）当該年度中に、新築または中古住宅（空き家を含む）を取得すること（新築住宅の場合は着工日、中古住宅の場合は売買契約日とする）（2）補助対象者および同一世帯者全員に町税の滞納がないこと（新規転入者においては、納付すべき市区町村民税などの滞納がないこと）（3）定住する地区の行事に積極的に参加できる者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に東吾妻町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10429-02",
+      "scope": "municipality",
+      "municipality": "10429",
+      "category": "work",
+      "title": "起業支援補助金交付事業（東吾妻町）",
+      "summary": "対象： 50歳未満の者が新たに設立した法人。内容：町内で町民の生活に直結するもの、町の活性化又は地域振興に資する起業に対して補助金を交付します。 1年目：補助対象経費の2分の1以内の額で、上限100万円 2年目：〃 2分の1以内の額で、上限50万円 3年目：〃 2分の1以内の額で、上限25万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に東吾妻町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10429-03",
+      "scope": "municipality",
+      "municipality": "10429",
+      "category": "trial",
+      "title": "お試し移住事業（東吾妻町）",
+      "summary": "対象：町外に住む方で東吾妻町に移住・二地域居住を検討している方。内容：一定期間、町の気候風土および日常生活が体験できる機会を提供するため、お試し移住用住居を貸し出す。・利用期間：最長7泊（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に東吾妻町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10206-00",
+      "scope": "municipality",
+      "municipality": "10206",
+      "category": "trial",
+      "title": "移住促進トライアルハウス（ぬまた暮らしの家）（沼田市）",
+      "summary": "対象：沼田市外にお住まいで沼田市への移住・二地域居住を検討している方。内容：一定期間、沼田市の風土および日常生活が体験できる機会を提供するため、沼田市移住促進トライアルハウス (ぬまた暮らしの家)を貸し出す。・利用料：無料・利用期間：1泊2日～4泊5日（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に沼田市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10206-01",
+      "scope": "municipality",
+      "municipality": "10206",
+      "category": "trial",
+      "title": "移住促進トライアルステイ（宿泊費補助）（沼田市）",
+      "summary": "対象：沼田市外にお住まいで沼田市への移住・二地域居住を検討している方。内容：市の移住相談会に参加した方で、市内の宿泊施設を連泊で利用した方に、一世帯20,000円を上限（大人1人当たり5,000円上限。小学生2,500円。未就学児対象外）で宿泊費を補助します。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に沼田市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 20000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10206-02",
+      "scope": "municipality",
+      "municipality": "10206",
+      "category": "work",
+      "title": "移住促進通勤費補助金（沼田市）",
+      "summary": "対象：・沼田市に平成29年4月1日から令和11年3月31日までに転入（1年以内の再転入は除く）すること。・転入日に50歳未満であること（同居する配偶者でも可）。・上越新幹線上毛高原駅から通勤し、勤務地が群馬県外であること。・市税等を完納していること。内容：新幹線を利用して通勤する人に対し、予算の範囲内で新幹線定期券購入のための補助金を交付します。（1ヶ月あたり2万円を上限とします）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に沼田市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10443-00",
+      "scope": "municipality",
+      "municipality": "10443",
+      "category": "housing",
+      "title": "片品村定住促進家賃補助",
+      "summary": "対象：○補助対象者・対象外本村に定住し借家等を借り上げ（親族が管理する借家は除く）家賃を支払う45歳以下の者（世帯主）。ただし、永住を前提に本村に住所を移してから3年未満で45歳以下の者（世帯主）。対象外の方は公務員、公共住宅に住む者、税金等の滞納者等※定住→住民基本台帳に登録（外国人登録を含む）し、本村に生活基盤を有する者で、永住を前提に3年以上居住する見込みのある者（事業所の転勤や季節労働等により一時転出した者は除く）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に片品村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10443-01",
+      "scope": "municipality",
+      "municipality": "10443",
+      "category": "housing",
+      "title": "片品村空き家バンク等活用促進事業補助金",
+      "summary": "対象：空き家等の購入者であり、3年以上本村に住所を有し生活基盤をおくこと。本村の住民基本台帳に登録する者または、申請時点で転入者であること。補助対象者及び世帯全員が公租公課の完納をしていること。所有者と3親等以内の親族でないこと。以上全ての要件を満たしている者。内容：空き家等の有効活用による村内への定住促進を図るため、空き家バンク制度を活用して定住する者に対し交付するもの。（上限100万円（若年夫婦200万円））…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に片品村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10443-02",
+      "scope": "municipality",
+      "municipality": "10443",
+      "category": "housing",
+      "title": "片品村住宅新築改修等補助制度",
+      "summary": "対象：・個人住宅及び併用住宅の新築、改修、修繕、補修又は増築工事である・施行業者は、片品村内に本社・本店を有する。・工事費用が20万円以上である。・併用住宅の工事は、個人住宅部分を対象とする。・令和7年4月1日以降に着工し、年度内に完了する工事とする。内容：村民の居住環境の向上、村内商工業の活性化を図ることを目的として、村民のみなさんが自宅の新築・増築・改修工事などを行う場合の工事費用に対する補助制度。○補助の額・工事費（消費税除く。）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に片品村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10443-03",
+      "scope": "municipality",
+      "municipality": "10443",
+      "category": "trial",
+      "title": "かたしな移住体験補助金（片品村）",
+      "summary": "対象：・村への移住（転勤または結婚による転入を除く。）を検討している方・村内の宿泊施設に3連泊以上する方・住民票所在地が片品村外である方・過去に本補助金の交付を受けたことがない方・滞在期間中に村の担当職員と面談が可能な方・村のアンケート等調査に協力が可能な方・補助対象者が暴力団員による不当な行為の防止等に関する法律第2条第6号に規定する暴力団員でない方。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に片品村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 40000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10444-00",
+      "scope": "municipality",
+      "municipality": "10444",
+      "category": "housing",
+      "title": "住宅リフォーム助成事業（川場村）",
+      "summary": "対象：・村内に住民登録があり、対象住宅を所有していること。・世帯の中に村税及び使用料等を滞納している人がいないこと。・その他村が実施する住宅等の助成制度を利用していないこと。・住宅の機能や性能を維持又は向上させるために、修繕を行うこと。・村内施工業者により行われる工事であって、工事費が税込２０万円以上であること。・併用住宅の場合は個人部分のみが対象。・本年度中に工事が完了し、報告書の提出が出来ること。・対象工事を行う住宅が村内にあること。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に川場村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10444-01",
+      "scope": "municipality",
+      "municipality": "10444",
+      "category": "housing",
+      "title": "民間賃貸住宅家賃助成事業（川場村）",
+      "summary": "対象：①村内の民間賃貸住宅に、世帯全員が居住し、住民基本台帳法（昭和42年法律第81号）に基づく住民登録を行っていること。②家賃が月額4万円以上であること。③同一世帯に住居手当の支給を受ける公務員がいないこと。④生活保護法（昭和25年法律第144号）による住宅扶助又は他の公的制度による家賃補助を受けていないこと。⑤世帯全員に市区町村民税及び市区町村に納付すべき金銭に滞納がないこと。⑥地域社会貢献活動に参加すること。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に川場村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10444-02",
+      "scope": "municipality",
+      "municipality": "10444",
+      "category": "housing",
+      "title": "川場村子育て世帯・若者夫婦世帯住宅取得補助金",
+      "summary": "対象：住宅取得してから6か月以内に川場村に住民登録する方で次のすべてに該当する方。（交付申請前に住宅が引き渡しとなっている方は対象外）・子育て世帯又は若者夫婦世帯であること・補助対象住宅の契約者であること・補助対象住宅に10年以上居住及び定住すること・地域の区会へ加入し、地域行事への積極的な参加ができること・世帯員に村税等の滞納している者がいないこと・暴力団員又は暴力団等と密接な関係にないこと。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に川場村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10448-00",
+      "scope": "municipality",
+      "municipality": "10448",
+      "category": "housing",
+      "title": "昭和村住宅リフォーム補助金制度",
+      "summary": "対象：①昭和村に住民登録があり、対象住宅を所有している方。②住宅所有者及び全世帯員に村税等の滞納がない方。③工事について、村の他の助成制度等を受けない方。④村内業者の施工による工事であること。内容：村民の住環境の向上を図るために行う住宅の修繕、改築、増築等のリフォーム工事費用に対して補助を行うもの。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に昭和村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10448-01",
+      "scope": "municipality",
+      "municipality": "10448",
+      "category": "housing",
+      "title": "昭和村定住に伴う新築住宅建設補助金制度",
+      "summary": "対象：①世帯責任者（世帯の生計を維持している者）による申請で、配偶者を有していること。②世帯責任者が所有し、家族との住居を目的に新たに建設された住宅であること。③世帯全員が住民基本台帳に記載されていること。④新築住宅の総床面積が50平方メートル以上200平方メートル未満であること。⑤その世帯員に村税等の滞納がないこと。⑥申請者が新築住宅の引き渡しを受けた日において、45歳以下であること。⑦本村に10年以上定住すること。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に昭和村の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-00",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "housing",
+      "title": "住宅新築増改築・取得へ補助金支給（子育て家庭等住宅整備補助金交付事業）（みなかみ町）",
+      "summary": "対象：町に住所を有する方、または整備完了後から6か月以内に住民となる方で、次の各号のいずれにも該当する方が対象です。・中学生までの子育て家庭、または妊婦がいる世帯の方、または婚姻届提出後3年以内かつ夫婦の年齢の合計が100歳未満の世帯の方。・住宅整備後、町内に3年以上居住する方。・町税等の滞納のない世帯に属する方。・他の補助制度等を受けないこと。内容：子育て家庭の住環境の整備に対し補助する制度です。■対象物件:新築の場合工事費1,000万円以上のもの。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-01",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "housing",
+      "title": "空き家バンク活用補助金（みなかみ町）",
+      "summary": "対象：空き家バンクに登録された物件をみなかみ町に定住のため賃借する方又は購入する方で、次のいずれかに該当する方・みなかみ町に住民登録されている夫婦（年齢の合計が90歳未満）・みなかみ町に転入した方。内容：賃借及び購入等にかかる費用の一部を助成します。・空き家等の月額賃借費用の1/4（月上限1万円、土地のみは不可）・空き家等購入費用の1/10（若年夫婦：上限100万円、転入者：上限50万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-02",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "housing",
+      "title": "空き家家財処分等支援事業補助金（みなかみ町）",
+      "summary": "対象：空き家の所有者で、次の各号のいずれにも該当する方 (1) 3親等以外の者に売買又は賃貸するため、空き家の家財処分等を行う者 (2) 納付すべき市区町村民税を滞納していない者 (3) 過去にこの要綱に基づく補助金の交付を受けていない者 (4) みなかみ町暴力団排除条例（平成24年みなかみ町条例第23号）第2条第1号から第3号までに規定する暴力団、暴力団員又は暴力団員等でない者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-03",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "housing",
+      "title": "住宅等新築改修等補助金（みなかみ町）",
+      "summary": "対象：次の各号のすべてを満たす方が対象です。 (1)みなかみ町に住民登録を行っている方。 (2)町内に建築された個人住宅、併用住宅、店舗の所有者または町内に新築を予定している個人住宅、併用住宅、店舗の建築主である方。 (3)町税等の滞納のない世帯に属している方。 (4)当該工事について他の補助制度等を受けていない方。ただし、他の補助金制度等の対象外となる工事は補助対象とする。 (5)個人住宅、併用住宅、店舗の新築、改修、修繕、補修または増築工事をする方。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-04",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "work",
+      "title": "新幹線通勤費補助金（みなかみ町）",
+      "summary": "対象：次のすべてに該当する方①平成31年４月１日以降にみなかみ町に転入した方・②転入前の１年間、町外に在住していた方③申請の時点で転入日から５年以内の方④上毛高原駅を利用し、新幹線通勤をされる方。内容：新幹線の定期券または乗車券の購入代金から会社から支給される通勤手当等を差し引いた金額の３分の２該当する条件に応じて月の上限額が変わります。（最大月３万円の補助）詳しくはお問い合わせください。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-05",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "work",
+      "title": "移住・テレワークに係るレンタカー借上料補助金（みなかみ町）",
+      "summary": "対象： (1) 町外に住所がある者 (2) 本町への移住検討のための視察またはテレワークおよびワーケーションを目的としたテレワーク施設を利用する者。内容：本町への移住検討・テレワーク目的にレンタカーを使用した場合、1回当たり1日3,000円、最大3日間を補助。支（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10449-06",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "work",
+      "title": "起業支援事業（みなかみ町）",
+      "summary": "対象：町内で起業する方のうち次のいずれにも該当する場合です。 (1) 代表者又は1名以上の従業員が町内に住所を有すること (2) 町内に事業所を設置し5年以上継続して事業を行う見込みがあること (3) 町内に住所を有している者を新規で1年以上雇用する見込みがあること。内容：みなかみ町内に事業所を設置等して事業を開始する場合、次の補助対象事業かかる経費の一部を助成します。 (1) 事業所等開設に要する経費への補助（補助率1/2以内）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみなかみ町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10203-00",
+      "scope": "municipality",
+      "municipality": "10203",
+      "category": "housing",
+      "title": "きりゅう暮らし応援事業（移住者住宅取得助成）（桐生市）",
+      "summary": "対象：転入後2年以内の移住者で、令和7年4月1日以降に市内に住宅を建築または購入し、5年以上定住する方。内容：住宅取得費用の一部を補助する（基本補助と加算補助の合計で上限200万円（または住宅取得金額の10％のいずれか低い額）基本補助住宅取得金額の3％（上限30万円）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に桐生市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10203-01",
+      "scope": "municipality",
+      "municipality": "10203",
+      "category": "housing",
+      "title": "きりゅう暮らし応援事業（住宅リフォーム助成）（桐生市）",
+      "summary": "対象：市内に住宅を所有し、居住している住宅のリフォーム工事を行う方。内容：工事費用の一部を補助する（基本補助と性能向上加算補助の合計で上限30万円）。基本補助対象工事費の10％（子育て世帯は対象工事費の20％、限度額20万円）性能向上加算補助対象工事費の10％（子育て世帯は対象工事費の20％、限度額10万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に桐生市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10203-02",
+      "scope": "municipality",
+      "municipality": "10203",
+      "category": "housing",
+      "title": "きりゅう暮らし応援事業（空き家利活用助成）（桐生市）",
+      "summary": "対象：市内にある空き家のリフォーム工事を行う方。内容： (1)1年以上居住していない物件をリフォームし、5年以上定住する場合に、工事費の2分の1を助成する（基本補助と加算補助の合計で上限70万円）。基本補助 20万円以上の工事で、対象工事費の30％（上限20万円）加算補助①移住加算：40万円②子ども加算：１人につき20万円③空き家・空き地バンク加算：20万円④性能向上加算：10万円⑤ファミリー加算（２人以上の世帯の場合）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に桐生市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10203-03",
+      "scope": "municipality",
+      "municipality": "10203",
+      "category": "trial",
+      "title": "移住検討応援金（桐生市）",
+      "summary": "対象：市へ移住を検討している方。内容：移住活動に伴い市内の宿泊施設に泊まった場合に、１人１泊2,000円を桐生市電子地域通貨で交付（2泊まで・2 人まで）。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に桐生市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10205-00",
+      "scope": "municipality",
+      "municipality": "10205",
+      "category": "housing",
+      "title": "住宅リフォーム支援事業補助金（太田市）",
+      "summary": "対象：市内の登録業者を利用して建物のリフォームを行う住宅所有者・市内に住宅（集合住宅の専有する部分を含む）を所有している方・住宅の所有者とその世帯全員に市税等の滞納がない方・リフォームをする建物に申請日の段階で2年以上継続して住んでいる方・過去5年度において住宅リフォーム補助金の交付を受けていない方・申請日の前日において建築後10年以上経過した建物・補助対象額が税込10万円以上の工事・同一箇所の工事で、市の他の補助金に申請していない工事。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に太田市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-00",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "housing",
+      "title": "空き家利活用助成金（館林市）",
+      "summary": "対象：空き家台帳に登録された空き家を購入若しくは賃借された方（①～③）又は空き家に放置された状態の電化製品、家具、食器、寝具、生活雑貨その他の家財道具を処分するかた（④）内容：①市内の空き家を空き家バンクへ登録した場合、登録助成金を交付。（重点エリア内：2万円／重点エリア外1万円）②空き家バンクの登録物件を購入する場合、購入助成金を交付。（転入者：40万円／市内在住者：20万円）③空き家バンクの登録物件を賃借する場合、賃借助成金を交付。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-01",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "moving",
+      "title": "移住定住ウェルカム支援金（館林市）",
+      "summary": "対象：次のいずれにも該当するかた①市内の住宅（新築、建売、中古、マンションを問わない）を取得したかた②本市に転入する直前に、連続して5年以上、群馬県以外の地域に在住し、かつ、本市に転入した日から 1年を経過していないかた③取得した住宅の所有権保存登記（建売住宅及び中古住宅については、所有権移転登記）が完了しているかた④過去にこの要綱に基づく支援金の交付を受けていないかた⑤館林市暴力団排除条例（平成24年館林市条例第18号）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-02",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "moving",
+      "title": "市有地活用移住定住支援金（館林市）",
+      "summary": "対象：次のいずれにも該当するかた①次のいずれかに該当するかたア本市に転入する直前に、連続して5年以上、群馬県以外の地域に在住し、かつ、本市に転入した日から 3年を経過していないかたイ館林市本社機能誘致移住奨励金の支給を受けたかた②本市から市有地を購入し、かつ、当該市有地の登記名義人となったかた③市有地の売買契約を締結した日から起算して1年を経過する日までに住宅を建築し、かつ、当該住宅の所有権保存登記をしているかた④購入した市有地に定住しているかた⑤購入した…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-03",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "work",
+      "title": "新規就農支援事業（館林市）",
+      "summary": "対象：市内在住の新規就農者又は農業後継者。内容：生産に係る経費、小作料、農業用資材、経理用品（会計ソフト等）、研修に係る経費、旅費、負担金、教材費等のうち 1年目対象経費の10分の7以内の額（上限50万円）・ 2年目対象経費の10分の5以内の額（上限30万円） 3年目対象経費の10分の3以内の額（上限20万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-04",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "work",
+      "title": "移住定住促進通勤支援金（館林市）",
+      "summary": "対象：次の全てを満たすかた①次のいずれかに該当するア平成30年4月1日（以下、「基準日」という）前から市内に住民登録がある場合：雇用開始日が基準日以降であるイ基準日以降に市内に転入した場合：転入日前1年以上、市外に居住していた②雇用開始日又は転入日から6月以内に東武鉄道特急列車又はＪＲ東日本普通列車グリーン車を利用して東京圏に通勤を開始した③賃金が月給で支給され、正規雇用されている④支給申請初年度における年齢が50歳未満である⑤特急券又はグリーン券に係る手…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-05",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "work",
+      "title": "定住新卒就職者奨励金（館林市）",
+      "summary": "対象：【定住新卒就職者】市内に1年を超えて居住している方で、次の全てを満たすかた①日本国籍、特別永住権又は永住権を有している②学校教育法第1条に規定する学校又は同法第124条に規定する専修学校に通学し、雇用される年の3月に卒業した新卒者③雇用開始日において年齢が30歳未満である④雇用開始日から6か月以上継続して同一の市内の事業所に勤務している⑤館林市定住新卒就職者奨励金、館林市UIターン支援奨励金及び館林市障がい者雇用奨励金の支給対象労働者になったことがな…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-06",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "work",
+      "title": "UIターン支援奨励金（館林市）",
+      "summary": "対象：【対象労働者】次の全てを満たすかた①雇用開始日が平成29年4月1日以降で、賃金が月給で支給され、6か月以上継続して正規雇用されている 50歳未満である②本市の住民基本台帳に登載され、雇用開始前後3か月以内に本市に居住し、その後継続して6か月以上居住する日本国籍、特別永住権又は永住権を有する（進学等により住所の移動をせずに1年以上市外に居住していた者で、市外に居住していたことを証明できる場合を含む）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-07",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "trial",
+      "title": "お試し移住宿泊支援（館林市）",
+      "summary": "対象：次のいずれにも該当するかた①移住希望者又は同行者②市又は市が認める関係者と対面による移住面談等を行ったかた③市内を訪問するために、市内宿泊施設に宿泊したかた④館林市暴力団排除条例第2条第2号又は第3号に該当しないかた⑤同年度内に本支援金の交付を受けていないかた。内容：市内宿泊施設における宿泊料（付帯するサービス等に係る料金は除く）の2泊分の費用の2分の1を交付します。（上限5,000円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10207-08",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "work",
+      "title": "創業支援事業（館林市）",
+      "summary": "対象：館林市内で創業を希望されるかた。内容：たてばやし創業応援ネットワークを活用した創業相談創業塾（基本編・応用編）の受講創業支援事業補助金（上限200万円）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に館林市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10212-00",
+      "scope": "municipality",
+      "municipality": "10212",
+      "category": "childcare",
+      "title": "みどり子育て移住支援金（市独自制度）",
+      "summary": "対象：以下のすべてに該当する方・18歳未満の子が1人以上いる子育て世帯・みどり市への転入日が令和7年7月1日以降である・新卒採用者または転勤による転入ではない・本制度の申請要件を満たし、申請期間内までに申請を行った方など申請期間：令和8年4月1日（水曜）から令和9年3月31日（水曜）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみどり市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 5300000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10212-01",
+      "scope": "municipality",
+      "municipality": "10212",
+      "category": "moving",
+      "title": "若者Uターン支援金（みどり市）",
+      "summary": "対象： Uターン者・みどり市出身の20～29歳の単身者・18歳になる年度の3月1日時点まで市内に居住し、その後県外に生活拠点を移した・転出してから2年以上経過しており、転入前1年間連続して県外に居住していた・みどり市への再転入日が、令和7年7月1日以降・支援金の申請日から、5年以上継続して、みどり市に居住する意思を持っている・申請要件を満たし、申請期間内までに申請を行った・転勤による転入でないなど保護者・若者Uターン支援金に該当するUターン者がいる・Uター…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみどり市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10212-02",
+      "scope": "municipality",
+      "municipality": "10212",
+      "category": "housing",
+      "title": "みどり市東町定住支援空き家改修補助金",
+      "summary": "対象：・空き家の所有者・空き家の所有者から空き家の改修について承諾を得た方※改修する空き家に「5年以上」居住する意思がある方。内容：空き家を住居として活用するために行う改修工事費を補助。（例）間取り変更、設備改修、バリアフリー改修、耐震改修、断熱工事等・基本額補助対象工事費用の 4/5（上限200万円）・加算額 18歳未満の子ども：20万円／1人当たり（※上限3人、最大60万円）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみどり市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10212-03",
+      "scope": "municipality",
+      "municipality": "10212",
+      "category": "housing",
+      "title": "空き家改修補助事業（みどり市）",
+      "summary": "対象：・空き家を購入した方、空き家の所有者から補助対象空き家を購入しようとする方又は補助対象空き家の所有者の法定相続人で、空き家を改修し5年以上居住する見込みがある方。・市税の滞納のない方。・施工業者が市内業者。内容：・市内に存在するおおむね1年以上使用されていない空き家の改修工事費用に対し、補助率2分の1の額で上限60万円。・補助対象者が転入して補助対象空き家に居住する場合は転入者1人につき5万円を加算。加算の上限は20万円。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみどり市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10212-04",
+      "scope": "municipality",
+      "municipality": "10212",
+      "category": "housing",
+      "title": "空き家家財等処分補助事業（みどり市）",
+      "summary": "対象：・空き家バンクに登録済み、登録申請中の空き家の所有者又は空き家バンク登録物件の購入者、賃貸借人（ただし個人に限る）・市税の滞納がない者・暴力団員等でない者・家財等処分を実施するに当たり、他の補助金等の交付を受けていない者。内容：・空き家バンクに登録した又は登録しようとする空き家の家財道具の処分若しくは清掃(ごみの収集、運搬及び処理を含む。)に要する費用に対し、改修工事費の10分の10の額で上限10万円を補助（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前にみどり市の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10521-00",
+      "scope": "municipality",
+      "municipality": "10521",
+      "category": "housing",
+      "title": "住宅リフォーム支援事業（板倉町）",
+      "summary": "対象：以下のすべてを満たす方 1.町内に居住し、住民基本台帳に記載されている方 2.世帯の中に町税等を滞納している人がいないこと 3.令和7年4月1日以降の本制度による補助金交付額が10万円に達していない方又はその他板倉町で実施する住宅の改造等に係る補助金等の交付を受けていない方。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に板倉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10521-01",
+      "scope": "municipality",
+      "municipality": "10521",
+      "category": "housing",
+      "title": "住宅取得支援事業（板倉町）",
+      "summary": "対象：以下のすべてを満たす方 1.転入日から前2年間は町内に住んでいない方 2.板倉町に転入した、またはこれから転入し、住宅を建築または購入した方 3.その住宅の所有者（共有者がいる場合は代表者1人） 4.その住宅に住む全員が、町税等を滞納していないこと 5.その住宅に5年以上継続して住む方 6.この要綱に基づく補助金を初めて受ける方 7.令和89年3月31日までに、取得した住宅に住民票を異動する方。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に板倉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10521-02",
+      "scope": "municipality",
+      "municipality": "10521",
+      "category": "moving",
+      "title": "板倉ニュータウン移住支援事業",
+      "summary": "対象：以下のすべてを満たす方 1.板倉町住宅取得支援事業補助金交付要綱（平成27年板倉町告示第69号）第10条に規定する補助金額の確定を受けていること 2.令和2年10月1日以後に、朝日野1丁目、朝日野2丁目、朝日野3丁目、朝日野4丁目及び泉野1丁目地内の土地の売買契約を締結していること 3.取得した住宅が、上記2の土地に所在していること 4.上記2に規定する土地の売買契約締結日において、次に掲げる事項のいずれかに該当していることア.申請者の年齢が50歳未…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に板倉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 700000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10521-03",
+      "scope": "municipality",
+      "municipality": "10521",
+      "category": "work",
+      "title": "創業支援事業（板倉町）",
+      "summary": "対象：町内で創業を目指す方（創業後5年未満の方も含む）内容：産業振興課商工観光係内に創業支援に関する連絡窓口を設置し個別相談を実施するとともに、必要に応じて町商工会、町内金融機関及び群馬県商工会連合会等の関係機関と連携し、町内で創業を希望する方へそれぞれの段階に応じた適切な創業支援策を提供する。（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に板倉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10522-00",
+      "scope": "municipality",
+      "municipality": "10522",
+      "category": "housing",
+      "title": "住宅リフォーム補助金（明和町）",
+      "summary": "対象：町内の施工業者によるリフォーム工事を行う方で、次の要件全てに該当する方。①明和町に1年以上住所を有する方②住宅を自ら所有し、かつ居住している方③町税及び使用料等を完納している方④当該工事について、町で実施している他の住宅改造補修費補助金等の交付を受けていない方。内容：自己用住宅の修繕・増築等で工事金額が20万円以上（消費税を除く）の場合が対象となり、工事費の10％（但し千円未満は切り捨て）、補助金の最高額は10万円。※該当住宅につき1回限り（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に明和町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10522-01",
+      "scope": "municipality",
+      "municipality": "10522",
+      "category": "moving",
+      "title": "明和Ｍターン促進奨励金",
+      "summary": "対象：①新規に住宅を取得した方（新築住宅又は中古住宅を購入して平成30年4月1日以降に転入した者）②借家等に転入し、町内に就労・就農した方（平成30年4月1日以降に転入した町内在勤者又は就農者）③町内転入者、新規就労者を雇用した事業者※上記条件は一部です。詳細は下記問合せ先にお尋ね下さい。内容：町の雇用促進及び定住人口の増加を図るため、上記該当者に奨励金を交付します。①30万円②15万円③5万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に明和町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10523-00",
+      "scope": "municipality",
+      "municipality": "10523",
+      "category": "housing",
+      "title": "住宅リフォーム補助金事業（千代田町）",
+      "summary": "対象：・町内に居住し、住民登録されている方・世帯全員が町税及び国民健康保険税を滞納していないこと。内容：建築関連産業を中心とした地域経済の活性化と住環境の質の向上を図るため、住宅リフォームに要する経費について、予算の範囲内で補助金を交付します。○対象となるリフォーム工事・工事金額が15万円以上（消費税分除く）・町内施工業者による住宅リフォーム工事※暴力団または暴力団員等が経営若しくは関係する業者を除く。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に千代田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10523-01",
+      "scope": "municipality",
+      "municipality": "10523",
+      "category": "housing",
+      "title": "移住者住宅取得費等補助金交付事業（千代田町）",
+      "summary": "対象：町外から取得した住宅へ転入（町外から町内の賃貸アパートに転入または町外から町内の三親等以内の親族が所有する住宅に転入し取得住宅へ転居した場合も含む）した方で、その転入日から過去5年間本町に住所を有しない40歳以下の方（その他要件有り）内容：本町へ移住する方の住宅の新築又は購入、中古住宅の購入に要する経費に対し、補助金を交付し移住促進を推進します。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に千代田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10523-02",
+      "scope": "municipality",
+      "municipality": "10523",
+      "category": "housing",
+      "title": "三世代ぬくもり家族住宅取得等応援事業（千代田町）",
+      "summary": "対象：親世帯または子世帯のうち、住宅を新築、購入及び増改築工事に係る契約を締結する者。内容：新たに三世代（親と子と孫）が同居（敷地内同居含む）または町内に近居するために、住宅の新築、購入又は増改築工事に要する費用の一部を補助することにより、世代間で相互に支えながら生活する多世代家族の形成を推進するとともに、高齢者の孤立防止及び子育て支援等の家族の絆の再生を図り、本町の定住人口の増加をめざします。○補助金額新築・改築・増築した費用の1/2（上限30万円）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に千代田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10523-03",
+      "scope": "municipality",
+      "municipality": "10523",
+      "category": "work",
+      "title": "新規就農者育成総合対策（千代田町）",
+      "summary": "対象：一定の要件を満たし、かつ、就農時の年齢が原則45歳未満であり、農業を新たに開始する者や農業経営者となることについて強い意思を持っている者など。内容：最長5年間で年間50万円以内の補助金を交付します。農業機械購入補助：補助率1/6、上限50万円（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に千代田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10523-04",
+      "scope": "municipality",
+      "municipality": "10523",
+      "category": "work",
+      "title": "創業支援事業（千代田町）",
+      "summary": "対象：町内で創業を目指す方（3年以上継続して営業する見込みのある方）※その他要件あり。内容：町内経済の活性化及び雇用の確保を図ることを目的として、町内で新たに創業する方に予算の範囲内で補助金を交付します。〇補助対象経費広告宣伝費、印刷製本費、店舗等改修費、設備及び備品購入費（条件あり）〇補助金額・店舗、移動スーパー創業 25万円・空き物件を利用した店舗創業 50万円※補助率は補助対象経費の合計額の2分の1（千円未満切り捨て）（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に千代田町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10524-00",
+      "scope": "municipality",
+      "municipality": "10524",
+      "category": "housing",
+      "title": "住宅リフォーム補助制度（大泉町）",
+      "summary": "対象：次のすべてを満たす人・リフォーム工事を行う住宅を所有し、現に居住している人、または工事完了後に居住する予定の人（申請時に町外に住んでいる場合は、申請年度内に町内に住民票を移す必要があります。）・大泉町の住民基本台帳に記録されている人・世帯において町税の滞納がないこと。内容：町内施工業者により住宅のリフォーム工事を行うことにより、町内建設関連産業を中心とした経済の活性化、住環境の質の向上及び移住定住の促進を図ります。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に大泉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10524-01",
+      "scope": "municipality",
+      "municipality": "10524",
+      "category": "work",
+      "title": "創業支援事業（大泉町）",
+      "summary": "対象：町内で創業を目指す人。内容：経済振興課内に創業支援相談に関する相談窓口を設け、商工会・町内金融機関と連携し、適切な創業支援の提供を行います。援（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に大泉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10524-02",
+      "scope": "municipality",
+      "municipality": "10524",
+      "category": "work",
+      "title": "大泉町空き店舗等活用・創業促進事業補助金",
+      "summary": "対象：町税の滞納がなく暴力団関係者でない人で、次のいずれかに該当する人・町内の空き店舗等において、創業をしようとする人・既に事業を営んでいる個人または法人で、新たに町内の空き店舗等を活用して事業を営もうとする人。内容：○補助対象店舗対象者が営もうとする町内にある空き店舗等で、公序良俗に反する店舗等でないこと○補助金額・改装費用や備品購入費用の2分の1の額（上限50万円、千円未満切り捨て）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に大泉町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10525-00",
+      "scope": "municipality",
+      "municipality": "10525",
+      "category": "housing",
+      "title": "住宅リフォーム補助金交付事業（邑楽町）",
+      "summary": "対象：次の各号すべてに該当する者 (1)町内に居住し、かつ、住民登録をしている者 (2)町税を完納している者 (3)申請するリフォーム工事について、町で実施している他の制度による住宅の改造及び補修に係る補助金等の交付を受けていない者 (4)リフォーム工事を行おうとする住宅を2以上の者で共有している場合にあっては、すべての共有者から、リフォーム工事を行うこと及び当該リフォーム工事について補助金申請を行うことの同意を得た者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に邑楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10525-01",
+      "scope": "municipality",
+      "municipality": "10525",
+      "category": "housing",
+      "title": "空家リフォーム補助金交付事業（邑楽町）",
+      "summary": "対象：次の各号すべてに該当する者 (1)次のいずれかに該当する者であること。ア空き家の所有者である個人であって、補助金の申請に係るリフォーム工事を行おうとする空き家（以下「工事空き家」という。）…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に邑楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-pref-list-10525-02",
+      "scope": "municipality",
+      "municipality": "10525",
+      "category": "work",
+      "title": "創業支援事業（邑楽町）",
+      "summary": "対象：次の各号すべてに該当するもの (1)補助金の交付申請年度内に創業を予定している者又は交付申請時において創業日から6月を経過していない者 (2)3年以上継続して営業する見込みがある者 (3)群馬県から支援を受けて行う事業として、群馬県商工会連合会が毎年実施しているぐんま創業スクールを受講し、特定創業支援等事業により町の証明書の発行を受ける予定の者又は受けた者。…（群馬県「2026年度 群馬県内市町村 移住・定住支援施策一覧」令和8年4月時点の記載。申請前に邑楽町の窓口で最新の条件を確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10201",
+      "scope": "municipality",
+      "municipality": "10201",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・前橋市）",
+      "summary": "前橋市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に前橋市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10202",
+      "scope": "municipality",
+      "municipality": "10202",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・高崎市）",
+      "summary": "高崎市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に高崎市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10203",
+      "scope": "municipality",
+      "municipality": "10203",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・桐生市）",
+      "summary": "桐生市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に桐生市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10204",
+      "scope": "municipality",
+      "municipality": "10204",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・伊勢崎市）",
+      "summary": "伊勢崎市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に伊勢崎市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10205",
+      "scope": "municipality",
+      "municipality": "10205",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・太田市）",
+      "summary": "太田市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に太田市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10206",
+      "scope": "municipality",
+      "municipality": "10206",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・沼田市）",
+      "summary": "沼田市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に沼田市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10207",
+      "scope": "municipality",
+      "municipality": "10207",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・館林市）",
+      "summary": "館林市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に館林市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10208",
+      "scope": "municipality",
+      "municipality": "10208",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・渋川市）",
+      "summary": "渋川市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に渋川市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10209",
+      "scope": "municipality",
+      "municipality": "10209",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・藤岡市）",
+      "summary": "藤岡市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に藤岡市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10210",
+      "scope": "municipality",
+      "municipality": "10210",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・富岡市）",
+      "summary": "富岡市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に富岡市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10211",
+      "scope": "municipality",
+      "municipality": "10211",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・安中市）",
+      "summary": "安中市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に安中市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10212",
+      "scope": "municipality",
+      "municipality": "10212",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・みどり市）",
+      "summary": "みどり市は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内にみどり市の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10344",
+      "scope": "municipality",
+      "municipality": "10344",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・榛東村）",
+      "summary": "榛東村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に榛東村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10366",
+      "scope": "municipality",
+      "municipality": "10366",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・上野村）",
+      "summary": "上野村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に上野村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10367",
+      "scope": "municipality",
+      "municipality": "10367",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・神流町）",
+      "summary": "神流町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に神流町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10382",
+      "scope": "municipality",
+      "municipality": "10382",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・下仁田町）",
+      "summary": "下仁田町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に下仁田町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10383",
+      "scope": "municipality",
+      "municipality": "10383",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・南牧村）",
+      "summary": "南牧村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に南牧村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10384",
+      "scope": "municipality",
+      "municipality": "10384",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・甘楽町）",
+      "summary": "甘楽町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に甘楽町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10421",
+      "scope": "municipality",
+      "municipality": "10421",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・中之条町）",
+      "summary": "中之条町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に中之条町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10424",
+      "scope": "municipality",
+      "municipality": "10424",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・長野原町）",
+      "summary": "長野原町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に長野原町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10425",
+      "scope": "municipality",
+      "municipality": "10425",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・嬬恋村）",
+      "summary": "嬬恋村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に嬬恋村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10426",
+      "scope": "municipality",
+      "municipality": "10426",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・草津町）",
+      "summary": "草津町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に草津町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10428",
+      "scope": "municipality",
+      "municipality": "10428",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・高山村）",
+      "summary": "高山村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に高山村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10429",
+      "scope": "municipality",
+      "municipality": "10429",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・東吾妻町）",
+      "summary": "東吾妻町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に東吾妻町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10443",
+      "scope": "municipality",
+      "municipality": "10443",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・片品村）",
+      "summary": "片品村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に片品村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10444",
+      "scope": "municipality",
+      "municipality": "10444",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・川場村）",
+      "summary": "川場村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に川場村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10448",
+      "scope": "municipality",
+      "municipality": "10448",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・昭和村）",
+      "summary": "昭和村は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に昭和村の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10449",
+      "scope": "municipality",
+      "municipality": "10449",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・みなかみ町）",
+      "summary": "みなかみ町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内にみなかみ町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10464",
+      "scope": "municipality",
+      "municipality": "10464",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・玉村町）",
+      "summary": "玉村町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に玉村町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10521",
+      "scope": "municipality",
+      "municipality": "10521",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・板倉町）",
+      "summary": "板倉町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に板倉町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10522",
+      "scope": "municipality",
+      "municipality": "10522",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・明和町）",
+      "summary": "明和町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に明和町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10523",
+      "scope": "municipality",
+      "municipality": "10523",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・千代田町）",
+      "summary": "千代田町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に千代田町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10524",
+      "scope": "municipality",
+      "municipality": "10524",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・大泉町）",
+      "summary": "大泉町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に大泉町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gunma-ijuu-shienkin-10525",
+      "scope": "municipality",
+      "municipality": "10525",
+      "category": "moving",
+      "title": "移住支援金（群馬県移住支援金事業・邑楽町）",
+      "summary": "邑楽町は令和8年度の群馬県移住支援金事業の実施市町村。移住前10年のうち通算5年以上、東京23区に住んでいたか東京圏から23区へ通勤していた人（直前1年は連続）が、移住後に県のマッチングサイト掲載求人への就業・起業支援金の交付決定・テレワーク・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき30万円以上の加算がある（額と条件は市町村や転入日で異なる）。申請は転入後1年以内に邑楽町の窓口へ。テレワークと専門人材を対象にしていない市町村もあるので事前に確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/03/735cce4f92847e5cfe523aab746be3f6.pdf",
+      "verified_on": "2026-12-20"
     }
   ]
 }

@@ -55,6 +55,21 @@ class ImportTests(TestCase):
         # 県の保育士移住支援金は県内すべての自治体に出る
         self.assertTrue(karuizawa.applicable_programs().filter(key="nagano-hoikushi-ijuu-shienkin").exists())
 
+    def test_bundled_gunma_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="gunma-ijuu-shienkin-")
+        # 令和8年度の実施は35市町村のうち34（吉岡町は載っていない）
+        self.assertEqual(shienkin.count(), 34)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="10").exists())
+        yoshioka = Municipality.objects.get(short_name="吉岡町")
+        self.assertFalse(yoshioka.applicable_programs().filter(key__startswith="gunma-ijuu-shienkin").exists())
+        listed = SupportProgram.objects.filter(key__startswith="gunma-pref-list-")
+        self.assertGreater(listed.count(), 100)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="10").exists())
+        p = SupportProgram.objects.get(title="移住者支援空き家改修補助事業（伊勢崎市）")
+        self.assertEqual(p.max_amount_yen, 2000000)
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
