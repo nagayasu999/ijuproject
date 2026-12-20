@@ -18,6 +18,7 @@ from places.prefectures import PREFECTURES
 
 DEFAULT_PATH = Path(settings.BASE_DIR) / "data" / "municipalities_v1.json"
 AURA_SLUGS_PATH = Path(settings.BASE_DIR) / "data" / "aura_slugs_v1.json"
+OFFICIAL_SITES_PATH = Path(settings.BASE_DIR) / "data" / "official_sites_v1.json"
 
 
 class Command(BaseCommand):
@@ -45,8 +46,13 @@ class Command(BaseCommand):
             if unknown:
                 raise CommandError(f"AURA slug に未知のコード {len(unknown)} 件: {sorted(unknown)[:5]}")
 
+        official_sites = {}
+        if OFFICIAL_SITES_PATH.exists():
+            official_sites = json.loads(OFFICIAL_SITES_PATH.read_text(encoding="utf-8")).get("sites", {})
+
         self.stdout.write(f"都道府県 {len(PREFECTURES)} / 市区町村 {len(points)} 件")
         self.stdout.write(f"AURA へのリンク {len(aura_slugs)} 件")
+        self.stdout.write(f"公式サイト {len(official_sites)} 件")
         if dry_run:
             self.stdout.write("dry-run: 書き込みなし")
             return
@@ -67,6 +73,7 @@ class Command(BaseCommand):
                         "lng": p.get("lng"),
                         "point_source": p.get("src", ""),
                         "aura_slug": aura_slugs.get(code, ""),
+                        "official_site_url": official_sites.get(code, ""),
                     },
                 )
                 created += was_created

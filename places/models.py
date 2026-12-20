@@ -26,6 +26,7 @@ class Municipality(models.Model):
     lng = models.FloatField("経度", null=True, blank=True)
     point_source = models.CharField("座標の出典", max_length=20, blank=True)
 
+    official_site_url = models.URLField("自治体の公式サイト", blank=True)
     official_ijuu_url = models.URLField("移住ページ（自治体公式）", blank=True)
     consultation_url = models.URLField("移住相談窓口", blank=True)
     akiya_bank_url = models.URLField("空き家バンク", blank=True)

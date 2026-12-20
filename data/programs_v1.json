@@ -1501,6 +1501,1392 @@
       "source_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/shien/R8sinkansen_hojokin.html",
       "verified_on": "2026-12-20",
       "valid_until": "2027-03-31"
+    },
+    {
+      "key": "nagano-city-ijuusha-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "20201",
+      "category": "housing",
+      "title": "長野市移住者空き家改修等補助金",
+      "summary": "長野県外から長野市へ移住する（または転入後5年以内で直近3年県内に住んでいない）18歳以上60歳未満の人が、空き家を購入・賃借して行う改修工事やDIY資材、家財処分を補助する。改修は3分の2以内（東京圏・愛知・大阪から移住する40歳未満は4分の3以内）で、上限は市街化区域50万円・それ以外100万円。15歳以下の子や妊婦1人につき20万円加算（最大60万円）。家財処分は上限15万円・30万円。予算に達し次第終了。",
+      "max_amount_yen": 1600000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.nagano.nagano.jp/n041600/iju/p006156.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ueda-akiyabank-hikkoshi-kaishu",
+      "scope": "municipality",
+      "municipality": "20203",
+      "category": "housing",
+      "title": "上田市空き家バンク利用者引越・改修費用補助金",
+      "summary": "上田市空き家バンクの物件を購入した人の引越し費用と改修工事費用を2分の1以内で補助する。上限は20万円、移住者（契約日前2年間県内に住んでいない人）は50万円。購入した年度か翌年度の引越し・改修が対象。県内からの移住者向けの枠は令和8年度の受付を終えている。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.ueda.nagano.jp/site/akiyabank-ueda2021/46604.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "iida-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "20205",
+      "category": "housing",
+      "title": "飯田市空家改修補助金",
+      "summary": "飯田市空家情報バンクの空き家を購入・賃借した人などが、契約から1年以内に市内の事業者に頼む改修工事を補助する。対象経費の2分の1、上限30万円（要綱で定める地区は50万円）。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.iida.lg.jp/site/akiyabank/akiyakaisyuuhojyokinn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "iida-kosodate-hikkoshi",
+      "scope": "municipality",
+      "municipality": "20205",
+      "category": "childcare",
+      "title": "飯田市子育て世帯引越費用補助金",
+      "summary": "飯田・下伊那の外から飯田市へ転入し、空家バンクの空き家へ引越す子育て世帯（中学校修了までの子を扶養し児童手当を受けている世帯）に、引越し業者へ支払った費用を上限10万円で補助する。転入から3か月以内に窓口で申請する。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.iida.lg.jp/site/akiyabank/hikoshi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chino-akiya-kaishu-kazai",
+      "scope": "municipality",
+      "municipality": "20214",
+      "category": "housing",
+      "title": "茅野市空き家対策促進事業補助金（改修・家財等処分）",
+      "summary": "1年以上使われていない空き家を購入して1年以内の移住者などが行う改修を補助する（対象経費の10%、上限25万円）。家財等処分は所有者向けで50%、上限10万円。同時申請で最大35万円。令和8年度分は4月1日から受付、事業完了は令和9年3月31日まで。",
+      "max_amount_yen": 350000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.chino.lg.jp/site/akiya/akiya-hojo.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "suwa-akiyabank-reform",
+      "scope": "municipality",
+      "municipality": "20206",
+      "category": "housing",
+      "title": "諏訪市空き家・空き地バンク及びマッチングサービス登録物件リフォーム補助金",
+      "summary": "諏訪市の空き家・空き地バンクやマッチングサービスに登録された空き家を購入して諏訪市に移住した（する）人のリフォーム費用を2分の1、上限50万円で補助する。18歳未満の世帯員がいれば10万円加算で最大60万円。転入から1年以内に申請する。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.suwa.lg.jp/site/iju/62959.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "shiojiri-ijuu-kankyo-seibi",
+      "scope": "municipality",
+      "municipality": "20215",
+      "category": "housing",
+      "title": "塩尻市移住・定住促進居住環境整備事業補助金",
+      "summary": "空き家の所有者または購入者（購入から1年以内）が行う整備（廃棄物処分・伐採など）と改修工事（10万円以上の業者発注）を補助する。個人は2分の1以内で、上限は整備10万円・改修50万円。事業完了と実績報告は令和9年3月12日まで。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shiojiri.lg.jp/soshiki/34/3438.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-12"
+    },
+    {
+      "key": "chikuma-akiyabank-reform-ijuu",
+      "scope": "municipality",
+      "municipality": "20218",
+      "category": "housing",
+      "title": "千曲市空き家バンクリフォーム補助金（移住定住者対象）",
+      "summary": "千曲市空き家バンクの住宅を購入・賃借した20歳以上55歳未満の移住・定住者で、10年以上住む意思がある人が対象。20万円以上のリフォーム工事を2分の1、上限100万円で補助する。家財処分は2分の1以内、上限10万円。契約から1年以内に、着手前に申請する。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.chikuma.lg.jp/gyoseijoho/hojokin/10/30/9161.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "omachi-ijuu-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "20212",
+      "category": "housing",
+      "title": "大町市移住推進空き家改修事業補助金",
+      "summary": "大町市へ転入する（または転入から2年以内の）人で、過去3年間市内に住所がなく5年以上定住する意思がある人が、空き家に住む前に行う改修工事（市内業者・10万円以上）を2分の1以内、上限30万円で補助する。居住前・着工前に申請が必要。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.omachi.nagano.jp/kurashi/jutaku/akiya/ypwnczxraby8djhhhca7dlfn",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "komagane-akiyabank-kaishu",
+      "scope": "municipality",
+      "municipality": "20210",
+      "category": "housing",
+      "title": "駒ヶ根市空き家バンク改修補助金",
+      "summary": "駒ヶ根市空き家バンクの空き家を売買・賃貸借した人などが行う改修工事（20万円以上）を2分の1以内、上限50万円で補助する（1物件1回）。契約から1年以内に、改修前に申請する。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.komagane.nagano.jp/iju_teijusite/shien_soudan/12115.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-listed-20303-00",
+      "scope": "municipality",
+      "municipality": "20303",
+      "category": "housing",
+      "title": "小海町空家等対策事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小海町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小海町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.koumi-town.jp/office2/archives/political-info/kikaku/post-419.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20305-01",
+      "scope": "municipality",
+      "municipality": "20305",
+      "category": "housing",
+      "title": "南牧村空き家活用改修等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている南牧村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか南牧村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/kenchiku/akiya/2026shityosonhozyo.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20306-02",
+      "scope": "municipality",
+      "municipality": "20306",
+      "category": "housing",
+      "title": "南相木村空き家改修費等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている南相木村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか南相木村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.minamiaiki.jp/subsidy/subsidy-11853",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20307-03",
+      "scope": "municipality",
+      "municipality": "20307",
+      "category": "housing",
+      "title": "空家有効活用家賃補助金（北相木村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている北相木村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか北相木村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/kenchiku/akiya/2026shityosonhozyo.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20309-04",
+      "scope": "municipality",
+      "municipality": "20309",
+      "category": "housing",
+      "title": "佐久穂町空き家対策事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている佐久穂町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか佐久穂町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.sakuho.nagano.jp/kurashi_tetsuzuki/sumai_seikatsu/akiya_akichi/sogoseisaku_7433.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20309-05",
+      "scope": "municipality",
+      "municipality": "20309",
+      "category": "housing",
+      "title": "佐久穂町住宅用地取得・住宅解体・住宅新築助成金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている佐久穂町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか佐久穂町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.sakuho.nagano.jp/kurashi_tetsuzuki/sumai_seikatsu/jutaku/kensetsu_7662.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20323-06",
+      "scope": "municipality",
+      "municipality": "20323",
+      "category": "housing",
+      "title": "御代田町空家改修等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている御代田町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか御代田町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.miyota.nagano.jp/category/akiyabank/131762.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20324-07",
+      "scope": "municipality",
+      "municipality": "20324",
+      "category": "housing",
+      "title": "立科町空き家利用促進補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている立科町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか立科町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.tateshina.nagano.jp/soshiki/kikaku/kikakushinko/776.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20219-08",
+      "scope": "municipality",
+      "municipality": "20219",
+      "category": "housing",
+      "title": "東御市空き家片付け補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている東御市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか東御市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tomi.nagano.jp/category/akiyabank/186920.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20219-09",
+      "scope": "municipality",
+      "municipality": "20219",
+      "category": "housing",
+      "title": "東御市空き家リフォーム補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている東御市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか東御市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://akiya.city.tomi.nagano.jp/riyou-tejun/for-customer.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20349-10",
+      "scope": "municipality",
+      "municipality": "20349",
+      "category": "housing",
+      "title": "空き家活用補助金（青木村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている青木村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか青木村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/kenchiku/akiya/2026shityosonhozyo.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20350-11",
+      "scope": "municipality",
+      "municipality": "20350",
+      "category": "housing",
+      "title": "空き家改修等補助金（長和町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている長和町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか長和町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nagawa.nagano.jp/soshiki/sogoseisaku/ijyuteijyukakari/1/akiya/2/2350.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20206-12",
+      "scope": "municipality",
+      "municipality": "20206",
+      "category": "housing",
+      "title": "諏訪市移住促進空き家バンク活用（仲介手数料）補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている諏訪市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか諏訪市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.suwa.lg.jp/soshiki/7/1821.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20206-13",
+      "scope": "municipality",
+      "municipality": "20206",
+      "category": "housing",
+      "title": "諏訪市移住促進空き家バンク家財処分補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている諏訪市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか諏訪市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.suwa.lg.jp/site/iju/43920.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20361-14",
+      "scope": "municipality",
+      "municipality": "20361",
+      "category": "housing",
+      "title": "空き家等家財道具処分補助金（下諏訪町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている下諏訪町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか下諏訪町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shimosuwa.lg.jp/www/contents/1680173742034/index.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20361-15",
+      "scope": "municipality",
+      "municipality": "20361",
+      "category": "work",
+      "title": "チャレンジ起業支援事業補助金（下諏訪町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている下諏訪町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか下諏訪町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000981/index.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20362-16",
+      "scope": "municipality",
+      "municipality": "20362",
+      "category": "housing",
+      "title": "富士見町空き家改修費補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている富士見町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか富士見町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.fujimi.lg.jp/page/akiya-hozyokin.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20210-17",
+      "scope": "municipality",
+      "municipality": "20210",
+      "category": "housing",
+      "title": "駒ヶ根市空き家片づけ事業補助制度",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている駒ヶ根市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか駒ヶ根市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.komagane.nagano.jp/iju_teijusite/shien_soudan/shoyusyamuke_sien/12113.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20210-18",
+      "scope": "municipality",
+      "municipality": "20210",
+      "category": "housing",
+      "title": "物価高騰対策マイホーム支援事業（駒ヶ根市）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている駒ヶ根市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか駒ヶ根市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.komagane.nagano.jp/iju_teijusite/shien_soudan/12119.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20382-19",
+      "scope": "municipality",
+      "municipality": "20382",
+      "category": "housing",
+      "title": "辰野町定住促進空き家改修費等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている辰野町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか辰野町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.tatsuno-life.jp/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20383-20",
+      "scope": "municipality",
+      "municipality": "20383",
+      "category": "housing",
+      "title": "箕輪町空き家改修費等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている箕輪町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか箕輪町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.minowa.lg.jp/soshiki/minowa_miryoku/gyomu/2/subsidy/214.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20383-21",
+      "scope": "municipality",
+      "municipality": "20383",
+      "category": "housing",
+      "title": "箕輪町空き家片づけ事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている箕輪町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか箕輪町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.minowa.lg.jp/soshiki/minowa_miryoku/gyomu/2/subsidy/215.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20384-22",
+      "scope": "municipality",
+      "municipality": "20384",
+      "category": "housing",
+      "title": "飯島町空き家改修費等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯島町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯島町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.iijima.lg.jp/soshikiichiran/kikakuseisakuka/kikakuseisakukajinkoutaisakuijyuteijyusuisinnkakari/jyuutaku/1555.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20385-23",
+      "scope": "municipality",
+      "municipality": "20385",
+      "category": "housing",
+      "title": "南箕輪村空き家改修等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている南箕輪村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか南箕輪村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.minamiminowa.lg.jp/soshiki/chiiki/6.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20385-24",
+      "scope": "municipality",
+      "municipality": "20385",
+      "category": "housing",
+      "title": "南箕輪村空き家片づけ事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている南箕輪村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか南箕輪村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.minamiminowa.lg.jp/soshiki/chiiki/6.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20386-25",
+      "scope": "municipality",
+      "municipality": "20386",
+      "category": "housing",
+      "title": "空き家等活用促進事業補助金（中川村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている中川村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか中川村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.nakagawa.nagano.jp/site/sousei/1135.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20388-26",
+      "scope": "municipality",
+      "municipality": "20388",
+      "category": "housing",
+      "title": "宮田村空き家改修等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている宮田村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか宮田村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.miyada.nagano.jp/life-pages/akiyakaisyutouhojyokin",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20205-27",
+      "scope": "municipality",
+      "municipality": "20205",
+      "category": "housing",
+      "title": "飯田市空家環境整備補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯田市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯田市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.iida.lg.jp/site/akiyabank/akiyakannkyouseibihojyokinn.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20402-28",
+      "scope": "municipality",
+      "municipality": "20402",
+      "category": "housing",
+      "title": "松川町空き家家財道具等処分補助金制度",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている松川町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか松川町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.matsukawa.lg.jp/soshikikarasagasu/machizukuriseisakuka/machizukurisuishingakari/4/1/1236.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20403-29",
+      "scope": "municipality",
+      "municipality": "20403",
+      "category": "housing",
+      "title": "高森町住宅取得等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている高森町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか高森町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nagano-takamori.lg.jp/shugyo/4/13574.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20404-30",
+      "scope": "municipality",
+      "municipality": "20404",
+      "category": "housing",
+      "title": "空き家利用促進事業補助金（阿南町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている阿南町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか阿南町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.anan.nagano.jp/anan_town/akiyariyo_hozyo/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20407-31",
+      "scope": "municipality",
+      "municipality": "20407",
+      "category": "housing",
+      "title": "ぬくもりの田舎暮らし推進事業補助金（阿智村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている阿智村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか阿智村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.achi.lg.jp/site/teiju/list132-376.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20409-32",
+      "scope": "municipality",
+      "municipality": "20409",
+      "category": "housing",
+      "title": "空き家取得改修等補助金（平谷村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている平谷村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか平谷村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/kenchiku/akiya/2026shityosonhozyo.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20411-33",
+      "scope": "municipality",
+      "municipality": "20411",
+      "category": "housing",
+      "title": "下條村空き家リフォーム等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている下條村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか下條村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://s-tele.vill-shimojo.jp/voices/voices-84/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20412-34",
+      "scope": "municipality",
+      "municipality": "20412",
+      "category": "housing",
+      "title": "売木村空き家対策事業",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている売木村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか売木村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.urugi.jp/top/administration_living/migration_settlement/unoccupied_house_repair_subsidy/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20413-35",
+      "scope": "municipality",
+      "municipality": "20413",
+      "category": "housing",
+      "title": "天龍村空き家片づけ事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている天龍村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか天龍村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill-tenryu.jp/administrative/living-procedures/grants-subsidies/ijyu_akiyahojo/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20413-36",
+      "scope": "municipality",
+      "municipality": "20413",
+      "category": "housing",
+      "title": "空き家等取得補助金（天龍村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている天龍村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか天龍村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill-tenryu.jp/administrative/living-procedures/housing/ijyu_hojo/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20413-37",
+      "scope": "municipality",
+      "municipality": "20413",
+      "category": "housing",
+      "title": "住宅増改築補助金（天龍村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている天龍村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか天龍村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill-tenryu.jp/administrative/living-procedures/housing/ijyu_hojo/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20414-38",
+      "scope": "municipality",
+      "municipality": "20414",
+      "category": "housing",
+      "title": "定住促進を目的とした空き家等改修事業補助金（泰阜村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている泰阜村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか泰阜村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.yasuoka.nagano.jp/docs/328648.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20415-39",
+      "scope": "municipality",
+      "municipality": "20415",
+      "category": "housing",
+      "title": "空き家活用補助（喬木村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている喬木村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか喬木村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.takagi.lg.jp/doc/2021040700024/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20416-40",
+      "scope": "municipality",
+      "municipality": "20416",
+      "category": "housing",
+      "title": "空き家改修費補助金（豊丘村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている豊丘村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか豊丘村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.nagano-toyooka.lg.jp/21oidenansyo/03josei/02akiya/index.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20416-41",
+      "scope": "municipality",
+      "municipality": "20416",
+      "category": "housing",
+      "title": "空き家利用仲介手数料補助金（豊丘村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている豊丘村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか豊丘村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.nagano-toyooka.lg.jp/26hojo/index.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20417-42",
+      "scope": "municipality",
+      "municipality": "20417",
+      "category": "housing",
+      "title": "空き家対策事業補助（空き家のリフォーム・片付け・解体）（大鹿村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている大鹿村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか大鹿村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.ooshika.nagano.jp/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20423-43",
+      "scope": "municipality",
+      "municipality": "20423",
+      "category": "housing",
+      "title": "空き家利活用補助金（改修補助金）（南木曽町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている南木曽町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか南木曽町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nagiso.nagano.jp/0000000006.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20423-44",
+      "scope": "municipality",
+      "municipality": "20423",
+      "category": "housing",
+      "title": "空き家利活用補助金（片付け補助金）（南木曽町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている南木曽町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか南木曽町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nagiso.nagano.jp/0000000005.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20425-45",
+      "scope": "municipality",
+      "municipality": "20425",
+      "category": "housing",
+      "title": "空き家活用事業補助金（木祖村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている木祖村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか木祖村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.kiso.nagano.jp/kurashi_joho/hojokin/hojyoseido_akiya.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20425-46",
+      "scope": "municipality",
+      "municipality": "20425",
+      "category": "housing",
+      "title": "空き家改修事業補助金（木祖村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている木祖村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか木祖村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.kiso.nagano.jp/kurashi_joho/hojokin/hojyoseido_akiya.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20425-47",
+      "scope": "municipality",
+      "municipality": "20425",
+      "category": "housing",
+      "title": "空き家バンク仲介手数料補助金（木祖村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている木祖村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか木祖村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.kiso.nagano.jp/kurashi_joho/iju_teiju/akiyabank.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20430-48",
+      "scope": "municipality",
+      "municipality": "20430",
+      "category": "housing",
+      "title": "大桑村空き家対策事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている大桑村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか大桑村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.okuwa.lg.jp/kurashi/sumai-jukyo/jutakuhojoseido/akiyataisaku.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20432-49",
+      "scope": "municipality",
+      "municipality": "20432",
+      "category": "housing",
+      "title": "空き家住宅活用事業補助金（片付け・取得・改修補助）（木曽町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている木曽町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか木曽町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town-kiso.com/kurashi/hojyokin1/100257/m100002/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20448-50",
+      "scope": "municipality",
+      "municipality": "20448",
+      "category": "housing",
+      "title": "移住定住及び空き家対策事業補助金（生坂村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている生坂村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか生坂村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.village.ikusaka.nagano.jp/gyousei/muradukuri/inaka.htm#akiyahojokin",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20450-51",
+      "scope": "municipality",
+      "municipality": "20450",
+      "category": "housing",
+      "title": "山形村空き家改修及び片付け等事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている山形村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか山形村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.yamagata.nagano.jp/docs/1793.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20451-52",
+      "scope": "municipality",
+      "municipality": "20451",
+      "category": "housing",
+      "title": "朝日村空き家活用事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている朝日村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか朝日村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.asahi.nagano.jp/official/soshikikarasagasu/kikakuzaisei/kikakutanto/5/367.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20451-53",
+      "scope": "municipality",
+      "municipality": "20451",
+      "category": "housing",
+      "title": "朝日村空き家バンク利用支援助成金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている朝日村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか朝日村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.asahi.nagano.jp/official/soshikikarasagasu/kikakuzaisei/kikakutanto/5/367.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20446-54",
+      "scope": "municipality",
+      "municipality": "20446",
+      "category": "housing",
+      "title": "麻績村空き家改修及び片づけ等事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている麻績村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか麻績村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.omi.nagano.jp/kurashi/anzen_bosai/shinko128.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20452-55",
+      "scope": "municipality",
+      "municipality": "20452",
+      "category": "housing",
+      "title": "筑北村空き家改修事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている筑北村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか筑北村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.chikuhoku.lg.jp/docs/403.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20452-56",
+      "scope": "municipality",
+      "municipality": "20452",
+      "category": "housing",
+      "title": "筑北村空き家活用事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている筑北村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか筑北村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.chikuhoku.lg.jp/docs/404.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20481-57",
+      "scope": "municipality",
+      "municipality": "20481",
+      "category": "housing",
+      "title": "池田町空き家バンク活用事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている池田町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか池田町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.ikedamachi.net/0000001660.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20482-58",
+      "scope": "municipality",
+      "municipality": "20482",
+      "category": "housing",
+      "title": "松川村空き家改修等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている松川村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか松川村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://iju-matsukawa.jp/reform",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20212-59",
+      "scope": "municipality",
+      "municipality": "20212",
+      "category": "housing",
+      "title": "空き家流通促進事業補助金（大町市）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている大町市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか大町市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.omachi.nagano.jp/kurashi/jutaku/akiya/hn00gsuo236pvwb41z3wf0ns",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20486-60",
+      "scope": "municipality",
+      "municipality": "20486",
+      "category": "housing",
+      "title": "小谷村空き家対策支援事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小谷村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小谷村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.otari.nagano.jp/soshiki/kankochiikishinko-shurakushien/gyomu/1/109.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20486-61",
+      "scope": "municipality",
+      "municipality": "20486",
+      "category": "housing",
+      "title": "小谷村空き家家財道具等処分補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小谷村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小谷村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.otari.nagano.jp/soshiki/kankochiikishinko-shurakushien/gyomu/1/408.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20486-62",
+      "scope": "municipality",
+      "municipality": "20486",
+      "category": "housing",
+      "title": "定住住宅取得支援補助金（小谷村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小谷村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小谷村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.otari.nagano.jp/soshiki/kankochiikishinko-shurakushien/gyomu/1/268.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20207-63",
+      "scope": "municipality",
+      "municipality": "20207",
+      "category": "housing",
+      "title": "須坂市空き家活用補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている須坂市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか須坂市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.suzaka.nagano.jp/soshiki/6010/9/1027.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20521-64",
+      "scope": "municipality",
+      "municipality": "20521",
+      "category": "housing",
+      "title": "空き家バンク利用促進補助制度（坂城町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている坂城町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか坂城町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.sakaki.nagano.jp/page/10082.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20541-65",
+      "scope": "municipality",
+      "municipality": "20541",
+      "category": "housing",
+      "title": "小布施町空き家改修等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小布施町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小布施町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.obuse.nagano.jp/docs/36516.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20543-66",
+      "scope": "municipality",
+      "municipality": "20543",
+      "category": "housing",
+      "title": "高山村空き家活用推進事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている高山村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか高山村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.takayama.nagano.jp/akiyabank/borrow/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20583-67",
+      "scope": "municipality",
+      "municipality": "20583",
+      "category": "housing",
+      "title": "空き家賃貸活用促進事業補助金（信濃町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている信濃町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか信濃町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shinano.lg.jp/docs/14079915.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20583-68",
+      "scope": "municipality",
+      "municipality": "20583",
+      "category": "housing",
+      "title": "信濃町空き家改修等支援事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている信濃町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか信濃町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shinano.lg.jp/docs/9923205.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20588-69",
+      "scope": "municipality",
+      "municipality": "20588",
+      "category": "housing",
+      "title": "空き家改修事業補助金（小川村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小川村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小川村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.ogawa.nagano.jp/docs/6743.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20588-70",
+      "scope": "municipality",
+      "municipality": "20588",
+      "category": "housing",
+      "title": "空き家活用事業補助金（小川村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている小川村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか小川村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.ogawa.nagano.jp/docs/6742.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20590-71",
+      "scope": "municipality",
+      "municipality": "20590",
+      "category": "housing",
+      "title": "飯綱町空き家家財道具処分費等支援補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯綱町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯綱町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.iizuna.nagano.jp/docs/2663.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20590-72",
+      "scope": "municipality",
+      "municipality": "20590",
+      "category": "housing",
+      "title": "飯綱町移住定住促進中古住宅等購入費補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯綱町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯綱町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.iizuna.nagano.jp/docs/895.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20590-73",
+      "scope": "municipality",
+      "municipality": "20590",
+      "category": "housing",
+      "title": "飯綱町移住定住応援リフォーム補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯綱町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯綱町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.iizuna.nagano.jp/docs/2662.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20213-74",
+      "scope": "municipality",
+      "municipality": "20213",
+      "category": "housing",
+      "title": "空き家活用等事業補助金（家財の運搬処分補助）（飯山市）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯山市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯山市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.iiyama.nagano.jp/soshiki/ijyuteijyusuisinka/54286/news/akiya_katsuyo",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20213-75",
+      "scope": "municipality",
+      "municipality": "20213",
+      "category": "housing",
+      "title": "空き家活用等事業補助金（空き家改修補助）（飯山市）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている飯山市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか飯山市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.iiyama.nagano.jp/soshiki/ijyuteijyusuisinka/ijyuteijyu/hojokin_juutaku/akiya_kaishu",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20211-76",
+      "scope": "municipality",
+      "municipality": "20211",
+      "category": "housing",
+      "title": "中野市空き家活用等事業補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている中野市の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか中野市の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.nakano.nagano.jp/docs/2016021000064/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20561-77",
+      "scope": "municipality",
+      "municipality": "20561",
+      "category": "housing",
+      "title": "空き家家財道具等処分補助金（山ノ内町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている山ノ内町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか山ノ内町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yamanouchi.nagano.jp/soshiki/ijukokusaikoryu/gyomu/iju_teiju/268.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20561-78",
+      "scope": "municipality",
+      "municipality": "20561",
+      "category": "housing",
+      "title": "空き家活用改修等事業補助金（山ノ内町）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている山ノ内町の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか山ノ内町の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yamanouchi.nagano.jp/soshiki/ijukokusaikoryu/gyomu/iju_teiju/881.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20562-79",
+      "scope": "municipality",
+      "municipality": "20562",
+      "category": "housing",
+      "title": "空き家活用等補助金（木島平村）",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている木島平村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか木島平村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.kijimadaira.lg.jp/articles/2026080600020/",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20563-80",
+      "scope": "municipality",
+      "municipality": "20563",
+      "category": "housing",
+      "title": "野沢温泉村中古住宅購入等補助金",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている野沢温泉村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか野沢温泉村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000014/index.html",
+      "verified_on": null
+    },
+    {
+      "key": "nagano-listed-20602-81",
+      "scope": "municipality",
+      "municipality": "20602",
+      "category": "housing",
+      "title": "栄村空き家活用移住定住促進事業",
+      "summary": "長野県の「県内市町村 空き家対策関連部署・補助制度一覧」（2026年9月25日更新）に載っている栄村の制度。対象者・金額・受付期間はまだ確認していないので、申請を考えるときは出典のページか栄村の窓口で確認すること。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.vill.sakae.nagano.jp/docs/2671.html",
+      "verified_on": null
     }
   ]
 }

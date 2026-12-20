@@ -18,7 +18,7 @@ from places.models import Municipality
 
 DEFAULT_PATH = Path(settings.BASE_DIR) / "data" / "municipality_links_v1.json"
 URL_FIELDS = ("official_ijuu_url", "consultation_url", "akiya_bank_url", "trial_stay_url")
-ALLOWED = set(URL_FIELDS) | {"code", "verified_on"}
+ALLOWED = set(URL_FIELDS) | {"code", "verified_on", "source"}  # source: そのURLを載せていた公式一覧
 
 
 class Command(BaseCommand):

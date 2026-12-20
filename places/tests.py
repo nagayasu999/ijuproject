@@ -20,6 +20,7 @@ class ImportTests(TestCase):
         self.assertEqual(sapporo.prefecture.name, "北海道")
         self.assertEqual(sapporo.short_name, "札幌市")
         self.assertEqual(sapporo.aura_slug, "muni-hokkaido-sapporo")
+        self.assertTrue(sapporo.official_site_url.startswith("http"))
         self.assertEqual(Municipality.objects.filter(aura_slug="").count(), 0)
         self.assertEqual(Municipality.objects.get(code="20202").aura_url,
                          "https://aurapoetry.com/area/muni-nagano-matsumoto/")
@@ -46,6 +47,11 @@ class ImportTests(TestCase):
         self.assertTrue(matsumoto.applicable_programs().filter(key__startswith="nagano-uij").exists())
         # 令和8年度の実施市町村に載っていない町には出さない
         self.assertFalse(karuizawa.applicable_programs().filter(key__startswith="nagano-uij").exists())
+        # 県の一覧から入れた制度は、詳細を確かめるまで確認日を入れない（画面で「未確認」と出す）
+        listed = SupportProgram.objects.filter(key__startswith="nagano-listed-")
+        self.assertGreater(listed.count(), 50)
+        self.assertFalse(listed.filter(verified_on__isnull=False).exists())
+        self.assertFalse(listed.exclude(municipality__prefecture__code="20").exists())
         # 県の保育士移住支援金は県内すべての自治体に出る
         self.assertTrue(karuizawa.applicable_programs().filter(key="nagano-hoikushi-ijuu-shienkin").exists())
 

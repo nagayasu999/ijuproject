@@ -21,12 +21,13 @@
     <div class="side-card">
       <h2>窓口とリンク</h2>
       <ul class="linklist">
+        {% if muni.official_site_url %}<li><a href="{{ muni.official_site_url }}" target="_blank" rel="noopener">{{ muni.short_name }}の公式サイト<span aria-hidden="true">↗</span></a></li>{% endif %}
         {% if muni.official_ijuu_url %}<li><a href="{{ muni.official_ijuu_url }}" target="_blank" rel="noopener">移住ページ（自治体公式）<span aria-hidden="true">↗</span></a></li>{% endif %}
         {% if muni.consultation_url %}<li><a href="{{ muni.consultation_url }}" target="_blank" rel="noopener">移住相談窓口<span aria-hidden="true">↗</span></a></li>{% endif %}
         {% if muni.akiya_bank_url %}<li><a href="{{ muni.akiya_bank_url }}" target="_blank" rel="noopener">空き家バンク<span aria-hidden="true">↗</span></a></li>{% endif %}
         {% if muni.trial_stay_url %}<li><a href="{{ muni.trial_stay_url }}" target="_blank" rel="noopener">お試し移住<span aria-hidden="true">↗</span></a></li>{% endif %}
         {% if muni.prefecture.ijuu_portal_url %}<li><a href="{{ muni.prefecture.ijuu_portal_url }}" target="_blank" rel="noopener">{{ muni.prefecture.name }}の移住ポータル<span aria-hidden="true">↗</span></a></li>{% endif %}
-        {% if not muni.official_ijuu_url and not muni.consultation_url and not muni.akiya_bank_url and not muni.trial_stay_url and not muni.prefecture.ijuu_portal_url %}<li class="muted">窓口の情報は準備中です。</li>{% endif %}
+        {% if not muni.official_site_url and not muni.official_ijuu_url and not muni.consultation_url and not muni.akiya_bank_url and not muni.trial_stay_url and not muni.prefecture.ijuu_portal_url %}<li class="muted">窓口の情報は準備中です。</li>{% endif %}
       </ul>
     </div>
     {% if muni.aura_url %}
