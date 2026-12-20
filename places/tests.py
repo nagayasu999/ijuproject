@@ -96,6 +96,18 @@ class ImportTests(TestCase):
         self.assertFalse(listed.exclude(municipality__prefecture__code="09").exists())
         self.assertEqual(Municipality.objects.get(code="09201").akiya_bank_url, "https://u-akiya.jp/")
 
+    def test_bundled_ibaraki_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="ibaraki-ijuu-shienkin-")
+        # わくわく茨城生活実現事業の実施30市町村（県ページ 2026-08-17 更新）
+        self.assertEqual(shienkin.count(), 30)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="08").exists())
+        listed = SupportProgram.objects.filter(key__startswith="ibaraki-rebaraki-")
+        self.assertGreater(listed.count(), 120)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="08").exists())
+        self.assertEqual(SupportProgram.objects.get(key="ibaraki-rebaraki-08231-00").max_amount_yen, 2000000)
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

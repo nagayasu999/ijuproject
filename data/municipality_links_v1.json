@@ -548,6 +548,30 @@
       "akiya_bank_url": "https://www.city.nikko.lg.jp/torikumi/nikkokurashi/5/3/1/8001.html",
       "verified_on": "2026-12-20",
       "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "08227",
+      "akiya_bank_url": "https://www.city.chikusei.lg.jp/page/page007221.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "08229",
+      "akiya_bank_url": "http://www.city.inashiki.lg.jp/page/page004257.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "08216",
+      "akiya_bank_url": "https://www.city.kasama.lg.jp/page/page003290.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "08564",
+      "akiya_bank_url": "http://www.town.tone.ibaraki.jp/page/page004120.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
     }
   ]
 }

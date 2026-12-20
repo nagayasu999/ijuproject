@@ -9360,6 +9360,2829 @@
       ],
       "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08443-00",
+      "scope": "municipality",
+      "municipality": "08443",
+      "category": "housing",
+      "title": "空家等活用補助金（阿見町）",
+      "summary": "阿見町空き家バンク制度の登録物件を売買又は賃貸借契約し、改修及び家財処分を行う方に対し、補助金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の阿見町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ami.lg.jp/0000007990.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08228-00",
+      "scope": "municipality",
+      "municipality": "08228",
+      "category": "housing",
+      "title": "子育て世代定住促進奨励金（坂東市）",
+      "summary": "市内に住宅を取得した子育て世帯へ、奨励金を支給する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の坂東市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.bando.lg.jp/page/page008707.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08228-01",
+      "scope": "municipality",
+      "municipality": "08228",
+      "category": "other",
+      "title": "結婚新生活支援事業（坂東市）",
+      "summary": "結婚を機に新生活を始める夫婦を対象に、住宅の取得費用・リフォーム工事費用・賃借費用・引越費用を助成。R7年度より、共に20代の夫婦に対しては、国の所得制限額を超える場合についても補助金を支給。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の坂東市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.city.bando.lg.jp/page/page005270.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08228-02",
+      "scope": "municipality",
+      "municipality": "08228",
+      "category": "work",
+      "title": "創業支援事業（坂東市）",
+      "summary": "市内で創業を考えている方向けに、商工会と連携し、必要な知識を得るための勉強会などを開催。受講により登録免許税の軽減、信用保証枠の拡充、新創業融資制度の要件緩和など、優遇措置あり。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の坂東市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.city.bando.lg.jp/page/page003877.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08228-03",
+      "scope": "municipality",
+      "municipality": "08228",
+      "category": "work",
+      "title": "創業支援補助事業（坂東市）",
+      "summary": "坂東市創業支援事業の支援を受けた方のうち、実際に市内で創業した方に補助金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の坂東市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.city.bando.lg.jp/page/page004408.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08228-04",
+      "scope": "municipality",
+      "municipality": "08228",
+      "category": "work",
+      "title": "工業団地人材確保移住奨励金（坂東市）",
+      "summary": "市内工業団地に正規雇用で勤務する方や、市内工業団地の事業所開設準備に従事する方が、市外から転入した場合に、奨励金を支給する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の坂東市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.bando.lg.jp/page/page009265.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08227-00",
+      "scope": "municipality",
+      "municipality": "08227",
+      "category": "housing",
+      "title": "筑西市若者・子育て世代住宅取得奨励金",
+      "summary": "新築・中古住宅を取得した若者・子育て世代の市民に対し、奨励金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の筑西市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.chikusei.lg.jp/gyousei/gyousei-news/page013559.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08227-01",
+      "scope": "municipality",
+      "municipality": "08227",
+      "category": "other",
+      "title": "新婚生活支援事業（筑西市）",
+      "summary": "婚姻に伴う新生活に係る経済的負担を軽減するため、新規に婚姻した世帯に住宅のリフォーム費用及び住宅賃借費用並びに引越費用を次の(1)から(7)の要件を全て満たす世帯に支援する。 (1)令和8年1月1日から令和9年3月12日までに入籍していること。 (2)申請日において夫婦ともに本市に住民登録されており、３年以上本市に定住する意志があること。 (3)夫婦の合計所得が５００万円未満であること。 (4)夫婦ともに婚姻日における年齢が３９歳以下であること。…（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の筑西市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.chikusei.lg.jp/gyousei/measures/maruwaka/kekkon/page012652.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08227-02",
+      "scope": "municipality",
+      "municipality": "08227",
+      "category": "work",
+      "title": "新規就農者育成総合対策事業（筑西市）",
+      "summary": "次世代を担う農業者となることを目指す方に対し、就農直後の経営確立を支援する資金を、最長３年間、年間165万円（定額制）を交付。※夫婦型の場合は、1.5倍。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の筑西市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "http://www.city.chikusei.lg.jp/page/page001445.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-00",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "housing",
+      "title": "子育て世帯住宅建設助成金（大子町）",
+      "summary": "１８才以下の児童等がいる世帯が大子町内で住宅を新築する際に工事費の一部を助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page005352.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-01",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "housing",
+      "title": "木造住宅建設助成金（大子町）",
+      "summary": "構造材に茨城県産材を１/２以上使用して大子町内で住宅を新築又は増築する際に工事費の一部を助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page005358.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-02",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "housing",
+      "title": "住宅リフォーム助成金（大子町）",
+      "summary": "大子町内で住宅をリフォームする際に工事費の一部を助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page006159.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-03",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "housing",
+      "title": "空き家バンクリフォーム助成金（大子町）",
+      "summary": "大子町空き家等情報バンクに登録している物件を、利用登録者（移住者）がリフォームする際に工事費の一部を助成 ※詳細は建設課までお問い合わせください。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page005357.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-04",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "housing",
+      "title": "空き家利用促進補助金（空き家入居支度金）（大子町）",
+      "summary": "空き家バンク制度を利用して賃借し、又は購入した空き家に入居した者に対して、当該空き家への引越し等に要する費用を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page005686.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-05",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "housing",
+      "title": "空き家利用促進補助金（空き家片付け補助金）（大子町）",
+      "summary": "空き家バンクに登録されている空き家の所有者に対して、空き家の家財撤去や敷地の除草作業に要する経費を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page005686.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-06",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "other",
+      "title": "大子町結婚新生活応援補助金",
+      "summary": "満50歳以下の新婚世帯に最大７２万円の住宅に係る費用を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": 720000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page004645.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-07",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "work",
+      "title": "大子町サテライトオフィス等進出支援事業補助金交付要綱",
+      "summary": "町内の空き家や空き店舗等を利用し、新たにサテライトオフィス等を開設・運営する方に、補助金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page004932.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08364-08",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "work",
+      "title": "中小企業者経営改善・創業等支援補助金（大子町）",
+      "summary": "町内で創業、事業拡張、人材確保等を行う方に対し、補助金を交付。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.daigo.ibaraki.jp/page/page003791.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08542-00",
+      "scope": "municipality",
+      "municipality": "08542",
+      "category": "other",
+      "title": "結婚に伴う新生活に係る住居費や引越し等に係る費用を補助（五霞町）",
+      "summary": "婚姻に伴う費用（住宅取得費用・住宅賃借費用・住宅リフォーム費用・引越費用）を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の五霞町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/kurashi/kurashi-news/page006006.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08202-00",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "other",
+      "title": "結婚新生活支援事業（日立市）",
+      "summary": "結婚を機に日立市で新生活を始めた夫婦に、住宅取得・賃借、引っ越しのために支払った費用を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の日立市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hitachi.lg.jp/citypromotion/otameshi_iju/1002758/1002709/1002690.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08202-01",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "housing",
+      "title": "住み替えチャレンジ支援事業（日立市）",
+      "summary": "日立市内に中古住宅・マンションを購入した方を対象に、取得費用の一部を助成します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の日立市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/sumai/1002171/1007303/1002715.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08202-02",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "housing",
+      "title": "山側住宅団地住み替え促進事業（日立市）",
+      "summary": "山側住宅団地内に住宅取得等を行った方を対象に、住宅の取得費用の一部を助成します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の日立市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/sumai/1002171/1007303/1007302/1002725.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08202-03",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "housing",
+      "title": "山側住宅団地住み替え促進リフォーム補助金（日立市）",
+      "summary": "山側住宅団地内に所在する空き家の利活用促進を図るため、空き家のリフォームに要する経費の一部を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の日立市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/sumai/1002171/1007303/1007302/1002726.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08202-04",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "housing",
+      "title": "空き家利活用リフォーム補助金（日立市）",
+      "summary": "市内に所在する空き家の利活用促進を図るため、空き家のリフォームに要する経費の一部を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の日立市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachi.lg.jp/machizukuri_kankyo/hojokin_joseikin/1007381/1002705.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08202-05",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "housing",
+      "title": "ひたち転入者応援リフォーム助成事業（日立市）",
+      "summary": "日立市に転入した方が、取得した中古住宅をリフォームする際に要した経費の一部を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の日立市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/sumai/1002171/1007303/1007986.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08221-00",
+      "scope": "municipality",
+      "municipality": "08221",
+      "category": "housing",
+      "title": "子育て世代・三世代同居住宅取得助成金交付事業（ひたちなか市）",
+      "summary": "・県外出身の子育て世帯が新たに住宅を取得する費用の一部を助成する。 ・市外から転入して三世代同居または近居を始める家族に対し、住宅の取得、増改築・リフォームに要する費用の一部を補助する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典のひたちなか市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hitachinaka.lg.jp/shisei/keikaku/1001676/1009531/1001679.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08221-01",
+      "scope": "municipality",
+      "municipality": "08221",
+      "category": "other",
+      "title": "ひたちなか市結婚新生活支援事業",
+      "summary": "結婚に伴う住宅取得経費や賃借経費、引越しに係る経費に対し、最大30万円を補助（年齢制限・所得制限あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典のひたちなか市のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hitachinaka.lg.jp/shisei/keikaku/1001676/1009531/1009418.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08221-02",
+      "scope": "municipality",
+      "municipality": "08221",
+      "category": "work",
+      "title": "創業支援促進事業補助金（ひたちなか市）",
+      "summary": "市内で創業し開業後2年以内の方で、市の特定創業支援事業を修了して5年以内の方に、対象経費の2分の1（上限額30万円）を補助。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典のひたちなか市のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hitachinaka.lg.jp/business/chushokigyo/1013853.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08225-00",
+      "scope": "municipality",
+      "municipality": "08225",
+      "category": "housing",
+      "title": "木造住宅建設助成金（常陸大宮市）",
+      "summary": "常陸大宮市産材を使用し、市内の建築業者において住宅を新築する方に対して助成金を交付します。※条件有（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸大宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachiomiya.lg.jp/page/page006158.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08225-01",
+      "scope": "municipality",
+      "municipality": "08225",
+      "category": "housing",
+      "title": "定住促進のための住宅取得奨励金（常陸大宮市）",
+      "summary": "市内に住宅を建設し、又は購入する子育て世帯等に対し、最大89万円の住宅取得奨励金を交付する。 奨励金の額：新築・建売住宅 50万円／中古住宅 25万円 転入加算：20万円 水道加入金助成加算：給水管の口径が13ミリメートル 12万円／20ミリメートル以上 19万円（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸大宮市のページで確認すること）",
+      "max_amount_yen": 890000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hitachiomiya.lg.jp/page/page004969.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08225-02",
+      "scope": "municipality",
+      "municipality": "08225",
+      "category": "other",
+      "title": "結婚新生活支援事業（常陸大宮市）",
+      "summary": "夫婦とも39歳以下の新婚世帯を対象に、市内の民間賃貸住宅の家賃や新居への引越費用の一部を助成する。 家賃補助：婚姻3年以内の夫婦に月1.5万円を最大48か月間交付 引越費用補助：婚姻1年以内の夫婦に引越業者等を利用した費用の2分の1(上限5万円)を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸大宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hitachiomiya.lg.jp/benri/hojokin/jutaku/page007272.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08225-03",
+      "scope": "municipality",
+      "municipality": "08225",
+      "category": "housing",
+      "title": "空き家改修補助金（常陸大宮市）",
+      "summary": "市の空き家バンク登録物件を売買若しくは賃貸した場合、当該空き家を改修する費用の2分の1（上限50万円）及び家財を処分する費用の2分の1（上限20万円）を助成する。（複数条件有）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸大宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hitachiomiya.lg.jp/page/page005384.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08225-04",
+      "scope": "municipality",
+      "municipality": "08225",
+      "category": "work",
+      "title": "U-29Uターン就職支援金（常陸大宮市）",
+      "summary": "県外からUIJターン就職した29歳以下の方に支援金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸大宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.city.hitachiomiya.lg.jp/iju_teiju/think/page010468.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-00",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "work",
+      "title": "就農者等家賃助成金（常陸太田市）",
+      "summary": "市内に住宅を所有しない新規就農者および、市内で就農予定かつ市内の農家で研修する方に対し家賃の一部を助成。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.hitachiota.ibaraki.jp/sangyo-business/nogyo-ringyo/page005193.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-01",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "other",
+      "title": "新婚家庭家賃助成事業（常陸太田市）",
+      "summary": "新たに市内の民間賃貸住宅を契約し、入居した新婚家庭を対象に、月1万5千円の家賃補助を48か月間交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.city.hitachiota.ibaraki.jp/page/page001001.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-02",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "housing",
+      "title": "住宅取得促進助成事業（常陸太田市）",
+      "summary": "子育て世帯等が住宅を取得する場合や、子育て世帯等と同居するために住宅を取得する場合、最大90万円の助成金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": 900000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.city.hitachiota.ibaraki.jp/page/page001804.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-03",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "housing",
+      "title": "子育て世帯等住宅増改築助成事業（常陸太田市）",
+      "summary": "子育て世帯等と同居するために住宅を増改築する場合、最大20万円の助成金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.city.hitachiota.ibaraki.jp/page/page002264.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-04",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "work",
+      "title": "新規林業就業者家賃助成金（常陸太田市）",
+      "summary": "令和8年4月1日以降に新たに林業就業する方を対象に、自らの居住のために契約する市内の賃貸住宅等の家賃の一部を助成。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.hitachiota.ibaraki.jp/sangyo-business/nogyo-ringyo/page011025.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-05",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "work",
+      "title": "UIJターン就農奨励金（常陸太田市）",
+      "summary": "市内で就農するために市外から転入し、認定農業者や認定新規就農者の認定を受けた方に対して、20万円の奨励金を交付。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "farming"
+      ],
+      "source_url": "https://www.city.hitachiota.ibaraki.jp/sangyo-business/nogyo-ringyo/page005192.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-06",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "work",
+      "title": "テレワーク移住奨励金（常陸太田市）",
+      "summary": "市外への勤務を継続しながらテレワークを行うために本市に移住又は定住する方を対象に奨励金を支給（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.city.hitachiota.ibaraki.jp/page/page007172.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-07",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "work",
+      "title": "新規起業支援事業費補助金（常陸太田市）",
+      "summary": "市内に住所を有し、市内で新規起業しようとする方に経費の一部を補助（補助率1/2，最長で起業3年度目まで50万円/年度）。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.city.hitachiota.ibaraki.jp/page/page003747.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-08",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "housing",
+      "title": "空き家リフォーム工事助成事業（常陸太田市）",
+      "summary": "売買又は賃貸等による利活用を目的とした空き家の所有者又は賃借人もしくは購入者を対象に、空き家の工事費を最大110万円助成する。（要バンク登録）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": 1100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.hitachiota.ibaraki.jp/page/page003097.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08212-09",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "housing",
+      "title": "空き家家財道具等処理費用助成事業（常陸太田市）",
+      "summary": "売買または賃貸等による利活用を目的とした空き家の所有者又は賃借人もしくは購入者を対象に、空き家の家財道具等の処理に要する費用を最大20万円助成する。（要バンク登録）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常陸太田市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.hitachiota.ibaraki.jp/page/page003669.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08234-00",
+      "scope": "municipality",
+      "municipality": "08234",
+      "category": "housing",
+      "title": "空家修繕費補助金（鉾田市）",
+      "summary": "鉾田市空家バンクを通じて売買にて契約が成立した空家に10年以上居住する意思を有する方に対し、修繕に要した費用を補助する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の鉾田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hokota.lg.jp/page/page001029.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08234-01",
+      "scope": "municipality",
+      "municipality": "08234",
+      "category": "housing",
+      "title": "空家居住助成金（鉾田市）",
+      "summary": "鉾田市空家バンクを通じて契約が成立した空家に5年以上居住された世帯に対し助成する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の鉾田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hokota.lg.jp/page/page001029.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08234-02",
+      "scope": "municipality",
+      "municipality": "08234",
+      "category": "other",
+      "title": "結婚新生活支援事業（鉾田市）",
+      "summary": "結婚後に新たな生活を始めるための新居の購入費や家賃、引っ越し費用、リフォーム費用の一部助成 （対象：４０歳未満の夫婦、その他要件有り）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の鉾田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hokota.lg.jp/page/page006441.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08234-03",
+      "scope": "municipality",
+      "municipality": "08234",
+      "category": "work",
+      "title": "鉾田市創業支援事業補助金",
+      "summary": "創業予定者を支援するため、施設や機械の整備、装置費等の経費に対し補助金を支給（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の鉾田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hokota.lg.jp/page/page004150.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08302-00",
+      "scope": "municipality",
+      "municipality": "08302",
+      "category": "housing",
+      "title": "茨城町移住者新築住宅等取得補助金",
+      "summary": "町内に移住する若者世帯または子育て世帯に対して、住宅取得に係る費用を補助。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の茨城町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.ibaraki.lg.jp/gyousei/gyousei/machitukuri/003050.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08302-01",
+      "scope": "municipality",
+      "municipality": "08302",
+      "category": "other",
+      "title": "茨城町結婚新生活支援補助金",
+      "summary": "町内在住の新婚世帯に対し、婚姻に伴う住宅取得・リフォーム・賃貸に係る費用及び引越費用を補助。（年齢制限・所得制限など諸要件あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の茨城町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=ibaraki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08302-02",
+      "scope": "municipality",
+      "municipality": "08302",
+      "category": "other",
+      "title": "結婚祝金支給（茨城町）",
+      "summary": "茨城町きらりキューピット結婚支援センターに登録した男女が結婚後、直ちに町に定住した場合に結婚祝金を支給。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の茨城町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=ibaraki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08229-00",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "housing",
+      "title": "若年夫婦及び若年子育て世帯住宅取得支援制度（稲敷市）",
+      "summary": "新築住宅を取得した場合助成金を交付。40歳未満の若年夫婦世帯及び若年子育て世帯を対象。（転入・三世代同居等で加算あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の稲敷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "http://www.city.inashiki.lg.jp/page/page004263.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08229-01",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "other",
+      "title": "結婚新生活支援事業（稲敷市）",
+      "summary": "稲敷市で新生活を始める新婚世帯に対し、住宅取得、賃借、引越しのために支払った費用を補助。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の稲敷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.inashiki.lg.jp/page/page007502.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08229-02",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "work",
+      "title": "新規就農者育成支援補助事業（稲敷市）",
+      "summary": "市内在住で60歳未満の農業経営の確立を目指す方に対して、本市の農業振興及び新規就農者の経営の安定化を図り補助金を交付。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の稲敷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.inashiki.lg.jp/page/page005458.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08229-03",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "work",
+      "title": "新規就農者農業用機械購入補助事業（稲敷市）",
+      "summary": "担い手の確保と育成を図るため、農業経営の確立を目指す新規就農者の農業用機械購入費用を助成。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の稲敷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.inashiki.lg.jp/page/page007031.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08229-04",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "work",
+      "title": "市民のための創業支援事業（稲敷市）",
+      "summary": "市民が新たに起業する場合，起業に要する経費を一部助成。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の稲敷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.inashiki.lg.jp/page/page009077.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08205-00",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "housing",
+      "title": "石岡市賃貸住宅ストック活用事業",
+      "summary": "中心市街地地区にある一部の民間賃貸住宅に対して家賃補助を行う（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の石岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/sumai/seido_jorei/page004899.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08205-01",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "housing",
+      "title": "住まいづくり推進事業（石岡市）",
+      "summary": "市外からの転入者が住宅を建築する際に、30万円の補助金を交付する。（助成率10分の1） 中心市街地に建築する場合、10万円を上乗せする。 Uターン移住者の場合、補助額に20万円を上乗せする。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の石岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.ishioka.lg.jp/kurashi_tetsuzuki/sumai/jutaku_kenchiku/page000485.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08205-02",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "other",
+      "title": "新婚世帯新生活支援補助金（石岡市）",
+      "summary": "住居費及び引越し費用の一部を助成（29歳まで上限60万、39歳まで上限30万円）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の石岡市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/sumai/seido_jorei/page006843.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08205-03",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "work",
+      "title": "石岡市創業支援事業費補助金",
+      "summary": "空き店舗等を活用した創業に対し、店舗改修費（助成率1/2、50万円、80万円、150万円の3段階）・店舗賃借料（助成率1/2、上限5万円/月、最大12か月）・会社設立時登録免許税（助成率1/2）を助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の石岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.ishioka.lg.jp/shigoto_sangyo_machi/kigyoricchi/keieikigyo_shien/page009950.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08205-04",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "work",
+      "title": "新規就農支援事業（石岡市）",
+      "summary": "就農相談、研修受入先の斡旋（朝日里山ファーム、ゆめファーム）、資金相談、各種補助事業の紹介、６次産業化のマッチング、地域ぐるみの有機農業の推進（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の石岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.ishioka.lg.jp/shigoto_sangyo_machi/nouringyo/nogyo/page000813.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08211-00",
+      "scope": "municipality",
+      "municipality": "08211",
+      "category": "housing",
+      "title": "空家等バンク活用支援補助金(物件の修繕）（常総市）",
+      "summary": "空家等バンク登録物件の修繕費用を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常総市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/suidou_jyutaku/sumai/vacant_house_bank/r04_bank_subsidiary.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08211-01",
+      "scope": "municipality",
+      "municipality": "08211",
+      "category": "housing",
+      "title": "空家等バンク活用支援補助金(物件の取得）（常総市）",
+      "summary": "空家等バンク登録物件の取得に要する費用を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の常総市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/suidou_jyutaku/sumai/vacant_house_bank/r04_bank_subsidiary.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08232-00",
+      "scope": "municipality",
+      "municipality": "08232",
+      "category": "housing",
+      "title": "かみす子育て住まいる給付金（神栖市）",
+      "summary": "市内に自ら居住するための住宅を新築・購入した場合に、住宅取得費の一部を最大100万円補助する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の神栖市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kamisu.ibaraki.jp/living/1001425/1001426/1006194.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08232-01",
+      "scope": "municipality",
+      "municipality": "08232",
+      "category": "housing",
+      "title": "空家利活用促進事業補助金（神栖市）",
+      "summary": "神栖市空家バンクに登録されている物件を購入又は賃貸した移住者に対してリフォーム及び家財道具処分費の一部を助成する。また、契約が成立した所有者及び移住者にそれぞれ成約奨励金を支給する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の神栖市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kamisu.ibaraki.jp/living/safety/1000921/1000929/1008111/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08216-00",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "housing",
+      "title": "空家活用支援補助金(物件の修繕）（笠間市）",
+      "summary": "空家バンク登録物件の修繕費用を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の笠間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.kasama.lg.jp/page/page003291.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08216-01",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "housing",
+      "title": "空家活用支援補助金(物件の取得）（笠間市）",
+      "summary": "空家バンク登録物件の取得に要する費用を補助（居住誘導区域・準居住誘導区域内は補助金拡充)（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の笠間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.kasama.lg.jp/page/page003291.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08216-02",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "housing",
+      "title": "空家活用支援補助金(家賃補助）（笠間市）",
+      "summary": "空家バンク登録物件（賃貸）の家賃を補助（居住誘導区域・準居住誘導区域内は補助金拡充)（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の笠間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.kasama.lg.jp/page/page003291.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08216-03",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "work",
+      "title": "笠間市創業支援事業",
+      "summary": "商業の振興による賑わいの創出及び地域経済の活性化を図るため、市内で創業する事業者に対し、創業費用を補助。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の笠間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kasama.lg.jp/page/page012307.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08216-04",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "work",
+      "title": "新規就農者農業機械・施設等導入支援（笠間市）",
+      "summary": "認定新規就農者が、農業開始に必要となる農業機械・農業用施設等の導入等に必要な事業費の支援事業（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の笠間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=kasama",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08216-05",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "trial",
+      "title": "移住体験施設「かさちょこHOUSE」（笠間市）",
+      "summary": "移住を考えている方が、笠間市での暮らしを体験できる、空家を活用した移住体験施設を提供。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の笠間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.kasama.lg.jp/page/page011124.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08222-00",
+      "scope": "municipality",
+      "municipality": "08222",
+      "category": "housing",
+      "title": "既存ストック利活用補助金（鹿嶋市）",
+      "summary": "空家の所有者等であって空家等を解体する者または市外に居住する者が鹿嶋市空家バンクに登録されている中古住宅を取得し、その中古住宅に移住するための改修をする者に対し、補助金を交付します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の鹿嶋市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://city.kashima.ibaraki.jp/site/shinsei/51832.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08230-00",
+      "scope": "municipality",
+      "municipality": "08230",
+      "category": "other",
+      "title": "結婚新生活支援事業（かすみがうら市）",
+      "summary": "夫婦もしくは、いばらきパートナーシップ宣言制度を利用し宣誓書を県に提出した者の住宅取得経費やリフォームに係る経費に対し、1世帯あたり最大100万円を助成（年齢制限・所得制限等あり）。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典のかすみがうら市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.kasumigaura.lg.jp/page/dir008966.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08230-01",
+      "scope": "municipality",
+      "municipality": "08230",
+      "category": "housing",
+      "title": "空き家バンクリフォーム事業補助金（かすみがうら市）",
+      "summary": "空き家バンクに登録のある住宅を取得又は賃借した場合で、リフォーム工事に対して最大20万円を助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典のかすみがうら市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kasumigaura.lg.jp/page/page008880.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08447-00",
+      "scope": "municipality",
+      "municipality": "08447",
+      "category": "housing",
+      "title": "河内町空き家活用制度等促進",
+      "summary": "空き家活用制度等を活用するために行う相続や登記費用、残置物の処分費用等の一部を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の河内町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ibaraki-kawachi.lg.jp/page/page002669.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08447-01",
+      "scope": "municipality",
+      "municipality": "08447",
+      "category": "housing",
+      "title": "定住促進事業補助金（河内町）",
+      "summary": "住宅を建築した方、購入した方に補助金を支給します。さらに町外から移住されて来た場合は最大80万円まで支給します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の河内町のページで確認すること）",
+      "max_amount_yen": 800000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.ibaraki-kawachi.lg.jp/page/page001494.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08447-02",
+      "scope": "municipality",
+      "municipality": "08447",
+      "category": "housing",
+      "title": "河内町空き家活用促進奨励金",
+      "summary": "空き家登録制度を活用した方へ補助金５万円を支給します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の河内町のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.ibaraki-kawachi.lg.jp/page/page001496.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08447-03",
+      "scope": "municipality",
+      "municipality": "08447",
+      "category": "work",
+      "title": "河内町創業支援促進事業",
+      "summary": "創業を促進し、地域経済の活性化と雇用の創出を図るため、町内での創業者を対象に、創業に要する経費の一部を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の河内町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=kawachi",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08215-00",
+      "scope": "municipality",
+      "municipality": "08215",
+      "category": "work",
+      "title": "新規就農総合支援事業給付金（北茨城市）",
+      "summary": "49歳以下の就農意欲のある方に対し、最長3年、年間165万円を支援する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の北茨城市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young",
+        "farming"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=kitaibaraki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08215-01",
+      "scope": "municipality",
+      "municipality": "08215",
+      "category": "work",
+      "title": "起業支援事業費補助（北茨城市）",
+      "summary": "事業所等の開設に係る人件費・設備・設備設置費その他事業所開設に係る経費（消耗品費・消費税などの税の性質を有するものを除く）を補助する。年5回程度の創業スクールへの参加が条件、かつ審査がある。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の北茨城市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kitaibaraki.lg.jp/category/bunya/jigyo/syokougyou/kigyoushien/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08204-00",
+      "scope": "municipality",
+      "municipality": "08204",
+      "category": "housing",
+      "title": "古河市空き家等バンクリフォーム支援補助事業",
+      "summary": "古河市以外にお住いの方が、空き家バンク登録物件を購入し、耐久性・機能・性能等を向上させるために行う修繕・補強・間取りの変更等のリフォーム工事を行う際に、工事費の一部を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の古河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=koga",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08204-01",
+      "scope": "municipality",
+      "municipality": "08204",
+      "category": "other",
+      "title": "結婚新生活支援事業（古河市）",
+      "summary": "補助対象：婚姻に伴う住宅取得費用、リフォーム費用、賃借費用又は引越し費用 対象世帯：夫婦共39歳以下、夫婦の合計所得500万円未満、古河市に住民登録があり、古河市に定住する意思がある（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の古河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/kodomo-seisaku/kexdtukonshien/14012.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08204-02",
+      "scope": "municipality",
+      "municipality": "08204",
+      "category": "housing",
+      "title": "若者・子育て世帯まちなか住宅取得奨励金（古河市）",
+      "summary": "令和6年1月1日から令和8年12月31日までの期間中、居住誘導区域内に住宅等を購入した若者・子育て世帯へ最大50万円の奨励金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の古河市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/hisyokouho/5_1/18308.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08442-00",
+      "scope": "municipality",
+      "municipality": "08442",
+      "category": "housing",
+      "title": "定住促進奨励金（美浦村）",
+      "summary": "新築住宅や中古住宅を取得した場合、最大20万円の奨励金を5年間支給する。（要件有）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の美浦村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.miho.lg.jp/kurashi-kankyou/sumai-kekkontaisaku/page000953.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08201-00",
+      "scope": "municipality",
+      "municipality": "08201",
+      "category": "housing",
+      "title": "水戸市安心住宅リフォーム支援補助金事業",
+      "summary": "次の1，2の合計額（上限10万円）を補助 1.市内の業者との請負工事で住宅をリフォームする際に，工事費の10分の1を補助 2.（一社）茨城県建築士事務所協会によりリフォームアドバイザーの派遣を受け，助言を得る際に，費用の2分の1を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の水戸市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.mito.lg.jp/page/3548.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08201-01",
+      "scope": "municipality",
+      "municipality": "08201",
+      "category": "housing",
+      "title": "子育てまちなか住宅取得支援事業（水戸市）",
+      "summary": "子育て世帯が対象区域に住宅を取得した場合，次の1～4の額の合計額を補助 1.住宅・土地取得費用の2パーセント(最大30万円) 2.２人目以降の中学生相当以下のこどもの数×10万円 3.空き地，空き家・中古住宅を取得した場合 10万円 4.市外から直接，補助対象住宅に転入した場合 10万円（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の水戸市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.mito.lg.jp/page/4153.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08201-02",
+      "scope": "municipality",
+      "municipality": "08201",
+      "category": "work",
+      "title": "創業期支援補助金（水戸市）",
+      "summary": "創業者に対し，広告宣伝や販売促進に係る活動の一部を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の水戸市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.mito.lg.jp/page/4270.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08201-03",
+      "scope": "municipality",
+      "municipality": "08201",
+      "category": "work",
+      "title": "就農開始支援事業（水戸市）",
+      "summary": "新規就農者が経営開始に当たり必要な資材の取得等に要する経費を助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の水戸市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.mito.lg.jp/page/4173.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08201-04",
+      "scope": "municipality",
+      "municipality": "08201",
+      "category": "other",
+      "title": "結婚新生活支援事業（水戸市）",
+      "summary": "婚姻に伴う新生活に係る経済的負担を軽減するため，令和8年1月１日から令和9年3月31日までの間に婚姻した39歳以下の夫婦またはパートナーシップ宣誓を認められた方に対して支給される補助金 ※婚姻に伴う家賃，住宅購入費，リフォーム費用，引越費用等が対象（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の水戸市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=mito",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08226-00",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "housing",
+      "title": "那珂市子育て世帯等住宅取得助成金",
+      "summary": "子育て世帯等が定住を目的に、市内に初めて住宅を取得する費用の一部を助成（住宅の取得日によって申請期間が異なります）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の那珂市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.naka.lg.jp/page/page002483.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08226-01",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "housing",
+      "title": "那珂市空き家バンクリフォーム補助金",
+      "summary": "那珂市空き家バンクに登録された空き家のリフォーム工事又は家財処分を行う者に対し、補助金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の那珂市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.naka.lg.jp/kurashi-tetsuduki/sumai/akiya/page004354.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08226-02",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "trial",
+      "title": "お試し居住施設運営（那珂市）",
+      "summary": "那珂市への移住や二地域居住を検討している方が那珂市での暮らしを体験できる住居を提供（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の那珂市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.naka.lg.jp/page/page004654.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08226-03",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "work",
+      "title": "認定新規就農者経営支援事業（那珂市）",
+      "summary": "認定新規就農者が農業機械を調達するにあたり５０万円を上限に助成（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の那珂市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=naka",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08226-04",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "work",
+      "title": "新規就農総合支援事業（那珂市）",
+      "summary": "次世代を担う農業者となることを目指す新規就農者（５０歳未満）に対し、経営開始を支援する資金を最大３年間交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の那珂市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=naka",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08233-00",
+      "scope": "municipality",
+      "municipality": "08233",
+      "category": "housing",
+      "title": "住宅取得補助金（行方市）",
+      "summary": "行方市への定住を目的として新たに住宅を取得、又は市内に住宅を取得して転居し居住を始めた場合に助成金を支給（世帯要件あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の行方市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.namegata.ibaraki.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08233-01",
+      "scope": "municipality",
+      "municipality": "08233",
+      "category": "other",
+      "title": "結婚新生活支援事業（行方市）",
+      "summary": "結婚に伴う住宅取得経費や賃借経費、引越しに係る経費に対し、1世帯あたり最大60万円を補助（年齢制限・所得制限あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の行方市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.city.namegata.ibaraki.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08233-02",
+      "scope": "municipality",
+      "municipality": "08233",
+      "category": "housing",
+      "title": "空き家バンク成約奨励金（行方市）",
+      "summary": "行方市における空き家バンクに登録した空き家等の所有者等及び購入者に対し行方市空き家バンク成約奨励金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の行方市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.namegata.ibaraki.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08309-00",
+      "scope": "municipality",
+      "municipality": "08309",
+      "category": "housing",
+      "title": "大洗町定住促進奨励金",
+      "summary": "住宅を取得した子育て世帯に奨励金を支給（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大洗町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.oarai.lg.jp/cat1/sumai/ijuuteijuu/18286/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08309-01",
+      "scope": "municipality",
+      "municipality": "08309",
+      "category": "housing",
+      "title": "大洗町三世代同居・近居住宅増改築・リフォーム補助金",
+      "summary": "町内で三世代同居・近居を行うために住宅を増改築・リフォームした場合、補助金を支給（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大洗町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.oarai.lg.jp/cat1/sumai/ijuuteijuu/2349/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08309-02",
+      "scope": "municipality",
+      "municipality": "08309",
+      "category": "housing",
+      "title": "大洗町住宅リフォーム補助金",
+      "summary": "自宅の修繕や補修工事を行う場合、その経費の一部を補助。※町内の施工業者を利用することが必須（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の大洗町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.oarai.lg.jp/cat1/sumai/ijuuteijuu/5569/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08236-00",
+      "scope": "municipality",
+      "municipality": "08236",
+      "category": "housing",
+      "title": "小美玉市空き家活用支援補助金",
+      "summary": "空き家バンク物件を購入し、市外から移住した方を対象に取得・修善・家財道具の処分費用を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の小美玉市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.omitama.lg.jp/0652/info-0000009765-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08236-01",
+      "scope": "municipality",
+      "municipality": "08236",
+      "category": "housing",
+      "title": "若年世帯等住宅取得助成金（小美玉市）",
+      "summary": "本市へ移住される方（令和6年4月1日以降に所有権の保存または移転の登記が完了）の住宅取得費の一部を助成 住宅の所有者又は配偶者が40歳未満の夫婦で、18歳以下の子を有する世帯（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の小美玉市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.omitama.lg.jp/0708/info-0000010592-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08236-02",
+      "scope": "municipality",
+      "municipality": "08236",
+      "category": "housing",
+      "title": "小美玉市住宅リフォーム補助金",
+      "summary": "小美玉市民が居住する市内の住宅に対し、市内施工業者を利用した自宅のリフォーム工事費の一部を補助するもの。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の小美玉市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.omitama.lg.jp/0708/info-0000001954-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08236-03",
+      "scope": "municipality",
+      "municipality": "08236",
+      "category": "work",
+      "title": "小美玉市新規就農者営農定着支援事業補助金",
+      "summary": "市において青年等就農計画の認定を受けている方で、かつ、市内在住および本人名義で農業経営をしている方 認定新規就農者かつ農業次世代人材投資資金（経営開始型）又は経営開始資金の交付を受けている方（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の小美玉市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.omitama.lg.jp/0000/info-0000009779-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08208-00",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "housing",
+      "title": "空家バンク活用促進事業補助金（龍ケ崎市）",
+      "summary": "空家バンクを活用し、現行の耐震基準を満たす（昭和56年6月1日以降に建築確認を受けた）住宅の売買・賃貸が成立した物件登録者・交渉申込者を対象に補助金を交付する制度（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の龍ケ崎市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=ryugasaki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08208-01",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "housing",
+      "title": "若者・子育て世代住宅取得補助金事業（龍ケ崎市）",
+      "summary": "若者・子育て世代が自ら居住する住宅を市内に取得した場合において、補助金を交付する制度。 【補助対象となる人】【補助対象となる住宅】については、要問合せ。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の龍ケ崎市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/emigration/residence/housing-subsidy.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08208-02",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "housing",
+      "title": "U34賃貸住宅更新等補助金（龍ケ崎市）",
+      "summary": "市内の在住で賃貸住宅の更新または、市内転居契約をした場合に、補助金を交付する制度。 【補助対象となる人】【補助対象となる契約】については、要問合せ。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の龍ケ崎市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/emigration/residence/U34hojyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08208-03",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "work",
+      "title": "龍ケ崎市創業促進事業補助金",
+      "summary": "本市における創業及びＵＩＪターンによる創業を促進し、産業の振興及び雇用の創出を図るため、市内で創業及び第二創業をする方に対し、必要な経費の一部を予算の範囲内で補助するもの。 補助金の交付申請時において18歳以上の方であり、3年以上事業を継続する意思があるもの。（その他要件あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の龍ケ崎市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "startup"
+      ],
+      "source_url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/sangyo/sougyousien/ryuugasakishisougyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08208-04",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "work",
+      "title": "龍ケ崎市新規就農者支援事業",
+      "summary": "農業経営開始から就農8年目までの経営が安定するまでの期間において、国の補助事業（3年間）にプラスして市単独事業として3年（合計で最大6年間）の経営資金を助成する制度 (参考：国庫補助事業) 1.新規就農者育成総合対策のうち経営開始資金 経営が不安定な独立・自営の認定新規就農者の方に、経営が安定するまでの間、資金を交付 2.新規就農者育成総合対策のうち経営発展支援事業 新規就農者に対する経営発展のための機械・施設等の導入を都道府県と連携して支援（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の龍ケ崎市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nourinsuisangyou/nougyo/sinkisyuunou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08208-05",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "other",
+      "title": "U29新婚生活スタート応援補助金（龍ケ崎市）",
+      "summary": "市内在住の若者世代が結婚した場合、補助金を交付する制度。 【補助対象となる人】については、要問合せ。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の龍ケ崎市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/konkatusien/U29marriage_subsidy.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08546-00",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "other",
+      "title": "子育て・新婚世帯の住宅取得者へ50万円の奨励金（境町）",
+      "summary": "子育て世帯または新婚世帯が、住宅を新築または購入した場合、奨励金として50万円を交付しています。 （子育て世帯：中学生以下の子を養育する世帯。新婚世帯：婚姻後3年以内の世帯。）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の境町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.ibaraki-sakai.lg.jp/page/page000070.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08546-01",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "housing",
+      "title": "Iターン・Uターンの住宅取得者へ固定資産税相当額の奨励金（境町）",
+      "summary": "固定資産税（家屋部分）相当額を、最大３年間、奨励金として交付しています。 境町へ転入時に（または転入後２年以内に）住宅を新築または購入された方が対象です。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の境町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.ibaraki-sakai.lg.jp/page/page000034.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08546-02",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "housing",
+      "title": "Iターン移住者へ町民税の一部相当額の奨励金（境町）",
+      "summary": "境町に初めて転入し定住された方を対象に、最大４年間、町民税の一部相当額（30％～50％）を奨励金として交付しています。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の境町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ibaraki-sakai.lg.jp/page/page000073.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08546-03",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "housing",
+      "title": "民間アパート等の家賃を助成（境町）",
+      "summary": "民間の賃貸住宅に入居している方へ、家賃の一部を助成します。 境町に転入した、新婚世帯（婚姻後３年以内）または子育て世帯（中学生以下の子を養育している）が対象です。 （その他要件あり） ２年間で総額36万円の補助を受けられます。（１か月の助成上限 15,000円 × 24か月）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の境町のページで確認すること）",
+      "max_amount_yen": 360000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.ibaraki-sakai.lg.jp/page/page001938.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08546-04",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "other",
+      "title": "新婚世帯向け補助金（境町結婚新生活支援補助金）（境町）",
+      "summary": "転入または転居にかかる経費（住宅費用・引っ越し費用）を、1世帯当たり60万円を上限に補助しています。令和８年１月～令和９年３月に婚姻された世帯（婚姻届を提出した39歳以下のご夫婦）が対象です。（その他要件あり。予算に限りあり。）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の境町のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.ibaraki-sakai.lg.jp/page/page002512.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08231-00",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "housing",
+      "title": "住宅取得助成金（桜川市）",
+      "summary": "18歳以上50歳以下の方で、令和5年4月1日以降に市内に住宅を取得（所有権保存登記）し定住する方に最大200万円（基本30万円＋各種加算金）の助成金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の桜川市のページで確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page008449.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08231-01",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "work",
+      "title": "賑わい創業支援事業補助金（桜川市）",
+      "summary": "市内の商工業の振興による賑わいの創出や地域経済の活性化を目的として、創業に要する経費の一部を補助（最大300万円）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の桜川市のページで確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page008964.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08231-02",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "trial",
+      "title": "お試し移住支援事業（桜川市）",
+      "summary": "桜川市への移住を目的として、住居や仕事探し、または暮らしを体験する等の活動を行うために市内に滞在する方へ、補助金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の桜川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page009482.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08231-03",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "other",
+      "title": "結婚お祝い金事業（桜川市）",
+      "summary": "婚姻届提出時に年齢合計が80歳未満の夫婦に、新婚生活支援として結婚お祝い金10万円を給付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の桜川市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page008445.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08231-04",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "work",
+      "title": "通勤支援事業（桜川市）",
+      "summary": "市内に居住し、40歳以下で片道50km以上市外に通勤する方に、月額3,000円年間最大36,000円を補助（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の桜川市のページで確認すること）",
+      "max_amount_yen": 36000,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page008442.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08310-00",
+      "scope": "municipality",
+      "municipality": "08310",
+      "category": "housing",
+      "title": "住宅新築工事等助成事業（城里町）",
+      "summary": "町内の施工業者によって、新築工事・建替工事を行う際、工事金額の１割（上限50万円）を助成します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の城里町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shirosato.lg.jp/page/page005558.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08310-01",
+      "scope": "municipality",
+      "municipality": "08310",
+      "category": "housing",
+      "title": "宅地購入事業（城里町）",
+      "summary": "町内に住宅を新築または購入した際、土地の購入額の１割（上限25万円）を助成します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の城里町のページで確認すること）",
+      "max_amount_yen": 250000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shirosato.lg.jp/page/page005557.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08310-02",
+      "scope": "municipality",
+      "municipality": "08310",
+      "category": "housing",
+      "title": "住宅リフォーム補助事業（城里町）",
+      "summary": "町内の施工業者によって住宅をリフォームする際、工事金額の１割（上限10万円）を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の城里町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.shirosato.lg.jp/page/page004425.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08214-00",
+      "scope": "municipality",
+      "municipality": "08214",
+      "category": "housing",
+      "title": "マイホーム取得応援補助金（高萩市）",
+      "summary": "市内に住宅を建築または購入する方に補助金を交付します。 物件購入：申請者か配偶者が40歳未満、または18歳未満の家族がいる方 空家購入：市物件紹介バンク登録の空家を購入した方 ※いずれも5年以上の定住意思があること。 ※転入者、物件紹介バンク登録空家購入後に行うリフォーム工事は加算あり。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の高萩市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.takahagi.ibaraki.jp/jgcms/admin15684/page_view.php?code=8070",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08214-01",
+      "scope": "municipality",
+      "municipality": "08214",
+      "category": "work",
+      "title": "高萩創生創業支援補助金",
+      "summary": "商工会が開講する「高萩起業塾」を受講し、その後に実施される「高萩市創業プランコンテスト」にて審査を通過した方に対して、その提案した事業に係る経費の一部を補助します。（※他要件あり）（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の高萩市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.takahagi.ibaraki.jp/jigyousha/shoukougyou/page007708.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08341-00",
+      "scope": "municipality",
+      "municipality": "08341",
+      "category": "housing",
+      "title": "とうかい住まいる応援事業（東海村）",
+      "summary": "夫婦・パートナーの双方またはいずれかが村外から転入し新生活を始める新婚世帯に対し、引っ越し費用、賃貸借初期費用、住宅取得費用を補助する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の東海村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=tokai",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08564-00",
+      "scope": "municipality",
+      "municipality": "08564",
+      "category": "housing",
+      "title": "利根町新築マイホーム取得助成金",
+      "summary": "町内に住宅を新築、建替又は建売住宅を購入した方のうち、所定の要件を満たす方に助成金を支給しています。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の利根町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.tone.ibaraki.jp/page/page004383.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08564-01",
+      "scope": "municipality",
+      "municipality": "08564",
+      "category": "housing",
+      "title": "利根町空き家子育て活用促進奨励金",
+      "summary": "中学生以下の子供がいる世帯で、空き家バンクを利用して空き家を購入又は賃借した方のうち、所定の要件を満たす方に奨励金を支給しています。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の利根町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.town.tone.ibaraki.jp/page/page001599.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08564-02",
+      "scope": "municipality",
+      "municipality": "08564",
+      "category": "housing",
+      "title": "利根町空き家リフォーム工事助成金",
+      "summary": "空き家バンクを利用して空き家を購入又は賃借した方のうち、所定の要件を満たす場合に、リフォーム工事費用を助成しています。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の利根町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.tone.ibaraki.jp/kurashi/sumaidouro/akiya/page001599.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08564-03",
+      "scope": "municipality",
+      "municipality": "08564",
+      "category": "other",
+      "title": "利根町結婚新生活支援事業補助金",
+      "summary": "結婚に伴う経済的負担を軽減するため、結婚に伴う新生活に係る住居費や引越しに係る費用を補助しています。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の利根町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.town.tone.ibaraki.jp/page/page001599.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08217-00",
+      "scope": "municipality",
+      "municipality": "08217",
+      "category": "other",
+      "title": "結婚新生活支援事業（取手市）",
+      "summary": "結婚し、市内で新生活を始める世帯に対し、住宅取得などにかかる費用を助成する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の取手市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.toride.ibaraki.jp/kodomo-seisaku/kurashi/sumai/sumai/hojoseido/marriage.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08217-01",
+      "scope": "municipality",
+      "municipality": "08217",
+      "category": "housing",
+      "title": "定住化促進住宅補助制度「とりで住ま入る（スマイル）支援プラン」（取手市）",
+      "summary": "■住宅取得補助金：市内に新築住宅を取得される場合に最大65万円の補助金を交付する。 ■住宅リノベーション補助金：中古住宅の購入や家族の増加の際の改修・増築に対して最大55万円の補助金を交付する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の取手市のページで確認すること）",
+      "max_amount_yen": 650000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.toride.ibaraki.jp/toshikeikaku/kurashi/sumai/sumai/hojosedo/jutakuhojosedo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08203-00",
+      "scope": "municipality",
+      "municipality": "08203",
+      "category": "housing",
+      "title": "空家バンク住宅リフォーム助成制度（土浦市）",
+      "summary": "土浦市空家バンク登録物件を居住するために購入してリフォームを行う者に対し、リフォーム工事経費の一部を助成する ・助成対象経費：個人宅部分に関する総額20万円以上のリフォーム工事経費 （店舗併用住宅の場合店舗部分は対象外） ・補 助 金 額 ：助成対象経費の10％で最大20万円 （例：工事費100万円の場合10万円を助成する） ・申請可能期間：登録物件に係る売買契約を締結してから1年以内 ※他の住宅補助と併用不可、売買契約の相手方が２親等以内の親族である場合助成不可等の制限あり（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の土浦市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tsuchiura.lg.jp/page/page018090.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08203-01",
+      "scope": "municipality",
+      "municipality": "08203",
+      "category": "other",
+      "title": "土浦市結婚新生活支援事業",
+      "summary": "結婚を機に土浦市で新生活を始めた世帯を対象に、以下の費用を補助します。 ・引越業者・運送業者に支払った引越費用（レンタカー費用・友人への謝礼等を除く） ・住宅の賃貸初期費用のうち敷金・礼金・仲介手数料 ※対象者については、所得制限（夫婦の所得の合計500万円未満）、年齢制限（婚姻届提出時点で夫婦いずれも満39歳以下）等の制限あり。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の土浦市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.tsuchiura.lg.jp/page/page012116.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08203-02",
+      "scope": "municipality",
+      "municipality": "08203",
+      "category": "housing",
+      "title": "土浦市まちなか定住促進事業",
+      "summary": "土浦市中心市街地活性化基本計画に基づき、市外から中心市街地に転入する新婚世帯又は子育て世帯、単身学生世帯に対して、民間賃貸住宅の家賃の一部を補助するとともに、新婚世帯又は子育て世帯については、住宅を取得する際、一定額の補助を実施する。 ・家賃補助：月額家賃の1／2以内 ・住宅購入補助：住宅ローン（借入金）の3％（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の土浦市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "http://www.city.tsuchiura.lg.jp/page/page006310.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08235-00",
+      "scope": "municipality",
+      "municipality": "08235",
+      "category": "housing",
+      "title": "空家活用補助金（つくばみらい市）",
+      "summary": "空き家バンク登録物件の購入者、借主に対して、改修工事費を補助します。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典のつくばみらい市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tsukubamirai.lg.jp/jyumin/sumai-hikkoshi/akiya-taisaku/page002819.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08219-00",
+      "scope": "municipality",
+      "municipality": "08219",
+      "category": "housing",
+      "title": "親子特区‼うしく子育て世帯空家活用応援補助金（牛久市）",
+      "summary": "【補助対象者】 市外から移住する※子育て世帯で、牛久市空家・空地バンク登録物件を購入または賃借し、当該空家を市内施工業者を利用し100 万円以上のリフォームする方（個人に限る）。 ※子育て世帯：空家の売買契約又は賃貸借契約時において世帯全員が市外に住民登録がある世帯であって、補助金交付申請日時点において、１８歳未満の者（１８歳に達する日以後最初の３月３１日までの間にある者を含む。）が同一世帯に属している世帯をいう。…（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の牛久市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=ushiku",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08521-00",
+      "scope": "municipality",
+      "municipality": "08521",
+      "category": "housing",
+      "title": "保留地住宅支援助成制度（八千代町）",
+      "summary": "保留地を購入し居住した方、または建売住宅を購入した方に対し助成金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の八千代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.ibaraki-yachiyo.lg.jp/page/page000223.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08521-01",
+      "scope": "municipality",
+      "municipality": "08521",
+      "category": "housing",
+      "title": "空き家バンクリフォーム支援補助事業（八千代町）",
+      "summary": "空き家バンクに登録された物件を自己の居住のために購入し、リフォーム工事をされた方で、一定の条件を満たした方に補助金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の八千代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page009606.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08521-02",
+      "scope": "municipality",
+      "municipality": "08521",
+      "category": "housing",
+      "title": "転入者住まい応援助成金（八千代町）",
+      "summary": "八千代町に転入し、新築または中古住宅を取得した方に対し助成金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の八千代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.ibaraki-yachiyo.lg.jp/page/page001348.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08521-03",
+      "scope": "municipality",
+      "municipality": "08521",
+      "category": "other",
+      "title": "新婚家庭家賃助成金（八千代町）",
+      "summary": "新婚家庭の方が新たに民間賃貸住宅の契約をし入居した場合に助成金を交付（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の八千代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.town.ibaraki-yachiyo.lg.jp/page/page001351.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08521-04",
+      "scope": "municipality",
+      "municipality": "08521",
+      "category": "other",
+      "title": "結婚新生活支援事業（八千代町）",
+      "summary": "婚姻に伴う新生活に係る経済的負担を軽減するため、申請年度の４月１日から３月31日までの間に婚姻した39歳以下の夫婦に対して支給される補助金 ※婚姻に伴う家賃、住宅購入費、リフォーム費用、引越費用等が対象（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の八千代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page009669.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08207-00",
+      "scope": "municipality",
+      "municipality": "08207",
+      "category": "housing",
+      "title": "結城で暮らそう住宅取得応援補助金",
+      "summary": "東京圏から市内に転入し、住宅を取得する40歳未満の方へ補助金を支給（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の結城市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=yuki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08207-01",
+      "scope": "municipality",
+      "municipality": "08207",
+      "category": "trial",
+      "title": "お試し移住体験（結城市）",
+      "summary": "移住後のライフスタイルや日常の空気感を味わいながら滞在してもらうために、ご希望日に合わせた1泊2日のお試し移住体験を実施（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の結城市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/kurashi-tetsuzuki-news/page008788.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08207-02",
+      "scope": "municipality",
+      "municipality": "08207",
+      "category": "work",
+      "title": "結城で暮らそう新幹線通勤定期券購入補助金",
+      "summary": "新幹線で東京圏に通勤する40歳未満の転入者及び新卒者へ補助金を支給（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の結城市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=yuki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-rebaraki-08207-03",
+      "scope": "municipality",
+      "municipality": "08207",
+      "category": "work",
+      "title": "認定農業者等育成事業 （新規就農者育成総合対策事業）（結城市）",
+      "summary": "原則50歳未満の認定新規就農者が安定した経営を図るため、就農開始３年間において補助する。（茨城県の移住定住ポータル「Re:BARAKI」の市町村別支援策の記載。金額や受付期間は出典の結城市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young",
+        "farming"
+      ],
+      "source_url": "https://iju-ibaraki.jp/supportmeasures/?city=yuki",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08202",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・日立市）",
+      "summary": "日立市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に日立市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08212",
+      "scope": "municipality",
+      "municipality": "08212",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・常陸太田市）",
+      "summary": "常陸太田市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に常陸太田市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08214",
+      "scope": "municipality",
+      "municipality": "08214",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・高萩市）",
+      "summary": "高萩市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に高萩市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08215",
+      "scope": "municipality",
+      "municipality": "08215",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・北茨城市）",
+      "summary": "北茨城市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に北茨城市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08225",
+      "scope": "municipality",
+      "municipality": "08225",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・常陸大宮市）",
+      "summary": "常陸大宮市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に常陸大宮市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08364",
+      "scope": "municipality",
+      "municipality": "08364",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・大子町）",
+      "summary": "大子町はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に大子町への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08201",
+      "scope": "municipality",
+      "municipality": "08201",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・水戸市）",
+      "summary": "水戸市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に水戸市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08216",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・笠間市）",
+      "summary": "笠間市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に笠間市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08226",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・那珂市）",
+      "summary": "那珂市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に那珂市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08236",
+      "scope": "municipality",
+      "municipality": "08236",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・小美玉市）",
+      "summary": "小美玉市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に小美玉市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08310",
+      "scope": "municipality",
+      "municipality": "08310",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・城里町）",
+      "summary": "城里町はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に城里町への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08203",
+      "scope": "municipality",
+      "municipality": "08203",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・土浦市）",
+      "summary": "土浦市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に土浦市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08205",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・石岡市）",
+      "summary": "石岡市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に石岡市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08208",
+      "scope": "municipality",
+      "municipality": "08208",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・龍ケ崎市）",
+      "summary": "龍ケ崎市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に龍ケ崎市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08229",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・稲敷市）",
+      "summary": "稲敷市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に稲敷市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08230",
+      "scope": "municipality",
+      "municipality": "08230",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・かすみがうら市）",
+      "summary": "かすみがうら市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前にかすみがうら市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08442",
+      "scope": "municipality",
+      "municipality": "08442",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・美浦村）",
+      "summary": "美浦村はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に美浦村への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08447",
+      "scope": "municipality",
+      "municipality": "08447",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・河内町）",
+      "summary": "河内町はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に河内町への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08564",
+      "scope": "municipality",
+      "municipality": "08564",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・利根町）",
+      "summary": "利根町はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に利根町への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08204",
+      "scope": "municipality",
+      "municipality": "08204",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・古河市）",
+      "summary": "古河市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に古河市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08207",
+      "scope": "municipality",
+      "municipality": "08207",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・結城市）",
+      "summary": "結城市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に結城市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08210",
+      "scope": "municipality",
+      "municipality": "08210",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・下妻市）",
+      "summary": "下妻市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に下妻市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08227",
+      "scope": "municipality",
+      "municipality": "08227",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・筑西市）",
+      "summary": "筑西市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に筑西市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08228",
+      "scope": "municipality",
+      "municipality": "08228",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・坂東市）",
+      "summary": "坂東市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に坂東市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08231",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・桜川市）",
+      "summary": "桜川市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に桜川市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08521",
+      "scope": "municipality",
+      "municipality": "08521",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・八千代町）",
+      "summary": "八千代町はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に八千代町への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08546",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・境町）",
+      "summary": "境町はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に境町への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08223",
+      "scope": "municipality",
+      "municipality": "08223",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・潮来市）",
+      "summary": "潮来市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に潮来市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08233",
+      "scope": "municipality",
+      "municipality": "08233",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・行方市）",
+      "summary": "行方市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に行方市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "ibaraki-ijuu-shienkin-08234",
+      "scope": "municipality",
+      "municipality": "08234",
+      "category": "moving",
+      "title": "移住支援金（わくわく茨城生活実現事業・鉾田市）",
+      "summary": "鉾田市はわくわく茨城生活実現事業（茨城県移住支援金）の実施市町村。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が、県のマッチングサイトの対象求人への就業・テレワーク・関係人口・起業などの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき最大100万円の加算がある。茨城県ではテレワークの場合に住宅の新築か購入が必要で、転入前に鉾田市への事前相談が無いと申請できない。申請は転入後1年以内。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }
