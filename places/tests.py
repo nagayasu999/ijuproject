@@ -142,6 +142,17 @@ class ImportTests(TestCase):
         self.assertFalse(shienkin.filter(municipality__name="昭和町").exists())
         self.assertEqual(Municipality.objects.get(code="19201").official_ijuu_url, "http://kofu-iju.com/")
 
+    def test_bundled_niigata_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="niigata-ui-")
+        self.assertGreater(listed.count(), 300)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="15").exists())
+        # 県の一覧では30市町村のうち粟島浦村を除く29市町村が移住支援金を載せている
+        shienkin = listed.filter(category="moving", title__startswith="移住支援金")
+        self.assertGreaterEqual(shienkin.count(), 25)
+        self.assertEqual(shienkin.filter(max_amount_yen=1000000).count(), shienkin.count())
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
