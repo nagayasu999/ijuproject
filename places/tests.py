@@ -70,6 +70,19 @@ class ImportTests(TestCase):
         p = SupportProgram.objects.get(title="移住者支援空き家改修補助事業（伊勢崎市）")
         self.assertEqual(p.max_amount_yen, 2000000)
 
+    def test_bundled_shizuoka_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="shizuoka-ijuu-shienkin-")
+        # 令和8年度は県内35市町すべてが担当課名簿に載っている
+        self.assertEqual(shienkin.count(), 35)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="22").exists())
+        listed = SupportProgram.objects.filter(key__startswith="shizuoka-pref-list-")
+        self.assertGreater(listed.count(), 60)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="22").exists())
+        p = SupportProgram.objects.get(title="ハマライフ住宅取得費等助成事業費補助金（浜松市）")
+        self.assertEqual(p.max_amount_yen, 1000000)
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
