@@ -47645,6 +47645,751 @@
       ],
       "source_url": "https://www.city.hamada.shimane.jp/www/contents/1680659888737/index.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33214-00",
+      "scope": "municipality",
+      "municipality": "33214",
+      "category": "trial",
+      "title": "真庭市おためし住宅（真庭市）",
+      "summary": "真庭暮らしを体験したい単身者や世帯が、1か月以上1年未満で古民家や集合住宅に住める。家賃は月2万円から。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は真庭市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33214-01",
+      "scope": "municipality",
+      "municipality": "33214",
+      "category": "housing",
+      "title": "空き家活用 定住促進補助金（取得・改修）（真庭市）",
+      "summary": "3年以上市外に住んでいて転入後3年以内の人が空き家を買う場合、取得費の3分の1（上限80万円）と改修費の3分の1（上限80万円）を補助する。真庭産材を使うと上限20万円を加算。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は真庭市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33214-02",
+      "scope": "municipality",
+      "municipality": "33214",
+      "category": "housing",
+      "title": "空き家 家財道具等撤去補助金（真庭市）",
+      "summary": "空き家情報バンクか真庭市認定空き家に登録された物件の所有者か利用者に、家財道具の処分費用の4分の3を上限20万円で補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は真庭市に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33214-03",
+      "scope": "municipality",
+      "municipality": "33214",
+      "category": "work",
+      "title": "起業支援事業（真庭市）",
+      "summary": "市内で起業する人に、設備費や広告費などの2分の1を上限100万円で補助する。まにわ創業塾で特定創業支援事業証明書を取ると上限150万円、真庭市地域産業振興センターに入居すると上限200万円。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は真庭市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33214-04",
+      "scope": "municipality",
+      "municipality": "33214",
+      "category": "work",
+      "title": "新規就農研修の市独自支援（真庭市）",
+      "summary": "県の農業実務研修（ぶどう・トマト、2年以内）を真庭市で受ける人に、県などの年額150万円程度の研修費に加えて、市が年額30万円まで追加で支給する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は真庭市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33215-00",
+      "scope": "municipality",
+      "municipality": "33215",
+      "category": "trial",
+      "title": "お試し住宅（美作市）",
+      "summary": "美作市への移住を考える市外在住の人が、2か月まで住める。使用料は月2万円（1号棟）か月3万円（2号棟）で、光熱水費は自己負担。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は美作市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33215-01",
+      "scope": "municipality",
+      "municipality": "33215",
+      "category": "housing",
+      "title": "みまさか移住定住住宅補助金（美作市）",
+      "summary": "市内で住宅を新築・購入した人に、新築は費用の10分の1（上限130万円）、中古住宅購入は10分の1（上限50万円）を補助する。市内事業者の利用、義務教育終了前の子（1人10万円）、40歳未満の夫婦（10万円）などの加算がある。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は美作市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33215-02",
+      "scope": "municipality",
+      "municipality": "33215",
+      "category": "housing",
+      "title": "ふるさと住宅リフォーム補助金（美作市）",
+      "summary": "空き家情報バンクに登録された家を借りて住む人がリフォームする場合、費用の2分の1を上限50万円で補助する（所有者向けの区分もある）。市内事業者・子・若者の加算がある。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は美作市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33215-03",
+      "scope": "municipality",
+      "municipality": "33215",
+      "category": "housing",
+      "title": "ひとり親世帯移住定住促進補助金（美作市）",
+      "summary": "美作市への転入と同時に賃貸住宅に住んだひとり親世帯に、家賃（住宅手当を除く）の2分の1を月2万円まで、36か月補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は美作市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33215-04",
+      "scope": "municipality",
+      "municipality": "33215",
+      "category": "work",
+      "title": "スタートアップ支援事業補助金（美作市）",
+      "summary": "市内で新たに創業し、従業員を1人以上雇う人に、事業所の工事費や備品購入費の2分の1を上限100万円で補助する。みまさか商工会の支援を受けて事業計画を作ることが条件。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は美作市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33623-00",
+      "scope": "municipality",
+      "municipality": "33623",
+      "category": "housing",
+      "title": "空家購入補助金（奈義町）",
+      "summary": "町内に住むため、町の空家情報バンクに登録された空き家を買う人に、費用の2分の1を上限100万円で補助する。定住する世帯の3人目から1人20万円（5人目は10万円、加算は計50万円まで）を加算。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は奈義町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33623-01",
+      "scope": "municipality",
+      "municipality": "33623",
+      "category": "housing",
+      "title": "新築住宅普及促進事業補助金（奈義町）",
+      "summary": "町内に住宅を新築して住む人に20万円（町内の業者が建てる場合は30万円）を交付する。世帯の3人目から1人20万円（加算は計50万円まで）を加算。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は奈義町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33623-02",
+      "scope": "municipality",
+      "municipality": "33623",
+      "category": "work",
+      "title": "起業者支援事業交付金（奈義町）",
+      "summary": "町内で新たに事業を始める人や法人に、施設の新設・改修や備品購入の2分の1を交付する。上限は個人の開業で200万円、町内に本社を置く法人の設立で300万円。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は奈義町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33623-03",
+      "scope": "municipality",
+      "municipality": "33623",
+      "category": "childcare",
+      "title": "高等学校等就学支援金（奈義町）",
+      "summary": "町内に住み、高校などに通う生徒を育てる人に、生徒1人につき年24万円を3年まで支給する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は奈義町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33623-04",
+      "scope": "municipality",
+      "municipality": "33623",
+      "category": "childcare",
+      "title": "在宅育児支援手当（奈義町）",
+      "summary": "保育園などに通わせずに家庭で育てる満7か月から満4歳の子1人につき、月1.5万円を支給する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は奈義町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33643-00",
+      "scope": "municipality",
+      "municipality": "33643",
+      "category": "work",
+      "title": "起業支援（ローカルベンチャー）（西粟倉村）",
+      "summary": "村で起業を目指す人を地域おこし協力隊として採用し、人件費（月額最大37.5万円）と活動費（年間最大195万円）を支援する。創業支援窓口とインキュベーションスペースもある。詳細は採用時に決まる。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は西粟倉村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33643-01",
+      "scope": "municipality",
+      "municipality": "33643",
+      "category": "housing",
+      "title": "空き家改修事業補助（西粟倉村）",
+      "summary": "移住者・Uターン者向けの住まいを増やすため、空き家所有者が改修して村を通じて貸す場合に、改修費と片付け費を最大145万円補助する。所有者と村、村と利用者が契約する仕組みで、借りる側も安心して住める。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は西粟倉村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33643-02",
+      "scope": "municipality",
+      "municipality": "33643",
+      "category": "childcare",
+      "title": "高校就学支援（西粟倉村）",
+      "summary": "村に住み、高校などに通う生徒を育てる人に、生徒1人につき月2万円を3年まで支給する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は西粟倉村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33210-00",
+      "scope": "municipality",
+      "municipality": "33210",
+      "category": "trial",
+      "title": "お試し暮らし支援事業補助金（新見市）",
+      "summary": "移住を考えている人とその世帯が、市が指定する宿泊施設に1世帯1泊2,000円の負担で泊まれる（差額は市が補助）。年度内30泊まで。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は新見市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33210-01",
+      "scope": "municipality",
+      "municipality": "33210",
+      "category": "housing",
+      "title": "空き家活用推進事業補助金（新見市）",
+      "summary": "定住のために転入する（転入後3年以内を含む）40歳以下の人などが空き家を使う場合、購入費（上限100万円）、改修費の2分の1（上限150万円。中学生までの子1人につき50万円を加算）、家財整理費の2分の1（上限20万円）を補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は新見市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33210-02",
+      "scope": "municipality",
+      "municipality": "33210",
+      "category": "work",
+      "title": "創業・事業承継支援事業補助金（新見市）",
+      "summary": "市内で創業・第二創業・事業承継をする65歳未満の人（完了までに市民になる人を含む）に、経費の3分の2を上限100万円で補助する。新見商工会議所か阿哲商工会の支援を受けることが条件。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は新見市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33210-03",
+      "scope": "municipality",
+      "municipality": "33210",
+      "category": "work",
+      "title": "新規就農者住宅確保事業補助金（新見市）",
+      "summary": "45歳以下などの要件を満たす実務研修生や新規就農者に、家賃補助（月4万円、5年間）、住宅取得（150万円）、住宅改修（2分の1、上限150万円）のいずれかで住まいの確保を支援する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は新見市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33210-04",
+      "scope": "municipality",
+      "municipality": "33210",
+      "category": "work",
+      "title": "移住定住奨励ポイント（新見市）",
+      "summary": "市外に1年以上住んでいた人が転入後1年以内に、市内か通勤できる事業所で正規職員として就職した場合、市内で使える地域ポイントを20万円分付与する。市内事業所では1年ごとに10万円分（最大3年）の別制度もある。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は新見市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33209-00",
+      "scope": "municipality",
+      "municipality": "33209",
+      "category": "trial",
+      "title": "お試し暮らし（高梁市）",
+      "summary": "高梁市への移住を考える県外在住の人が市内の宿泊施設に泊まると、1泊の料金から2,000円を引いた額を4,000円まで補助する（年度4泊、1世帯2名分まで）。市内のレンタカーで視察する場合は1日2,000円まで（年度4日まで）。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は高梁市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33209-01",
+      "scope": "municipality",
+      "municipality": "33209",
+      "category": "trial",
+      "title": "お試し住宅（高梁市）",
+      "summary": "市内で農業の実務研修や短期研修を受ける人や、田舎暮らしを考えている人が泊まれる住宅。使用料は月7,000円から1万円。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は高梁市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming",
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33209-02",
+      "scope": "municipality",
+      "municipality": "33209",
+      "category": "housing",
+      "title": "空き家情報バンク活用促進助成金（高梁市）",
+      "summary": "空き家情報バンクに登録された物件の購入（10分の1、上限50万円）、家財処分（3分の2、上限20万円）、改修（3分の1、上限70万円）を補助する。要件による加算がある。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は高梁市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33209-03",
+      "scope": "municipality",
+      "municipality": "33209",
+      "category": "work",
+      "title": "地域商業の活性化支援（高梁市）",
+      "summary": "市内で新規開業する人などに、店舗の改修費や備品購入費の2分の1を上限50万円で補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は高梁市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33212-00",
+      "scope": "municipality",
+      "municipality": "33212",
+      "category": "trial",
+      "title": "牛窓お試し住宅・邑久お試し住宅（瀬戸内市）",
+      "summary": "移住を考える県外在住の人が、1週間以上3か月以内で住める。貸付料は日額1,007円（牛窓）か1,264円（邑久）。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は瀬戸内市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33212-01",
+      "scope": "municipality",
+      "municipality": "33212",
+      "category": "housing",
+      "title": "空き家活用促進事業補助金（瀬戸内市）",
+      "summary": "空き家を買うか借りた移住者が、住むために改修する場合、工事費などの3分の1を上限50万円で補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は瀬戸内市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33212-02",
+      "scope": "municipality",
+      "municipality": "33212",
+      "category": "housing",
+      "title": "空き家家財等処分支援事業補助金（瀬戸内市）",
+      "summary": "空き家情報制度（空き家バンク）への登録を進めるため、所有者が家財を撤去・清掃する費用の2分の1を上限20万円で補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は瀬戸内市に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33212-03",
+      "scope": "municipality",
+      "municipality": "33212",
+      "category": "work",
+      "title": "空き家活用事業所開設支援事業補助金（瀬戸内市）",
+      "summary": "市内の空き家を使って新たに事業所を開く人に、改修費などの4分の3を上限100万円で補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は瀬戸内市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33346-00",
+      "scope": "municipality",
+      "municipality": "33346",
+      "category": "trial",
+      "title": "和気町お試し住宅（岩戸・福富）（和気町）",
+      "summary": "和気町への移住を希望する県外在住の人が、原則14日以上60日以内で住める。利用料は1日1,000円。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は和気町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33346-01",
+      "scope": "municipality",
+      "municipality": "33346",
+      "category": "trial",
+      "title": "移住希望者滞在費補助金（和気町）",
+      "summary": "移住のための住まい探しや仕事探しで町内の宿泊施設に泊まる県外在住の人に、宿泊料の3分の2（1人1泊4,000円まで）を補助する。1回2泊まで、1世帯5回（最大10泊）まで。移住活動用の自動車も無料で貸し出している。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は和気町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33346-02",
+      "scope": "municipality",
+      "municipality": "33346",
+      "category": "housing",
+      "title": "和気町空き家改修補助金（和気町）",
+      "summary": "町外に3年以上住んでいて、転入前か転入後1年以内の人が空き家を改修して住む場合、改修費の3分の1を補助する。上限は一般世帯60万円、子育て世帯120万円。原則として町内の業者が施工する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は和気町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33346-03",
+      "scope": "municipality",
+      "municipality": "33346",
+      "category": "work",
+      "title": "和気町農林業振興対策事業（和気町）",
+      "summary": "新規就農者に、借家の家賃の2分の1（月3万円まで、12か月）、施設・設備の資材費の2分の1（上限100万円）、39歳以下の就業奨励金（5万円）を支援する。研修を受ける場合は就農時50歳未満で、なす・ぶどうに限る。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は和気町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33663-00",
+      "scope": "municipality",
+      "municipality": "33663",
+      "category": "housing",
+      "title": "空き家流動化促進事業補助金（久米南町）",
+      "summary": "空き家の購入費の4割（上限20万円）と改修費の4割（上限50万円）を補助する。39歳以下の夫婦や単身者、18歳以下の子と同居する世帯、54歳以下の新規就農者は、改修費の上限が100万円。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は久米南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "with-children",
+        "farming"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33663-01",
+      "scope": "municipality",
+      "municipality": "33663",
+      "category": "housing",
+      "title": "若者住宅補助金（久米南町）",
+      "summary": "39歳以下の夫婦や単身者、18歳以下の子と同居する世帯、54歳以下の新規就農者が町内に住宅を新築する場合、50万円を補助する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は久米南町に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "young",
+        "with-children",
+        "farming"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33663-02",
+      "scope": "municipality",
+      "municipality": "33663",
+      "category": "housing",
+      "title": "分譲宅地購入助成金（久米南町）",
+      "summary": "町の分譲宅地を買った人に50万円を助成する。町分譲地で一戸建てを新築すると「木で家づくり推進事業補助金」（25万円、分譲地はさらに25万円）も使える。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は久米南町に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33663-03",
+      "scope": "municipality",
+      "municipality": "33663",
+      "category": "work",
+      "title": "就農促進トータルサポート事業助成金（久米南町）",
+      "summary": "町内で就農する新規就農者に、1年に限り、農地の賃料と土づくり資材費の5割（10a当たり10万円まで）、空き家などの家賃の5割（年72万円まで）、中古農業機械や施設の修繕費の5割（上限90万円）を助成する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は久米南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33663-04",
+      "scope": "municipality",
+      "municipality": "33663",
+      "category": "childcare",
+      "title": "すこやかエンゼル祝金（久米南町）",
+      "summary": "1年以上町内に住む人の子の出生に、第1子3万円、第2子5万円、第3子10万円、第4子20万円、第5子以降30万円を贈る。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は久米南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33681-00",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "trial",
+      "title": "お試し暮らし住宅制度（吉備中央町）",
+      "summary": "町内への移住を考えている家族などが、1か月から6か月まで住める（3DKか1LDK、家電・家具あり）。使用料は月1万円で、光熱水費は自己負担。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は吉備中央町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33681-01",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "moving",
+      "title": "住みたいまち定住奨励金（転入）（吉備中央町）",
+      "summary": "U・Iターンで転入し町内の事業所で働く50歳以下の人に、単身3万円、同居者がいれば5万円を交付し、中学生以下の子1人につき3万円を加える。転入から1年以内に申請する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は吉備中央町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33681-02",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "housing",
+      "title": "住みたいまち定住奨励金（住宅取得）（吉備中央町）",
+      "summary": "50歳以下で町内に住宅を新築して住む人に、町の分譲地なら100万円、それ以外なら60万円を交付する。子育て世帯か婚姻後10年以内の夫婦は20万円を加算。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は吉備中央町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33681-03",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "housing",
+      "title": "空き家リフォーム事業補助金（吉備中央町）",
+      "summary": "空き家を購入か賃借して1年以内にリフォームを申請する場合、町内の業者が施工する費用の10分の3を上限50万円で補助する。空き家バンク物件の購入費補助（10分の1、上限30万円）もある。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は吉備中央町に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-33681-04",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "childcare",
+      "title": "子育て世帯応援金（吉備中央町）",
+      "summary": "出生後10年以上町内に住む意思がある親に、第1子は計100万円（出生時30万円、3歳20万円、小学校入学時50万円）、第2子以降は30万円を支給する。（岡山県の「令和7年度 市町村別 移住・定住支援制度一覧」（5月現在）の記載。最新の要件と受付状況は吉備中央町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.okayama-iju.jp/info-municipality/pdf/R7_shienseido.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24203-00",
+      "scope": "municipality",
+      "municipality": "24203",
+      "category": "housing",
+      "title": "空家購入促進事業（伊勢市）",
+      "summary": "市内の空き家を買って10年以上住む人に、建物価格と対象工事費の2分の1を補助する。上限は移住世帯・子育て世帯50万円、一般世帯30万円。空家リフォーム促進事業とは併用できない。（伊勢市の「令和8年度 伊勢暮らし応援制度」の記載。最新の要件と受付状況は伊勢市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/012/786/ouennseido8.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24203-01",
+      "scope": "municipality",
+      "municipality": "24203",
+      "category": "housing",
+      "title": "空家リフォーム促進事業（伊勢市）",
+      "summary": "市内の空き家をリフォームして10年以上住む人に、市内の事業者が施工する工事費の2分の1を補助する。上限は移住世帯・子育て世帯50万円、一般世帯30万円。（伊勢市の「令和8年度 伊勢暮らし応援制度」の記載。最新の要件と受付状況は伊勢市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/012/786/ouennseido8.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24203-02",
+      "scope": "municipality",
+      "municipality": "24203",
+      "category": "work",
+      "title": "創業・移転促進補助金（伊勢市）",
+      "summary": "市内で創業する人や伊勢市に本店を移す人に、改装費や設備費などを補助する。県外からのUIJターンや本店移転の場合は創業等支援分の上限が100万円で、居住誘導区域内なら事業所賃料6か月分（上限60万円）も補助する。（伊勢市の「令和8年度 伊勢暮らし応援制度」の記載。最新の要件と受付状況は伊勢市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/012/786/ouennseido8.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24203-03",
+      "scope": "municipality",
+      "municipality": "24203",
+      "category": "work",
+      "title": "伊勢市新規就農者支援事業補助金（伊勢市）",
+      "summary": "青年等就農計画の認定を受けた新規就農者に、就農直後に必要な農業機械などの購入費の2分の1を上限100万円で補助する。（伊勢市の「令和8年度 伊勢暮らし応援制度」の記載。最新の要件と受付状況は伊勢市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/012/786/ouennseido8.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24203-04",
+      "scope": "municipality",
+      "municipality": "24203",
+      "category": "work",
+      "title": "若者地元就職応援奨学金返還支援補助金（伊勢市）",
+      "summary": "市内に住み市内で働く35歳以下の人に、在学中に借りた奨学金総額の4分の1（上限60万円）を助成する。（伊勢市の「令和8年度 伊勢暮らし応援制度」の記載。最新の要件と受付状況は伊勢市に確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young",
+        "job-change"
+      ],
+      "source_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/012/786/ouennseido8.pdf",
+      "verified_on": "2026-12-20"
     }
   ]
 }

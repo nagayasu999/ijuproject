@@ -208,6 +208,8 @@ class ImportTests(TestCase):
         self.assertEqual(p.municipality.code, "38206")
         self.assertEqual(p.max_amount_yen, 4000000)
         self.assertTrue(SupportProgram.objects.filter(key="muni-44206-00", municipality__code="44206").exists())
+        # 岡山県の市町村別一覧（R7）から埋めた分
+        self.assertTrue(SupportProgram.objects.filter(key="muni-33643-01", municipality__code="33643").exists())
 
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
