@@ -47275,6 +47275,376 @@
       ],
       "source_url": "https://www.city.unnan.shimane.jp/unnan/kurashi/sumai/juutaku/housing02.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-05201-00",
+      "scope": "municipality",
+      "municipality": "05201",
+      "category": "moving",
+      "title": "若者移住促進事業補助金（秋田市）",
+      "summary": "令和8年4月以降に転入する40歳未満の単身世帯か夫婦のみの世帯に、住宅の取得（新築・購入・賃貸の初期費用）と引越しの費用を、1人15万円（世帯で30万円）を上限に補助する。転入日の14日前までに申請が必要。（秋田市の公式ページの記載。最新の要件と受付状況は秋田市に確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.city.akita.lg.jp/iju-teiju/1012760/1020245.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-05201-01",
+      "scope": "municipality",
+      "municipality": "05201",
+      "category": "moving",
+      "title": "子育て世帯移住促進事業補助金（秋田市）",
+      "summary": "令和8年4月以降に転入する、18歳未満の子を育てる世帯に、住宅の取得（新築・購入・賃貸の初期費用）と引越しの費用を補助する。上限は30万円に子1人につき10万円を加えた額。転入日の14日前までに申請が必要。（秋田市の公式ページの記載。最新の要件と受付状況は秋田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.akita.lg.jp/iju-teiju/1012760/1002723.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-05201-02",
+      "scope": "municipality",
+      "municipality": "05201",
+      "category": "trial",
+      "title": "移住体験住宅の助成（秋田市）",
+      "summary": "市が指定する移住体験住宅（民泊施設）に泊まる場合、宿泊料を1人1泊5,000円（世帯10万円まで、6泊7日まで）、そこまでの交通費を1人2万円（世帯5万円まで）を上限に助成する。利用開始の14日前までに申請する。（秋田市の公式ページの記載。最新の要件と受付状況は秋田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.akita.lg.jp/iju-teiju/1012760/1036000.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-05201-03",
+      "scope": "municipality",
+      "municipality": "05201",
+      "category": "work",
+      "title": "採用面接に係る交通費などの助成（秋田市）",
+      "summary": "秋田県外に住み、市の移住相談登録と求職申込をした人が、紹介を受けた市内企業の採用面接に来るときの交通費などの一部を助成する（限度額は区分により1万〜3万円）。（秋田市の公式ページの記載。最新の要件と受付状況は秋田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change"
+      ],
+      "source_url": "https://www.city.akita.lg.jp/iju-teiju/1012760/1020696.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45204-00",
+      "scope": "municipality",
+      "municipality": "45204",
+      "category": "moving",
+      "title": "移住新生活応援事業補助金（日南市）",
+      "summary": "本人か配偶者が45歳未満の夫婦世帯や子育て世帯で、世帯全員が5年以上市外に住んでいた人が移住したとき、1世帯10万円に中学校修了前の子1人につき5万円を加えて、最大20万円を交付する。単身者は対象外で、先着順。（日南市の公式ページの記載。最新の要件と受付状況は日南市に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/iju_teiju/2874.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45204-01",
+      "scope": "municipality",
+      "municipality": "45204",
+      "category": "housing",
+      "title": "移住者向け住宅分譲地「さくらヒルズ北郷」（日南市）",
+      "summary": "市外に住む2人以上の子育て世代の世帯（本人か配偶者が45歳未満）向けに、北郷地区の宅地を分譲している（1区画258万円・265万円）。先着順で随時受け付け。（日南市の公式ページの記載。最新の要件と受付状況は日南市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/iju_teiju/3554.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45204-02",
+      "scope": "municipality",
+      "municipality": "45204",
+      "category": "trial",
+      "title": "移住促進住宅「十色（といろ）」（日南市）",
+      "summary": "日南市への移住を真剣に考えている人向けの短期滞在施設。1世帯1回限りで、利用には市の移住定住相談窓口での相談登録が必要。（日南市の公式ページの記載。最新の要件と受付状況は日南市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/iju_teiju/3627.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45202-00",
+      "scope": "municipality",
+      "municipality": "45202",
+      "category": "moving",
+      "title": "移住応援給付金（都城市）",
+      "summary": "転出届より前に市の移住相談登録をし、転入直前の3年以上を都城広域圏（都城市・三股町・曽於市・志布志市）以外で過ごした人が、令和8年4月以降に転入して市内で正社員として就職・起業・就農などをした場合に給付する。基礎額は単身60万円・世帯100万円で、18歳未満の子1人につき100万円（最大300万円）、中山間地域に住む場合は1人20万円（最大100万円）を加算する。10年以上住む意思が必要で、早期の転出や離職では返還がある。（都城市の「移住支援制度【令和8年度版】」の記載。最新の要件と受付状況は都城市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup",
+        "farming"
+      ],
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/45076.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45202-01",
+      "scope": "municipality",
+      "municipality": "45202",
+      "category": "moving",
+      "title": "若者応援給付金（都城市）",
+      "summary": "東京・名古屋・大阪の都市圏などに1年以上住んで通勤していた29歳以下の人が、令和8年4月以降に転入し、市内で週20時間以上働くか起業した場合に、1人30万円を給付する。移住応援給付金とは併給できない。（都城市の「移住支援制度【令和8年度版】」の記載。最新の要件と受付状況は都城市に確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "young",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/45076.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45202-02",
+      "scope": "municipality",
+      "municipality": "45202",
+      "category": "trial",
+      "title": "お試し滞在制度（都城市）",
+      "summary": "移住相談登録をした市外の人が、住まいや仕事探しなどで市内に泊まる場合、宿泊費の2分の1（1人1泊3,000円まで、通算10泊）とレンタカー代の2分の1（24時間2,500円まで）を補助する。（都城市の「移住支援制度【令和8年度版】」の記載。最新の要件と受付状況は都城市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/45076.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45202-03",
+      "scope": "municipality",
+      "municipality": "45202",
+      "category": "work",
+      "title": "奨学金返還支援事業（都城市）",
+      "summary": "市内出身者などが大学等の卒業後5年以内に市内の事業所へ正規雇用で就職した場合、返還した奨学金の2分の1（年間12万円まで、貸与年数に応じ通算30万〜180万円まで）を支援する。（都城市の「移住支援制度【令和8年度版】」の記載。最新の要件と受付状況は都城市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "job-change"
+      ],
+      "source_url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/45076.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39210-00",
+      "scope": "municipality",
+      "municipality": "39210",
+      "category": "housing",
+      "title": "移住促進家賃支援事業（四万十市）",
+      "summary": "市外から転入して1年以内の移住者が自分の名義で借りた住宅の家賃（住居手当を引いた額）の2分の1を、月1万円を上限に12か月補助する。令和7年4月以降に転入した2人以上の世帯は1万円を加算する。（四万十市の公式ページの記載。最新の要件と受付状況は四万十市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shimanto.lg.jp/site/iju-teiju-subsite/16645.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39210-01",
+      "scope": "municipality",
+      "municipality": "39210",
+      "category": "moving",
+      "title": "UIJターン促進引越支援事業（四万十市）",
+      "summary": "四万十市にUIJターンする人の引越し荷物の運搬費の2分の1を、10万円を上限に補助する。（四万十市の公式ページの記載。最新の要件と受付状況は四万十市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.shimanto.lg.jp/site/iju-teiju-subsite/12526.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39210-02",
+      "scope": "municipality",
+      "municipality": "39210",
+      "category": "trial",
+      "title": "しまんと暮らし体験用住宅（四万十市）",
+      "summary": "移住を考えている人が暮らしを体験できる住宅を、1日1,500円（水道光熱費など込み）で利用できる。（四万十市の公式ページの記載。最新の要件と受付状況は四万十市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shimanto.lg.jp/site/iju-teiju-subsite/24396.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01438-00",
+      "scope": "municipality",
+      "municipality": "01438",
+      "category": "housing",
+      "title": "住んで快適住まいる応援奨励金（沼田町）",
+      "summary": "移住・定住のため町内で住宅を新築・購入・改修するときの奨励金。区分ごとの奨励金を合算した限度額は570万円。（沼田町の公式ページの記載。最新の要件と受付状況は沼田町に確認すること）",
+      "max_amount_yen": 5700000,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.numata.hokkaido.jp/section/jyuumin/ujj7s300000016ko.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01438-01",
+      "scope": "municipality",
+      "municipality": "01438",
+      "category": "housing",
+      "title": "ヤング世代移住促進家賃助成事業（沼田町）",
+      "summary": "転入した40歳未満の世帯、新婚世帯、町外へ通勤するようになった40歳未満の世帯が町内の集合型民間賃貸住宅に住む場合、家賃（住宅手当を引いた額）から2万5,000円を引いた額を、月3万1,000円を上限に助成する。（沼田町の公式ページの記載。最新の要件と受付状況は沼田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.numata.hokkaido.jp/section/jyuumin/h0opp20000005w6v.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01438-02",
+      "scope": "municipality",
+      "municipality": "01438",
+      "category": "other",
+      "title": "結婚新生活応援事業（沼田町）",
+      "summary": "令和8年1月から令和9年3月に婚姻届を出した、夫婦ともに39歳以下で合計所得500万円未満の世帯に、住居費や引越し費用を1世帯30万円（夫婦とも29歳以下なら60万円）を上限に補助する。（沼田町の公式ページの記載。最新の要件と受付状況は沼田町に確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.numata.hokkaido.jp/section/jyuumin/h0opp20000004gx3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01438-03",
+      "scope": "municipality",
+      "municipality": "01438",
+      "category": "moving",
+      "title": "孫ターン奨励事業（沼田町）",
+      "summary": "祖父母が町内に住む孫世代の世帯が転入したとき、2人以上の世帯に10万円（祖父母と同居なら5万円加算）、単身に5万円（同2万5,000円加算）を交付する。（沼田町の公式ページの記載。最新の要件と受付状況は沼田町に確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.numata.hokkaido.jp/section/jyuumin/h0opp2000000be6x.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01438-04",
+      "scope": "municipality",
+      "municipality": "01438",
+      "category": "trial",
+      "title": "働きながら暮らす体験（体験住宅）（沼田町）",
+      "summary": "町内の事業所で働きながら暮らしを体験できる。体験住宅は1K・月3万3,000円（光熱水費・Wi-Fi込み）。（沼田町の公式ページの記載。最新の要件と受付状況は沼田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single"
+      ],
+      "source_url": "https://www.town.numata.hokkaido.jp/section/jyuumin/h0opp20000004m98.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01438-05",
+      "scope": "municipality",
+      "municipality": "01438",
+      "category": "childcare",
+      "title": "子育て世帯町外通勤者支援事業（沼田町）",
+      "summary": "町内に住み、中学生以下の子を育てながら町外へ自家用車で通勤する人に、距離に応じて月1,500円〜6,000円相当の地域ポイントを交付する。（沼田町の公式ページの記載。最新の要件と受付状況は沼田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.numata.hokkaido.jp/section/jyuumin/h0opp20000003c8s.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38203-00",
+      "scope": "municipality",
+      "municipality": "38203",
+      "category": "housing",
+      "title": "移住者住宅改修支援事業費補助金（宇和島市）",
+      "summary": "令和3年4月以降に愛媛県外から移住した働き手世帯か子育て世帯が、買うか借りた空き家を改修する費用（50万円以上）の3分の2を補助する。上限は働き手世帯100万円、子育て世帯は100万円に18歳未満の子1人につき100万円を加算（最大400万円）。家財道具の搬出等は上限20万円。愛媛県との連携事業。（宇和島市の公式ページの記載。最新の要件と受付状況は宇和島市に確認すること）",
+      "max_amount_yen": 4000000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.uwajima.ehime.jp/site/ijyu/iju-kaisyu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38203-01",
+      "scope": "municipality",
+      "municipality": "38203",
+      "category": "moving",
+      "title": "若者定住奨励金（宇和島市）",
+      "summary": "市内に定住する意思をもって転入した15歳以上35歳未満の人に、区分に応じて1人15万円または10万円を給付し、世帯員1人につき5万円、賃貸住宅に住む場合は5万円を加算する。（宇和島市の公式ページの記載。最新の要件と受付状況は宇和島市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.city.uwajima.ehime.jp/info/wakamonosyourei.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38203-02",
+      "scope": "municipality",
+      "municipality": "38203",
+      "category": "moving",
+      "title": "移住定住支援金（宇和島市）",
+      "summary": "市内に定住する意思をもって転入した35歳以上65歳未満の人に、単身10万円、2人以上の世帯15万円を給付する（若者定住奨励金とあわせて1世帯1名まで）。（宇和島市の公式ページの記載。最新の要件と受付状況は宇和島市に確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.uwajima.ehime.jp/info/ijuteijushien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32202-00",
+      "scope": "municipality",
+      "municipality": "32202",
+      "category": "housing",
+      "title": "若者住宅取得支援事業補助金（浜田市）",
+      "summary": "住宅を取得した日に39歳以下の人が、自分や家族が住む住宅と敷地を取得したとき、取得費用の100分の2を40万円を上限に補助する。（浜田市の公式ページの記載。最新の要件と受付状況は浜田市に確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.city.hamada.shimane.jp/www/contents/1680659888737/index.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }
