@@ -153,6 +153,17 @@ class ImportTests(TestCase):
         self.assertGreaterEqual(shienkin.count(), 25)
         self.assertEqual(shienkin.filter(max_amount_yen=1000000).count(), shienkin.count())
 
+    def test_bundled_fukushima_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="fukushima-jutaku-")
+        self.assertGreater(listed.count(), 120)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="07").exists())
+        # 原発事故の避難指示等の対象となった12市町村だけの県独自の支援金
+        twelve = SupportProgram.objects.filter(key__startswith="fukushima-12-shienkin-")
+        self.assertEqual(twelve.count(), 12)
+        self.assertTrue(twelve.filter(municipality__code="07547", max_amount_yen=2000000).exists())
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

@@ -22004,6 +22004,2553 @@
       ],
       "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684968_misc.pdf",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07201-00",
+      "scope": "municipality",
+      "municipality": "07201",
+      "category": "other",
+      "title": "福島市結婚等新生活支援事業補助金",
+      "summary": "新婚世帯等に対し、婚姻等を機に要した住居費（住宅取得・リフォーム・賃貸住宅の初期費用及び家賃）及び引越費用の一部を補助する。※婚姻日や申請した年度等の条件により補助額が異なります。詳細はホームページをご確認ください。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の福島市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1031/1/3242.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07201-01",
+      "scope": "municipality",
+      "municipality": "07201",
+      "category": "housing",
+      "title": "福島市空き家リフォーム支援事業",
+      "summary": "空き家の購入者自らが居住するために行うリフォーム費用またはシェアハウスとして運営するために行うリフォーム費用を補助する。〇補助額・一般住宅補助対象経費の2分の1以内かつ最大150万円・シェアハウス補助対象経費の2分の1以内かつ最大150万円ただし、居室1室あたり上限50万円〇加算額・空き家バンク登録物件のリフォームの場合20万円加算（※シェハウスの場合は除く）※ただし、リフォームの補助対象経費が300万円以上の場合に限る（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の福島市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.fukushima.fukushima.jp/kurashi/sumai/2/8032.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07210-00",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "housing",
+      "title": "二本松市移住促進住宅取得奨励金支給事業",
+      "summary": "市外から新たに転入・住宅を取得し定住する意思を持つ方へ最大36万円支給。※二本松市内の業者と契約・施工（中古住宅の場合は仲介）した場合…上限36万円市外業者の場合…上限26万円※奨励金の額は補助対象住宅の取得契約額の1/10に相当する額。※同居される方に新婚世帯家賃助成金を支給されたことがある方がいる場合は、新婚世帯家賃助成金として支給された額を差し引いた額。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の二本松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/page/page007224.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07210-01",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "housing",
+      "title": "二本松市多世代同居住宅改修助成金支給",
+      "summary": "新たに三世代以上で同居を始めるために住宅の機能向上を伴うリフォームをする方へ最大36万円を助成。※市内業者と契約、施行した場合…上限36万円市外業者の場合…上限26万円※補助額対象工事（20万円以上）の2分の1の額（千円未満に端数が生じたときは、その端数を切り捨てた額）ただし、同居する方に新婚世帯家賃助成金を支給されたことがある方がいる場合には、この助成金の額から新婚世帯家賃助成金の額を差し引いた額。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の二本松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/page/page007221.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07210-02",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "housing",
+      "title": "二本松市空き家改修助成金",
+      "summary": "市外から転入し、空家の購入・賃貸借契約をしてその性能を向上させるための改修をした方に支給。改修に要する費用が20万円以上の工事（台所、浴室、便所、内装、屋根等）に要する費用の2分の1の額（最大50万円）を助成します。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の二本松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/page/page001080.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07210-03",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "housing",
+      "title": "来てにほんまつ住宅取得支援事業補助金（二本松市）",
+      "summary": "福島県外から移住し住宅（新築・中古）を取得する方に支給。補助基本額160万円に以下①～④に該当の場合最大60万円を加算した額①契約日において年齢が40歳未満の者が住宅を取得20万円②二本松市創業支援空き店舗等活用事業等の補助を受けている場合20万円③補助対象住宅の建築を市内の事業者が行う場合20万円④長期優良住宅の認定あり20万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の二本松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/page/page002453.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07210-04",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "housing",
+      "title": "住んでにほんまつ空き家対策総合支援事業補助金（二本松市）",
+      "summary": "二本松市外からの移住者、二地域居住者、市内居住の子育て世帯、新婚世帯などの空き家改修・除却・状況調査費用の一部を支給。【補助金額】※補助対象経費の1/2・空き家の改修等最大276万円・空き家の除却等最大96万円・空き家の状況調査最大4万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の二本松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/ijyu_teijyu/kurasu/page011942.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07210-05",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "other",
+      "title": "二本松市結婚新生活支援事業",
+      "summary": "新たに市内に住宅を取得または民間賃貸住宅を借りる新婚夫婦に対し、経費について一部助成。【補助対象経費】新婚世帯が新たに住宅物件を取得する費用（建物の購入費）・民間賃貸住宅物件の賃借に係る賃料・民間賃貸住宅の賃貸借契約の締結に伴い支払う敷金、礼金、共益費、仲介手数料・住宅物件の機能の維持、向上を図るためのリフォーム費用（倉庫、車庫、門扉、家電設置に係る経費は対象外）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の二本松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/ijyu_teijyu/kurasu/page001449.html#deai",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07213-00",
+      "scope": "municipality",
+      "municipality": "07213",
+      "category": "other",
+      "title": "伊達市だて結婚新生活支援事業",
+      "summary": "新婚世帯（伊達市でパートナーシップ宣誓を行った世帯を含む）の婚姻等に伴う経済的負担を軽減するため、住宅の取得費用やリフォーム費用、家賃、引越費用を補助。【補助上限額】〇最大60万円→夫婦等の双方が29歳以下かつ住宅取得（新築・購入）、リフォーム、家賃、引越にかかる費用〇最大30万円→夫婦等の双方又は一方が30歳～39歳かつ住宅取得（新築・購入）、リフォーム、家賃、引越にかかる費用【過疎地域加算】過疎地域（梁川、霊山、月舘）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の伊達市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.fukushima-date.lg.jp/soshiki/11/57464.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07213-01",
+      "scope": "municipality",
+      "municipality": "07213",
+      "category": "housing",
+      "title": "伊達市空き家改修等支援事業",
+      "summary": "空き家バンク物件購入者に対し、その物件の改修費用の一部を補助。【補助基本額】最大50万円（補助対象経費の1/2以内）ただし、一定の要件(※)を満たした場合、最大100万円まで補助【地域活性化加算額】取得した空き家の所在地が過疎地域(梁川・霊山・月舘)である場合、10万円加算ただし、一定の要件(※)を満たした場合、20万円加算(※)県外移住者・子育て世帯・新婚世帯のいずれかに当てはまり、かつ、来てふくしま住宅取得支援事業補助金の交付を受けたことがない方（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の伊達市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.fukushima-date.lg.jp/soshiki/11/29946.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07213-02",
+      "scope": "municipality",
+      "municipality": "07213",
+      "category": "housing",
+      "title": "「来てだて」住宅取得支援事業（伊達市）",
+      "summary": "市内に定住する意思を持つ県外からの移住者で補助要件を満たす住宅を取得した方に対し、住宅取得にかかる経費の一部を補助する。【補助額】住宅取得に係る経費の2分の1以内又は下記基本額と各加算額の合計のいずれか低い額・基本額35万円または50万円※過疎地域（梁川・霊山・月舘）での住宅取得の場合は基本額50万円・加算額10万円※年齢要件等を満たす場合・県補助要件を満たす場合は別途加算あり（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の伊達市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.fukushima-date.lg.jp/site/iju/35727.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07214-00",
+      "scope": "municipality",
+      "municipality": "07214",
+      "category": "housing",
+      "title": "空き家改修等支援事業（本宮市）",
+      "summary": "（１）空き家の改修等改修費用の1/2以内かつ180万円以内の額清掃費用の1/2以内かつ36万円以内の額地域活性化加算額最大60万円（２）空き家の除却等(建替えを伴う場合)除却費用の1/2以内かつ96万円以内の額（３）空き家の除却等(建替えを伴わない場合)除却費用の1/2以内かつ20万円以内の額（３）空き家の状況調査状況調査費用の1/2以内かつ4万円以内の額（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の本宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745119.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07214-01",
+      "scope": "municipality",
+      "municipality": "07214",
+      "category": "other",
+      "title": "本宮市結婚新生活支援事業",
+      "summary": "婚姻に伴う新生活を支援するため、新規に婚姻した世帯に対して新居の住居費および引越費用の一部を補助補助対象経費に対して最大60万円の補助（補助対象経費）①賃貸費用（家賃、共益費、敷金、礼金、仲介手数料）②住宅新築、購入費用③リフォーム費用④引越費用（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の本宮市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.motomiya.lg.jp/site/teijyu/marriage-new-life.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07301-00",
+      "scope": "municipality",
+      "municipality": "07301",
+      "category": "housing",
+      "title": "桑折町若者定住促進事業補助金",
+      "summary": "桑折町内にマイホーム(中古住宅を含む)を新規取得、または住宅リフォーム(400万円以上の経費）を行った若者に対して補助金を交付①補助基本額…住宅取得30万円住宅リフォーム20万円②町内建築業者利用加算額10万円③県外移住者加算額最大60万円(住宅取得に限る。)（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の桑折町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.koori.fukushima.jp/site/iju/1435.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07301-01",
+      "scope": "municipality",
+      "municipality": "07301",
+      "category": "housing",
+      "title": "桑折町空家改修等支援事業補助金",
+      "summary": "移住者、子育て世帯、新婚世帯、避難者、被災者、既空家居住者等、補助対象者が自ら居住するため、購入又は賃借した空家（改修後に併用住宅となる場合も含む。）の改修工事に対し、補助金を交付。補助対象経費の２分の１以内かつ最大１５０万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の桑折町のページで確認すること）",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.koori.fukushima.jp/soshiki/6/1457.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07303-00",
+      "scope": "municipality",
+      "municipality": "07303",
+      "category": "housing",
+      "title": "国見町空き家対策総合支援事業",
+      "summary": "国見町内の空き家の除却等に要する費用に対し、補助金を交付する。【補助対象事業】補助対象者が、補助要件を満たし、自ら居住するために必要となる、購入等した敷地に存する空き家等の解体、残置物処分及び庭木の剪定等を行う事業【補助額】・除却等（建替）：補助対象経費の2分の１以内、かつ、最大96万円（1,000円切捨て）・除却等（建替を伴わない）：補助対象経費の2分の１以内、かつ、最大20万円（1,000円切捨て）【補助対象者】・除却等（建替）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の国見町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745119.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07303-01",
+      "scope": "municipality",
+      "municipality": "07303",
+      "category": "housing",
+      "title": "国見町空き家改修等支援事業",
+      "summary": "空き家の有効な活用を図るとともに町内への定住を促進するため、空き家の改修工事に係る経費に対し、補助金を交付する。【補助対象事業】空き家の改修等に係る費用で税込み10万円以上のものとし、次に掲げる内容のものとする。(1)台所、トイレ、浴室、洗面所等の改修工事(2)内装、外壁、屋根等の改修工事(3)空き家本体、空き家内の造付家具、設備機器等の改修工事(4)省エネ（断熱化）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の国見町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.kunimi.fukushima.jp/soshiki/2/16213.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07303-02",
+      "scope": "municipality",
+      "municipality": "07303",
+      "category": "housing",
+      "title": "国見町住宅取得支援事業",
+      "summary": "【交付対象者】交付対象者は、以下のすべてに該当する移住者とする。(1)新規取得した住宅の所有者であり、当該住宅の持分が2分の1以上であること。(2)交付対象者及び同居する世帯員が、交付対象住宅の所在地に住民登録をしていること。(3)補助金の交付が完了した年度の翌年度から起算して3年以上継続して、交付対象住宅に定住すること。(4)交付対象者及び同一世帯全員が市区町村税等を滞納していないこと。(5)地元町内会に加入していること。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の国見町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.kunimi.fukushima.jp/soshiki/2/16189.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07308-00",
+      "scope": "municipality",
+      "municipality": "07308",
+      "category": "housing",
+      "title": "川俣町住宅取得支援奨励金事業",
+      "summary": "県外から転入して１年以内に住宅（新築・中古住宅）を取得し、定住する場合、取得費用について奨励金を交付①補助対象経費の1/2（上限１６０万円）次の各号に該当する場合は要件ごとに２０万円を加算①交付申請時において、世帯に中学生以下がいる。②交付申請時において、世帯に町内企業で正社員として就労する者がいる。③交付対象住宅の建築を町内企業が請け負う。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の川俣町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/jyuutakushutokusienn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07308-01",
+      "scope": "municipality",
+      "municipality": "07308",
+      "category": "housing",
+      "title": "川俣町住宅新築等支援金",
+      "summary": "①～③に該当する方を対象に、空き家の除却費用、除却後の新築費用、空き地への新築費用を最大280万円まで支給します。【対象経費の２分の１】または【下記（１）～（５）の合計】のいずれか低い額。（１）基本額１４０万円（２）世帯に中学生以下の方がいる場合２０万円（３）世帯に町内企業の正社員の方がいる場合２０万円（４）住宅の建築を町内企業が請け負う場合２０万円（５）空き家の建て替えを行う場合８０万円①次のいずれかに該当する方。・賃貸住宅に居住している方。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の川俣町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/juutakushinchiku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07308-02",
+      "scope": "municipality",
+      "municipality": "07308",
+      "category": "housing",
+      "title": "川俣町空き家改修等支援金",
+      "summary": "空き家を購入し改修等を行った①～②に該当する対象者へその費用を最大１００万円まで支給します。①次のいずれかに該当する方であること。(ｱ)賃貸住宅に居住している方(ｲ)二世代以上が同居している世帯から独立する方(ｳ)本町に住民票を移す直前に、連続して３年以上、本町以外の地域に在住していた移住者である方②対象工事を行った空き家に空き家改修等支援金の交付申請日から５年以上継続して居住すること。※福島県が施行する「12市町村移住支援金」の交付対象となる方は、原則、対象外となります。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の川俣町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/akiyakairyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07308-03",
+      "scope": "municipality",
+      "municipality": "07308",
+      "category": "housing",
+      "title": "川俣町賃貸空き家改修等支援金",
+      "summary": "①～②に該当する方を対象に、「川俣町空き家等バンク」に登録されている空き家を賃借し、業者に請け負わせて改修する費用と、業者に請け負わせて片付けする費用を最大１００万円まで補助します。①次のいずれかに該当する方であること。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の川俣町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/chintaiakiyakaishu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07322-00",
+      "scope": "municipality",
+      "municipality": "07322",
+      "category": "housing",
+      "title": "大玉村空き家改修等支援事業",
+      "summary": "空き家の利活用を促進し、移住の推進及び地域の活性化を図るため、移住者等が定住を目的として行う空き家の改修等に要する経費の一部を助成する。【改修の補助金額】※税込20万円以上の工事を対象とする①移住者：補助対象経費の２分の１（限度額１００万円）②地域おこし協力隊：補助対象経費の１０分の１０（限度額２００万円）【家財処分等の補助金額】①移住者：補助対象経費の２分の１（限度額１０万円）②地域おこし協力隊：補助対象経費の１０分の１０（限度額２０万円）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の大玉村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.otama.fukushima.jp/kurashi/teijyuusien/akiya_hojyo/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07322-01",
+      "scope": "municipality",
+      "municipality": "07322",
+      "category": "housing",
+      "title": "大玉村住宅取得支援事業補助金（多世代同居・近居住宅取得支援事業）",
+      "summary": "村内で新たに多世代で同居又は近居することを目的として、住宅を新規取得又は増改築した方を対象に住宅取得費の一部を補助する。【補助基本額】※住宅取得に要した経費の２分の１以内①新築住宅上限30万円②中古住宅上限10万円③増改築上限10万円【加算額】①村内業者加算対象住宅の建築を村内業者が請け負う場合、基本額に10万円を加算②子育て加算子育て世帯（15歳以下の子どもがいる世帯）の場合、基本額に10万円を加算（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の大玉村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.otama.fukushima.jp/kurashi/teijyuusien/jyuutakusyutoku/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07322-02",
+      "scope": "municipality",
+      "municipality": "07322",
+      "category": "housing",
+      "title": "大玉村住宅取得支援事業補助金（定住促進住宅取得支援事業）",
+      "summary": "村民が住宅を新築した場合を対象に住宅取得費の一部を補助する。【補助基本額】※住宅取得に要した経費の２分の１以内新築住宅上限１0万円【加算額】対象住宅の建築を村内業者が請け負う場合、基本額に10万円を加算（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の大玉村のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.otama.fukushima.jp/kurashi/teijyuusien/jyuutakusyutoku/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07322-03",
+      "scope": "municipality",
+      "municipality": "07322",
+      "category": "housing",
+      "title": "大玉村住宅取得支援事業補助金（来て「おおたまむら」住宅取得支援事業）",
+      "summary": "県外移住者及び村外移住者を対象に住宅取得費の一部を補助する。【補助基本額】※住宅取得に要した経費の２分の１以内１．県外移住者の場合（福島県来てふくしま住宅取得支援事業補助金を含む）①新築住宅上限60万円（村30万円＋県30万円）②中古住宅上限20万円（村10万円＋県10万円）２．村外移住者の場合①新築住宅上限30万円②中古住宅上限10万円【加算額】１．村内業者加算対象住宅の建築を村内業者が請け負う場合①県外移住者基本額に30万円を加算（村10万円＋県20万円）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の大玉村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.otama.fukushima.jp/kurashi/teijyuusien/jyuutakusyutoku/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07207-00",
+      "scope": "municipality",
+      "municipality": "07207",
+      "category": "housing",
+      "title": "空家リフォーム補助金（須賀川市）",
+      "summary": "須賀川市空家バンクに登録された物件の改修費用の一部を補助。（対象経費）・内外装、水回り（台所、トイレ、浴室、洗面所等）の改修費用（補助額）・改修に要する費用の1/2（上限50万円）※登録物件の所在地が長沼地区又は岩瀬地区の場合は上限100万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の須賀川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.sukagawa.fukushima.jp/kurashi/hikkoshi_sumai/1002444/1009061.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07207-01",
+      "scope": "municipality",
+      "municipality": "07207",
+      "category": "other",
+      "title": "結婚新生活支援事業（須賀川市）",
+      "summary": "須賀川市で新婚生活を送る世帯に令和8年4月1日以降に支払われた住居費や引越費用を補助１婚姻日時点の年齢が夫婦ともに29歳以下の世帯上限60万円２１以外の世帯上限30万円（注：いずれの世帯も1回限りの支給）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の須賀川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sukagawa.fukushima.jp/kurashi/kekkon/1002472.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07211-00",
+      "scope": "municipality",
+      "municipality": "07211",
+      "category": "housing",
+      "title": "田村市転入子育て世帯住宅取得補助金",
+      "summary": "市内に転入し５年以上住み続けるため新築住宅を新たに工事請負契約により取得した子育て世帯（住宅取得日において15歳以下の子とその親、又は妊婦がいる世帯）へ補助金を交付する。取得額1,000万円以上の物件に対し100万円。（福島県の「来てふくしま住宅取得支援事業」に該当する場合は80万円加算。）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の田村市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.tamura.lg.jp/soshiki/1/souseikurashi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07211-01",
+      "scope": "municipality",
+      "municipality": "07211",
+      "category": "housing",
+      "title": "田村市空き家改修支援事業補助金",
+      "summary": "移住者が自ら居住するために行う空き家（田村市空き家・空き地情報バンクに登録されている空き家）の改修に補助金を交付する。空き家の改修に要する経費の３０万円を超える経費２分の１以内の額とし、1件あたり１００万円を上限とする。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の田村市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tamura.lg.jp/soshiki/1/souseikurashi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07211-02",
+      "scope": "municipality",
+      "municipality": "07211",
+      "category": "housing",
+      "title": "田村市産材活用促進事業",
+      "summary": "田村市産材を利用して田村市内に木造建築物の新築又は増改築を行う者に対して、予算の範囲内で補助金を交付する。補助金の額は、使用される田村市産材１立方メートル当たり５万円とする。ただし、補助金の上限額は50万円とし、千円未満の端数がある場合はそれを切り捨てるものとする。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の田村市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tamura.lg.jp/soshiki/17/mokuzaisokushin_1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07342-00",
+      "scope": "municipality",
+      "municipality": "07342",
+      "category": "housing",
+      "title": "来て「かがみいし」移住定住促進事業（鏡石町）",
+      "summary": "町外から移住・定住する若者世帯、子育て世帯等の住宅取得に要した経費の一部に対して補助金を交付する。①新築住宅取得に要した経費＊最大５０万円（基本額２０万円・加算額３０万円）②中古住宅取得に要した経費＊最大４０万円（基本額１０万円・加算額３０万円）③２親等以内の親族が居住中の物件で増改築後に同居する転入世帯＊最大３０万円（基本額１０万円・加算額２０万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の鏡石町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "http://www.town.kagamiishi.fukushima.jp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07342-01",
+      "scope": "municipality",
+      "municipality": "07342",
+      "category": "housing",
+      "title": "空き家改修等支援事業（鏡石町）",
+      "summary": "空き家の有効活用及び移住定住を促進するため、条件を満たしている方が行う、空き家の改修、空き家の除却（建替え前提）、空き家の状況調査にかかる費用の一部を助成する。（１）空き家の改修等①空き家の改修費最大１５０万円②空き家の解体費最大３０万円※加算有最大３０万（２）空き家の除却最大８０万円（３）空き家の状況調査最大４万円○補助対象経費の２分の１（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の鏡石町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.kagamiishi.fukushima.jp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07344-00",
+      "scope": "municipality",
+      "municipality": "07344",
+      "category": "housing",
+      "title": "天栄村空き家改修事業等補助金",
+      "summary": "改修工事：費用の２分の１以内、または１５０万円のうちいずれか少ない額。村外業者施工の場合は５分の３以内。家財処分：費用の２分の１以内、または１５万円のうちいずれか少ない額。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の天栄村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.vill.tenei.fukushima.jp/site/iju/iju-akiyabank2019.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07344-01",
+      "scope": "municipality",
+      "municipality": "07344",
+      "category": "housing",
+      "title": "天栄村新生活・住まいづくり応援助成事業",
+      "summary": "天栄村に転入する若者世帯の住宅取得に対し、その経費の一部を助成するための補助金を交付する。助成金額は対象経費の２分の１以内又は建物要件と区分によって算出した額のいずれか低い方とする。①新規住宅取得に要した経費基本額50万円【加算額】転入者50万円、2.3世代同居･近居20万円、子育て世代中学生以下1人につき10万円(上限30万円）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の天栄村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.vill.tenei.fukushima.jp/site/iju/shinseikatu-sumaidukuriouen.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07501-00",
+      "scope": "municipality",
+      "municipality": "07501",
+      "category": "housing",
+      "title": "石川町子育て世帯・若者世帯住宅取得支援事業",
+      "summary": "石川町内に住宅を取得する子育て世帯や若者世帯に対して、取得費用の一部を補助◇基本補助金…新築（建売含む）：50万円、中古：35万円◇加算補助金・購入土地加算（新築のみ）：20万円・町有分譲地購入加算（新築のみ）：購入土地1㎡あたり1万円・町内建設業者施工加算(新築のみ)：元請…50万円/下請…10万円・子ども同居加算：一人5万円（上限20万円）・転入世帯加算：30万円・空き家バンク加算：20万円・ZEH住宅加算：20万円（ZEH+の場合は40万円）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の石川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.ishikawa.fukushima.jp/admin/city/01/12.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07501-01",
+      "scope": "municipality",
+      "municipality": "07501",
+      "category": "housing",
+      "title": "石川町空き家家財整理事業",
+      "summary": "空き家の利活用を目的に、空家内の家財道具の整理処分を行う者に対して、当該処分費の一部を補助する。◇補助額…対象経費の1/2（上限額15万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の石川町のページで確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745120.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07501-02",
+      "scope": "municipality",
+      "municipality": "07501",
+      "category": "housing",
+      "title": "石川町空き家リフォーム支援事業",
+      "summary": "町内の空家を取得または借入して自ら居住しようとする者に対してリフォーム費用等の一部を補助する。◇改修費：対象経費の1/2（上限150万円）◇ﾊｳｽｸﾘｰﾆﾝｸﾞ、残置物の処分、庭木の剪定等：対象経費の1/2（上限額30万円）◇建替えに伴う空家等の除却：対象経費の1/2（上限額80万円）※老朽危険空き家等除却事業との併用は不可（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の石川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745120.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07501-03",
+      "scope": "municipality",
+      "municipality": "07501",
+      "category": "housing",
+      "title": "石川町多子世帯・ひとり親世帯家賃低廉化補助金",
+      "summary": "住宅に困窮する多子世帯（18歳以下の子が3人以上所属する世帯）又はひとり親世帯が入居する賃貸住宅の大家に対して家賃の一部を補助する。◇補助金額：以下のいずれか低い額に管理月数を乗じた金額・４万円・本来家賃から公営住宅並み家賃を控除して得た額◇補助期間：住宅確保用配慮者専用住宅として管理を開始してから６年以内（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の石川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745120.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-00",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "housing",
+      "title": "移住者新築住宅取得補助事業（玉川村）",
+      "summary": "移住人口の増加と活力あるまちづくりのため、玉川村で新築住宅を取得した方に補助金を交付。１基本額３０万円２子育て加算（１５歳未満の子に限る（第１子）１０万円（第２子）以降２０万円３移住者加算２０万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/plan/001638.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-01",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "housing",
+      "title": "若年層定住促進補助事業（玉川村）",
+      "summary": "移住人口の増加と活力あるまちづくりのため、玉川村で新築住宅を取得した方に補助金を交付。１基本額３０万円２子育て加算（１５歳未満の子に限る）（第１子）１０万円（第２子）以降２０万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/plan/001638.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-02",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "housing",
+      "title": "空き家空き地バンク利活用助成金（玉川村）",
+      "summary": "玉川村空き家・空き地バンク利活用促進を図ることを目的として補助金を交付。１所有者：5万円または売買金額の1/2のいずれか低い額２購入者：10万円または売買金額の1/2のいずれか低い額（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/plan/000070.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-03",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "housing",
+      "title": "子育て世帯応援引っ越し費用補助事業（玉川村）",
+      "summary": "子育て世帯の移住を促進するとともに、村内経済の活性化を図ることを目的に、本村に移住するための引っ越しに係る費用の一部に対して、補助金を交付。補助対象経費総額に2分の1を乗じて得た額で、10万円を上限。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/plan/000067.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-04",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "other",
+      "title": "結婚新生活支援事業（玉川村）",
+      "summary": "少子化対策の強化を目的に新規に婚姻した世帯に対して、住居費及び引っ越し費用の一部に対して補助金を交付。補助対象経費の総額とし、30万円を上限夫婦ともに29歳以下の場合は、60万円を上限※補助対象経費の総額に1,000円未満の端数は切り捨てる（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/plan/001959.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-05",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "housing",
+      "title": "玉川村空き家改修等支援事業",
+      "summary": "村内の空き家の利活用及び移住定住の促進のため、居住のために空き家の改修等を実施する個人向けに補助金を交付。※個人向１改修：補助対象経費の2分の1以内かつ最大150万円（二地域居住者は最大80万円）２ハウスクリーニング・残置物処分・庭木の剪定等（補助対象経費の2分の1以内かつ最大30万円（既空き家居住者は対象外）２空家の建替え（除却）等補助対象経費の1/2以内（上限80万円）３空き家の状況調査：補助対象経費の1/2（上限4万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/region/003850.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07502-06",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "housing",
+      "title": "空き家等活用等支援事業（玉川村）",
+      "summary": "村内の空き家の利活用を促進し、交流人口拡大のため、空き家の改修等に要する費用に対して補助金を交付。１空き家の改修等：補助対象外経費の2/3以内（上限２００万）２空き家の除却等：補助対象経費の1/2以内（上限８０万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の玉川村のページで確認すること）",
+      "max_amount_yen": 800000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745120.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07503-00",
+      "scope": "municipality",
+      "municipality": "07503",
+      "category": "other",
+      "title": "結婚新生活支援補助金（平田村）",
+      "summary": "婚姻に伴う新生活に対する経済的不安を軽減することにより、少子化対策の推進に役立てることを目的として、補助金を交付・夫婦とも29歳以下：上限60万円・夫婦とも39歳以下：上限30万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の平田村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.vill.hirata.fukushima.jp/site/iju/649.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07503-01",
+      "scope": "municipality",
+      "municipality": "07503",
+      "category": "housing",
+      "title": "平田村定住促進住宅取得支援事業",
+      "summary": "【補助額】・基本額：30万円（新築）、15万円（中古）・転入者加算：40万円（村外から転入の場合）・子育て加算：中学生までの子ども一人あたり10万円・地域活性化加算：30万円（村内建築業者の施工である場合）・長期優良住宅加算：20万円（法令に定める長期優良住宅の場合）※このほか、県「来てふくしま住宅取得支援事業」の要件に該当する場合はその金額を加算。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の平田村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.hirata.fukushima.jp/site/iju/648.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07504-00",
+      "scope": "municipality",
+      "municipality": "07504",
+      "category": "housing",
+      "title": "来て「あさかわ」住宅取得支援事業（浅川町）",
+      "summary": "人口減少対策と地域活性化のため、町外から町内へ定住するために住宅を取得した方へ住宅取得費用の一部を補助。【基本補助金】県外からの移住…新築又は建売住宅70万円中古住宅50万円県内からの移住…新築又は建売住宅50万円中古住宅30万円【加算補助金】（1）若者世帯加算額10万円（2）子育て世帯加算額10万円～30万円（3）町内建設業者で建築又は増改築工事10万円（4）県外移住者加算額最大90万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の浅川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "http://www.town.asakawa.fukushima.jp/residence/jutaku/kenchiku/001290.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07504-01",
+      "scope": "municipality",
+      "municipality": "07504",
+      "category": "housing",
+      "title": "浅川町空き家改修等支援事業",
+      "summary": "【補助額】（1）空き家の改修、ハウスクリーニング等最大216万円（2）空き家の解体、残置物処分、庭木の剪定等最大96万円(建替あり)（3）空き家の解体、残置物処分、庭木の剪定等最大20万円(建替なし)（4）空き家の状況調査最大4万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の浅川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.asakawa.fukushima.jp/residence/001969.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07505-00",
+      "scope": "municipality",
+      "municipality": "07505",
+      "category": "housing",
+      "title": "古殿町移住定住促進補助金",
+      "summary": "町外転入世帯の住宅取得費および住宅用地取得費への補助新築最大：165万円中古最大：105万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の古殿町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.furudono.fukushima.jp/kurashi/jyuutaku-tochi-koutu/tyousannzaisiyouhojy/1917",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07505-01",
+      "scope": "municipality",
+      "municipality": "07505",
+      "category": "housing",
+      "title": "古殿町空き家改修等支援事業補助金",
+      "summary": "空き家の改修等への補助・補助額は千円未満切り捨て・空き家の改修：2分の1の補助（最大180万円）・清掃等：2分の1の補助（最大36万円）・空家の除却等：2分の1の補助（最大96万円）・状況調査：2分の1の補助（最大4万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の古殿町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745120.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07505-02",
+      "scope": "municipality",
+      "municipality": "07505",
+      "category": "housing",
+      "title": "古殿町木造住宅建築支援事業",
+      "summary": "新築：50万円増改築：30万円・建築主が町外から転入（UIJターン）して3年以内に申請した場合、転入した人数に5万円を乗じた額を加算・町内の建築業者が施行した場合、10万円を加算（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の古殿町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.furudono.fukushima.jp/kurashi/jyuutaku-tochi-koutu/tyousannzaisiyouhojy/12",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07521-00",
+      "scope": "municipality",
+      "municipality": "07521",
+      "category": "housing",
+      "title": "みはるぐらし空き家改修等支援事業（三春町）",
+      "summary": "○空き家の改修等及び除却事業空き家の改修等を行い移住又は定住する方及び空き家を除却後に住宅を新築し移住又は定住する方に対し、その経費の一部を補助する。【補助額】・改修工事：対象費用の1/2以内（上限150万円）・ﾊｳｽｸﾘｰﾆﾝｸﾞ等：対象費用の1/2以内（上限20万円）・除却工事：補助単価に床面積を乗じて得た額以内（上限100万円）※除却後の住宅建築が条件○空き家の状況調査既存住宅の状況調査を行う方に対し、その経費の一部を補助する。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三春町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.miharu.fukushima.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07521-01",
+      "scope": "municipality",
+      "municipality": "07521",
+      "category": "housing",
+      "title": "三春町賃貸住宅建設促進事業奨励金",
+      "summary": "自己所有の土地を有し、賃貸住宅を建設する方に奨励金を交付する。【補助額】○間取に応じた奨励金・1戸当たり居間が1部屋の間取りの場合：20万円/戸×戸数・1戸当たり居間が2部屋の間取りの場合：20万円/戸×戸数・1戸当たり居間が3部屋以上の間取り場合：30万円/戸×戸数○固定資産税相当額の奨励金・上記の補助を受けた賃貸住宅に対する固定資産税相当額を最初の課税年度から10年間、奨励金として交付（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三春町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.miharu.fukushima.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07521-02",
+      "scope": "municipality",
+      "municipality": "07521",
+      "category": "housing",
+      "title": "三春町定住促進住宅取得奨励金",
+      "summary": "町内外にお住まいの方で、町内の建築業者を利用し、自己所有の住宅を新築した方に奨励金を交付する。【補助額】・基本額：20万円（うち3万円分は商品券等）・加算額：18歳以下の子供1人につき10万円町外からの移住者10万円ただし基本額と加算額の合計限度額は40万円※県外からの移住者：福島県の「来てふくしま住宅取得支援事業」に該当し、県の支援金が上乗せされる。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三春町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.miharu.fukushima.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07521-03",
+      "scope": "municipality",
+      "municipality": "07521",
+      "category": "other",
+      "title": "三春町結婚新生活支援事業",
+      "summary": "町内で結婚生活を始める新婚世帯に対し、住居費や引越し、リフォーム費用の一部を助成する。【補助額】○上限額・夫婦ともに29歳以下の世帯：60万円・夫婦ともに39歳以下の世帯：30万円○対象経費・新規の住宅取得費用・住宅賃貸借費用（駐車場代は除く）・引っ越し費用・住宅リフォーム費用（外構工事や家電設置は対象外）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三春町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.miharu.fukushima.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07522-00",
+      "scope": "municipality",
+      "municipality": "07522",
+      "category": "housing",
+      "title": "来ておのまち住宅取得支援事業（小野町）",
+      "summary": "町内に住宅を取得し、定住される方を対象に取得費の一部を補助する。「移住者住宅取得支援補助事業」：新築住宅取得【基本額】30万円【加算】39歳以下10万円、立地企業就業加算10万円、町内業者利用１０万円、脱炭素・省エネルギー加算１０万円、子育て加算商品券10万円「移住者中古住宅取得補助事業」:中古住宅取得【基本額】15万円【加算】39歳以下10万円、立地企業就業加算10万円、子育て加算商品券10万円「若者住宅取得促進補助事業（39歳以下）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の小野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.ono.fukushima.jp/soshiki/3/onokurashi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07522-01",
+      "scope": "municipality",
+      "municipality": "07522",
+      "category": "housing",
+      "title": "空き家改修等支援事業（小野町）",
+      "summary": "（１）空き家の改修等改修費用の１／２以内かつ180万円以内の額（二地域居住者は１／２以内かつ96万円以内の額）清掃費用の１／２以内かつ36万円以内の額地域活性化加算額最大60万円（２）空き家の除却等（県補助該当）除却（解体）費用の１／２以内かつ96万円以内の額（補助対象工事の完了から１年以内に、同一敷地内に自ら居住するための新築住宅に定住すること）（３）空き家の解体等（県補助未該当）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の小野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ono.fukushima.jp/soshiki/8/entry_14.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-00",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "housing",
+      "title": "白河市行政分譲地建築助成金",
+      "summary": "市内の行政分譲地（第２白鳥ニュータウン〔表郷地域〕、田園町府ニュータウン〔大信地域〕）を購入後、1年以内に住宅新築の工事請負契約を締結した方などを対象に、住宅建築に係る費用の一部を補助します。【補助額】〇補助基本額（上限400万）（個人向け）住宅の床面積3.3㎡あたり10万円ただし、対象者が若年者、子育て世帯。新婚世帯に該当する場合は15万円。（事業者向け）住宅の床面積3.3㎡あたり15万円〇特別加算建築業者の本店又は支店等が市内に所在する場合に50万円加算。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page002449.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-01",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "housing",
+      "title": "白河市来て「しらかわ」住宅取得支援事業補助金",
+      "summary": "市外から移住するために住宅を取得した方へ補助金を交付します。【補助額】○県外からの移住最大200万円（県補助金を加算した場合）○県内からの移住最大100万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page003801.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-02",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "housing",
+      "title": "白河市空家バンク改修等支援事業補助金",
+      "summary": "空き家バンクに登録された空き家の改修費及び清掃費について補助金を交付します。【補助額】○改修費補助補助対象経費の1/2かつ上限150万円○清掃費補助補助対象経費の10/10かつ上限15万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page002669.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-03",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "housing",
+      "title": "白河暮らし空き家改修等支援事業補助金",
+      "summary": "市内の空き家を活用し、移住・定住する場合の改修費及び清掃費、建替に伴う除却費について補助金を交付します。【補助額】○改修費補助補助対象経費の1/2かつ上限150万円○清掃費補助補助対象経費の10/10かつ上限30万円○地域活性化加算（改修に伴う加算）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page009087.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-04",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "housing",
+      "title": "白河市過疎地域等空家再生支援事業補助金",
+      "summary": "過疎地域等の空き家を事業用途に転用又は再利用するための改修や清掃費について、補助金を交付します。【補助額】○改修及び清掃費補助対象経費の3/4かつ上限200万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page008788.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-05",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "housing",
+      "title": "白河市街なか住宅購入補助金",
+      "summary": "中心市街地や街なか居住区域内に住宅を取得した子育て世帯等に対し、補助金を交付します。【補助額】〇中心市街地上限100万円まちなか居住区域上限60万円〇子育て世帯への加算第2子以降5万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page010603.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07205-06",
+      "scope": "municipality",
+      "municipality": "07205",
+      "category": "other",
+      "title": "白河市新婚生活スタート応援事業",
+      "summary": "若者の結婚に伴う新婚生活のスタートアップに係る経費の一部を補助。（新築・リフォーム・中古住宅の購入・新居への引越し費用等）【補助額】○上限60万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の白河市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.shirakawa.fukushima.jp/page/page004886.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07464-00",
+      "scope": "municipality",
+      "municipality": "07464",
+      "category": "housing",
+      "title": "泉崎村住宅取得支援事業",
+      "summary": "【補助額】○住宅取得に係る経費の一部を助成する。・県外移住者で15歳以下の子ども２人の場合最大210万円（うち県費100万円）・村外移住者で15歳以下の子ども２人の場合最大90万円・定住者で15歳以下の子ども２人の場合最大80万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の泉崎村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.izumizaki.fukushima.jp/kurashi-tetsuduki/news/page002025.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07464-01",
+      "scope": "municipality",
+      "municipality": "07464",
+      "category": "work",
+      "title": "ゆったり通勤奨励金（泉崎村）",
+      "summary": "【補助額】鉄道利用に係る定期券代相当額全額を初回申請年月日から３箇年若しくは300万円を限度に奨励金として交付する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の泉崎村のページで確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745121.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07464-02",
+      "scope": "municipality",
+      "municipality": "07464",
+      "category": "housing",
+      "title": "住宅ローンスーパーサポート123奨励金（泉崎村）",
+      "summary": "【補助額】土地及び建物における借入額に対し、元利均等償還方式の年利1.23％の利息相当分を、返済開始日から15年間分について、300万円を限度に、奨励金として一括交付する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の泉崎村のページで確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745121.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07464-03",
+      "scope": "municipality",
+      "municipality": "07464",
+      "category": "housing",
+      "title": "ゆとり買い増し奨励金（泉崎村）",
+      "summary": "【補助額】１販売区画１区画につき、300㎡未満の区画については土地代金の25％、300㎡以上の区画については土地代金の30％を300万円限度に、奨励金として一括して交付する。２２区画目から、販売区画１区画につき、300㎡未満の区画については土地代金の25％、300㎡以上の区画については土地代金の30％を300万円限度に、奨励金として一括して交付する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の泉崎村のページで確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745121.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07464-04",
+      "scope": "municipality",
+      "municipality": "07464",
+      "category": "housing",
+      "title": "愛郷移住特別支援金（泉崎村）",
+      "summary": "【補助額】１土地代金の20％を、200万円限度に、移住支援金として交付する。２土地代金の50％を、移住特別支援金として交付する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の泉崎村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745121.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07466-00",
+      "scope": "municipality",
+      "municipality": "07466",
+      "category": "housing",
+      "title": "若者定住支援事業（矢吹町）",
+      "summary": "新築・購入限度額50万円（床面積、町内在住者、町外転入者により異なる）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の矢吹町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.town.yabuki.fukushima.jp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07466-01",
+      "scope": "municipality",
+      "municipality": "07466",
+      "category": "housing",
+      "title": "来て「やぶき」空き家取得支援金（矢吹町）",
+      "summary": "【補助金】空き家バンクに登録されている空き家を取得し、自ら居住する者に最大１７０万円を支給する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の矢吹町のページで確認すること）",
+      "max_amount_yen": 1700000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yabuki.fukushima.jp/page/page009850.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07481-00",
+      "scope": "municipality",
+      "municipality": "07481",
+      "category": "housing",
+      "title": "棚倉町空き家改修等支援事業",
+      "summary": "補助対象経費の1/2（上限50万円）を補助する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の棚倉町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.tanagura.fukushima.jp/jumin/sumai-kankyo-eisei/akiyataisaku/page001123.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07481-01",
+      "scope": "municipality",
+      "municipality": "07481",
+      "category": "housing",
+      "title": "たな暮らし住宅取得等支援事業（棚倉町）",
+      "summary": "基本額（助成要件により5万円から30万円）と加算額（条件により最大30万円）を補助する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の棚倉町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.tanagura.fukushima.jp/jumin/page002905.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07481-02",
+      "scope": "municipality",
+      "municipality": "07481",
+      "category": "housing",
+      "title": "定住促進空き家取得補助事業（棚倉町）",
+      "summary": "補助対象経費の1/2（福島県が実施する「来てふくしま住宅支援事業」の補助基本額を含めた上限50万円）を補助する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の棚倉町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.tanagura.fukushima.jp/jumin/sumai-kankyo-eisei/akiyataisaku/page001646.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07482-00",
+      "scope": "municipality",
+      "municipality": "07482",
+      "category": "housing",
+      "title": "矢祭町子育て世帯定住支援事業助成金",
+      "summary": "子育て世帯の町内定住化を図るために、町内外の子育て世帯が矢祭町内における住宅取得等の費用を補助する。・町内在住者が矢祭町内に住宅を新築（3.3平方メートルあたり2万円、上限100万円）・町外在住者が矢祭町内に住宅を新築（3.3平方メートルあたり4万円、上限200万円）・町内在中の親等との同居を目的とした増築（3.3平方メートルあたり4万円、上限200万円）（町内の業者による施工の場合は20万円加算）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の矢祭町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.town.yamatsuri.fukushima.jp/page/page000613.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07482-01",
+      "scope": "municipality",
+      "municipality": "07482",
+      "category": "housing",
+      "title": "矢祭町行政分譲地建築助成金",
+      "summary": "行政分譲地(矢祭ニュータウン)の土地を購入し、住宅を建築する世帯を支援するため、その費用を一部補助する。下記(1)〜(3)の中から申請者が該当するものを選択(1)申請時の1年以上前から町内に住所を有する又は、最後に有してから1年を経過しておらず、かつその期間が1年以上ある場合：延床面積3.3平方メートルあたり60,000円(2)申請時の1年以上前から県内の他市町村に住所を有する又は、最後に有してから1年を経過しておらず、かつその期間が1年以上ある場合：延床面積3.3平方メート…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の矢祭町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yamatsuri.fukushima.jp/page/page000952.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07483-00",
+      "scope": "municipality",
+      "municipality": "07483",
+      "category": "housing",
+      "title": "塙町住宅取得支援事業補助金",
+      "summary": "【補助額】・補助基本額は交付対象経費の1/2で限度額は140万円・次に掲げる要件に該当する場合は要件ごとに20万円を加算する。但し、基本額と加算額の合計額が交付対象経費の2分の1に達する場合は当該加算はしないものとする。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の塙町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.hanawa.fukushima.jp/section.php?code=6",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07483-01",
+      "scope": "municipality",
+      "municipality": "07483",
+      "category": "housing",
+      "title": "塙町多世代同居・近居推進事業補助金",
+      "summary": "【補助金】塙町が交付する補助金の額は、下記の(1)から(3)の合計額と対象経費の2分の1のいずれか低い額とする。なお、1,000円未満の端数が生じたときは、その端数を切り捨てた額とする。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の塙町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.hanawa.fukushima.jp/section.php?code=6",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07484-00",
+      "scope": "municipality",
+      "municipality": "07484",
+      "category": "housing",
+      "title": "鮫川村移住定住促進補助金",
+      "summary": "〇移住者居住支援事業・補助率：基本額30万円+移住者加算額40万円+子育て加算額（※15歳未満1名につき）15万円+村内請負業者加算10万円〇戸建て中古住宅取得補助事業・補助率：基本額20万円+移住者加算額40万円+子育て加算額（※15歳未満1名につき）15万円+村内請負業者加算10万円〇若年層定住促進補助事業・補助率：基本額40万円+子育て加算額（※15歳未満1名につき）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の鮫川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.vill.samegawa.fukushima.jp/page/page002217.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07484-01",
+      "scope": "municipality",
+      "municipality": "07484",
+      "category": "other",
+      "title": "鮫川村結婚新生活支援事業補助金",
+      "summary": "婚姻に伴う新生活にかかる住居費、引っ越し費用の一部を支援する。【1世帯あたりの補助上限額】・夫婦共に30歳未満：60万円・夫婦双方又は一方が30歳以上：30万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の鮫川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.vill.samegawa.fukushima.jp/page/page002666.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07484-02",
+      "scope": "municipality",
+      "municipality": "07484",
+      "category": "housing",
+      "title": "鮫川村空き家改修等支援事業補助金",
+      "summary": "空き家の改修、除却及び調査を行った際に補助金を交付。【補助額】〇改修：経費の２分の１以内かつ最大150万円〇ハウスクリーニング費用：経費の２分の１以内かつ最大30万円〇空き家の除却：経費の２分の１以内かつ最大80万円〇空き家の調査：経費の２分の１以内かつ最大40万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の鮫川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.samegawa.fukushima.jp/page/page002278.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07202-00",
+      "scope": "municipality",
+      "municipality": "07202",
+      "category": "housing",
+      "title": "会津若松市住宅取得支援事業補助金",
+      "summary": "【補助額】・上限140万円・加算額：30万円（１件10万円※最大３件まで）①県外移住者の年齢や世帯構成に関する要件②就業や雇用の促進に係る施策に関する要件③地産地消の推進及び地場産業の活性化に関する要件④脱炭素化や省エネルギー化に関する要件（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津若松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://aizuwakamatsu-iju.jp/ss008/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07202-01",
+      "scope": "municipality",
+      "municipality": "07202",
+      "category": "housing",
+      "title": "会津若松市空家等対策支援事業（空家等改修支援事業補助金）",
+      "summary": "空家等改修支援事業補助金（対象は１年以上の使用実績がない建物）◯次のいずれかに該当する事業にかかる空家等の改修であること。・地域の活性化に資する公共性及び公益性のある取組【例】地域の活動拠点（高齢者サロン、子育て支援施設等）、地域活性化に資する施設（交流施設等）・会津地域以外からの移住で自身の居住を目的として改修を行うもの（転入予定または転入して1年以内の方）【補助額】対象工事経費の2分の1以内（限度額70万円）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津若松市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2018061500016/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07422-00",
+      "scope": "municipality",
+      "municipality": "07422",
+      "category": "housing",
+      "title": "湯川村中古住宅取得支援事業補助金",
+      "summary": "居住用の中古住宅の取得費用の一部を補助【補助額】中古住宅の取得費用の1/2以内・村外からの転入者：基本額30万円加算額最大30万円・村内在住者：基本額20万円加算額最大30万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の湯川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.yugawa.fukushima.jp/soshiki/sangyo-kensetsu/cyuukozyuutakusyutokusienn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07422-01",
+      "scope": "municipality",
+      "municipality": "07422",
+      "category": "housing",
+      "title": "湯川村若者定住促進事業補助金",
+      "summary": "【補助額】・基本額40万円加算30万円（最大）・基本額60万円加算30万円（最大）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の湯川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.vill.yugawa.fukushima.jp/shoukoukankou/teiju_2_2_2.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07422-02",
+      "scope": "municipality",
+      "municipality": "07422",
+      "category": "housing",
+      "title": "湯川村空家改修事業補助金",
+      "summary": "【補助額】補助対象経費の2/3以内の額（100万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の湯川村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745122.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07423-00",
+      "scope": "municipality",
+      "municipality": "07423",
+      "category": "housing",
+      "title": "柳津町空き家改修支援事業補助金",
+      "summary": "空き家を購入または賃借された個人、または空き家を利活用する事業者に対して改修に要する費用の一部を助成します。※要事前相談【補助額】・町内建設業者の場合改修に要した費用の1/2以内（上限100万円）・町外建設業者の場合改修に要した費用の1/4以内（上限100万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の柳津町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yanaizu.fukushima.jp/docs/2015072300017/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07423-01",
+      "scope": "municipality",
+      "municipality": "07423",
+      "category": "housing",
+      "title": "柳津町空き家家財道具等処分費補助金",
+      "summary": "空き家の売買や賃貸、除却に関係する家財道具等の処分に要する費用の一部を助成します。【補助額】・家財道具の処分に要した費用の10/10（上限10万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の柳津町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yanaizu.fukushima.jp/docs/2017091800028/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07423-02",
+      "scope": "municipality",
+      "municipality": "07423",
+      "category": "housing",
+      "title": "柳津町定住促進対策新築住宅補助金",
+      "summary": "住宅を新築する住民に対して、新築に要する費用の一部を助成します。※要事前相談【補助額】・町内建設業者の場合新築に要した費用の1/10（上限200万円）・町外建設業者の場合新築に要した費用の1/20（上限200万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の柳津町のページで確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yanaizu.fukushima.jp/docs/2016051900013/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07447-00",
+      "scope": "municipality",
+      "municipality": "07447",
+      "category": "housing",
+      "title": "会津美里町移住者住宅取得支援事業補助金",
+      "summary": "移住定住の促進を図るため、町外から町内の住宅（新築・中古）を取得した者に対し、その経費の一部を補助する。※中古住宅については、町空き家バンク登録物件に限る。【補助額】住宅取得費の1/2で最大100万円（補助基本額+加算額）福島県の要件に該当する場合、最大100万円加算【補助基本額と加算額】・補助基本額：70万円・加算要件と加算額（各10万円）①住宅取得の契約日において40歳未満である（夫婦の場合はいずれかが40歳未満）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津美里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.aizumisato.fukushima.jp/gyosei/kurashi_tetsuzuki/5/5/2545.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07447-01",
+      "scope": "municipality",
+      "municipality": "07447",
+      "category": "housing",
+      "title": "吹上台分譲住宅地購入補助金交付事業（会津美里町）",
+      "summary": "【補助基本額】次の①、②のいずれか限度額100万円①分譲住宅地契約に係る費用限度額100万円②第3者に分譲住宅地とともに譲渡することを目的として住宅の建設を行った者からの購入取得に係る費用限度額100万円【加算額】①若年層世帯加算50万円世帯員に40歳未満の夫婦が居る世帯若しくは父又は母のいずれかが40歳未満である父子世帯及び母子世帯②子育て世帯加算限度額30万円義務教育9年までの子を養育している世帯。子1人につき10万円加算（最大3人まで）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津美里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.aizumisato.fukushima.jp/soshiki/11/5/2/3/348.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07447-02",
+      "scope": "municipality",
+      "municipality": "07447",
+      "category": "housing",
+      "title": "空き家改修補助金（会津美里町）",
+      "summary": "空き家の有効活用を図り、移住による地域の活性化を促進するため、住宅の改修に要する経費の一部を補助する。【補助額】工事費の1/2（上限50万円）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津美里町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.aizumisato.fukushima.jp/soshiki/11/5/2/2/1190.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07447-03",
+      "scope": "municipality",
+      "municipality": "07447",
+      "category": "housing",
+      "title": "若者定住住宅取得支援事業（会津美里町）",
+      "summary": "若者の定住促進を図るため、町内に住宅（新築・中古）を取得する若者に対し、その経費の一部を補助する。※中古住宅については、町空き家バンク登録物件に限る。【補助額】住宅取得の1/2以内で最大50万円（補助基本額+加算額）【補助基本額と加算額】・補助基本額：30万円・加算要件と加算額町内建築事業者が施工した住宅の場合：10万円多世代同居の場合：10万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津美里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.aizumisato.fukushima.jp/soshiki/11/5/2/1/962.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07447-04",
+      "scope": "municipality",
+      "municipality": "07447",
+      "category": "other",
+      "title": "結婚新生活支援事業補助金（会津美里町）",
+      "summary": "新婚世帯の新たな生活を経済的に支援するため、賃貸住宅の居住費用や引越費用、住宅のリフォーム費用を補助します。【補助額】夫婦ともに29歳以下の世帯上限60万円夫婦ともに39歳以下の世帯上限30万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の会津美里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745122.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07444-00",
+      "scope": "municipality",
+      "municipality": "07444",
+      "category": "housing",
+      "title": "三島町空き家・住宅取得改修費等補助金",
+      "summary": "①空き家の取得・改修(1）移住・定住（移住・定住に伴う町内に存ずる空き家の取得・改修※5年以上の定住を伴う場合に限る）【補助額】補助対象経費の2/3以内、上限100万円(2）地域活動促進(地域活動等での使用を目的とする町内に存ずる空き家の取得・改修※5年間の利活用計画が策定されている場合に限る）【補助額】補助対象経費の2/3以内、上限100万円②住宅の新築(移住・定住に伴い、5年以上定住するための住宅の新築）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三島町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.mishima.fukushima.jp/site/ijyu/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07444-01",
+      "scope": "municipality",
+      "municipality": "07444",
+      "category": "housing",
+      "title": "三島町空き家家財処分費等補助金",
+      "summary": "三島町空き家・空き地バンクに登録する空き家等の家財処分及びハウスクリーニング費【補助額】補助対象経費の2/3以内、上限15万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三島町のページで確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.mishima.fukushima.jp/site/ijyu/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07445-00",
+      "scope": "municipality",
+      "municipality": "07445",
+      "category": "housing",
+      "title": "空き家等住宅対策総合支援事業（空き家改修）（金山町）",
+      "summary": "補助対象額の２／３以内で１世帯につき1,650,000円を上限として補助を行う。若者、子育て世帯又は新婚世帯の場合は補助対象額の３／４。【加算額】①若者加算20万円移住者の年齢が、補助を受ける年度の4月1日現在で45歳未満の者②新婚世帯又は子育て世帯加算20万円子育て世帯：満18歳に達する日以後の最初の3月31日までの子を1人以上扶養している世帯。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の金山町のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.kaneyama.fukushima.jp/soshiki/54/akiya-jyuutakutaisaku26.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07445-01",
+      "scope": "municipality",
+      "municipality": "07445",
+      "category": "housing",
+      "title": "空き家等住宅対策総合支援事業（既存住宅改修）（金山町）",
+      "summary": "補助対象額の１／２以内で１世帯につき1,100,000円を上限として補助を行う。若者、子育て世帯又は新婚世帯の場合は補助対象額の２／３。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の金山町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.kaneyama.fukushima.jp/soshiki/54/akiya-jyuutakutaisaku26.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07445-02",
+      "scope": "municipality",
+      "municipality": "07445",
+      "category": "housing",
+      "title": "空き家等住宅対策総合支援事業（空き家清掃）（金山町）",
+      "summary": "補助対象額の１／２以内で１世帯につき200,000円を上限として補助を行う。若者、子育て世帯又は新婚世帯の場合は補助対象額の２／３。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の金山町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.kaneyama.fukushima.jp/soshiki/54/akiya-jyuutakutaisaku26.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07445-03",
+      "scope": "municipality",
+      "municipality": "07445",
+      "category": "housing",
+      "title": "住宅取得支援事業（金山町）",
+      "summary": "補助基本額は、補助対象額の１／２以内で１世帯につき700,000円を上限とする。加算額は、年齢要件、就業要件、地域産業活性化要件により各100,000円とする。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の金山町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.kaneyama.fukushima.jp/soshiki/54/akiya-jjyuutakusyutoku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07446-00",
+      "scope": "municipality",
+      "municipality": "07446",
+      "category": "housing",
+      "title": "来てふくしま住宅取得支援事業（昭和村）",
+      "summary": "【補助額】・補助基本額：70万円（上限）・地域活性化要件加算額：要件毎に10万円（４要件、ただし30万円を上限とする）※上記の額と県事業補助額との合算が県外移住者への補助額（ただし、住宅取得に係る経費の１／２以内）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の昭和村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.showa.fukushima.jp/procedure/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07208-00",
+      "scope": "municipality",
+      "municipality": "07208",
+      "category": "housing",
+      "title": "移住者住宅取得支援事業補助金（喜多方市）",
+      "summary": "移住促進を目的に、新築及び中古の住宅取得に要する費用の一部を助成するもの。新築・中古の別、世帯構成、年齢等により補助金額が異なる。【新築の場合】補助率1/5〇40歳未満：最大160万円（県外転入者（県補助））〇40歳以上：最大80万円（県外転入者（県補助））【中古の場合】補助率1/2〇最大40万円（県外転入者（県補助））（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の喜多方市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.kitakata.fukushima.jp/site/iju-info/23805.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07208-01",
+      "scope": "municipality",
+      "municipality": "07208",
+      "category": "housing",
+      "title": "空き家改修支援事業補助金（喜多方市）",
+      "summary": "空き家バンクを通じて購入または賃借した住宅の改修補助市外からの転入者は改修費の1/2で上限50万円市民は改修費の1/2で上限25万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の喜多方市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.kitakata.fukushima.jp/soshiki/toshiseibi/16510.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07208-02",
+      "scope": "municipality",
+      "municipality": "07208",
+      "category": "housing",
+      "title": "空き家家財道具等処分支援事業補助金（喜多方市）",
+      "summary": "空き家の家財道具等の処分費用の1/2で上限10万円を補助（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の喜多方市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.kitakata.fukushima.jp/soshiki/toshiseibi/16510.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07402-00",
+      "scope": "municipality",
+      "municipality": "07402",
+      "category": "housing",
+      "title": "北塩原村空き家改修補助金",
+      "summary": "・補助対象経費（消費税を除く）の2分の1（千円未満の端数切捨て）・限度額150万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の北塩原村のページで確認すること）",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/kensetsu/5461.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07402-01",
+      "scope": "municipality",
+      "municipality": "07402",
+      "category": "housing",
+      "title": "北塩原村空き家家財道具処分等補助金",
+      "summary": "・補助対象経費の2分の1（千円未満の端数切捨て）※住民税非課税世帯の場合10分の10・限度額20万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の北塩原村のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/kensetsu/5480.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07402-02",
+      "scope": "municipality",
+      "municipality": "07402",
+      "category": "housing",
+      "title": "北塩原村移住促進住宅取得支援事業",
+      "summary": "村へ移住し、住宅を取得された方への住宅取得費用補助【補助額】〇補助基本額：県外から160万円（内県費80万円）・県内移住80万円〇地域活性化要件加算：県外から60万円（各20万）・県内移住30万円（各10万）※加算要件：①若年子育て世帯②村内就業③村内事業者施工住宅【補助率】住宅取得経費の1/2（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の北塩原村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.vill.kitashiobara.fukushima.jp/site/iju/1120.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07402-03",
+      "scope": "municipality",
+      "municipality": "07402",
+      "category": "housing",
+      "title": "北塩原村若者定住住宅取得支援事業補助金",
+      "summary": "村内在住若者子育て世帯で新たに住宅を取得をする方への住宅取得費用補助【補助額】〇補助基本額：100万円〇地域活性化要件加算：20万円（各10万）※加算要件：①子育て世帯加算③村内事業者施工住宅【補助率】住宅取得経費の1/2（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の北塩原村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.vill.kitashiobara.fukushima.jp/site/iju/3662.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07405-00",
+      "scope": "municipality",
+      "municipality": "07405",
+      "category": "housing",
+      "title": "西会津町定住促進助成事業（定住住宅整備費補助事業）",
+      "summary": "【新築住宅取得：最大100万円】・補助基礎額：上限50万円（事業費500万円以上が対象、補助率10%）・町内事業が施工する場合、50万円を加算できる【中古住宅取得：最大50万円】・補助基礎額：上限50万円（事業費200万円以上が対象、補助率10%）【住宅改築・増築事業：最大30万円】・補助基礎額：上限15万円（事業費100万円以上が対象、補助率10%）・町内事業が施工する場合、15万円を加算できる（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の西会津町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nishiaizu.fukushima.jp/site/iju/16986.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07405-01",
+      "scope": "municipality",
+      "municipality": "07405",
+      "category": "housing",
+      "title": "西会津町定住促進助成事業（空き家整備費補助事業）",
+      "summary": "【空き家改修：最大100万円】・補助基礎額：上限100万円（事業費40万円以上が対象、補助率50%）【空き家登記・相続等：最大40万円】・補助基礎額：上限40万円（補助率50%）【空き家清掃：最大20万円】・補助基礎額：上限20万円（補助率50%）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の西会津町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nishiaizu.fukushima.jp/site/iju/16986.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07405-02",
+      "scope": "municipality",
+      "municipality": "07405",
+      "category": "housing",
+      "title": "西会津町定住促進助成事業（移住促進改修費補助事業）",
+      "summary": "・最大100万円・補助基礎額：上限70万円（事業費100万円以上が対象、補助率50%）・加算要件：1件ごとに10万円（4要件、ただし30万円を上限とする）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の西会津町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nishiaizu.fukushima.jp/site/iju/16986.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07405-03",
+      "scope": "municipality",
+      "municipality": "07405",
+      "category": "housing",
+      "title": "来て「にしあいづ」住宅取得支援事業（西会津町）",
+      "summary": "【新築住宅取得：最大200万円】・補助基礎額：上限100万円（事業費500万円以上が対象、補助率10%）・申請者が45歳以下の場合や町内事業が施工する場合に、それぞれ50万円を加算できる【中古住宅取得：最大150万円】・補助基礎額：上限100万円（事業費100万円以上が対象、補助率50%）・申請者が45歳以下の場合、50万円を加算できる※県外移住者については上記の額と県補助額との合算が可能だが、住宅取得に係る経費の１／２以内とする（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の西会津町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.nishiaizu.fukushima.jp/site/iju/16986.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07407-00",
+      "scope": "municipality",
+      "municipality": "07407",
+      "category": "housing",
+      "title": "住んで「ばんだい」住宅取得支援事業（磐梯町）",
+      "summary": "【補助額】〇県内からの移住・町内居住者補助基本額：新築住宅70万円、中古住宅50万円加算額：・年齢要件20～29歳30万円、30～39歳10万円・子育て世帯子ども一人あたり25万円（上限4人100万円）・就業要件10万円（町内事業所勤務、認定農業者、認定新規就農者）〇県外からの移住※「来てふくしま住宅取得支援事業」の補助加算あり補助基本額：町補助額（県内移住と同額）＋県補助額（町と同額、最大70万円）加算額：町補助額（年齢要件、子育て世帯、就業要件とも県内移住と同額）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の磐梯町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.bandai.fukushima.jp/site/iju/jutaku_shutoku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07407-01",
+      "scope": "municipality",
+      "municipality": "07407",
+      "category": "housing",
+      "title": "磐梯町空き家改修事業補助金",
+      "summary": "【補助額】・補助対象経費に相当する額に2分の1を乗じて得た額（1,000円未満の端数を切り捨てた額）・10万円を限度とする（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の磐梯町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.bandai.fukushima.jp/site/kurashi-kankyo/akiya_taisaku_hojokin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07407-02",
+      "scope": "municipality",
+      "municipality": "07407",
+      "category": "housing",
+      "title": "磐梯町空き家家財道具処分等補助金",
+      "summary": "【補助額】・補助対象経費に相当する額に2分の1を乗じて得た額（1,000円未満の端数を切り捨てた額）・10万円を限度とする（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の磐梯町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.bandai.fukushima.jp/site/kurashi-kankyo/akiya_taisaku_hojokin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07408-00",
+      "scope": "municipality",
+      "municipality": "07408",
+      "category": "housing",
+      "title": "猪苗代町定住促進事業補助金",
+      "summary": "１取得に要した費用の総額（土地の取得費及び設計費を含む。）×1/10＝補助金２新築住宅取得の場合上限50万円（県外からの場合上限110万円）３中古住宅取得の場合上限30万円（県外からの場合上限70万円）４1,000円未満の端数は切り捨て。５猪苗代町民間賃貸住宅家賃補助金の交付を受けた方は、その補助金を控除した額となります。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の猪苗代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.inawashiro.fukushima.jp/site/iju/1730.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07408-01",
+      "scope": "municipality",
+      "municipality": "07408",
+      "category": "housing",
+      "title": "空き家改修等支援事業（猪苗代町）",
+      "summary": "１．空き家改修等にかかる費用について240万円を限度に助成する。２．空き家等の解体に係る費用について80万円を限度に助成する。３．空き家の状況調査について最大4万円を限度に助成する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の猪苗代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.inawashiro.fukushima.jp/soshiki/8/1524.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07362-00",
+      "scope": "municipality",
+      "municipality": "07362",
+      "category": "housing",
+      "title": "下郷町住宅取得支援事業",
+      "summary": "移住定住の促進を図るため、町外から転入する者が新築住宅及び登録空き家（空き家バンク登録物件）を取得し、町に定住しようとする場合に費用の一部を補助する。【補助額】補助対象経費に２分の１を乗じて得た額と、下記により算定した額とを比較していずれか低い額とする。1.（1）補助基本額に（2）の額を加算した額（1）補助基本額50万円（2）加算額次のいずれかに該当する場合は、当該それぞれの額を加算する。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の下郷町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.shimogo.fukushima.jp/life/sumai/1319.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07364-00",
+      "scope": "municipality",
+      "municipality": "07364",
+      "category": "housing",
+      "title": "定住促進支援事業補助金（桧枝岐村）",
+      "summary": "村民の方が自宅を新・増・改築、中古住宅の取得・増・改築、土地の取得、建築物の付帯設備等を購入をする場合に補助・50万円以上の対象事業で１/２補助補助額は25万円～200万円・限度額以内であれば2回に分けて利用可・設備投資・管理補助金と重複適用可能。・建築物の付帯設備で3万円以下のものは対象外。・定住促進支援事業補助金（自営業者向け）と双方での申請は対象外（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の桧枝岐村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745124.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07367-00",
+      "scope": "municipality",
+      "municipality": "07367",
+      "category": "housing",
+      "title": "只見町空家利活用対策事業",
+      "summary": "➀只見町家財処分費等補助金・・・対象経費の1/2、上限20万円②只見町空き家等解体工事補助金・・・対象経費の2/3、上限30万円（加算用件あり）③只見町空き家改修事業補助金・・・対象経費の1/2、上限150万円（加算用件あり）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の只見町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745124.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07367-01",
+      "scope": "municipality",
+      "municipality": "07367",
+      "category": "housing",
+      "title": "只見町移住定住促進事業",
+      "summary": "・住宅取得支援事業補助金・・・対象経費の1/2、※新築住宅・・・上限50万円（加算用件あり）、※中古住宅・・・上限30万円（加算用件あり）、（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の只見町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745124.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07204-00",
+      "scope": "municipality",
+      "municipality": "07204",
+      "category": "housing",
+      "title": "いわき市空き家バンク活用支援事業",
+      "summary": "「空き家バンクいわき」の利用促進による空き家の解消を図るため、空き家バンク登録に必要な「登記手続き等」に要する費用と、空き家バンクを通じて購入等をした建物の「改修」に要する費用の一部を補助。〇「登記手続等」に係る補助補助対象経費の1/2、上限5万円〇「改修」に係る補助補助対象経費の1/2、上限50万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典のいわき市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745126.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07204-01",
+      "scope": "municipality",
+      "municipality": "07204",
+      "category": "housing",
+      "title": "いわき市浜まち宅地再生支援事業（空き地バンク登録物件活用支援金）",
+      "summary": "震災復興土地区画整理事業を実施したいわき市沿岸５地区（久之浜・薄磯・豊間・小浜・岩間）内の未利用地のうち、空き地バンクに登録された土地を取得（又は賃借）し、かつ、当該土地に住宅を新築または新築の住宅を購入した方に対して、建築費や購入費の一部の補助を行うもの。【補助額】上限50万円住宅の新築又は購入に係る経費の２分の１又は次の①～③の合計額のうち低い額①基本額30万円②若年世帯加算額10万円③市外移住世帯加算額10万円【補助対象経費】住宅の新築又は購入に係る経費。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典のいわき市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.iwaki.lg.jp/www/contents/1775462943867/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07204-02",
+      "scope": "municipality",
+      "municipality": "07204",
+      "category": "housing",
+      "title": "”フラシティいわきへ”まちなか定住促進事業（いわき市）",
+      "summary": "いわき市外から、いわき市立地適正化計画に定める「まちなか居住区域」に一戸建ての住宅、併用住宅、共同住宅（マンション）を取得（新築住宅又は中古住宅）し、移住する方を対象として住宅取得経費の一部の補助を行うもの。①補助対象経費住宅取得（工事請負契約又は売買契約）に係る経費。但し、次に掲げる経費は補助対象外とする。…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典のいわき市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.iwaki.lg.jp/www/contents/1775532262086/index.html（５月末頃から公開予定）",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07212-00",
+      "scope": "municipality",
+      "municipality": "07212",
+      "category": "housing",
+      "title": "移住推進住宅支援事業補助金（南相馬市）",
+      "summary": "相双地方で就業又は開業し、市内の民間賃貸住宅に入居した場合に月額1万円の家賃補助を交付。※小高区内に居住する場合、月額5千円を加算。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の南相馬市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.minamisoma.lg.jp/portal/sections/17/1720/17205/1/14960.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07212-01",
+      "scope": "municipality",
+      "municipality": "07212",
+      "category": "housing",
+      "title": "住宅購入等世帯定住促進事業奨励金（南相馬市）",
+      "summary": "購入する際に上限100万円の奨励金を交付。○加算金旧避難指示区域での住宅取得、転入後5年以内での住宅取得：25万円空き家を解体し、その敷地に新築した場合：50万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の南相馬市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.minamisoma.lg.jp/portal/sections/17/1720/17205/1/14951.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07212-02",
+      "scope": "municipality",
+      "municipality": "07212",
+      "category": "housing",
+      "title": "空き家利活用推進事業補助金（南相馬市）",
+      "summary": "空き家改修のための補助金上限100万円（補助率2/12）を交付。別途5万円以上の家財処分費は最大20万円まで補助。○特定区域、多子、新婚、就農、移住別途上限25万円（補助率1/12）の加算金あり（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の南相馬市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.minamisoma.lg.jp/portal/sections/17/1720/17205/1/14958.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07209-00",
+      "scope": "municipality",
+      "municipality": "07209",
+      "category": "housing",
+      "title": "相馬市空き家仲介手数料補助金",
+      "summary": "相馬市空き家バンクに登録された空き家などの売買に要する仲介手数料の一部を補助する。・利用登録者＝上限10万円・物件登録者＝上限10万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の相馬市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.soma.fukushima.jp/shinososhiki/kenchikuka/seikatsu/1/16343.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07209-01",
+      "scope": "municipality",
+      "municipality": "07209",
+      "category": "housing",
+      "title": "相馬市空き家改修等対策総合支援事業",
+      "summary": "○改修費・補助対象経費の1/2を乗じて得た額とし、限度額180万円（注意）二地域居住者は限度額96万円○清掃費・限度額36万円（注意）既空き家居住者は対象外○地域活性化加算額・1件につき補助額を20万円加算（最大3件60万円まで）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の相馬市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.soma.fukushima.jp/shinososhiki/kenchikuka/seikatsu/1/16331.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07209-02",
+      "scope": "municipality",
+      "municipality": "07209",
+      "category": "housing",
+      "title": "住宅取得支援事業補助金（相馬市）",
+      "summary": "市に移住・定住するため、住宅を取得する方に市と県が共同で行う【補助額】最大180万円①市補助・70万円(基本額)・20万円(加算額)※配偶者がいる場合。または、18歳未満の被扶養者がいる場合・10万円(加算額)※補助対象住宅の建築を市内の事業者が請け負う場合10万円(加算額)②県補助・70万円(基本額)・20万円(加算額)※市で定めた年齢や世帯構成の要件を満たした場合・10万円(加算額)※市で定めた地場産業活性化の要件を満たした場合10万円(加算額)（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の相馬市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.soma.fukushima.jp/shinososhiki/kikakuseisakuka/izyutezyu/14172.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07541-00",
+      "scope": "municipality",
+      "municipality": "07541",
+      "category": "housing",
+      "title": "広野町移住支援金給付事業における移住支援金",
+      "summary": "移住支援金の金額は、世帯の申請の場合にあっては100万円、単身の申請の場合にあっては60万円とする。この場合において、18歳未満の世帯員を帯同して移住する場合は、18歳未満の者一人につき30万円を加算する。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の広野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.hirono.fukushima.jp/ijyu/005.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07541-01",
+      "scope": "municipality",
+      "municipality": "07541",
+      "category": "housing",
+      "title": "広野駅東ニュータウン住宅用地取得支援事業補助金",
+      "summary": "広野駅東ニュータウン住宅用地を居住するために取得した子育て世帯及び若年夫婦世帯に対し、予算の範囲内で用地取得に要する経費の一部を助成します。補助金額3,000,000円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の広野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.hirono.fukushima.jp/kurashi/sumai/1001541/1004039.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07542-00",
+      "scope": "municipality",
+      "municipality": "07542",
+      "category": "housing",
+      "title": "赤粉分譲地町外移住者住宅取得奨励金事業（楢葉町）",
+      "summary": "町で分譲した赤粉分譲地に、住宅を新築した町外世帯に対し奨励金を交付奨励金額：100万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の楢葉町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.naraha.lg.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07542-01",
+      "scope": "municipality",
+      "municipality": "07542",
+      "category": "housing",
+      "title": "楢葉町空き家改修支援事業",
+      "summary": "自ら居住するために必要となる空き家の改修等に対し補助するもの。①改修対象経費の1/2以内かつ1,800千円②ハウスクリーニング・残置物処分対象経費の1/2以内かつ360千円③地域活性化加算額上限額は700千円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の楢葉町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.naraha.lg.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07542-02",
+      "scope": "municipality",
+      "municipality": "07542",
+      "category": "housing",
+      "title": "楢葉町子育て世帯等住宅取得奨励金事業",
+      "summary": "町内に住宅を新築された方や建売新築住宅を購入された方。奨励金額…100万円/戸（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の楢葉町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.naraha.lg.jp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07543-00",
+      "scope": "municipality",
+      "municipality": "07543",
+      "category": "housing",
+      "title": "富岡町定住化促進対策住宅助成金",
+      "summary": "富岡町に住所を有する方、または有しようとする方が町内に住宅の取得、またはリフォームするために要する経費を助成対象経費の15％かつ最大300万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の富岡町のページで確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.tomioka-town.jp/soshiki/toshiseibi/1632.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07544-00",
+      "scope": "municipality",
+      "municipality": "07544",
+      "category": "housing",
+      "title": "来てかわうち住宅取得支援事業（川内村）",
+      "summary": "○新築住宅購入補助新築にかかる建築工事費（倉庫・駐車場・フェンス・門扉等の住宅本体以外にかかる費用及び他の補助金にかかる工事費を除く）が1000万円以上の事業に対して新築住宅の取得費用を補助。上限200万円（1,000円未満切り捨て）○中古住宅購入補助中古住宅を取得した方を対象として、取得費用の一部を補助。上限70万円（1,000円未満切り捨て）…（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の川内村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.kawauchimura.jp/page/page001066.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07545-00",
+      "scope": "municipality",
+      "municipality": "07545",
+      "category": "housing",
+      "title": "来て「おおくま」住宅取得支援制度（大熊町）",
+      "summary": "【補助額】○町の補助額は以下・新築住宅420万円中古取得120万円修繕250万円※以下経費を除く・土地取得費・外構工事等に要する経費・併用住宅における住宅部分以外に係る経費・国又は地公団体が行う他の補助金等を活用する場合の当該対象経費・修繕に要する経費のうち30万円※上記の額と県事業補助額との合算が移住者への補助額（ただし、住宅取得等に係る経費の1/2以内）（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の大熊町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07545-01",
+      "scope": "municipality",
+      "municipality": "07545",
+      "category": "housing",
+      "title": "住宅取得等支援事業（大熊町）",
+      "summary": "【補助額】○町の補助額は以下・新築住宅800万円新築ZEH1,300万円中古取得300万円修繕450円・中古取得と修繕の併用650万円※以下経費を除く・土地取得費・外構工事等に要する経費・併用住宅における住宅部分以外に係る経費・国又は地公団体が行う他の補助金等を活用する場合の当該対象経費・修繕に要する経費のうち30万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の大熊町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07546-00",
+      "scope": "municipality",
+      "municipality": "07546",
+      "category": "housing",
+      "title": "来て「ふたば」住宅取得支援事業（双葉町）",
+      "summary": "【補助金の額】補助対象経費の１／２最大１５０万円※福島県「来てふくしま住宅取得支援事業」に該当する場合は加算あり（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の双葉町のページで確認すること）",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.fukushima-futaba.lg.jp/10274.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07547-00",
+      "scope": "municipality",
+      "municipality": "07547",
+      "category": "housing",
+      "title": "浪江町子育て支援家賃補助金制度",
+      "summary": "町内における子育て世帯の定住を目的とし、町内の賃貸住宅に入居する子育て世帯に対して家賃の一部を補助する。家賃の月額から勤務先の住宅手当等を差し引いた額の２分の１以内を補助。上限は月額３万円。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の浪江町のページで確認すること）",
+      "max_amount_yen": 30000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.namie.fukushima.jp/soshiki/12/19831.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07547-01",
+      "scope": "municipality",
+      "municipality": "07547",
+      "category": "housing",
+      "title": "浪江町移住者向け住宅支援事業補助金",
+      "summary": "町内不動産事業者の管理する賃貸物件に入居する町外からの移住者に対して家賃の一部を補助し、移住・定住を促進する。①月額家賃のうち37,000円を超える金額について最大4万円補助②最長24カ月（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の浪江町のページで確認すること）",
+      "max_amount_yen": 40000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07547-02",
+      "scope": "municipality",
+      "municipality": "07547",
+      "category": "housing",
+      "title": "浪江町移住者住宅取得事業補助金",
+      "summary": "浪江町へ新規転入に伴う住宅取得（建築又は購入）を支援し、町内への移住・定住を促進する。①基礎補助額：160万円②加算補助額：1件につき、15万円を加算して補助する。[加算条件](1)子育て世帯又は若年夫婦世帯であること(2)補助対象者及び世帯構成員のいずれかが町内事業所等に就業していること(3)町内に本店又は支店を有する事業者が建築工事を請け負い、住宅を新築すること（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の浪江町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07547-03",
+      "scope": "municipality",
+      "municipality": "07547",
+      "category": "housing",
+      "title": "浪江町空き家改修等支援事業補助金",
+      "summary": "主な要件〇補助対象者：空き家の所有者又は賃借者①移住者②子育て世帯③新婚世帯④避難者⑤既空き家居住者〇補助対象物件：自ら居住するために新たに購入又は賃借した空き家〇補助内容：空き家の改修、ハウスクリーニング、残置処分、除却費用（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の浪江町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07548-00",
+      "scope": "municipality",
+      "municipality": "07548",
+      "category": "housing",
+      "title": "「来てかつらお」住宅取得支援事業補助金（葛尾村）",
+      "summary": "〇新築又は取得・基本額取得費の1/2最大70万円・加算額取得者が40歳未満の場合10万円子育て世帯10万円婚姻後3年未満の世帯10万円（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の葛尾村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.katsurao.org/soshiki/1/kikaku-jutakusyutoku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07561-00",
+      "scope": "municipality",
+      "municipality": "07561",
+      "category": "housing",
+      "title": "「来てしんち」住宅取得支援事業（新地町）",
+      "summary": "新地町に移住し住宅を取得する子育て世帯又は新婚世帯の方に対し、住宅の建築又は建売住宅を購入した場合、経費の一部を補助するもので、最大１００万円の補助。（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の新地町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07561-01",
+      "scope": "municipality",
+      "municipality": "07561",
+      "category": "housing",
+      "title": "空き家リフォーム等支援事業（新地町）",
+      "summary": "1.空き家リフォーム費用の1／2以内、最大150万円2.ハウスクリーニング費用：最大30万円○加算条件1.空き家バンクに登録されている空き家：20万円加算2.多子世帯（18歳未満の子供2人以上扶養している世帯）：20万円加算3.一定の広さ（誘導居住面積水準）を有する場合：20万円加算（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の新地町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/749038.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-jutaku-07564-00",
+      "scope": "municipality",
+      "municipality": "07564",
+      "category": "housing",
+      "title": "飯舘村移住定住支援事業",
+      "summary": "村内への移住者向けの補助事業①住宅新築時・大規模修繕時最大５００万円補助（新築）、最大４００万円（大規模修繕）②空き家購入時最大２００万円補助③住宅修繕補助金最大１００万円補助（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の飯舘村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.iitate.fukushima.jp/site/iju/3782.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07211",
+      "scope": "municipality",
+      "municipality": "07211",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（田村市）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（田村市を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07212",
+      "scope": "municipality",
+      "municipality": "07212",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（南相馬市）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（南相馬市を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07308",
+      "scope": "municipality",
+      "municipality": "07308",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（川俣町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（川俣町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07541",
+      "scope": "municipality",
+      "municipality": "07541",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（広野町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（広野町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07542",
+      "scope": "municipality",
+      "municipality": "07542",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（楢葉町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（楢葉町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07543",
+      "scope": "municipality",
+      "municipality": "07543",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（富岡町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（富岡町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07544",
+      "scope": "municipality",
+      "municipality": "07544",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（川内村）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（川内村を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07545",
+      "scope": "municipality",
+      "municipality": "07545",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（大熊町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（大熊町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07546",
+      "scope": "municipality",
+      "municipality": "07546",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（双葉町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（双葉町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07547",
+      "scope": "municipality",
+      "municipality": "07547",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（浪江町）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（浪江町を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07548",
+      "scope": "municipality",
+      "municipality": "07548",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（葛尾村）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（葛尾村を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "fukushima-12-shienkin-07564",
+      "scope": "municipality",
+      "municipality": "07564",
+      "category": "moving",
+      "title": "福島県12市町村移住支援金（飯舘村）",
+      "summary": "原発事故で避難指示等の対象となった12市町村（飯舘村を含む）へ県外から移住し、就業または起業した人に県が交付する支援金。東京圏に限らず県外からの移住が対象。交付額は世帯200万円、単身120万円。東京圏（条件不利地域を除く）に連続3年以上住んでいた人が18歳未満の世帯員を連れて移住すると1人100万円、医療・介護・福祉の有資格者が指定の求人で就業すると1人120万円が加算される。要件の詳細と申請は出典の県ページで確認すること。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }
