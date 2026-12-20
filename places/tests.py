@@ -121,6 +121,16 @@ class ImportTests(TestCase):
         self.assertFalse(listed.exclude(municipality__prefecture__code="11").exists())
         self.assertEqual(Municipality.objects.get(code="11207").akiya_bank_url, "https://chichibuakiyabank.com/")
 
+    def test_bundled_chiba_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="chiba-ijuu-shienkin-")
+        # 県の移住支援事業は条件不利地域を持つ20市町のみ
+        self.assertEqual(shienkin.count(), 20)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="12").exists())
+        self.assertEqual(Municipality.objects.get(code="12347").akiya_bank_url, "https://www.town.tako.chiba.jp/docs/2020042100061/")
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

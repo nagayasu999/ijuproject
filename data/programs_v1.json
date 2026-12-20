@@ -15191,6 +15191,386 @@
       ],
       "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12202",
+      "scope": "municipality",
+      "municipality": "12202",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・銚子市）",
+      "summary": "銚子市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から銚子市への交付決定後に転入した人が対象なので、必ず移住前に銚子市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12205",
+      "scope": "municipality",
+      "municipality": "12205",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・館山市）",
+      "summary": "館山市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から館山市への交付決定後に転入した人が対象なので、必ず移住前に館山市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12215",
+      "scope": "municipality",
+      "municipality": "12215",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・旭市）",
+      "summary": "旭市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から旭市への交付決定後に転入した人が対象なので、必ず移住前に旭市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12218",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・勝浦市）",
+      "summary": "勝浦市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から勝浦市への交付決定後に転入した人が対象なので、必ず移住前に勝浦市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12223",
+      "scope": "municipality",
+      "municipality": "12223",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・鴨川市）",
+      "summary": "鴨川市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から鴨川市への交付決定後に転入した人が対象なので、必ず移住前に鴨川市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12226",
+      "scope": "municipality",
+      "municipality": "12226",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・富津市）",
+      "summary": "富津市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から富津市への交付決定後に転入した人が対象なので、必ず移住前に富津市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12234",
+      "scope": "municipality",
+      "municipality": "12234",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・南房総市）",
+      "summary": "南房総市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から南房総市への交付決定後に転入した人が対象なので、必ず移住前に南房総市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12235",
+      "scope": "municipality",
+      "municipality": "12235",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・匝瑳市）",
+      "summary": "匝瑳市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から匝瑳市への交付決定後に転入した人が対象なので、必ず移住前に匝瑳市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12236",
+      "scope": "municipality",
+      "municipality": "12236",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・香取市）",
+      "summary": "香取市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から香取市への交付決定後に転入した人が対象なので、必ず移住前に香取市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12237",
+      "scope": "municipality",
+      "municipality": "12237",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・山武市）",
+      "summary": "山武市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から山武市への交付決定後に転入した人が対象なので、必ず移住前に山武市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12238",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・いすみ市）",
+      "summary": "いすみ市は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県からいすみ市への交付決定後に転入した人が対象なので、必ず移住前にいすみ市へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12347",
+      "scope": "municipality",
+      "municipality": "12347",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・多古町）",
+      "summary": "多古町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から多古町への交付決定後に転入した人が対象なので、必ず移住前に多古町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12349",
+      "scope": "municipality",
+      "municipality": "12349",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・東庄町）",
+      "summary": "東庄町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から東庄町への交付決定後に転入した人が対象なので、必ず移住前に東庄町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12403",
+      "scope": "municipality",
+      "municipality": "12403",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・九十九里町）",
+      "summary": "九十九里町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から九十九里町への交付決定後に転入した人が対象なので、必ず移住前に九十九里町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12424",
+      "scope": "municipality",
+      "municipality": "12424",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・白子町）",
+      "summary": "白子町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から白子町への交付決定後に転入した人が対象なので、必ず移住前に白子町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12426",
+      "scope": "municipality",
+      "municipality": "12426",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・長柄町）",
+      "summary": "長柄町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から長柄町への交付決定後に転入した人が対象なので、必ず移住前に長柄町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12427",
+      "scope": "municipality",
+      "municipality": "12427",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・長南町）",
+      "summary": "長南町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から長南町への交付決定後に転入した人が対象なので、必ず移住前に長南町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12441",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・大多喜町）",
+      "summary": "大多喜町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から大多喜町への交付決定後に転入した人が対象なので、必ず移住前に大多喜町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12443",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・御宿町）",
+      "summary": "御宿町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から御宿町への交付決定後に転入した人が対象なので、必ず移住前に御宿町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "chiba-ijuu-shienkin-12463",
+      "scope": "municipality",
+      "municipality": "12463",
+      "category": "moving",
+      "title": "移住支援金（千葉県UIJターン起業・就業者等創出事業・鋸南町）",
+      "summary": "鋸南町は千葉県の移住支援事業を実施する市町（過疎・半島振興・振興山村など条件不利地域を持つ20市町）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、中小企業等への就業、特定分野での起業、移住元の業務をテレワークで続けるなどの要件に当てはまると対象になる。支給額は2人以上の世帯100万円、単身60万円で、18歳未満の世帯員1人につき100万円が加算される。県から鋸南町への交付決定後に転入した人が対象なので、必ず移住前に鋸南町へ問い合わせること。市町が独自の要件を設けている場合がある。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/seisaku/ijuteiju-chiba/uij.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }
