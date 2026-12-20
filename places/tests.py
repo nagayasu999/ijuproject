@@ -207,6 +207,7 @@ class ImportTests(TestCase):
         p = SupportProgram.objects.get(key="muni-38206-00")
         self.assertEqual(p.municipality.code, "38206")
         self.assertEqual(p.max_amount_yen, 4000000)
+        self.assertTrue(SupportProgram.objects.filter(key="muni-44206-00", municipality__code="44206").exists())
 
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)

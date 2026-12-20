@@ -46882,6 +46882,399 @@
       ],
       "source_url": "https://www.city.minamiboso.chiba.jp/0000020142.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38202-00",
+      "scope": "municipality",
+      "municipality": "38202",
+      "category": "housing",
+      "title": "移住者住宅取得事業費補助金（今治市）",
+      "summary": "過去5年以内に市外から転入した人（または取得後に転入する人）で、同居する世帯員に50歳未満の人がいる世帯が、市内で住宅を新築・購入（中古・マンション可）するとき補助する。基礎額は取得費の10％（上限30万円）で、18歳未満の子1人につき10万円を加算し、上限は50万円（人口減少の著しい指定地域は70万円）。5年以上の定住が条件。（今治市の公式ページの記載。最新の要件と受付状況は今治市に確認すること）",
+      "max_amount_yen": 700000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.imabari.ehime.jp/chiiki/ijyu/hojokin_jutaku/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38202-01",
+      "scope": "municipality",
+      "municipality": "38202",
+      "category": "housing",
+      "title": "空き家リフォーム補助金（移住者住宅改修支援事業費補助金）（今治市）",
+      "summary": "愛媛県外から移住し、空き家バンク等で買うか借りた一戸建てに住む働き手世帯に、改修費の3分の2を補助する。上限は働き手世帯100万円、子育て世帯は子の数に応じて200万〜400万円（指定地域は150万〜500万円）。家財道具の搬出等は上限20万円（指定地域25万円）。令和8年度の募集は終了している。（今治市の公式ページの記載。最新の要件と受付状況は今治市に確認すること）",
+      "max_amount_yen": 5000000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.imabari.ehime.jp/chiiki/ijyu/hojokin_reform/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38202-02",
+      "scope": "municipality",
+      "municipality": "38202",
+      "category": "trial",
+      "title": "お試し移住滞在サポート事業費補助金（今治市）",
+      "summary": "愛媛県外に住み、今治市に移住相談をした人と同行者1名の宿泊費を、1人1泊5,000円まで（年度内6泊まで）補助する。（今治市の公式ページの記載。最新の要件と受付状況は今治市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.imabari.ehime.jp/shimanamis/otamesi/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35201-00",
+      "scope": "municipality",
+      "municipality": "35201",
+      "category": "housing",
+      "title": "住宅取得支援事業補助金（下関市）",
+      "summary": "市内で自ら住む住宅を建築または購入する人に補助する。額は地域区分に応じて決まり、上限は地域により50万〜200万円。市外からの転入などで下関駅周辺地区へ住む場合は、中学生以下の子がいる世帯や三世代同居・近居への加算がある。市の交付決定前の契約は対象外。（下関市の公式ページの記載。最新の要件と受付状況は下関市に確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.shimonoseki.lg.jp/soshiki/70/134729.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35201-01",
+      "scope": "municipality",
+      "municipality": "35201",
+      "category": "moving",
+      "title": "定住奨励金（豊浦・豊田・豊北・蓋井島・六連島）（下関市）",
+      "summary": "定住する意思のある市外の人が、豊浦・豊田・豊北の各総合支所管内または蓋井島・六連島で住宅を新築・購入・増築・賃借し、6か月以上住んだ場合に1世帯10万円を支給する。同じ地域で第3子以降を出産し6か月以上育てた場合は子1人につき20万円を支給する。（下関市の公式ページの記載。最新の要件と受付状況は下関市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.shimonoseki.lg.jp/soshiki/6/1048.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44206-00",
+      "scope": "municipality",
+      "municipality": "44206",
+      "category": "moving",
+      "title": "移住応援給付金（県外移住者）（臼杵市）",
+      "summary": "5年以上市外に住んでいた人が県外から移住し、5年以上の定住と自治会加入を誓約するとき、20万円を支給する。若年夫婦（40歳以下）世帯は30万円、子育て（中学生以下）世帯は40万円、子が3人以上なら50万円。転入から1年以内に申請し、事前の移住者登録が必要。県内からの移住者には引越費用の補助（10万円以内、子育て世帯20万円以内）がある。（臼杵市の「令和8年度 臼杵市移住・定住支援制度一覧」の記載。最新の要件と受付状況は臼杵市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.usuki.oita.jp/docs/2015040900102/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44206-01",
+      "scope": "municipality",
+      "municipality": "44206",
+      "category": "housing",
+      "title": "定住促進住宅取得補助金（臼杵市）",
+      "summary": "移住者が市内で住宅を新築または購入（新築・中古）するとき、費用の10分の1を100万円以内で補助する。契約後すぐの申請が必要で、転入後の申請は不可。（臼杵市の「令和8年度 臼杵市移住・定住支援制度一覧」の記載。最新の要件と受付状況は臼杵市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.usuki.oita.jp/docs/2015040900102/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44206-02",
+      "scope": "municipality",
+      "municipality": "44206",
+      "category": "housing",
+      "title": "若年・子育て世帯家賃補助金（臼杵市）",
+      "summary": "1年以上市外に住んでいた移住者のうち、30歳以下の単身者と40歳以下の夫婦には家賃の2分の1を月1万5,000円以内で最長24か月、中学生以下の子がいる世帯には最長36か月補助する。空き家バンク物件も対象。（臼杵市の「令和8年度 臼杵市移住・定住支援制度一覧」の記載。最新の要件と受付状況は臼杵市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "young",
+        "with-children"
+      ],
+      "source_url": "https://www.city.usuki.oita.jp/docs/2015040900102/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44206-03",
+      "scope": "municipality",
+      "municipality": "44206",
+      "category": "housing",
+      "title": "Uターン支援住宅改修補助金（臼杵市）",
+      "summary": "5年以上市外に住んでいたUターン者が、1年以上空き家になっている実家などを改修する費用の2分の1を50万円以内で補助する。工事着工前の申請が必要。（臼杵市の「令和8年度 臼杵市移住・定住支援制度一覧」の記載。最新の要件と受付状況は臼杵市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.usuki.oita.jp/docs/2015040900102/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44206-04",
+      "scope": "municipality",
+      "municipality": "44206",
+      "category": "other",
+      "title": "新婚生活応援事業（臼杵市）",
+      "summary": "双方が40歳以下の新婚世帯に、仲介手数料（5万円以内）と引越費用（5万円以内）を補助し、家賃の2分の1を月3万円以内で最長24か月（子育て新婚世帯は36か月）補助する。結婚祝い品として商品券3万円分も贈る。（臼杵市の「令和8年度 臼杵市移住・定住支援制度一覧」の記載。最新の要件と受付状況は臼杵市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.usuki.oita.jp/docs/2015040900102/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43210-00",
+      "scope": "municipality",
+      "municipality": "43210",
+      "category": "housing",
+      "title": "子育て世帯移住支援事業補助金（菊池市）",
+      "summary": "令和5年4月以降に未就学児と一緒に転入し、市内に住宅を新築・購入した世帯に、未就学児1人なら30万円、2人以上なら40万円を交付する。旭志地域に転入した場合は30万円を加算する。転入前1年以上市外に住んでいたことなどが条件。（菊池市の公式ページの記載。最新の要件と受付状況は菊池市に確認すること）",
+      "max_amount_yen": 700000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kikuchi.lg.jp/iju/article/view/1329/3806.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43210-01",
+      "scope": "municipality",
+      "municipality": "43210",
+      "category": "housing",
+      "title": "移住定住推進事業奨励金（菊池市）",
+      "summary": "市の空き家バンクで空き家を購入した人や、空き地を購入して住宅を新築した人に、現金15万円と市内共通商品券5万円分を交付する。（菊池市の公式ページの記載。最新の要件と受付状況は菊池市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kikuchi.lg.jp/iju/article/view/1329/724.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43210-02",
+      "scope": "municipality",
+      "municipality": "43210",
+      "category": "housing",
+      "title": "空き家改修補助金（菊池市）",
+      "summary": "市の空き家バンクで空き家を購入した40歳以下の人が改修や補修をするとき、費用の3分の2を30万円を上限に補助する。（菊池市の公式ページの記載。最新の要件と受付状況は菊池市に確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.kikuchi.lg.jp/iju/article/view/1329/724.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43210-03",
+      "scope": "municipality",
+      "municipality": "43210",
+      "category": "work",
+      "title": "まちなか出店応援補助金（菊池市）",
+      "summary": "市内の対象区域で空き店舗や空き地を使って新しく出店する事業者に、店舗の建設・改修費の4分の3以内を300万円を上限に補助する（グルメ菊池認定店は30万円加算）。（菊池市の公式ページの記載。最新の要件と受付状況は菊池市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.kikuchi.lg.jp/iju/article/view/1329/724.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-04213-00",
+      "scope": "municipality",
+      "municipality": "04213",
+      "category": "housing",
+      "title": "空き家リフォーム助成事業（栗原市）",
+      "summary": "空き家バンクで空き家を購入または3年以上借りた、転入3年未満の人（転入前3年は市外）がリフォームするとき、費用の2分の1を70万円を上限に助成する。着工の14日前までに申請する。（栗原市の公式ページの記載。最新の要件と受付状況は栗原市に確認すること）",
+      "max_amount_yen": 700000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.kuriharacity.jp/welcome/050/010/PAGE000000000000000378.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-04213-01",
+      "scope": "municipality",
+      "municipality": "04213",
+      "category": "housing",
+      "title": "若者定住促進助成事業（栗原市）",
+      "summary": "市内へ転入して住宅を取得した人や、多世代同居のために住宅を取得した40歳以下の人に、借入金の一部を年度ごとに20万円を上限に最長3年間助成する。（栗原市の公式ページの記載。最新の要件と受付状況は栗原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.kuriharacity.jp/welcome/050/030/PAGE000000000000000371.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44211-00",
+      "scope": "municipality",
+      "municipality": "44211",
+      "category": "housing",
+      "title": "うさ暮らし定住支援事業（空き家の購入）（宇佐市）",
+      "summary": "大分県外からの移住者が空き家を購入するとき費用の10分の1を100万円まで補助する。子育て世帯は購入費の2分の1で、県外移住者100万円、市外移住者50万円が上限。5年以上の定住が条件。（宇佐市の公式ページの記載。最新の要件と受付状況は宇佐市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.usa.oita.jp/soshiki/23/93.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44211-01",
+      "scope": "municipality",
+      "municipality": "44211",
+      "category": "housing",
+      "title": "うさ暮らし定住支援事業（空き家改修・家財処分）（宇佐市）",
+      "summary": "移住者が空き家を改修する費用の3分の2を、県外移住者100万円・市外移住者50万円を上限に補助する。賃貸の空き家の家財道具処分は県外移住者15万円・市外移住者10万円が上限。（宇佐市の公式ページの記載。最新の要件と受付状況は宇佐市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.usa.oita.jp/soshiki/23/93.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44211-02",
+      "scope": "municipality",
+      "municipality": "44211",
+      "category": "moving",
+      "title": "うさ暮らし定住支援事業（移住奨励金）（宇佐市）",
+      "summary": "大分県外から移住して住宅を取得した人、または民間賃貸住宅や空き家を借りた人に、移住奨励金20万円を交付する。世帯構成などにより加算がある。（宇佐市の公式ページの記載。最新の要件と受付状況は宇佐市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.usa.oita.jp/soshiki/23/93.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44211-03",
+      "scope": "municipality",
+      "municipality": "44211",
+      "category": "work",
+      "title": "うさ暮らし定住支援事業（起業支援）（宇佐市）",
+      "summary": "移住者が市内で起業するとき、経費の2分の1を県外移住者100万円・市外移住者50万円を上限に補助する。（宇佐市の公式ページの記載。最新の要件と受付状況は宇佐市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.usa.oita.jp/soshiki/23/93.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28209-00",
+      "scope": "municipality",
+      "municipality": "28209",
+      "category": "housing",
+      "title": "定住促進事業補助金（住宅改修・引越し）（豊岡市）",
+      "summary": "移住者が移住ポータル「飛んでるローカル豊岡」に載っている物件を協力不動産業者の仲介で購入または賃借するとき、改修などの費用の3分の2を100万円を上限に補助する。事業開始前の申請が必要で、5年以上の定住が条件。（豊岡市の公式ページの記載。最新の要件と受付状況は豊岡市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.toyooka.lg.jp/kurashi/1019537/teiju/1004858.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28209-01",
+      "scope": "municipality",
+      "municipality": "28209",
+      "category": "trial",
+      "title": "移住促進支援補助金（下見の宿泊・航空・レンタカー）（豊岡市）",
+      "summary": "移住を目的に豊岡市を訪れる市外の人に、市内の宿泊費（大人1人1泊2,000円まで、年4泊）、但馬空港発着便の航空運賃（片道4,000円、年4回）、市内事業者のレンタカー代（1日3,000円、年6日）を補助する。滞在中に市職員などとの面談が必要。（豊岡市の公式ページの記載。最新の要件と受付状況は豊岡市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.toyooka.lg.jp/kurashi/1019537/teiju/1004859.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44208-00",
+      "scope": "municipality",
+      "municipality": "44208",
+      "category": "moving",
+      "title": "移住応援給付金（竹田市）",
+      "summary": "5年以上住んだ県外から竹田市へ移住した世帯に20万円を支給する（令和7年4月以降の移住）。18歳以上39歳以下の世帯員がいれば10万円、18歳未満の世帯員がいれば1人10万円（2人まで）を加算する（この2つの加算は併用不可）。移住から1年以内に申請し、5年を超える定住と自治会加入が条件。（竹田市の公式ページの記載。最新の要件と受付状況は竹田市に確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.taketa.oita.jp/soshiki/machimirai/iju/5698.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32209-00",
+      "scope": "municipality",
+      "municipality": "32209",
+      "category": "housing",
+      "title": "子育て世帯定住宅地購入補助金（雲南市）",
+      "summary": "夫婦のどちらかが40歳未満の世帯か中学生以下の子がいる世帯が、住宅を建てるための宅地（100万円以上）を購入するとき、最大100万円を補助する。令和8年度は予算枠に達して受付を終えたが、補正予算が可決されれば12月22日から受付を再開する予定。（雲南市の公式ページの記載。最新の要件と受付状況は雲南市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.unnan.shimane.jp/unnan/kurashi/sumai/teijuu/2020-0416-2045-63.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32209-01",
+      "scope": "municipality",
+      "municipality": "32209",
+      "category": "housing",
+      "title": "民間賃貸住宅家賃助成事業補助金（雲南市）",
+      "summary": "市外に住んで市内の事業所に勤める人（これから就職する人を含む）と、婚姻から1年以内の新婚世帯に、家賃の2分の1を月2万円（子育て世帯は月3万円）を上限に助成する。先着順。（雲南市の公式ページの記載。最新の要件と受付状況は雲南市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.unnan.shimane.jp/unnan/kurashi/sumai/teijuu/2019-0415-2050-28.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32209-02",
+      "scope": "municipality",
+      "municipality": "32209",
+      "category": "housing",
+      "title": "定住促進住宅の子育て世帯家賃減額（雲南市）",
+      "summary": "対象の市営住宅に新しく入居する、夫婦のどちらかが40歳未満の世帯か子がいる世帯の家賃を、最大3年間減額する（5,000円に加え、子1人につき減額あり）。（雲南市の公式ページの記載。最新の要件と受付状況は雲南市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.unnan.shimane.jp/unnan/kurashi/sumai/juutaku/housing02.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }
