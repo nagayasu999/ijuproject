@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "note": "自治体ごとの移住関連リンク。実際に開いて確認できたURLだけを書く（推測で埋めない）。空欄のキーは書かない。",
+  "links": [
+    {
+      "code": "20202",
+      "official_ijuu_url": "https://www.city.matsumoto.nagano.jp/site/matsumotogurashi/",
+      "akiya_bank_url": "https://matsumoto-akiyabank.jp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "code": "20217",
+      "official_ijuu_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/index.html",
+      "consultation_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/soudan/index.html",
+      "akiya_bank_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/akiya/akiyabank.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "code": "20220",
+      "consultation_url": "https://www.city.azumino.nagano.jp/soshiki/1008/",
+      "akiya_bank_url": "https://azumino-ijyu.jp/akiyabank/",
+      "verified_on": "2026-12-20"
+    }
+  ]
+}

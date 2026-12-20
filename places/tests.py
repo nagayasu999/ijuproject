@@ -45,6 +45,23 @@ class ImportTests(TestCase):
         # 県の保育士移住支援金は県内すべての自治体に出る
         self.assertTrue(karuizawa.applicable_programs().filter(key="nagano-hoikushi-ijuu-shienkin").exists())
 
+    def test_load_municipality_links(self):
+        call_command("import_municipalities", verbosity=0)
+        Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
+        call_command("load_municipality_links", verbosity=0)
+        m = Municipality.objects.get(code="20202")
+        self.assertEqual(m.akiya_bank_url, "https://matsumoto-akiyabank.jp/")
+        # JSON に書いていない項目は上書きしない
+        self.assertEqual(m.trial_stay_url, "https://example.com/keep")
+
+    def test_load_municipality_links_rejects_bad_url(self):
+        call_command("import_municipalities", verbosity=0)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump({"links": [{"code": "20202", "akiya_bank_url": "not a url"}]}, f)
+        with self.assertRaisesMessage(Exception, "URLでない"):
+            call_command("load_municipality_links", path=f.name, verbosity=0)
+        Path(f.name).unlink()
+
     def test_load_programs_rejects_unknown_target(self):
         bad = {"targets": [], "programs": [{
             "key": "x", "scope": "national", "category": "moving", "title": "t",

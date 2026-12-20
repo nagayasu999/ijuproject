@@ -1388,6 +1388,119 @@
       ],
       "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "matsumoto-akiyabank-kengai-kaishu",
+      "scope": "municipality",
+      "municipality": "20202",
+      "category": "housing",
+      "title": "松本市空き家バンク利活用促進事業補助金（県外移住者の改修費）",
+      "summary": "松本市空き家バンクの物件を契約した時点で長野県外に住所があり、契約後に松本市へ転入した人が対象。1年以上住む人のいない空き家の改修費を補助する（上限50万円）。5年以上住む見込みであること、市内の事業所に工事を頼むことなどが要件。契約から1年以内に申請し、予算に達した時点で受付終了。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.matsumoto.nagano.jp/site/benricho/3268.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "matsumoto-akiyabank-kosodate-kaishu",
+      "scope": "municipality",
+      "municipality": "20202",
+      "category": "housing",
+      "title": "松本市空き家バンク利活用促進事業補助金（子育て世帯の改修費）",
+      "summary": "松本市空き家バンクの物件を契約した時点で中学生以下の子がいる世帯が対象。居住部分の改修工事費（20万円以上）の2分の1以内を補助し、上限は中学生以下の子1人につき10万円（3人まで30万円）。5年以上住む見込みであること、市内の事業所に工事を頼むことなどが要件。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.matsumoto.nagano.jp/site/benricho/3268.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "matsumoto-akiyabank-shutoku",
+      "scope": "municipality",
+      "municipality": "20202",
+      "category": "housing",
+      "title": "松本市空き家バンク利活用促進事業補助金（取得費）",
+      "summary": "松本市空き家バンクに登録された空き家・住宅用地を購入する人が対象。契約時に18歳以上65歳未満で、5年以上住む見込みであることなどが要件。取得費の10分の1以内、上限15万円。用地の場合は取得から1年以内の着工が必要。",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.matsumoto.nagano.jp/site/benricho/3268.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "azumino-akiyabank-ijuusha",
+      "scope": "municipality",
+      "municipality": "20220",
+      "category": "housing",
+      "title": "安曇野市空き家バンク活用促進支援事業補助金（移住者支援）",
+      "summary": "安曇野市空き家バンクの物件を購入または賃借し、3年以上住む移住者が対象（市外在住、または転入から2年以内）。空き家バンク仲介事業者への仲介手数料と引越し費用の3分の1以内、上限10万円。工事などの着手前に申請が必要で、予算に達すると先着順で終了。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.azumino.nagano.jp/site/akiya/95901.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "azumino-ijuu-akiya-kaishu-youkoso",
+      "scope": "municipality",
+      "municipality": "20220",
+      "category": "housing",
+      "title": "安曇野市移住等空家改修利活用促進事業補助金（ようこそ。安曇野へ）",
+      "summary": "安曇野市外に1年以上住んでいた移住者が、安曇野市空き家バンクの戸建てを購入し、取得から2年以内に住民登録して10年以上住む場合の改修費補助。対象経費（10万円以上）の3分の2以内、上限60万円。着手の20日前までに申請が必要で、予算に達すると先着順で終了。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.azumino.nagano.jp/site/akiya/60633.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "azumino-ijuu-akiya-choki-taiken",
+      "scope": "municipality",
+      "municipality": "20220",
+      "category": "trial",
+      "title": "安曇野市移住等空家改修利活用促進事業補助金（長期体験。安曇野くらし）",
+      "summary": "移住者が安曇野市空き家バンクを通じて定期賃貸借で空き家を借り、1年以上（または契約終了まで）住む場合の改修費補助。DIYの資材購入も対象。対象経費（10万円以上）の3分の1以内、上限40万円。",
+      "max_amount_yen": 400000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.azumino.nagano.jp/site/akiya/60633.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
+    },
+    {
+      "key": "saku-remote-shinkansen-tsukin",
+      "scope": "municipality",
+      "municipality": "20217",
+      "category": "work",
+      "title": "佐久市リモートワーカー等新幹線通勤補助金",
+      "summary": "令和6年4月1日以降に佐久市へ転入し、転入日に50歳未満で、佐久平駅から北陸新幹線で東京圏の職場へ通勤する人が対象。通勤用乗車券の購入費から通勤手当を引いた額の2分の1以内を、1か月2万円を上限に連続24か月補助する。転入から3か月以内に認定申込みが必要。",
+      "max_amount_yen": null,
+      "targets": [
+        "telework",
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/shien/R8sinkansen_hojokin.html",
+      "verified_on": "2026-12-20",
+      "valid_until": "2027-03-31"
     }
   ]
 }
