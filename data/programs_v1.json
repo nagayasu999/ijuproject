@@ -46039,6 +46039,849 @@
       ],
       "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-00",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "housing",
+      "title": "若者等住宅取得奨励金（勝浦市）",
+      "summary": "夫婦のどちらかが39歳以下の世帯が、勝浦市内で300万円以上の住宅を新築または購入して住んだとき、1世帯40万円を交付する。若者夫婦が市外から転入した場合は20万円を加算する。空き家バンク登録物件なら年齢要件はかからない。住み始めて5年以上の定住が条件で、取得日か転居日の遅い方から180日以内に申請する。（勝浦市の公式ページの記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.katsuura.lg.jp/page/1263.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-01",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "housing",
+      "title": "若者等賃貸住宅入居奨励金（勝浦市）",
+      "summary": "夫婦のどちらかが39歳以下の世帯が、家賃月3万円以上の民間賃貸住宅に入居したとき、1世帯10万円を交付する。市外から転入した場合は10万円を加算する。空き家バンク登録物件なら年齢要件はかからない。2年以上の定住が条件で、転居から90日以内に申請する。（勝浦市の公式ページの記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.katsuura.lg.jp/page/1264.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-02",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "housing",
+      "title": "空き家流通促進補助金（リフォーム）（勝浦市）",
+      "summary": "空き家バンクで売買または賃貸の契約が成立した空き家に住むためのリフォーム費用の2分の1を、50万円を上限に補助する。物件の登録者と利用者のどちらも申請でき、工事に着手する前の申請が必要。空き家バンクに出すための家財処分費（2分の1、上限30万円）の補助もある。（勝浦市の公式ページの記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.katsuura.lg.jp/page/4261.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-03",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "other",
+      "title": "結婚新生活支援事業（勝浦市）",
+      "summary": "新婚世帯が勝浦市で暮らし始めるときの住宅取得費や家賃などを補助する。夫婦とも29歳以下の世帯と、39歳以下で住宅取得費を申請する世帯は60万円、それ以外の39歳以下の世帯は30万円。夫婦の所得合計500万円未満などの要件がある。掲載中の要件は令和7年度の婚姻分なので、今年度の実施を確認すること。（勝浦市の公式ページの記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.katsuura.lg.jp/page/4259.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-04",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "work",
+      "title": "空き店舗等活用起業補助金（勝浦市）",
+      "summary": "市内の空き店舗などを使って起業する人に、対象経費の2分の1を50万円を上限に補助する。店舗の改装費が120万円以上かかる場合は、別に25万円を加算する。勝浦市商工会と連携した支援。（勝浦市の公式ページの記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": 750000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.katsuura.lg.jp/page/1693.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-05",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "work",
+      "title": "通勤通学者特急券購入費補助（勝浦市）",
+      "summary": "市外の職場や学校へ通うために特急券を買った人に、利用した月の購入額の合計が1万円を超えた場合に、購入額の2分の1（上限2万円）を補助する。（千葉県夷隅地域の移住ガイドブック（2026年4月時点）の記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "telework",
+        "job-change"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/kc-isumi/ijuteiju/documents/guidebook2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12218-06",
+      "scope": "municipality",
+      "municipality": "12218",
+      "category": "childcare",
+      "title": "第2子以降の出産祝い金（勝浦市）",
+      "summary": "第2子に20万円、第3子以降に40万円の出産祝い金を支給する。（千葉県夷隅地域の移住ガイドブック（2026年4月時点）の記載。最新の要件と受付状況は勝浦市に確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.pref.chiba.lg.jp/kc-isumi/ijuteiju/documents/guidebook2026.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12238-00",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "housing",
+      "title": "ふるさと定住支援住宅取得費補助金（いすみ市）",
+      "summary": "39歳以下の若年世帯か18歳以下の子がいる世帯が、市内で住宅を新築または購入して10年以上住む場合に補助する。新築は令和8年6月30日までの契約で若年世帯80万円・子育て世帯100万円、7月1日以降の契約は市内業者で60万円・80万円、市外業者で40万円・60万円。中古住宅は建物価格の10分の1で上限80万円（7月以降は60万円）。申請前に電話で要件を確認する。（いすみ市の公式ページの記載。最新の要件と受付状況はいすみ市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "young",
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.isumi.lg.jp/soshikikarasagasu/kikakuseisakuka/iju_sogyoshienshitsu/6349.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12238-01",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "trial",
+      "title": "お試し居住（いすみ市）",
+      "summary": "いすみ市への移住を考えている人が、1週間（最大6泊7日）1組2万円で市内に滞在して暮らしを試せる。滞在が1週間に満たなくても料金は同じ。（いすみ市の公式ページの記載。最新の要件と受付状況はいすみ市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.isumi.lg.jp/soshikikarasagasu/kikakuseisakuka/iju_sogyoshienshitsu/7031.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12238-02",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "other",
+      "title": "結婚新生活支援事業（いすみ市）",
+      "summary": "新婚世帯の住宅取得費・家賃・引越費用などを補助する。上限は最大60万円（年齢などの区分により30万円）で、夫婦の所得合計500万円未満などの要件がある。（いすみ市の公式ページの記載。最新の要件と受付状況はいすみ市に確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.isumi.lg.jp/soshikikarasagasu/child_care/kosodateshienshitsu/2/3/1001.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12238-03",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "work",
+      "title": "小規模事業者等創業支援事業補助金（いすみ市）",
+      "summary": "市内で創業する小規模事業者などに、国の持続化補助金の対象経費から国の補助額を引いた額の2分の1を、50万円を上限に補助する。（いすみ市の公式ページの記載。最新の要件と受付状況はいすみ市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.isumi.lg.jp/soshikikarasagasu/suisanshokoka/shigoto_sangyo/1/5714.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12238-04",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "childcare",
+      "title": "ハッピーバース応援事業（いすみ市）",
+      "summary": "いすみ市で出産したとき、子ども1人につき7万円を支給する。（いすみ市の公式ページの記載。最新の要件と受付状況はいすみ市に確認すること）",
+      "max_amount_yen": 70000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.isumi.lg.jp/soshikikarasagasu/kenkokoreishashienka/kenkozukurihan/2/2/6110.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12238-05",
+      "scope": "municipality",
+      "municipality": "12238",
+      "category": "childcare",
+      "title": "小中学校の給食費補助（いすみ市）",
+      "summary": "市内の小中学校の給食費を全額補助している（令和4年10月から、令和8年度も継続）。市外の学校に通う場合も、その学校の給食費を補助する。市内の学校給食には市内産の有機米が使われている。毎年度の申請が必要。（いすみ市の公式ページの記載。最新の要件と受付状況はいすみ市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.isumi.lg.jp/isumi_kosodate/kosodate_joho/teate_josei/4702.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-00",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "housing",
+      "title": "空き家利用促進奨励金（改修費補助）（大多喜町）",
+      "summary": "空き家バンクに登録された空き家を買う人や借りて住む人（貸主も可）が、町内業者に100万円以上の改修工事を頼むとき、費用の3分の1を100万円を上限に補助する。工事着手前の申請が必要で、購入者は3年以上の居住が条件。住宅リフォーム奨励金とは併用できない。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kikaku/3/1/2/2/2661.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-01",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "housing",
+      "title": "空き家家財道具等撤去費補助金（大多喜町）",
+      "summary": "空き家バンク登録物件に残った家財道具の撤去を専門業者に頼む費用の2分の1を、20万円を上限に補助する。撤去前の申請が必要で、利用者は3年以上住むことが条件。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kikaku/3/1/2/2/2661.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-02",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "housing",
+      "title": "住宅取得奨励金（大多喜町）",
+      "summary": "町内で新築住宅を取得した人に30万円を交付する。町内の建設業者が建てた場合に30万円、世帯全員が町外からの転入者の場合に20万円、申請者か配偶者が45歳以下の場合に20万円をそれぞれ加算する。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kensetu/1/1/2/864.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-03",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "housing",
+      "title": "住宅リフォーム奨励金（大多喜町）",
+      "summary": "20万円以上のリフォーム工事に対し、工事金額の10分の1を20万円を上限に交付する。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kensetu/1/1/3/893.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-04",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "other",
+      "title": "結婚新生活支援事業補助金（大多喜町）",
+      "summary": "結婚を機に新生活を始める世帯の住宅取得・賃貸・リフォーム・引越費用を、最大60万円（区分により30万円）補助する。夫婦の所得合計500万円未満などの要件がある。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kikaku/2/1/3/817.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-05",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "work",
+      "title": "起業創業支援事業補助金（大多喜町）",
+      "summary": "町内で起業・創業する人に、対象経費の2分の1を75万円を上限に補助する。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 750000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/shouko_kanko/3/1/1/2/680.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-06",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "childcare",
+      "title": "出産祝金（大多喜町）",
+      "summary": "新生児1人につき10万円の出産祝金を支給する。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kennkou_fukushi/3/1/1/8/617.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-07",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "childcare",
+      "title": "不妊治療費助成（大多喜町）",
+      "summary": "不妊治療は1年度あたり1人15万円、不育治療は1回の妊娠につき10万円を上限に助成する。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kennkou_fukushi/3/1/1/8/656.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12441-08",
+      "scope": "municipality",
+      "municipality": "12441",
+      "category": "childcare",
+      "title": "東京線高速バス通学費補助（大多喜町）",
+      "summary": "町内に住む学生が通学・進学・就職のために勝浦〜東京駅間の高速バスを使うとき、運賃の2分の1以内を補助する。利用月の翌月末までに申請する。（大多喜町の公式ページの記載。最新の要件と受付状況は大多喜町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.otaki.chiba.jp/soshiki/kikaku/2/1/5/2/699.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12443-00",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "housing",
+      "title": "町内就業者家賃支援事業補助金（御宿町）",
+      "summary": "御宿町に住んで農業・漁業・商工業などに就業する人に、家賃から住宅手当を引いた額の3分の1を、月2万円を上限に最大2年間補助する（1世帯2年間で最大48万円）。（御宿町の公式ページの記載。最新の要件と受付状況は御宿町に確認すること）",
+      "max_amount_yen": 480000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.onjuku.chiba.jp/sub4/1/25.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12443-01",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "work",
+      "title": "起業創業等支援事業補助金（御宿町）",
+      "summary": "町内の空き家・空き店舗を活用して新たに事業を始める人に、補助対象経費の2分の1を30万円を上限に補助する。（御宿町の公式ページの記載。最新の要件と受付状況は御宿町に確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.onjuku.chiba.jp/sub4/1/91.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12443-02",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "housing",
+      "title": "空き家家財道具等処分補助金（御宿町）",
+      "summary": "空き家の家財道具の処分やハウスクリーニングの費用の2分の1を、20万円を上限に補助する。空き家を買って町外から転入し5年以上住む人も対象（転入または購入から6か月以内）。処分前の申請が必要。（御宿町の公式ページの記載。最新の要件と受付状況は御宿町に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.onjuku.chiba.jp/sub5/1/31.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12443-03",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "childcare",
+      "title": "出産育児祝金（御宿町）",
+      "summary": "子どもを出産した人またはその配偶者に、祝金10万円を支給する。（御宿町の公式ページの記載。最新の要件と受付状況は御宿町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.onjuku.chiba.jp/sub2/2/3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12443-04",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "childcare",
+      "title": "不妊治療費等助成（御宿町）",
+      "summary": "不妊治療などの費用を、1申請者・1年度あたり15万円（治療の種類により10万円）を上限に助成する。（御宿町の公式ページの記載。最新の要件と受付状況は御宿町に確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.onjuku.chiba.jp/sub2/8/36.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12443-05",
+      "scope": "municipality",
+      "municipality": "12443",
+      "category": "childcare",
+      "title": "高校生通学定期券購入費補助（御宿町）",
+      "summary": "町内から高校などへ通う生徒の、鉄道・路線バスの通学定期券購入額の30％を補助する。購入日から6か月以内に申請する。（御宿町の公式ページの記載。最新の要件と受付状況は御宿町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.onjuku.chiba.jp/sub3/1/28.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-00",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "housing",
+      "title": "子育て世帯マイホーム取得支援事業費補助金（北杜市）",
+      "summary": "中学生以下の子どもがいる世帯（親の年齢制限なし）か39歳以下の夫婦世帯が市内で住宅を取得するとき、新築・建売住宅の購入は最大150万円、中古住宅の購入は最大100万円を補助する。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "with-children",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-01",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "housing",
+      "title": "空き家バンク活用促進リフォーム費等補助金（北杜市）",
+      "summary": "空き家バンクに登録した物件の所有者と、借りる人または買う人を対象に、家財道具の処分やリフォームの経費を最大150万円補助する。対象者や用途により条件が異なる。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-02",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "trial",
+      "title": "お試し住宅（北杜市）",
+      "summary": "市営住宅の一室を、移住に向けた滞在拠点として2泊3日から7泊8日まで利用できる。利用料は免除。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-03",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "housing",
+      "title": "就業者向け定住促進住宅・子育て支援住宅（北杜市）",
+      "summary": "給与所得のある就業者向けの定住促進住宅（3LDK・月48,000円の例）や、子育てにやさしい仕様の子育て支援住宅（2LDK・月36,000円の例）を市営で用意している。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "job-change"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-04",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "work",
+      "title": "創業促進支援事業費補助金（北杜市）",
+      "summary": "市内で新たに事業を始める個人または法人に、事業開始に必要な経費や空き店舗の賃借料の一部を補助する。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-05",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "work",
+      "title": "奨学金返還支援事業助成金（北杜市）",
+      "summary": "市内に住んで働いている人や求職者が返還している奨学金（利息相当額を含む）の一部または全部を助成する。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "job-change"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-06",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "other",
+      "title": "結婚新生活支援補助金（北杜市）",
+      "summary": "令和8年1月から令和9年2月までに婚姻届を出した40歳未満の夫婦に、住宅の家賃や引越し費用を補助する（令和8年度の事業）。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-07",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "childcare",
+      "title": "保育料・副食費と学校給食費の無料化（北杜市）",
+      "summary": "国の無償化の対象外になる0歳から2歳の保育料を無料にし、全園児の副食費も無料・補助している。市内17校の小中学校の給食費も無償（甲陵中学校を除く）。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-19209-08",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "childcare",
+      "title": "子育て応援入学祝金（北杜市）",
+      "summary": "市内に住む小学校1年生の保護者などに、児童1人あたり10万円を支給する。（北杜市の「令和8年度版 北杜市支援制度一覧」の記載。最新の要件と受付状況は北杜市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.hokuto.yamanashi.jp/img/ijyuteijyu/hokuto_shien.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-00",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "ハッピーマイホーム新築応援金（豊後高田市）",
+      "summary": "市内で住宅を新築または購入（中古も可）した人に応援金を交付する。基本額は10万円で、市外から転入する人は20万円になり、条件に当てはまるごとに加算される。県外在住者が0円空き家を買って建て替える場合は最大100万円の対象になることがある。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young",
+        "with-children"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1927.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-01",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "土地代無料の定住促進住宅団地（第2期真玉住宅団地）（豊後高田市）",
+      "summary": "50歳未満か15歳未満の子がいる、市外在住または転入5年未満の人が住宅を建てるための無償宅地。第2期の44区画（約100坪）を整備中で、令和9年5月ごろ予約受付を始める予定。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1558.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-02",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "ムーブイン就労家賃支援応援金（豊後高田市）",
+      "summary": "市外から転入して民間賃貸に入居し、事業所などに勤める人に、年間家賃の2分の1を1回限りで交付する。上限は大分県外からの転入者10万円、県内からの転入者5万円。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1928.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-03",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "空き家リフォーム事業（豊後高田市）",
+      "summary": "空き家バンクで入居が決まった物件の所有者か利用者が市内業者で改修する費用の2分の1（上限40万円）を補助する。不要物の撤去（上限10万円）、仏壇等の撤去（上限5万円）、入居決定後のハウスクリーニング（上限3万円）も対象。着工前の申請が必要。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1648.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-04",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "空き家DIY奨励金（豊後高田市）",
+      "summary": "空き家バンク物件の入居者や購入者が自分で改修するときの原材料費（木材のみ、市内で購入）を、10万円を上限に奨励金として交付する。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/17069.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-05",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "空き家バンク仲介手数料助成（豊後高田市）",
+      "summary": "空き家バンクの物件を市内の不動産業者の仲介で借りたり買ったりするときの仲介手数料を、5万円を上限に助成する。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1721.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-06",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "housing",
+      "title": "お帰りなさい住宅改修事業（豊後高田市）",
+      "summary": "進学や就職で市外に出ていた市内出身者がUターンして市内の住宅を改修するとき、費用の2分の1を40万円を上限に補助する。市内業者による工事で、交付決定後の着工が条件。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1691.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-07",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "moving",
+      "title": "子育て世代いらっしゃい引越し応援事業（豊後高田市）",
+      "summary": "18歳未満の子を育てる市外の世帯（妊娠中を含む）が引越し業者を使って転入したとき、引越し代の実費を10万円を上限に助成する。転入から1年以内の申請で、5年以上住むことが条件。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1608.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-08",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "moving",
+      "title": "ウェルカム未来の高田っ子応援金（豊後高田市）",
+      "summary": "大分県外から転入した子育て世帯に10万円、その祖父母世帯に2万5,000円を交付する。転入から1年以内で、5年以上の定住を誓約することが条件。転勤による転入は対象外。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/2029.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-09",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "moving",
+      "title": "愛ターンお婿さん奨励金（豊後高田市）",
+      "summary": "妻の実家が市内にあり、大分県外からIターンで転入した夫（夫婦のどちらかが50歳未満）に10万円を交付する。子どもを連れて転入する場合は商品券1万円分を加える。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/2285.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-10",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "other",
+      "title": "新婚生活応援金（豊後高田市）",
+      "summary": "婚姻届の提出から1年以内に市内に住み、2年以上住むことを誓約した夫婦（どちらかが50歳未満）に10万円を交付する。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/1718.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-11",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "trial",
+      "title": "半住半旅 田舎暮らし体験プラン（豊後高田市）",
+      "summary": "移住を考えている人向けの宿泊プラン。コテージ（6泊7日で1棟18,500円など、最大14日間）や農村民泊（1泊2食3,000円）に泊まりながら、空き家バンク物件を見学する。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/43457.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-12",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "trial",
+      "title": "空き家見学のレンタカー費用奨励（豊後高田市）",
+      "summary": "空き家バンクの利用登録者が物件見学のためにレンタカーを使った場合、見学した日1日につき2,500円（最大4日）を交付する。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 10000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/5/2025.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-13",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "work",
+      "title": "新規就農者の研修支援（家賃助成・生活支援金・自立支援）（豊後高田市）",
+      "summary": "市外から移住して市認定の農家で長期研修を受ける49歳以下の人に、研修中の家賃の半額（月2万5,000円まで、最長2年）と1年目の生活支援金月2万5,000円を出す。研修後の営農開始時には初期費用として20万円を交付する。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/15/1918.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44209-14",
+      "scope": "municipality",
+      "municipality": "44209",
+      "category": "childcare",
+      "title": "子育て応援誕生祝い金・入学祝い金（豊後高田市）",
+      "summary": "子どもの誕生時に最大200万円の誕生祝い金を、小・中・高校の入学時に各5万円の入学祝い金を支給する。高校生までの医療費・給食費・保育料なども無料にしている。（豊後高田市の公式ページの記載。最新の要件と受付状況は豊後高田市に確認すること）",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.bungotakada.oita.jp/soshiki/4/2381.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38206-00",
+      "scope": "municipality",
+      "municipality": "38206",
+      "category": "housing",
+      "title": "移住者住宅改修支援事業費補助金（西条市）",
+      "summary": "令和3年4月以降に県外から移住した働き手世帯か子育て世帯が、空き家バンク等で買った一戸建てを改修する費用の3分の2を補助する。上限は働き手世帯100万円、子育て世帯400万円。家財道具の搬出等は3分の2で上限20万円。令和8年度の受付は12月1日までで、事前に移住推進課へ相談が必要。（西条市の公式ページの記載。最新の要件と受付状況は西条市に確認すること）",
+      "max_amount_yen": 4000000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/iju-kaisyushien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38206-01",
+      "scope": "municipality",
+      "municipality": "38206",
+      "category": "work",
+      "title": "UIJターン保育士支援事業（西条市）",
+      "summary": "県外から移住して市内の保育所などで保育士として働く人に、引越し費用・住宅の賃借費用・生活用品の購入費を20万円以内で補助する（県と市の連携事業、令和8年度分の申請は令和9年3月30日必着）。（西条市の公式ページの記載。最新の要件と受付状況は西条市に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.saijo.ehime.jp/soshiki/hoikuyochien/hoikushishien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38206-02",
+      "scope": "municipality",
+      "municipality": "38206",
+      "category": "trial",
+      "title": "無料アテンドサービス（西条市）",
+      "summary": "移住を考えている市外の人を、市職員がコンシェルジュとして希望に合わせて市内を案内する。移住相談員や先輩移住者の話も聞ける。希望日の14日前までに申し込む。施設使用料や食事代は自己負担。（西条市の公式ページの記載。最新の要件と受付状況は西条市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/iju-service.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12205-00",
+      "scope": "municipality",
+      "municipality": "12205",
+      "category": "housing",
+      "title": "移住定住促進助成金（転入子育て世帯の家賃助成）（館山市）",
+      "summary": "中学3年生以下の子がいる世帯が館山市に転入し、市内の民間賃貸住宅に住む場合、家賃の2分の1を月2万円を上限に、年度内最大12か月分助成する。転入から1年以内で、市の移住相談窓口で相談したことが条件。鴨川市・南房総市・鋸南町からの転入は対象外。（館山市の公式ページの記載。最新の要件と受付状況は館山市に確認すること）",
+      "max_amount_yen": 240000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.tateyama.chiba.jp/shoukan/page100249.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-12234-00",
+      "scope": "municipality",
+      "municipality": "12234",
+      "category": "housing",
+      "title": "移住子育て世帯家賃補助事業（南房総市）",
+      "summary": "中学3年生以下の子と親が同居する世帯が南房総市に転入して民間賃貸住宅に住む場合、家賃の2分の1を最大2年間補助する。1年目は月2万円まで（最大24万円）、2年目は月1万円まで（最大12万円）。転入から1年以内に申請し、申請前に企画政策課へ相談する。館山市・鴨川市・鋸南町からの転入は対象外。（南房総市の公式ページの記載。最新の要件と受付状況は南房総市に確認すること）",
+      "max_amount_yen": 360000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.minamiboso.chiba.jp/0000020142.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }

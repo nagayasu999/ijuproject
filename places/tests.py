@@ -197,6 +197,17 @@ class ImportTests(TestCase):
         self.assertGreater(listed.count(), 25)
         self.assertFalse(listed.exclude(municipality__prefecture__code="19").exists())
 
+    def test_bundled_municipal_site_programs(self):
+        # 市町村の公式サイトから1つずつ埋めた制度（key は muni-<code>-NN）
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="muni-")
+        self.assertGreater(listed.count(), 50)
+        self.assertFalse(listed.filter(source_url="").exists())
+        p = SupportProgram.objects.get(key="muni-38206-00")
+        self.assertEqual(p.municipality.code, "38206")
+        self.assertEqual(p.max_amount_yen, 4000000)
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
