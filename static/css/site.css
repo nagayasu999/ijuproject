@@ -161,8 +161,15 @@ table.compare tbody tr:last-child th,table.compare tbody tr:last-child td{border
 .map-wrap{position:relative}
 #map{height:68vh;min-height:440px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#eef0ea;box-shadow:var(--shadow)}
 .map-legend{position:absolute;left:12px;bottom:30px;background:rgba(255,255,255,.95);border:1px solid var(--line-soft);border-radius:10px;padding:8px 12px;font-size:12px;line-height:1.8;box-shadow:var(--shadow)}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.45rem;vertical-align:-1px}
-.dot.c0{background:#9aa5a8;opacity:.55}.dot.c1{background:#8cc9b8}.dot.c3{background:#3f9c86}.dot.c6{background:#1f5f52}
+.legend-title{margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-2)}
+.map-legend ul{list-style:none;margin:0;padding:0}
+.map-legend li{display:flex;align-items:center;height:24px}
+.dot{display:inline-block;border-radius:50%;margin-right:10px;border:2px solid #fff;box-shadow:0 0 0 1px rgba(26,24,20,.15)}
+.legend-swatch{width:22px;display:inline-flex;justify-content:center}
+.dot.d6{width:18px;height:18px;background:#7A1F3D;margin-left:0}
+.dot.d3{width:15px;height:15px;background:#C8562D;margin-left:1.5px;margin-right:11.5px}
+.dot.d1{width:12px;height:12px;background:#E3A23B;margin-left:3px;margin-right:13px}
+.dot.d0{width:7px;height:7px;background:#fff;border:1px solid #8a8478;box-shadow:none;margin-left:5.5px;margin-right:15.5px}
 .note{color:var(--muted);font-size:13px;margin-top:10px}
 .rank{padding-left:1.4rem;columns:2;column-gap:40px}
 .rank li{padding:4px 0;break-inside:avoid}
