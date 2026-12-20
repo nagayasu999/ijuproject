@@ -34,3 +34,11 @@ button.link{background:none;color:var(--muted);padding:0;font-size:.8rem;text-de
 table.compare{border-collapse:collapse;background:#fff;min-width:100%}
 table.compare th,table.compare td{border:1px solid var(--line);padding:.6rem;text-align:left;vertical-align:top}
 .site-footer{max-width:1080px;margin:2rem auto;padding:0 1.2rem;color:var(--muted);font-size:.8rem}
+.map-wrap{position:relative}
+#map{height:70vh;min-height:420px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#eef2f1}
+.map-legend{position:absolute;left:10px;bottom:28px;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:8px;padding:.4rem .7rem;font-size:.8rem;line-height:1.6}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.4rem;vertical-align:middle}
+.dot.c0{background:#9aa5a8;opacity:.55}.dot.c1{background:#8cc9b8}.dot.c3{background:#3f9c86}.dot.c6{background:#1f5f52}
+.note{color:var(--muted);font-size:.85rem}
+.rank{padding-left:1.4rem}
+.maplibregl-popup-content{font-family:inherit;font-size:.9rem;line-height:1.6}

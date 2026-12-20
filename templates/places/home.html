@@ -10,7 +10,7 @@
     <input type="search" name="q" placeholder="キーワード（例: 空き家、子育て）">
     <button type="submit">探す</button>
   </form>
-  <p class="stat">登録済みの支援制度: {{ program_count }}件</p>
+  <p class="stat">登録済みの支援制度: {{ program_count }}件 ・ <a href="{% url 'places:map' %}">地図で見る</a></p>
 </section>
 {% if recent_programs %}
 <section>

@@ -113,3 +113,10 @@ if not DEBUG:
 
 # 比較リストに入れられる自治体の上限
 COMPARE_LIMIT = 4
+
+# 地図の背景タイル（既定は国土地理院の淡色地図。APIキー不要・出典表示が必要）
+MAP_TILE_URL = os.environ.get("MAP_TILE_URL", "https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png")
+MAP_TILE_ATTRIBUTION = os.environ.get(
+    "MAP_TILE_ATTRIBUTION",
+    '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a>',
+)

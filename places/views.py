@@ -3,7 +3,8 @@ from collections import OrderedDict
 from django.conf import settings
 from django.contrib import messages
 from django.core.paginator import Paginator
-from django.db.models import Count, Q
+from django.db.models import Count, Max, Q
+from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
 
@@ -131,3 +132,63 @@ def compare(request):
             cells.append({"count": len(progs), "max_amount": max(amounts) if amounts else None})
         rows.append({"label": label, "cells": cells})
     return render(request, "places/compare.html", {"munis": ordered, "rows": rows})
+
+
+def map_view(request):
+    return render(
+        request,
+        "places/map.html",
+        {
+            "categories": SupportProgram.Category.choices,
+            "targets": Target.objects.all(),
+            "tile_url": settings.MAP_TILE_URL,
+            "tile_attribution": settings.MAP_TILE_ATTRIBUTION,
+        },
+    )
+
+
+def map_points(request):
+    """地図用: 全市区町村の代表点と、県・市区町村の独自制度の件数・上限額。
+
+    国の制度はどこでも同じなので件数に入れない（地図の色が全国一律になってしまう）。
+    """
+    qs = SupportProgram.objects.published().exclude(scope=SupportProgram.Scope.NATIONAL)
+    category = request.GET.get("category", "")
+    target = request.GET.get("target", "")
+    if category:
+        qs = qs.filter(category=category)
+    if target:
+        qs = qs.filter(targets__slug=target)
+    qs = qs.distinct()
+
+    def agg(rows, key):
+        return {r[key]: (r["n"], r["mx"]) for r in rows}
+
+    by_muni = agg(
+        qs.filter(scope=SupportProgram.Scope.MUNICIPALITY)
+        .order_by().values("municipality_id").annotate(n=Count("id", distinct=True), mx=Max("max_amount_yen")),
+        "municipality_id",
+    )
+    by_pref = agg(
+        qs.filter(scope=SupportProgram.Scope.PREFECTURE)
+        .order_by().values("prefecture_id").annotate(n=Count("id", distinct=True), mx=Max("max_amount_yen")),
+        "prefecture_id",
+    )
+    items = []
+    for m in Municipality.objects.filter(lat__isnull=False, lng__isnull=False).values(
+        "id", "code", "name", "lat", "lng", "prefecture_id", "akiya_bank_url"
+    ):
+        mn, mmx = by_muni.get(m["id"], (0, None))
+        pn, pmx = by_pref.get(m["prefecture_id"], (0, None))
+        amounts = [a for a in (mmx, pmx) if a]
+        items.append({
+            "code": m["code"],
+            "name": m["name"],
+            "lat": round(m["lat"], 5),
+            "lng": round(m["lng"], 5),
+            "count": mn + pn,
+            "local": mn,
+            "max": max(amounts) if amounts else None,
+            "akiya": bool(m["akiya_bank_url"]),
+        })
+    return JsonResponse({"items": items}, json_dumps_params={"ensure_ascii": False})

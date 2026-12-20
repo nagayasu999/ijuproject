@@ -149,6 +149,31 @@ class SiteTests(TestCase):
             self.assertContains(res, "1件まで")
         self.assertEqual(self.client.session["compare_codes"], ["02201"])
 
+    def test_map_page_and_points(self):
+        self.hakodate.lat, self.hakodate.lng = 41.77, 140.73
+        self.hakodate.save()
+        self.aomori_city.lat, self.aomori_city.lng = 40.82, 140.74
+        self.aomori_city.save()
+        self.assertEqual(self.client.get(reverse("places:map")).status_code, 200)
+        items = {d["code"]: d for d in self.client.get(reverse("places:map_points")).json()["items"]}
+        # 座標の無い札幌は出さない
+        self.assertEqual(set(items), {"01202", "02201"})
+        # 函館: 市の制度1 + 道の制度1。国の制度は数えない
+        self.assertEqual(items["01202"]["count"], 2)
+        self.assertEqual(items["01202"]["local"], 1)
+        self.assertEqual(items["01202"]["max"], 500000)
+        self.assertEqual(items["02201"]["count"], 0)
+        # 同じ自治体に分類の違う制度が2つあっても1行にまとまる
+        SupportProgram.objects.create(scope="municipality", municipality=self.hakodate, category="housing",
+                                      title="函館の住宅補助", summary="x", max_amount_yen=800000,
+                                      source_url="https://example.com/m2")
+        items = {d["code"]: d for d in self.client.get(reverse("places:map_points")).json()["items"]}
+        self.assertEqual(items["01202"]["count"], 3)
+        self.assertEqual(items["01202"]["max"], 800000)
+        filtered = {d["code"]: d for d in self.client.get(reverse("places:map_points"), {"category": "childcare"}).json()["items"]}
+        self.assertEqual(filtered["01202"]["count"], 1)
+        self.assertIsNone(filtered["01202"]["max"])
+
     def test_compare_toggle_requires_post_and_safe_next(self):
         url = reverse("places:compare_toggle", args=["01100"])
         self.assertEqual(self.client.get(url).status_code, 405)

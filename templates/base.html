@@ -6,17 +6,19 @@
   <title>{% block title %}移住ナビ{% endblock %} | 全国の移住支援を探して比べる</title>
   <meta name="description" content="{% block description %}全国の自治体の移住支援金・住まい・子育て支援を、条件で探して比べられます。{% endblock %}">
   <link rel="stylesheet" href="{% static 'css/site.css' %}">
+  {% block head %}{% endblock %}
 </head>
 <body>
 <header class="site-header">
   <a class="brand" href="{% url 'places:home' %}">移住ナビ</a>
   <nav>
+    <a href="{% url 'places:map' %}">地図で探す</a>
     <a href="{% url 'places:program_search' %}">支援制度を探す</a>
     <a href="{% url 'places:municipality_list' %}">自治体一覧</a>
     <a href="{% url 'places:compare' %}">比較{% if compare_count %} <span class="badge">{{ compare_count }}</span>{% endif %}</a>
   </nav>
 </header>
-<main>
+<main class="{% block main_class %}{% endblock %}">
   {% if messages %}<ul class="messages">{% for m in messages %}<li class="{{ m.tags }}">{{ m }}</li>{% endfor %}</ul>{% endif %}
   {% block content %}{% endblock %}
 </main>
