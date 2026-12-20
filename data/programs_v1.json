@@ -1,15 +1,47 @@
 {
   "v": 1,
-  "note": "支援制度の初期データ。金額や要件は年度や自治体で変わるため、公開前に出典で確認し verified_on を入れる。verified_on が null の制度は画面に『未確認』と出る。",
+  "note": "支援制度の初期データ。金額や要件は年度や自治体で変わるため、公開前に出典で確認し verified_on を入れる。verified_on が null の制度は画面に『未確認』と出る。 長野県分は2026-12-20に県の公式ページで確認（UIJターン就業・創業移住支援事業実施市町村情報 2026-04-30更新、支給要件ページ、保育士移住支援金ページ 2026-04-25更新）。",
   "targets": [
-    {"slug": "single", "label": "単身", "sort_order": 10},
-    {"slug": "household", "label": "2人以上の世帯", "sort_order": 20},
-    {"slug": "with-children", "label": "子育て世帯", "sort_order": 30},
-    {"slug": "telework", "label": "テレワーク", "sort_order": 40},
-    {"slug": "job-change", "label": "転職・就職", "sort_order": 50},
-    {"slug": "startup", "label": "起業", "sort_order": 60},
-    {"slug": "young", "label": "若者", "sort_order": 70},
-    {"slug": "farming", "label": "就農・林業・漁業", "sort_order": 80}
+    {
+      "slug": "single",
+      "label": "単身",
+      "sort_order": 10
+    },
+    {
+      "slug": "household",
+      "label": "2人以上の世帯",
+      "sort_order": 20
+    },
+    {
+      "slug": "with-children",
+      "label": "子育て世帯",
+      "sort_order": 30
+    },
+    {
+      "slug": "telework",
+      "label": "テレワーク",
+      "sort_order": 40
+    },
+    {
+      "slug": "job-change",
+      "label": "転職・就職",
+      "sort_order": 50
+    },
+    {
+      "slug": "startup",
+      "label": "起業",
+      "sort_order": 60
+    },
+    {
+      "slug": "young",
+      "label": "若者",
+      "sort_order": 70
+    },
+    {
+      "slug": "farming",
+      "label": "就農・林業・漁業",
+      "sort_order": 80
+    }
   ],
   "programs": [
     {
@@ -19,9 +51,1343 @@
       "title": "地方創生移住支援事業（移住支援金）",
       "summary": "東京23区に在住または通勤していた人が、東京圏外などへ移住して就業・テレワーク・起業などをした場合に、移住先の都道府県と市町村が支給する支援金。国が費用を支援する。世帯・単身の別、18歳未満の子どもの人数による加算があり、実施の有無や金額・要件は移住先の自治体ごとに異なる。",
       "max_amount_yen": null,
-      "targets": ["single", "household", "with-children", "telework", "job-change", "startup"],
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
       "source_url": "https://www.chisou.go.jp/sousei/pdf/ijushien_gaiyo2.pdf",
       "verified_on": null
+    },
+    {
+      "key": "nagano-hoikushi-ijuu-shienkin",
+      "scope": "prefecture",
+      "prefecture": "20",
+      "category": "work",
+      "title": "長野県保育士移住支援金",
+      "summary": "令和8年度以降に長野県内の保育所等へ新たに雇用され、就業初日の前後6か月以内に勤務先の市町村へ移住した保育士が対象。移住後3年以上（年数は市町村により異なる）その市町村の保育所等に勤務することなどが要件。支給額は最大60万円で、勤務先の市町村から支給される。実施している市村は県のページで確認すること。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/kodomo-katei/hoiku/hoikushi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20208",
+      "scope": "municipality",
+      "municipality": "20208",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・小諸市）",
+      "summary": "小諸市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20217",
+      "scope": "municipality",
+      "municipality": "20217",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・佐久市）",
+      "summary": "佐久市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20303",
+      "scope": "municipality",
+      "municipality": "20303",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・小海町）",
+      "summary": "小海町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20305",
+      "scope": "municipality",
+      "municipality": "20305",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・南牧村）",
+      "summary": "南牧村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20306",
+      "scope": "municipality",
+      "municipality": "20306",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・南相木村）",
+      "summary": "南相木村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20307",
+      "scope": "municipality",
+      "municipality": "20307",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・北相木村）",
+      "summary": "北相木村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20309",
+      "scope": "municipality",
+      "municipality": "20309",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・佐久穂町）",
+      "summary": "佐久穂町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20323",
+      "scope": "municipality",
+      "municipality": "20323",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・御代田町）",
+      "summary": "御代田町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20324",
+      "scope": "municipality",
+      "municipality": "20324",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・立科町）",
+      "summary": "立科町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20203",
+      "scope": "municipality",
+      "municipality": "20203",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・上田市）",
+      "summary": "上田市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20219",
+      "scope": "municipality",
+      "municipality": "20219",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・東御市）",
+      "summary": "東御市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20349",
+      "scope": "municipality",
+      "municipality": "20349",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・青木村）",
+      "summary": "青木村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20350",
+      "scope": "municipality",
+      "municipality": "20350",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・長和町）",
+      "summary": "長和町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20204",
+      "scope": "municipality",
+      "municipality": "20204",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・岡谷市）",
+      "summary": "岡谷市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20206",
+      "scope": "municipality",
+      "municipality": "20206",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・諏訪市）",
+      "summary": "諏訪市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20214",
+      "scope": "municipality",
+      "municipality": "20214",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・茅野市）",
+      "summary": "茅野市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20361",
+      "scope": "municipality",
+      "municipality": "20361",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・下諏訪町）",
+      "summary": "下諏訪町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20362",
+      "scope": "municipality",
+      "municipality": "20362",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・富士見町）",
+      "summary": "富士見町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20209",
+      "scope": "municipality",
+      "municipality": "20209",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・伊那市）",
+      "summary": "伊那市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20210",
+      "scope": "municipality",
+      "municipality": "20210",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・駒ヶ根市）",
+      "summary": "駒ヶ根市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20382",
+      "scope": "municipality",
+      "municipality": "20382",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・辰野町）",
+      "summary": "辰野町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20383",
+      "scope": "municipality",
+      "municipality": "20383",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・箕輪町）",
+      "summary": "箕輪町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20384",
+      "scope": "municipality",
+      "municipality": "20384",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・飯島町）",
+      "summary": "飯島町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20385",
+      "scope": "municipality",
+      "municipality": "20385",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・南箕輪村）",
+      "summary": "南箕輪村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20386",
+      "scope": "municipality",
+      "municipality": "20386",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・中川村）",
+      "summary": "中川村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20388",
+      "scope": "municipality",
+      "municipality": "20388",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・宮田村）",
+      "summary": "宮田村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20205",
+      "scope": "municipality",
+      "municipality": "20205",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・飯田市）",
+      "summary": "飯田市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20402",
+      "scope": "municipality",
+      "municipality": "20402",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・松川町）",
+      "summary": "松川町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20403",
+      "scope": "municipality",
+      "municipality": "20403",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・高森町）",
+      "summary": "高森町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20404",
+      "scope": "municipality",
+      "municipality": "20404",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・阿南町）",
+      "summary": "阿南町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20407",
+      "scope": "municipality",
+      "municipality": "20407",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・阿智村）",
+      "summary": "阿智村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20409",
+      "scope": "municipality",
+      "municipality": "20409",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・平谷村）",
+      "summary": "平谷村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20411",
+      "scope": "municipality",
+      "municipality": "20411",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・下條村）",
+      "summary": "下條村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20412",
+      "scope": "municipality",
+      "municipality": "20412",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・売木村）",
+      "summary": "売木村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20413",
+      "scope": "municipality",
+      "municipality": "20413",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・天龍村）",
+      "summary": "天龍村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20415",
+      "scope": "municipality",
+      "municipality": "20415",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・喬木村）",
+      "summary": "喬木村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20416",
+      "scope": "municipality",
+      "municipality": "20416",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・豊丘村）",
+      "summary": "豊丘村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20417",
+      "scope": "municipality",
+      "municipality": "20417",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・大鹿村）",
+      "summary": "大鹿村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20422",
+      "scope": "municipality",
+      "municipality": "20422",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・上松町）",
+      "summary": "上松町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20423",
+      "scope": "municipality",
+      "municipality": "20423",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・南木曽町）",
+      "summary": "南木曽町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20425",
+      "scope": "municipality",
+      "municipality": "20425",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・木祖村）",
+      "summary": "木祖村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20429",
+      "scope": "municipality",
+      "municipality": "20429",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・王滝村）",
+      "summary": "王滝村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20430",
+      "scope": "municipality",
+      "municipality": "20430",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・大桑村）",
+      "summary": "大桑村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20432",
+      "scope": "municipality",
+      "municipality": "20432",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・木曽町）",
+      "summary": "木曽町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20202",
+      "scope": "municipality",
+      "municipality": "20202",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・松本市）",
+      "summary": "松本市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20215",
+      "scope": "municipality",
+      "municipality": "20215",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・塩尻市）",
+      "summary": "塩尻市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20220",
+      "scope": "municipality",
+      "municipality": "20220",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・安曇野市）",
+      "summary": "安曇野市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20446",
+      "scope": "municipality",
+      "municipality": "20446",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・麻績村）",
+      "summary": "麻績村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20448",
+      "scope": "municipality",
+      "municipality": "20448",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・生坂村）",
+      "summary": "生坂村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20450",
+      "scope": "municipality",
+      "municipality": "20450",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・山形村）",
+      "summary": "山形村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20451",
+      "scope": "municipality",
+      "municipality": "20451",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・朝日村）",
+      "summary": "朝日村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20452",
+      "scope": "municipality",
+      "municipality": "20452",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・筑北村）",
+      "summary": "筑北村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20212",
+      "scope": "municipality",
+      "municipality": "20212",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・大町市）",
+      "summary": "大町市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20481",
+      "scope": "municipality",
+      "municipality": "20481",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・池田町）",
+      "summary": "池田町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20486",
+      "scope": "municipality",
+      "municipality": "20486",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・小谷村）",
+      "summary": "小谷村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20201",
+      "scope": "municipality",
+      "municipality": "20201",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・長野市）",
+      "summary": "長野市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20207",
+      "scope": "municipality",
+      "municipality": "20207",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・須坂市）",
+      "summary": "須坂市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20218",
+      "scope": "municipality",
+      "municipality": "20218",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・千曲市）",
+      "summary": "千曲市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20521",
+      "scope": "municipality",
+      "municipality": "20521",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・坂城町）",
+      "summary": "坂城町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20541",
+      "scope": "municipality",
+      "municipality": "20541",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・小布施町）",
+      "summary": "小布施町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20543",
+      "scope": "municipality",
+      "municipality": "20543",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・高山村）",
+      "summary": "高山村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20583",
+      "scope": "municipality",
+      "municipality": "20583",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・信濃町）",
+      "summary": "信濃町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20588",
+      "scope": "municipality",
+      "municipality": "20588",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・小川村）",
+      "summary": "小川村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20590",
+      "scope": "municipality",
+      "municipality": "20590",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・飯綱町）",
+      "summary": "飯綱町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20211",
+      "scope": "municipality",
+      "municipality": "20211",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・中野市）",
+      "summary": "中野市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20213",
+      "scope": "municipality",
+      "municipality": "20213",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・飯山市）",
+      "summary": "飯山市は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20561",
+      "scope": "municipality",
+      "municipality": "20561",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・山ノ内町）",
+      "summary": "山ノ内町は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20562",
+      "scope": "municipality",
+      "municipality": "20562",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・木島平村）",
+      "summary": "木島平村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "nagano-uij-ijuu-shienkin-20602",
+      "scope": "municipality",
+      "municipality": "20602",
+      "category": "moving",
+      "title": "移住支援金（長野県UIJターン就業・創業移住支援事業・栄村）",
+      "summary": "栄村は令和8年度の長野県UIJターン就業・創業移住支援事業の実施市町村。東京圏・愛知県・大阪府から移住し、県の要件（一般就業・専門人材・テレワーク・関係人口・創業のいずれか）を満たす人が対象。支給額は2人以上世帯で最大100万円、単身で最大60万円、18歳未満の子どもの帯同で加算がある場合あり。実際の額と受付期間は市町村が定めるので、申請前に市町村の窓口で確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/ijyu_shityoson.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }

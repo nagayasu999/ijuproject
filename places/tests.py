@@ -30,6 +30,21 @@ class ImportTests(TestCase):
         self.assertEqual(p.scope, "national")
         self.assertIn("with-children", set(p.targets.values_list("slug", flat=True)))
 
+    def test_bundled_nagano_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        local = SupportProgram.objects.filter(key__startswith="nagano-uij-ijuu-shienkin-")
+        self.assertEqual(local.count(), 69)
+        self.assertFalse(local.exclude(municipality__prefecture__code="20").exists())
+        self.assertFalse(local.filter(verified_on__isnull=True).exists())
+        matsumoto = Municipality.objects.get(code="20202")
+        karuizawa = Municipality.objects.get(short_name="軽井沢町")
+        self.assertTrue(matsumoto.applicable_programs().filter(key__startswith="nagano-uij").exists())
+        # 令和8年度の実施市町村に載っていない町には出さない
+        self.assertFalse(karuizawa.applicable_programs().filter(key__startswith="nagano-uij").exists())
+        # 県の保育士移住支援金は県内すべての自治体に出る
+        self.assertTrue(karuizawa.applicable_programs().filter(key="nagano-hoikushi-ijuu-shienkin").exists())
+
     def test_load_programs_rejects_unknown_target(self):
         bad = {"targets": [], "programs": [{
             "key": "x", "scope": "national", "category": "moving", "title": "t",
