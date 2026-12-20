@@ -1,21 +1,54 @@
 {% extends "base.html" %}
+{% load static %}
 {% block content %}
 <section class="hero">
-  <h1>あなたが使える移住支援を、全国から。</h1>
-  <p>全国{{ municipality_count }}の市区町村の移住支援金・住まい・子育て支援を、家族構成や働き方で絞り込めます。</p>
-  <form class="search" action="{% url 'places:program_search' %}" method="get">
-    <select name="pref"><option value="">都道府県（すべて）</option>{% for p in prefectures %}<option value="{{ p.code }}">{{ p.name }}</option>{% endfor %}</select>
-    <select name="category"><option value="">分類（すべて）</option>{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
-    <select name="target"><option value="">対象（すべて）</option>{% for t in targets %}<option value="{{ t.slug }}">{{ t.label }}</option>{% endfor %}</select>
-    <input type="search" name="q" placeholder="キーワード（例: 空き家、子育て）">
-    <button type="submit">探す</button>
-  </form>
-  <p class="stat">登録済みの支援制度: {{ program_count }}件 ・ <a href="{% url 'places:map' %}">地図で見る</a></p>
+  <div class="container">
+    <p class="eyebrow">移住・多拠点生活の支援を、出典つきでひとつに。</p>
+    <h1 class="hero-title">あなたが使える移住支援を、<br class="br-sp">全国から探す。</h1>
+    <p class="hero-lead">移住支援金、住まいの補助、子育て支援、お試し暮らし。移住も二拠点・多拠点の暮らしも、家族構成や働き方から全国{{ municipality_count }}市区町村の制度を絞り込めます。</p>
+    <div class="hero-panel">{% include "places/_search_form.html" %}</div>
+    <dl class="stats">
+      <div><dt>掲載自治体</dt><dd>{{ municipality_count }}</dd></div>
+      <div><dt>登録制度</dt><dd>{{ program_count }}</dd></div>
+      <div><dt>都道府県</dt><dd>{{ prefectures|length }}</dd></div>
+    </dl>
+  </div>
 </section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>分類から探す</h2></div>
+    <ul class="cat-grid">
+      {% for v, l in categories %}
+      <li><a class="cat-tile cat-{{ v }}" href="{% url 'places:program_search' %}?category={{ v }}">
+        <span class="cat-icon" aria-hidden="true">{% include "places/_icon.html" with name=v %}</span>
+        <span class="cat-name">{{ l }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container promo">
+    <div>
+      <p class="eyebrow">地図で探す</p>
+      <h2>独自の支援が多い地域が、ひと目でわかる。</h2>
+      <p>市区町村ごとの制度の数を地図に色で示しました。気になる場所を押すと、制度の概要と、AURAの物語へのリンクが出ます。</p>
+      <a class="btn btn-primary" href="{% url 'places:map' %}">地図をひらく</a>
+    </div>
+    <a class="promo-visual" href="{% url 'places:map' %}" tabindex="-1" aria-hidden="true">
+      <img src="{% static 'img/map-preview.jpg' %}" alt="" width="760" height="624" loading="lazy">
+      <span class="promo-credit">背景地図: 国土地理院</span>
+    </a>
+  </div>
+</section>
+
 {% if recent_programs %}
-<section>
-  <h2>最近更新された制度</h2>
-  <div class="grid">{% for p in recent_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>最近更新された制度</h2><a href="{% url 'places:program_search' %}">すべて見る →</a></div>
+    <div class="pgrid">{% for p in recent_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+  </div>
 </section>
 {% endif %}
 {% endblock %}

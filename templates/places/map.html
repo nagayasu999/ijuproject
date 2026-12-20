@@ -1,14 +1,15 @@
 {% extends "base.html" %}
 {% load static %}
-{% block title %}地図で探す{% endblock %}
+{% block title %}地図で探す｜AURA移住・多拠点まとめ情報{% endblock %}
 {% block description %}全国の市区町村の移住支援制度の数を地図で見比べられます。{% endblock %}
 {% block head %}<link rel="stylesheet" href="{% static 'vendor/maplibre-gl-4.7.1/maplibre-gl.css' %}">{% endblock %}
 {% block content %}
-<h1>地図で探す</h1>
-<form class="search" id="map-filter" onsubmit="return false">
-  <select name="category"><option value="">分類（すべて）</option>{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
-  <select name="target"><option value="">対象（すべて）</option>{% for t in targets %}<option value="{{ t.slug }}">{{ t.label }}</option>{% endfor %}</select>
-  <span class="stat" id="map-count"></span>
+{% include "places/_page_head.html" with heading="地図で探す" lead="円の色が濃いほど、県と市区町村の独自の支援制度が多い地域です。" %}
+<div class="container">
+<form class="panel searchbar" id="map-filter" onsubmit="return false">
+  <label class="field"><span>分類</span><select name="category"><option value="">すべて</option>{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select></label>
+  <label class="field"><span>対象</span><select name="target"><option value="">すべて</option>{% for t in targets %}<option value="{{ t.slug }}">{{ t.label }}</option>{% endfor %}</select></label>
+  <p class="map-count" id="map-count" aria-live="polite"></p>
 </form>
 <div class="map-wrap">
   <div id="map" role="region" aria-label="市区町村の地図"></div>
@@ -20,10 +21,11 @@
   </div>
 </div>
 <p class="note">円の色は、県と市区町村の独自制度の件数です（国の移住支援金はどこでも同じなので数えていません）。円を押すと概要が出ます。</p>
-<section>
-  <h2>独自制度が多い自治体</h2>
+<section class="section-tight">
+  <h2 class="cat-heading">独自制度が多い自治体</h2>
   <ol class="rank" id="map-rank"></ol>
 </section>
+</div>
 <script src="{% static 'vendor/maplibre-gl-4.7.1/maplibre-gl.js' %}"></script>
 <script>
 (function () {
@@ -60,7 +62,7 @@
     var ol = document.getElementById("map-rank");
     ol.innerHTML = top.length ? top.map(function (d) {
       return '<li><a href="' + DETAIL.replace("00000", d.code) + '">' + esc(d.name) + "</a> " + d.count + "件 " +
-        '<small class="stat">' + yen(d.max) + "</small></li>";
+        '<small class="muted">' + yen(d.max) + "</small></li>";
     }).join("") : "<li>条件に合う独自制度はまだありません。</li>";
   }
 
@@ -70,7 +72,7 @@
       var items = data.items || [];
       auraBase = data.aura_base || "";
       var withAny = items.filter(function (d) { return d.count > 0; }).length;
-      document.getElementById("map-count").textContent = items.length + "市区町村のうち、独自制度あり " + withAny;
+      document.getElementById("map-count").textContent = "独自制度がある自治体 " + withAny + " / " + items.length;
       renderRank(items);
       var src = map.getSource("munis");
       if (src) { src.setData(toGeojson(items)); return; }

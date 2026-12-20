@@ -153,8 +153,8 @@ class SiteTests(TestCase):
         toggle(self.hakodate)
         toggle(self.aomori_city)
         res = self.client.get(reverse("places:compare"))
-        self.assertContains(res, "北海道函館市")
-        self.assertContains(res, "上限 500,000円")
+        self.assertContains(res, "函館市")
+        self.assertContains(res, "最大 50万円")
         toggle(self.hakodate)
         self.assertEqual(self.client.session["compare_codes"], ["02201"])
         with self.settings(COMPARE_LIMIT=1):
@@ -192,3 +192,13 @@ class SiteTests(TestCase):
         self.assertEqual(self.client.get(url).status_code, 405)
         res = self.client.post(url, {"next": "//evil.example.com/"})
         self.assertEqual(res["Location"], reverse("places:compare"))
+
+
+class FilterTests(TestCase):
+    def test_man_yen(self):
+        from places.templatetags.ijuu import man_yen
+        self.assertEqual(man_yen(1000000), "100万円")
+        self.assertEqual(man_yen(150000), "15万円")
+        self.assertEqual(man_yen(15000), "1.5万円")
+        self.assertEqual(man_yen(9800), "9,800円")
+        self.assertEqual(man_yen(None), "")

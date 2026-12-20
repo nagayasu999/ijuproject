@@ -63,6 +63,7 @@ def municipality_detail(request, code):
         {
             "muni": muni,
             "grouped": [(k, v) for k, v in grouped.items() if v],
+            "program_total": sum(len(v) for v in grouped.values()),
             "in_compare": muni.code in _compare_codes(request),
         },
     )
