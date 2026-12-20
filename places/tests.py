@@ -164,6 +164,14 @@ class ImportTests(TestCase):
         self.assertEqual(twelve.count(), 12)
         self.assertTrue(twelve.filter(municipality__code="07547", max_amount_yen=2000000).exists())
 
+    def test_bundled_gifu_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="gifu-akiya-")
+        self.assertGreater(listed.count(), 50)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="21").exists())
+        self.assertFalse(listed.exclude(category="housing").exists())
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

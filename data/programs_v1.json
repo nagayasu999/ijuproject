@@ -24551,6 +24551,901 @@
       ],
       "source_url": "https://www.pref.fukushima.lg.jp/sec/11050a/fuku12-ijushienkin.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "gifu-akiya-21201-00",
+      "scope": "municipality",
+      "municipality": "21201",
+      "category": "housing",
+      "title": "空き家取得費・改修費補助金（岐阜市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "定住するために空き家を取得した場合にその取得費の一部を補助。また取得した空き家を改修する場合に改修費の一部を加算して補助。対象: ・自らの世帯または親世帯若しくは子世帯が定住するために空き家を取得した者、またその取得した空き家を改修する者。補助率: 1/2（改修の場合）。上限: （取得の場合）30万円／件（取得した空き家を改修する場合）50万円／件※加算額。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は岐阜市の住宅・空家対策課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21209-00",
+      "scope": "municipality",
+      "municipality": "21209",
+      "category": "housing",
+      "title": "羽島市空家利活用促進補助金",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "市内の空家を取得又は取得及び改修し、定住しようとする者に対する補助。対象: 次の各号のいずれにも該当する者⑴自らの居住の用に供するため、補助対象空家を取得した者⑵報告書提出日において、同一世帯に属する他の世帯員が１人以上いる者⑶補助対象。補助率: 1/2以内。上限: 20万円／件（転入世帯に該当する場合は、5万円／件加算）（新婚世帯又は子育て世帯に該当する場合は、5万円／件加算）。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は羽島市の生活安全課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21213-00",
+      "scope": "municipality",
+      "municipality": "21213",
+      "category": "housing",
+      "title": "空家バンク登録物件改修補助金（各務原市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空家バンク登録物件を購入し、改修工事を行う者に対する補助。対象: 以下の①～⑥の要件をすべて満たす者①売買契約をした日から起算して1年以内の利用希望者である②物件登録者の3親等以内の親族でない③補助金の交付を受けた日から3年以。補助率: 1/2。上限: 50万円／件（市外事業者が改修工事を行う場合30万円／件）。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は各務原市の建築指導課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21215-00",
+      "scope": "municipality",
+      "municipality": "21215",
+      "category": "housing",
+      "title": "空家利活用促進補助金（山県市）",
+      "max_amount_yen": 1000000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "市内の空家を取得または改修して定住しようとする人に、その費用の一部を補助。対象: 空家を取得または改修して定住する人。補助率: 1/2以内。上限: 60～100万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は山県市の企画財政課ひと企業誘致室で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21216-00",
+      "scope": "municipality",
+      "municipality": "21216",
+      "category": "housing",
+      "title": "瑞穂市西中地区移住支援ここにしかない暮らし応援補助金",
+      "max_amount_yen": 500000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "市内の特定地域において、住宅を取得し、定住する子育て世代への補助。対象: ①対象住宅を取得し定住の状態にある者であること。②交付申請日において、補助対象者の年齢が３９歳以下であり、かつ、１８歳に達する日以後の最初の３月３１日までの間に。補助率: -。上限: 上限50万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は瑞穂市の総合政策課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21216-01",
+      "scope": "municipality",
+      "municipality": "21216",
+      "category": "housing",
+      "title": "瑞穂市空家利活用促進補助金",
+      "max_amount_yen": 200000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "市内の空家を改修し、定住しようとする方への補助。対象: ①補助対象者を含む２人以上の世帯で補助対象空家において定住すること。②補助対象空家の所有者として登記されていること。ただし、法人を除くものとする。③補助対象空家。補助率: 1/2。上限: 20万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は瑞穂市の総合政策課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21218-00",
+      "scope": "municipality",
+      "municipality": "21218",
+      "category": "housing",
+      "title": "①本巣市空き家改修補助金②本巣市空き家家財道具処分等補助金③本巣市もとす暮らし応援補助金④本巣市空家等除却費補助金（本巣市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "①空き家バンクへの登録推進及び、移住希望者の円滑な移住の支援②空き家バンクへの登録推進及び、移住希望者の円滑な移住の支援③移住定住を促進するための支援④適正な管理が行われていない空き家等の除却を行う場合の支援。対象: ①空き家バンクを利用して、売買又は賃貸借の契約を締結した物件の所有者、または入居者②空き家バンクを利用して、売買又は賃貸借の契約を締結した物件の所有者③市内に居。補助率: ①1/2以内②10/10以内③1/20以内④1/2以内。上限: ①売買35万円／件賃貸70万円／件②10万円／件③30万円／件…（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は本巣市の①②③企画広報課④総務課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21202-00",
+      "scope": "municipality",
+      "municipality": "21202",
+      "category": "housing",
+      "title": "子育て世代等中古住宅取得リフォーム支援事業補助金（大垣市）",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "市内に自ら居住するための中古住宅または中古分譲マンションを新たに取得し、その住宅に転入・転居した人に対し、リフォームを行う際の費用の一部を補助。対象: 次の条件を全て満たす人①市内に自ら居住するための中古住宅または中古分譲マンションを新たに取得し、その住宅に転入・転居した人②申請期限日までに、中学生以下（妊娠中。補助率: 1/3以内。上限: 30万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は大垣市の住宅課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21202-01",
+      "scope": "municipality",
+      "municipality": "21202",
+      "category": "housing",
+      "title": "空家バンク活用促進事業補助金（大垣市）",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空家バンク登録物件の家財道具の処分等をする者に対し、家財道具の処分等に関する費用の一部を補助。対象: ①空家バンクに登録のある所有者等(継続して1年以上登録する意思のある人。)②空家バンク登録物件の家財道具の処分等を業者に依頼し行う人③市税等を完納している人。補助率: 1/2以内。上限: 10万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は大垣市の住宅課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21221-00",
+      "scope": "municipality",
+      "municipality": "21221",
+      "category": "housing",
+      "title": "空家等改修補助金（海津市）",
+      "max_amount_yen": 1000000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空家等の移住促進及地域活性化に資するため、空家等の有効活用を目的とした改修等を行う所有者、入居者、入居予定者に対し改修費の一部を補助。対象: 所有者又はその相続人、入居者、入居予定者。補助率: 1/2以内。上限: 100万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は海津市の建設都市計画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21341-00",
+      "scope": "municipality",
+      "municipality": "21341",
+      "category": "housing",
+      "title": "養老町空き家利活用促進事業補助金",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "空き家を利活用して養老町に暮らし続ける方へ、住宅等の改修費の一部を助成。補助率: －。上限: 補助金額・補助対象経費の1/2上限30万円（基本補助額と加算補助額の合計）・基本補助補助対象経費の1/6上限10万円・加算補助①移住加算10万円②子ども加算（子。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は養老町の産業建設部建設課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21361-00",
+      "scope": "municipality",
+      "municipality": "21361",
+      "category": "housing",
+      "title": "移住定住促進住宅取得費補助金（垂井町）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "町内に移住又は定住のために、住宅を新築又は購入する場合に、その費用の一部を補助。対象: 住宅の所有者。補助率: 定額。上限: 20万円※18歳以下の世帯員1人につき3万円加算。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は垂井町の企画調整課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21361-01",
+      "scope": "municipality",
+      "municipality": "21361",
+      "category": "housing",
+      "title": "移住促進住宅リフォーム事業補助金（垂井町）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "町外居住者が町内に移住し、住宅のリフォームを行う場合に、その費用の一部を補助。対象: 住宅の所有者又は親もしくは子など。補助率: 1/5。上限: 20万円※18歳以下の世帯員1人につき3万円加算。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は垂井町の企画調整課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21362-00",
+      "scope": "municipality",
+      "municipality": "21362",
+      "category": "housing",
+      "title": "関ケ原町空き家リフォーム補助金",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家のリフォーム費用に対して補助金を支給。対象: 入居者。補助率: 1/2以内。上限: 30万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は関ケ原町の企画政策課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21362-01",
+      "scope": "municipality",
+      "municipality": "21362",
+      "category": "housing",
+      "title": "関ケ原町空き家家財道具等処分補助金",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家の家財道具等の処分費用に対して補助金を支給。対象: 元所有者又は入居者。補助率: 1/2以内。上限: 10万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は関ケ原町の担当課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21383-00",
+      "scope": "municipality",
+      "municipality": "21383",
+      "category": "housing",
+      "title": "安八町定住促進住宅取得助成金制度",
+      "max_amount_yen": 160000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "中古住宅を購入した方への助成金。対象: 住宅の所有者。補助率: 定額。上限: 16万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は安八町の総務課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21401-00",
+      "scope": "municipality",
+      "municipality": "21401",
+      "category": "housing",
+      "title": "田舎暮らし住宅活用奨励金（揖斐川町）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンクに登録された、修繕の必要な空きや物件の利用促進。対象: 町内の空き家に３年以上居住する者。補助率: 改修改修経費の1/2ﾊｳｽｸﾘｰﾆﾝｸﾞ清掃費の1/2。上限: 改修20万円（加算措置により限度額は30万円）ﾊｳｽｸﾘｰﾆﾝｸﾞ5万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は揖斐川町の政策広報課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21401-01",
+      "scope": "municipality",
+      "municipality": "21401",
+      "category": "housing",
+      "title": "新築住宅建設等奨励金（揖斐川町）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "住宅を新築または購入に対して奨励し定住促進および地域活性化を図る。対象: 空き家となっていた中古住宅を購入した者。補助率: １件あたり100千円（転入者+200千円）（三世代+100千円）（子ども+1人1。上限: 400千円+子どもの人数×100千円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は揖斐川町の政策広報課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21403-00",
+      "scope": "municipality",
+      "municipality": "21403",
+      "category": "housing",
+      "title": "大野町空家等改修補助事業",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "①町内にある空家等の所有者等が,家屋の改修を行う際の費用の一部を助成する。②町内にある空家等を購入又は賃借した者が、改修を行う際の費用の一部を助成する。対象: ①所有者又は固定資産税の納税義務者②家屋等を購入又は賃借した者。補助率: 1/2。上限: ①上限50万円/件②上限100万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は大野町の環境生活課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21404-00",
+      "scope": "municipality",
+      "municipality": "21404",
+      "category": "housing",
+      "title": "空き家改修定住促進事業費補助金（池田町）",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "町内にある自己居住を目的とした空き家の改修に対する補助。対象: 所有者等。補助率: なし。上限: 改修費用を上限として30万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は池田町の企画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21205-00",
+      "scope": "municipality",
+      "municipality": "21205",
+      "category": "housing",
+      "title": "関市空き家情報バンクリフォーム補助金",
+      "max_amount_yen": 200000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家情報バンクの利用、市への移住定住を促進するため登録物件のリフォームに対して補助。対象: ①売買、賃貸等の契約が成立した登録物件をリフォームした所有者及び入居者②入居者は平成31年4月1日以降に転入した者で転入前1年以内に関市に住民登録がない者。補助率: 1/2。上限: 20万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は関市の企画広報課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21205-01",
+      "scope": "municipality",
+      "municipality": "21205",
+      "category": "housing",
+      "title": "住まいる＊せき応援券（関市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "市内に住宅（中古を含む）を取得し居住する場合に、市内で使える電子商品券等を交付。対象: 市内で住宅を取得し居住する者。補助率: -。上限: 【登記日がR6.4.1以降】新築・中古問わず電子商品券20万円分【登記日がR5.4.1～R6.3.31】新築：電子商品券20万円分中古：電子商品券10万円分同居。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は関市の担当課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21205-02",
+      "scope": "municipality",
+      "municipality": "21205",
+      "category": "housing",
+      "title": "関市空き家家財処分費補助金",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家登録、賃貸、売却等をするために家財処分をする費用の一部を補助。対象: 空き家の所有者（相続人可）。補助率: 1/2以内。上限: 10万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は関市の都市計画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21207-00",
+      "scope": "municipality",
+      "municipality": "21207",
+      "category": "housing",
+      "title": "子育て世帯住宅支援事業（美濃市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "市内で住宅又は空家を取得もしくはリフォームした場合に一部を補助するもの。対象: ・配偶者を有し、夫婦友39歳以下の者または、高校生までの子を養育し、同居していること。・当該建物に新たに居住し、当該建物に住民票を異動させた日から1年以内である。補助率: 基本額20万円＋α※市外から移住している場合１人につき10万円※18歳未満の子が。上限: -。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は美濃市の都市整備課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21207-01",
+      "scope": "municipality",
+      "municipality": "21207",
+      "category": "housing",
+      "title": "移住世帯空家活用支援事業（美濃市）",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "市外からの移住者が市内で空家を取得もしくはリフォームした場合に一部を補助するもの。対象: ・当該建物に新たに居住し、当該建物に住民票を異動させた日から1年以内であること。・市外からの移住者であること。補助率: -。上限: 10万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は美濃市の都市整備課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21214-00",
+      "scope": "municipality",
+      "municipality": "21214",
+      "category": "housing",
+      "title": "空家等活用促進事業補助金（可児市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "住宅リフォーム又は除却工事に対する補助金の交付。対象: ・工事を行う住宅の所有者又は入居者、もしくは入居予定者で、可児市の市税を滞納していない人。補助率: ①1/10②昭和56年5月31日以前に着工された住宅を除却するものに限り3/10。上限: ①10万円②30万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は可児市の施設住宅課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21219-00",
+      "scope": "municipality",
+      "municipality": "21219",
+      "category": "housing",
+      "title": "空き家等活用改修費補助金（郡上市）",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家を活用するための外装、内装、設備工事に要する改修費用（備品は除く）の一部を補助。対象: ①②空き家の所有者③空き家を賃貸、購入した者。補助率: 1/3。上限: 30万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は郡上市の都市住宅課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21219-01",
+      "scope": "municipality",
+      "municipality": "21219",
+      "category": "housing",
+      "title": "空き店舗等活用事業補助金（郡上市）",
+      "max_amount_yen": 500000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き店舗、空き家を活用して事業を営もうとする者に対し、改修費用の一部を補助。対象: 小売業、飲食店及びサービス業等、市の商業環境の向上に資すると認められる事業を営もうとする者。補助率: 1/2。上限: 50万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は郡上市の商工課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21501-00",
+      "scope": "municipality",
+      "municipality": "21501",
+      "category": "housing",
+      "title": "空き家改修費支援事業（坂祝町）",
+      "max_amount_yen": 500000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンクに登録された物件が売却・賃貸された際の改修費用を補助。対象: ・空き家の購入者・空き家を賃貸した所有者・賃借した者で所有者の同意があるもの。補助率: 1/2。上限: 50万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は坂祝町の企画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21502-00",
+      "scope": "municipality",
+      "municipality": "21502",
+      "category": "housing",
+      "title": "空き家改修費支援補助金（富加町）",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "地域活性化等に資する空き家の有効活用支援。補助率: 1/2以内。上限: 30万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は富加町の企画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21502-01",
+      "scope": "municipality",
+      "municipality": "21502",
+      "category": "housing",
+      "title": "空き家片付け事業補助金（富加町）",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "地域活性化等に資する空き家の有効活用支援。補助率: 1/2以内。上限: 10万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は富加町の担当課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21503-00",
+      "scope": "municipality",
+      "municipality": "21503",
+      "category": "housing",
+      "title": "川辺町空き家バンク登録物件改修事業補助金",
+      "max_amount_yen": 1000000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンクを介して成約に至った物件の改修に対する補助。対象: 空き家の改修、家財処分を行う者。補助率: 1/2以内。上限: 100万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は川辺町の企画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21504-00",
+      "scope": "municipality",
+      "municipality": "21504",
+      "category": "housing",
+      "title": "七宗町移住定住奨励金",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家の利活用を図るため、移住者に対し奨励金を支給する。対象: 空き家バンク登録物件を購入した者。補助率: 取得１／２。上限: 世帯主が５０歳以下５０万円世帯主が５１歳以上２５万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は七宗町の総務課企画室で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21505-00",
+      "scope": "municipality",
+      "municipality": "21505",
+      "category": "housing",
+      "title": "空き家改修補助金（八百津町）",
+      "max_amount_yen": 1000000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンクを利用して物件を購入、売却、賃貸借をした者が行うリフォーム費用に対する補助。対象: ・町外からの転入予定者又は転入者で転入して1年以内の者・空き家を購入する者又は空き家を賃貸した所有者若しくは賃借した者で所有者の同意がある者・空き家の売買契約日。補助率: 1/2以内。上限: 100万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は八百津町の地域振興課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21505-01",
+      "scope": "municipality",
+      "municipality": "21505",
+      "category": "housing",
+      "title": "空き家バンク登録推進補助金（八百津町）",
+      "max_amount_yen": 200000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンク登録物件の家財道具等を処分するための費用の一部を支援。対象: 空き家登録物件の所有者で、賃貸借契約または売買契約が成立した者。補助率: 1/2以内。上限: 20万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は八百津町の地域振興課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21506-00",
+      "scope": "municipality",
+      "municipality": "21506",
+      "category": "housing",
+      "title": "白川町移住定住促進住宅支援事業補助金",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "空き家を解消し、安心安全な住環境の整備による移住者の増加及び人口の流出を防ぐことを目的として、住宅の取得や改修に補助をする。対象: ①転入者・町民②子育て世帯・新婚世帯③空き家所有者。補助率: ①②取得・改修・家財処分の合計の1/2以内③費用の1/2。上限: ①②50万円上限＋加算③10万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は白川町の振興課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21506-01",
+      "scope": "municipality",
+      "municipality": "21506",
+      "category": "housing",
+      "title": "白川町合併処理浄化槽設置整備事業補助金",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "水質汚濁を防止するため、住宅に設置する合併処理浄化槽の費用の一部を補助するもの。対象: 設置後の維持管理の責任が明らかな合併処理浄化槽を設置する者。補助率: 定額。上限: 区分ごとに設定（例）5人槽50万円6～7槽70万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は白川町の建設環境課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21507-00",
+      "scope": "municipality",
+      "municipality": "21507",
+      "category": "housing",
+      "title": "定住促進奨励助成金（東白川村）",
+      "max_amount_yen": 1200000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "住民票を村内に有しかつ、中古住宅、新築を行った場合に補助をする制度。対象: 全村民これから移住する方。補助率: 定額。上限: 120万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は東白川村の産業建設課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21507-01",
+      "scope": "municipality",
+      "municipality": "21507",
+      "category": "housing",
+      "title": "空き家対策事業補助金（空き家活用補助金）（東白川村）",
+      "max_amount_yen": 200000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "定住促進による地域の活性化を目的とし、空き家所有者等又は定住者が行う、空き家の整理及び改修等の事業に対し、予算範囲内で補助金を交付する。対象: 所有者（管理者）。補助率: 1/2。上限: 上限20万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は東白川村の産業建設課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21507-02",
+      "scope": "municipality",
+      "municipality": "21507",
+      "category": "housing",
+      "title": "空き家対策事業補助金（空き家改修補助金）（東白川村）",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "対象: 所有者等及び定住者であって所有者等の３親等以内の親族でない者。補助率: 1/2。上限: 上限30万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は東白川村の産業建設課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21521-00",
+      "scope": "municipality",
+      "municipality": "21521",
+      "category": "housing",
+      "title": "御嵩町空き家家財道具等処分費補助金",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンクの活用促進を図るため空き家バンク登録者が行う家財道具等の処分等に対する補助。対象: 空き家バンク登録物件の所有者。補助率: 1/2以内。上限: 10万円/件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は御嵩町の企画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21521-01",
+      "scope": "municipality",
+      "municipality": "21521",
+      "category": "housing",
+      "title": "御嵩町空き家改修費支援補助金事業",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "御嵩町空き家バンク制度に登録された物件の改修、及び修繕に要した費用の一部を、予算範囲内で補助金を交付する。対象: 空き家を購入した者又は空き家を賃借した者。補助率: 1/2。上限: 岐阜県外からの転入120万円/1件岐阜県内からの転入90万円/1件御嵩町にて創業する場合岐阜県外からの転入180万円/1件岐阜県内からの転入135万円/1件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は御嵩町の企画課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21204-00",
+      "scope": "municipality",
+      "municipality": "21204",
+      "category": "housing",
+      "title": "多治見市空き家再生補助事業",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "空き家を取得し、自ら居住する世帯を対象に、リフォーム又は建直しに係る費用の一部を補助する制度。対象: ①一般世帯空き家を取得し、自ら居住する世帯②子育て世帯（下記の全てに該当）・義務教育終了前の子と同居・1年以上使用されていない空き家を取得したこと（ﾘﾌｫｰﾑ事。補助率: 2分の1。上限: ①40万円②60万円いずれの世帯も、補助対象空き家が多治見市立地適正化計画における居住誘導区域に所在する場合、補助上限額に10万円加算。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は多治見市の建築住宅課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21206-00",
+      "scope": "municipality",
+      "municipality": "21206",
+      "category": "housing",
+      "title": "空き家に住もう応援事業補助金（中津川市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "summary": "・（取得補助）空き家を購入した場合、購入費の一部を補助する・（改修補助）空き家を改修した場合に、改修費の一部を補助する。対象: ①新婚世帯（申請日時点で結婚5年以内の夫婦で、夫婦の合計年齢が80歳以下）②子育て世帯（申請日時点で義務教育終了前の子を含む世帯）③移住者（市外に1年以上住んで。補助率: （取得）-（改修）1/2(改修移住加算)-。上限: （取得）30万円（改修）50万円（改修）移住加算10万円※移住者で10年以上活用の意志あり。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は中津川市の地域づくり協働課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21206-01",
+      "scope": "municipality",
+      "municipality": "21206",
+      "category": "housing",
+      "title": "空き家家財道具等処分費補助事業（中津川市）",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家の家財道具等を処分する所有者を支援。対象: ・空き家情報バンクに登録された空き家の所有者・空き家情報バンクに登録を希望する所有者（市が空き家情報バンクに登録できると判断した場合）・地域づくり組織が管理する。補助率: 1/2以内。上限: 10万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は中津川市の地域づくり協働課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21208-00",
+      "scope": "municipality",
+      "municipality": "21208",
+      "category": "housing",
+      "title": "空き家家財道具等処分費補助金（瑞浪市）",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家の家財道具等を処分する費用の一部を補助する。対象: ・空き家情報バンクに登録された空き家の所有者・地域づくり組織が管理する空き家の所有者等。補助率: 対象経費の1/2以内。上限: 上限10万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は瑞浪市のシティプロモーション課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21208-01",
+      "scope": "municipality",
+      "municipality": "21208",
+      "category": "housing",
+      "title": "空き家等改修補助金交付事業（瑞浪市）",
+      "max_amount_yen": 1000000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家空き地バンクに登録された空き家等への、居住を目的とした改修等を行う入居者または入居予定者に対して、空き家等改修補助金を交付する。対象: 空き家空き地バンクに登録された空き家等への、居住を目的とした改修等を行う入居者または入居予定者。補助率: ・市内事業者への発注2/3以内・市外事業者への発注1/2以内。上限: 100万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は瑞浪市のシティプロモーション課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21210-00",
+      "scope": "municipality",
+      "municipality": "21210",
+      "category": "housing",
+      "title": "えなで暮らそう奨励金（恵那市）",
+      "max_amount_yen": 300000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "summary": "住宅を新築、取得等した場合に、住宅取得及び土地取得に要する費用の一部を補助。対象: 住宅の所有者。補助率: 1/10。上限: 30万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は恵那市の地域振興課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21212-00",
+      "scope": "municipality",
+      "municipality": "21212",
+      "category": "housing",
+      "title": "空き家リフォーム補助金（土岐市）",
+      "max_amount_yen": 1000000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家バンクに登録された物件の新たな所有者または新たに賃借することを決定した方が当該空き家をリフォームした場合に補助するもの。対象: 空き家バンクに登録された物件の新たな所有者または新たに賃借することを決定した方で、以下の全てを満たす方が対象①交付後、3年以上居住する意思のある方②売買／賃貸契。補助率: 1/2以内。上限: 100万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は土岐市の市民活動課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21212-01",
+      "scope": "municipality",
+      "municipality": "21212",
+      "category": "housing",
+      "title": "空き家家財道具等処分費補助金（土岐市）",
+      "max_amount_yen": 100000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家の家財道具等を処分する費用の一部を補助する。対象: ・空き家バンクに登録された空き家の所有者。補助率: 1/2以内。上限: 10万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は土岐市の市民活動課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21203-00",
+      "scope": "municipality",
+      "municipality": "21203",
+      "category": "housing",
+      "title": "飛騨高山ふるさと暮らし・移住促進事業補助金（高山市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "移住者が、市内の一戸建ての空き家を賃借、取得、改修する費用に対する補助。対象: 飛騨地域以外から高山市へ移住し、一戸建ての空家を賃借する人、又は高山市に居住するために一戸建ての空家を賃貸、取得、改修する人。補助率: ・賃貸1/3・取得、改修1/2。上限: ・賃貸1.5万円/月（3年間）・取得、改修100万円／件取得・改修併用の場合も上限額は同様。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は高山市のブランド戦略課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21203-01",
+      "scope": "municipality",
+      "municipality": "21203",
+      "category": "housing",
+      "title": "まちなか定住促進事業補助金（高山市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "一戸建て住宅を取得、改修する費用に対する助成。対象: 自己居住用の住宅を新築、取得、改修しようとする者で、次に掲げる要件を全て満たす者とする。(1)当該住宅に移住する者があること(2)申請者及び移住する者は、当該事。補助率: 1/2。上限: 150万円／件ただし、居住者がいる住宅に移住する場合は補助金の額は30万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は高山市の雇用・産業創出課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21203-02",
+      "scope": "municipality",
+      "municipality": "21203",
+      "category": "housing",
+      "title": "職住一体型支援事業補助金（高山市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "中心市街地区域内の空き店舗や空家等を取得または所有する者で、自ら居住しながら営業する方、または事業者に店舗スペースを貸し出す方に対する改修費用補助。対象: 次に掲げる要件を全て満たす者とする。(1)建築業、製造業、情報通信業、卸売・小売業、飲食店、宿泊業、教育・学習支援業、サービス業等をこれから営もうとする者、また。補助率: 2/3。上限: (1)最大200万円／件(2)最大100万円／件。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は高山市の雇用・産業創出課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21217-00",
+      "scope": "municipality",
+      "municipality": "21217",
+      "category": "housing",
+      "title": "空き家等賃貸住宅改修事業補助金（飛騨市）",
+      "max_amount_yen": 2500000,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "空き家所有者が空き家等を賃貸住宅にする改修工事費の補助制度。対象: 空き家等の所有者等で、当該空き家等を賃貸住宅として活用するために改修工事を行う者(個人から空き家等を購入して賃貸を行う市内に事業所を有する宅地建物取引業法(昭和。補助率: 1/2。上限: 250万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は飛騨市のふるさと応援課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21217-01",
+      "scope": "municipality",
+      "municipality": "21217",
+      "category": "housing",
+      "title": "住宅新築・購入支援助成金（飛騨市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "市内での定住を促し、人口減少の緩和を図るために、市内に住宅を新築又は購入する場合に助成金を交付。対象: 本市内に定住する目的で住宅を取得し、市に住民登録する転入世帯で、市内に居住する二親等以内の親族を持たない世帯。補助率: 改修費の1/3。上限: 230万円・2,000万円超の住宅取得（30万円）・転入者加算（50万円）・改修工事（150万円）の合計額。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は飛騨市の建築住宅課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21217-02",
+      "scope": "municipality",
+      "municipality": "21217",
+      "category": "housing",
+      "title": "空き家家財道具処分費等補助金（飛騨市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "仏壇や家具など家財道具の処分及び相続登記に対する補助。対象: 所有者等。補助率: ①家財処分1/2②相続登記1/10。上限: ①10万円②2万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は飛騨市のふるさと応援課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21220-00",
+      "scope": "municipality",
+      "municipality": "21220",
+      "category": "housing",
+      "title": "移住促進住宅購入費等助成事業補助金（下呂市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "下呂市へ移住定住を目的に中古住宅の購入又は中古住宅を改修した方に対しての補助。対象: U・I・Jターン者。補助率: ①住宅新築・購入費用の1/10②中古住宅購入費用の1/5②中古住宅改築費用の1/。上限: ①100万円②50万円③30万円。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は下呂市の地域創成課で確認すること）"
+    },
+    {
+      "key": "gifu-akiya-21220-01",
+      "scope": "municipality",
+      "municipality": "21220",
+      "category": "housing",
+      "title": "空き店舗等活用事業補助金（下呂市）",
+      "max_amount_yen": null,
+      "source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/496772.pdf",
+      "verified_on": "2026-12-20",
+      "targets": [
+        "single",
+        "household"
+      ],
+      "summary": "市内の空き店舗及び空き家の解消及び有効利用を促進し、地域商業の活性化を図るため、空き店舗等を活用して事業を営もうとする方に対して補助金を交付する。対象: 市内の空き店舗等を活用して事業を営もうとする個人又は法人その他の団体。補助率: ①1/2以内②1/2以内。上限: ①10万円/件②36万円/年（3万円/月）。（岐阜県「空き家対策に係る岐阜県内の市町村の助成制度一覧」令和8年4月1日現在の記載。金額や受付期間は下呂市の産業振興課21／で確認すること）"
     }
   ]
 }
