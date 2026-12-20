@@ -44864,6 +44864,1181 @@
       ],
       "source_url": "https://www.chisou.go.jp/sousei/pdf/ichiran_iju.pdf",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34100-00",
+      "scope": "municipality",
+      "municipality": "34100",
+      "category": "housing",
+      "title": "住宅団地における住替え促進事業（広島市子育て世帯住替え促進リフォーム費補助）（広島市）",
+      "summary": "住宅団地の自治組織が、空き家を活用して子育て世帯の住替えを促進するための取組を行う場合に、 空き家の所有者や入居者に対してリフォーム費用の一部を補助。限度額：50万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の広島市のページで確認すること。問合せ: 住宅政策課 082-504-2292）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hiroshima.lg.jp/living/sumai/1021346/1026338/1018591.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34100-01",
+      "scope": "municipality",
+      "municipality": "34100",
+      "category": "housing",
+      "title": "住宅団地における住替え促進事業（広島市子育て世帯住替え促進家賃補助）（広島市）",
+      "summary": "住宅団地の自治組織が、空き家を活用して子育て世帯の住替えを促進するための取組を行う場合に、 空き家の入居者に対して家賃の一部を補助。限度額：2万円/月、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の広島市のページで確認すること。問合せ: 住宅政策課 082-504-2292）",
+      "max_amount_yen": 20000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hiroshima.lg.jp/living/sumai/1021346/1026338/1018592.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34100-02",
+      "scope": "municipality",
+      "municipality": "34100",
+      "category": "housing",
+      "title": "中山間地域空き家バリュー再生・活性化事業（広島市）",
+      "summary": "中山間地域の空き家について様々な相談から利活用までを一体的に行うプラットフォームがマッチングした空き家の活用希望者に、居住のために必要なリフォームや、空き家を地域の新たな魅力スポットとするためのリノベーションに対する支援を行う。（対象地域：南区似島、安佐南区戸山、安佐北区小河内、佐伯区湯来）。限度額（リフォーム）：100万円、補助率：1/2。限度額（リノベーション）：1,000万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の広島市のページで確認すること。問合せ: 地域活性推進課 082-504-2837）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hiroshima.lg.jp/soshiki/13/340293.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34202-00",
+      "scope": "municipality",
+      "municipality": "34202",
+      "category": "housing",
+      "title": "呉市移住希望者住宅取得支援事業",
+      "summary": "市外からの移住希望者が一戸建ての中古住宅又は中古集合住宅を購入し居住する場合や、一戸建ての中古住宅を購入し解体後に新築する場合、新婚子育て世代の移住希望者が一戸建ての新築住宅を購入する場合に購入費等の一部を助成する。 加算：新婚・子育て世代30万円、親世代との近居10万円、居住誘導区域内・島しょ部10万円、解体建替50万円。中古住宅：最大150万円、補助率：1/2。新築住宅：最大100万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の呉市のページで確認すること。問合せ: 住宅政策課 0823-25-3394）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.kure.lg.jp/soshiki/46/zyuutakusyutokusien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34202-01",
+      "scope": "municipality",
+      "municipality": "34202",
+      "category": "other",
+      "title": "呉市新婚・子育て世帯定住支援事業",
+      "summary": "市内の新婚・子育て世代が一戸建ての中古住宅又は中古集合住宅を購入し居住する場合や、一戸建ての中古住宅を購入し解体後に新築する場合に購入費等の一部を助成する。 加算：親世代との近居10万円、居住誘導区域内10万円、解体建替50万円。最大：100万円（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の呉市のページで確認すること。問合せ: 住宅政策課 0823-25-3394）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.kure.lg.jp/soshiki/46/kosodatesetainoteizyuusiennzigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34202-02",
+      "scope": "municipality",
+      "municipality": "34202",
+      "category": "housing",
+      "title": "呉市空き家家財道具等処分支援事業",
+      "summary": "空き家の利活用の促進を図るため、市内の空き家内の家財道具等を処分し、呉市空き家バンクに登録又は宅地建物取引業者と媒介契約を締結する場合に、運搬費・処分費を補助。最大：10万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の呉市のページで確認すること。問合せ: 住宅政策課 0823-25-3394）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kure.lg.jp/soshiki/46/akiyakazaidougusyobun.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34203-00",
+      "scope": "municipality",
+      "municipality": "34203",
+      "category": "housing",
+      "title": "竹原市空き家改修移住・定住支援事業",
+      "summary": "市内にある空き家を移住・定住者が購入し、居住のために行う改修工事に要する経費の一部を予算の範囲内で補助する。新婚・子育て世帯等…上限100万円。その他世帯……………上限50万円。補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の竹原市のページで確認すること。問合せ: 都市整備課 0846-22-7749）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.takehara.lg.jp/soshikikarasagasu/toshiseibika/gyomuannai/2/1/1786.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34203-01",
+      "scope": "municipality",
+      "municipality": "34203",
+      "category": "housing",
+      "title": "竹原市空き家家財道具等処分支援事業",
+      "summary": "市内にある空き家内の家財道具等を処分し、竹原市空き家バンクに登録又は宅地建物取引業者と媒介契約を締結する所有者等に家財道具の処分に要する経費の一部を予算の範囲内で補助する。限度額：10万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の竹原市のページで確認すること。問合せ: 都市整備課 0846-22-7749）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.takehara.lg.jp/soshikikarasagasu/toshiseibika/gyomuannai/2/1/1785.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34205-00",
+      "scope": "municipality",
+      "municipality": "34205",
+      "category": "housing",
+      "title": "空き家再生促進事業（尾道市）",
+      "summary": "尾道市歴史的風致維持向上計画の重点区域内にある空き家を改修して居住する場合に、その空き家の改修に要する経費の３分の２（最大３０万円）の補助金を交付。限度額：30万円、補助率：2/3。​連絡先：まちづくり推進課 0848-38-9223（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の尾道市のページで確認すること。問合せ: 担当窓口）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.onomichi.hiroshima.jp/soshiki/33/1010.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34205-01",
+      "scope": "municipality",
+      "municipality": "34205",
+      "category": "housing",
+      "title": "空家等改修支援事業（尾道市）",
+      "summary": "尾道市が設置する空き家バンクに登録している空家等について、市外からの移住者又は、市内居住者で転居により現在のお住まいが空家等にならない場合、居住するための改修にかかる経費の3分の2（最大30万円）の補助金を交付する。限度額：30万円、補助率：2/3。​連絡先：まちづくり推進課 0848-38-9347（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の尾道市のページで確認すること。問合せ: 担当窓口）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.onomichi.hiroshima.jp/soshiki/33/24757.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34205-02",
+      "scope": "municipality",
+      "municipality": "34205",
+      "category": "housing",
+      "title": "空き家改修（新規創業）支援事業（尾道市）",
+      "summary": "尾道市内の各空き家バンクに登録している空き家を取得したうえで、新たに創業する者に対して、事業所開設のための改修に要する経費の3分の2（最大30万円）を補助する。限度額：30万円、補助率：2/3。​連絡先：まちづくり推進課 0848-38-9347（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の尾道市のページで確認すること。問合せ: 担当窓口）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.onomichi.hiroshima.jp/soshiki/33/79848.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34205-03",
+      "scope": "municipality",
+      "municipality": "34205",
+      "category": "housing",
+      "title": "空き家家財道具等処分支援事業（尾道市）",
+      "summary": "尾道市が設置する空き家バンクに登録された空き家の家財道具等の処分や清掃等に要する費用の2分の1（最大20万円）の補助金を交付する。限度額：20万円、補助率：1/2。​連絡先：まちづくり推進課 0848-38-9347（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の尾道市のページで確認すること。問合せ: 担当窓口）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.onomichi.hiroshima.jp/soshiki/33/31884.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34205-04",
+      "scope": "municipality",
+      "municipality": "34205",
+      "category": "housing",
+      "title": "子育て世帯等中古住宅取得支援事業（尾道市）",
+      "summary": "中学生以下を扶養し同居している子育て世帯又は若年夫婦世帯（夫婦の年齢を合計して80歳以下）に対し、中古住宅の購入費用にかかる費用又は購入、相続、贈与等により取得した中古住宅の改修費用の２分の１（最大３０～６０万円、世帯区分により変動あり）を補助する。ただし、尾道市に５年以上定住すること。限度額：30万円（子育て・若年夫婦（市内）※、補助率：1/2。限度額：50万円（子育て・若年夫婦（移住）※、補助率：1/2。※親世帯と同居、近居の場合は10万円加算。​連絡先：まちづくり推進課 0848-38…（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の尾道市のページで確認すること。問合せ: 担当窓口）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.onomichi.hiroshima.jp/soshiki/33/24764.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34207-00",
+      "scope": "municipality",
+      "municipality": "34207",
+      "category": "housing",
+      "title": "空家リノベーション事業（福山市）",
+      "summary": "子育て・新婚世帯や移住・定住希望者が空き家を購入・貸借し、リノベーション等を実施する場合に、その費用を補助する。限度額（新婚・子育て・若者夫婦世帯）：50万円、補助率：1/2。限度額（移住・定住者）：30万円、補助率：1/2。加算：10万（親世帯と同居又は近居する場合）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の福山市のページで確認すること。問合せ: 建築指導課 084-928-1311）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.fukuyama.hiroshima.jp/soshiki/kenchiku/359704.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34207-01",
+      "scope": "municipality",
+      "municipality": "34207",
+      "category": "housing",
+      "title": "福山市空家等地域活性化推進事業",
+      "summary": "地域の活性化やコミュニティの維持及び再生を図るため、空家等を改修等して活用する地域を支援する。 ※学区（町・地区）まちづくり推進委員会及び自治会（町内会）からの申請のみ。​​限度額：45万円、補助率：3/4（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の福山市のページで確認すること。問合せ: 建築指導課 084-928-1311）",
+      "max_amount_yen": 450000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.fukuyama.hiroshima.jp/soshiki/kenchiku/359701.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34208-00",
+      "scope": "municipality",
+      "municipality": "34208",
+      "category": "housing",
+      "title": "府中市空き家再生・活用補助金",
+      "summary": "空き家を活用して府中市に移住・定住される人を応援するため、空き家バンクに登録された空き家の改修費用や起業のための準備費用の一部を補助する（上限30万円）。​​限度額：30万円、補助率：1/2。空き家再生・活用補助制度／広島県府中市（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の府中市のページで確認すること。問合せ: 地域づくり課 0847-44-9155）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.fuchu.hiroshima.jp/soshiki/siminseikatubu/tiikidukurika/ipangyouseisonota/8798.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34209-00",
+      "scope": "municipality",
+      "municipality": "34209",
+      "category": "housing",
+      "title": "空き家バンク改修補助金（三次市）",
+      "summary": "三次市空き家情報バンク制度をとおして物件を購入し、定住の為に改修する場合、改修費用の一部を補助する。限度額：50万円(基本)、補助率：1/2（上限50万円までの加算あり）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の三次市のページで確認すること。問合せ: まちづくり交通課 0824-62-6129）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.miyoshi.hiroshima.jp/soshiki/8/1306.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34209-01",
+      "scope": "municipality",
+      "municipality": "34209",
+      "category": "housing",
+      "title": "Uターン者実家等改修補助金（三次市）",
+      "summary": "Uターン者が定住の目的をもって、市内の実家等の改修を行う場合改修費用の一部を補助する。限度額：30万円(基本)、補助率：1/2（上限50万円までの加算あり）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の三次市のページで確認すること。問合せ: まちづくり交通課 0824-62-6129）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.miyoshi.hiroshima.jp/soshiki/8/1297.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34209-02",
+      "scope": "municipality",
+      "municipality": "34209",
+      "category": "housing",
+      "title": "移住者住宅取得奨励金（三次市）",
+      "summary": "移住者が住宅を取得する場合、奨励金を交付する。奨励額：15万円（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の三次市のページで確認すること。問合せ: まちづくり交通課 0824-62-6129）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.miyoshi.hiroshima.jp/soshiki/8/1304.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34210-00",
+      "scope": "municipality",
+      "municipality": "34210",
+      "category": "housing",
+      "title": "庄原市定住促進奨励金",
+      "summary": "庄原市への定住促進を図るため、住まいを整備した転入定住者に対し、奨励金を交付する。ただし、転入した日から4年以内に交付申請を行う等、各種要件有。子育て加算・転入者加算（転入者の人数に応じて加算）有。新築住宅取得：80万円。中古住宅取得：40万円（住宅改修と併用可）。住宅改修：40万円（中古住宅取得と併用可）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の庄原市のページで確認すること。問合せ: 政策企画課 0824-73-1209）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.shobara.hiroshima.jp/main/life/settlement/post_347.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34210-01",
+      "scope": "municipality",
+      "municipality": "34210",
+      "category": "housing",
+      "title": "庄原市空き家家財道具等処分支援補助金",
+      "summary": "空き家バンクへの登録を目的に、所有者等が空き家内の家財道具等を処分する費用に対し補助金を交付する。 家財道具等を処分する者は庄原市内に事務所もしくは事業所を有する法人又は市内に事業所を置く個人事業主に限る。限度額：10万円、補助率：10/10（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の庄原市のページで確認すること。問合せ: 政策企画課 0824-73-1209）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shobara.hiroshima.jp/main/life/settlement/cat02/post_1422.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34211-00",
+      "scope": "municipality",
+      "municipality": "34211",
+      "category": "housing",
+      "title": "大竹市住宅リフォーム事業",
+      "summary": "(1)定住促進のため市内居住者またはその予定者がおこなう自己の居住のためのリフォーム工事に対して予算の範囲内において補助金の交付をおこなう。 (2)大竹市空き家バンクに登録されている住宅のリフォーム工事に対して予算の範囲内において補助金の交付をおこなう。(1)限度額：25万円（耐震改修工事と併用する場合は50万円）、補助率：1/10。(2)限度額：50万円、補助率：1/10（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の大竹市のページで確認すること。問合せ: 都市計画課 0827-59-2168）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.otake.hiroshima.jp/soshiki/kensetsu/toshikeikaku/kenntikujyuutaku/2/1453510909990.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34212-00",
+      "scope": "municipality",
+      "municipality": "34212",
+      "category": "housing",
+      "title": "​空家住宅等改修支援事業（東広島市）",
+      "summary": "​自らが居住することを目的として、東広島市空き家バンクなどにより空家住宅等を購入又は賃借する場合に、空家住宅等のリフォームに係る費用に対して補助金を交付する。限度額：50万円、補助率：1/3（人口減少地域にあっては最大30万円加算）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の東広島市のページで確認すること。問合せ: 住宅課 082-420-0946​）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.higashihiroshima.lg.jp/soshiki/kensetsu/4_1/akiyahojyokin/23603.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34212-01",
+      "scope": "municipality",
+      "municipality": "34212",
+      "category": "housing",
+      "title": "空家住宅等家財撤去支援事業（東広島市）",
+      "summary": "東広島市空き家バンクなどに登録された空家住宅等の家財撤去費用に対して補助金を交付する。​。限度額：10万円（延床100平方メートルを超える場合は最大15万円）、補助率：1/1（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の東広島市のページで確認すること。問合せ: 住宅課 082-420-0946​）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.higashihiroshima.lg.jp/soshiki/kensetsu/4_1/akiyahojyokin/23606.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34212-02",
+      "scope": "municipality",
+      "municipality": "34212",
+      "category": "housing",
+      "title": "空家等再生・活用支援事業​（東広島市）",
+      "summary": "地域コミュニティの維持や地域課題の解決に資する施設の用に供するために行う空き家の改修などであって、国の補助金の交付を受けて行うものに補助金を交付する。限度額：300万円、補助率2/3（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の東広島市のページで確認すること。問合せ: 住宅課 082-420-0946​​）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.higashihiroshima.lg.jp/soshiki/kensetsu/4_1/akiyahojyokin/23644.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34213-00",
+      "scope": "municipality",
+      "municipality": "34213",
+      "category": "housing",
+      "title": "廿日市市空き家活用支援補助金",
+      "summary": "市街化区域外に位置する空き家バンク登録物件等や地域支援員等のマッチングにより居住が決まった空き家物件に対し、相続登記関係の整理費用、家財整理費用、改修費用、自己改修材料費用について、一部を補助する。限度額（手続き等）：10万円、補助率：1/2※空き家所有者のみ申請可。限度額（家財整理費）：20万円、補助率：1/2。限度額（改修費）：40万円（若年又は子育て世帯60万円）、補助率：1/2。限度額（自己改修材料費）：10万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の廿日市市のページで確認すること。問合せ: 住宅政策課 0829-30-9187）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/53/23634.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34213-01",
+      "scope": "municipality",
+      "municipality": "34213",
+      "category": "housing",
+      "title": "廿日市市佐伯地域吉和地域定住促進補助金",
+      "summary": "廿日市市外から佐伯地域又は吉和地域に定住を目的に住宅を新築、新築住宅を購入、又は中古住宅を購入し、転入した子育て世帯等に対し、予算の範囲内で補助金を交付する。限度額（佐伯地域の新築住宅）：100万円、補助率：1/2。限度額（佐伯地域の中古住宅）：60万円、補助率：1/2。限度額（吉和地域の新築住宅）：150万円、補助率：1/2。限度額（吉和地域の中古住宅）：90万円、補助率：1/2。6歳～18歳未満の子供1人につき20万円加算、6歳以下の子1人につき30万円加算（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の廿日市市のページで確認すること。問合せ: 住宅政策課 0829-30-9187）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/53/45673.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34214-00",
+      "scope": "municipality",
+      "municipality": "34214",
+      "category": "housing",
+      "title": "安芸高田市空き家情報バンクサポート奨励金",
+      "summary": "空き家情報バンクに登録された空き家が成約となった場合、サポートをした不動産業者に、市の要綱に基づき奨励金を交付する。売 買：10万円/1物件・1回。賃貸借：５万円/1物件・1回。空き家情報バンクサポート奨励金 | 安芸高田市（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の安芸高田市のページで確認すること。問合せ: 政策企画課 0826-42-5612）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.akitakata.jp/ja/shisei/section/kikaku/p746/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34214-01",
+      "scope": "municipality",
+      "municipality": "34214",
+      "category": "housing",
+      "title": "安芸高田市空き家改修補助金",
+      "summary": "空き家情報バンクに登録されている空き家が成約となった後、空き家の所有者又は空き家利用希望者が空き家を改修する場合、市の要綱に基づき補助金を交付する。 定住を目的に自己又は3親等内の親族の所有する空き家を改修する場合、市の要綱に基づき補助金を交付する。限度額（若者）：80万円、補助率：1/2。限度額（一般）：50万円、補助率：1/2。空き家改修補助金 | 安芸高田市（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の安芸高田市のページで確認すること。問合せ: 政策企画課 0826-42-5612​）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.akitakata.jp/ja/shisei/section/kikaku/akiyakaisyu/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34214-02",
+      "scope": "municipality",
+      "municipality": "34214",
+      "category": "housing",
+      "title": "安芸高田市多世代同居支援事業補助金",
+      "summary": "転入者親族と同居することを目的に、住宅を改修する場合、市の要綱に基づき補助金を交付する。限度額（転入者親族が若者）：80万円。限度額（転入者親族が一般）：50万円。多世代同居支援事業補助金 | 安芸高田市（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の安芸高田市のページで確認すること。問合せ: 政策企画課 0826-42-5612​）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.akitakata.jp/ja/shisei/section/kikaku/tasedaidoukyosien/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-00",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "housing",
+      "title": "江田島市定住促進事業補助金",
+      "summary": "定住を目的に江田島市へ転入された方で、自らが居住する家を新築された方に、費用の一部を助成。限度額：30万円、補助率：3/10（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 都市整備課 0823-43-1647）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/821",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-01",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "housing",
+      "title": "江田島市定住促進家賃補助金",
+      "summary": "定住を目的に江田島へ転入された方で民間賃貸住宅に住む世帯（条件あり）に対し、費用の一部を助成。限度額：12万円（月に1万円を12か月まで）補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 都市整備課 0823-43-1647）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/7452",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-02",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "other",
+      "title": "江田島市結婚新生活支援事業",
+      "summary": "江田島市では、結婚に伴う新生活の経済的不安や負担の軽減を目的として、新婚世帯の住宅の取得、賃借、引っ越し、リフォームの費用に対し補助金を交付します。限度額：30万円（婚姻日の年齢が、夫婦ともに39歳以下）。限度額：60万円（婚姻日の年齢が、夫婦ともに29歳以下）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 社会福祉課 0823-43-1638）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/10113",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-03",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "housing",
+      "title": "空き家家財等処分補助（江田島市）",
+      "summary": "空き家の利活用の促進を図るため、市内の一般廃棄物処理業者で空き家の家財道具等を処分する費用の一部を補助。限度額：5万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 都市整備課 0823-43-1647）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-04",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "housing",
+      "title": "空き家購入補助（江田島市）",
+      "summary": "空き家への居住又は活用を促進するため、市内の空き家購入に要する経費の一部を補助。限度額：30万円、補助率：3/10（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 都市整備課 0823-43-1647）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-05",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "housing",
+      "title": "DIY用具・材料購入補助（江田島市）",
+      "summary": "市内在住者のDIYによる空き家活用を促進するため、空き家を購入又は借り受けてDIYで修繕際に用いる工具や材料の購入費用の一部を補助。限度額：5万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 都市整備課 0823-43-1647）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34215-06",
+      "scope": "municipality",
+      "municipality": "34215",
+      "category": "housing",
+      "title": "空き家修繕補助（江田島市）",
+      "summary": "市内への移住・定住を促進するため、市内の空き家に居住予定の者、又は新たに空き家バンクへ登録する者が、空き家を修繕する際に要する費用の一部を補助。限度額：30万円、補助率：3/10（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の江田島市のページで確認すること。問合せ: 都市整備課 0823-43-1647）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34302-00",
+      "scope": "municipality",
+      "municipality": "34302",
+      "category": "housing",
+      "title": "子育てあんしん住宅リフォーム支援事業（府中町）",
+      "summary": "中学３年生までの子どもまたは妊婦がいる世帯が、持家の住宅や購入した中古住宅のリフォームを行う場合に、工事費用の一部を補助する。限度額：30万円、補助率：23/100（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の府中町のページで確認すること。問合せ: 建築課 082-286-3174）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.fuchu.hiroshima.jp/site/kosodate/8458.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34309-00",
+      "scope": "municipality",
+      "municipality": "34309",
+      "category": "housing",
+      "title": "坂町空き家改修等支援事業",
+      "summary": "「空き家の所有者」又は「町外からの転入者」が行う空き家改修や解体、家財道具等の処分に必要な費用の一部を補助。５年以上空き家バンクに登録または対象の空き家に居住する方が対象。また、取引が成約し、住民票の異動が確認できることが交付要件。町外転入者が申請する場合の限度額は、中学生以下１人につき、10万円加算（最大２人まで）。限度額：30万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の坂町のページで確認すること。問合せ: 企画財政課 082-820-1520）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.saka.lg.jp/2017/03/09/post-2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34368-00",
+      "scope": "municipality",
+      "municipality": "34368",
+      "category": "housing",
+      "title": "空き家バンク家財等処分補助金（安芸太田町）",
+      "summary": "空き家バンクに登録することを条件に、残存する家財の処分費の2/3助成（上限15万円）。限度額：15万円、補助率：2/3（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の安芸太田町のページで確認すること。問合せ: 地域協働課 0826-28-2116）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.hiroshima.lg.jp/site/akiyataisaku/akiya-hojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34368-01",
+      "scope": "municipality",
+      "municipality": "34368",
+      "category": "housing",
+      "title": "定住応援補助金（安芸太田町）",
+      "summary": "補助金申請日において、子育て世代又は移住者に対して５年以上定住することを条件に住宅購入等費用の一部を助成。子供加算など要件に応じて加算あり。限度額：150万円（500万円以上の新築、建売購入）。定住応援補助金 - 安芸太田町公式サイト（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の安芸太田町のページで確認すること。問合せ: 地域協働課 0826-28-2116）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.akiota.jp/site/ijyu/17563.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34368-02",
+      "scope": "municipality",
+      "municipality": "34368",
+      "category": "housing",
+      "title": "住宅改修助成金交付事業（安芸太田町）",
+      "summary": "自己の所有する住宅を改修する際の工事費の一部を助成する。工事は町内の事業者に限る。限度額：5万円、補助金：1/10（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の安芸太田町のページで確認すること。問合せ: 建設課 0826-28-1962）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.akiota.jp/soshiki/9/1441.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34369-00",
+      "scope": "municipality",
+      "municipality": "34369",
+      "category": "housing",
+      "title": "北広島町空き家活用定住促進事業補助金",
+      "summary": "北広島町への定住を目的に空き家情報バンクの登録物件の取得後１年以内に事業費100万円以上の増改築する場合、費用の一部を補助。限度額：100万円、補助率：1/3（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の北広島町のページで確認すること。問合せ: まちづくり推進課 0826-72-7358）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.kitahiroshima.lg.jp/site/teijuu-joho/29600.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34369-01",
+      "scope": "municipality",
+      "municipality": "34369",
+      "category": "trial",
+      "title": "北広島町お試しステイ支援事業補助金",
+      "summary": "移住や2地域居住の検討を目的とした滞在に対し、町内対象宿泊施設の一人一泊2,000円の宿泊クーポンを交付します。 対象：町外に住民登録をしている人で、北広島町への移住や2地域居住を検討している人。 要件：２泊以上の宿泊を伴う生活体験を行うこと、または仕事や住まいを探すこと。一人一泊2,000円の宿泊クーポンを交付（上限10泊分）（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の北広島町のページで確認すること。問合せ: まちづくり推進課 0826-72-7358）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.kitahiroshima.lg.jp/site/teijuu-joho/1172.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34431-00",
+      "scope": "municipality",
+      "municipality": "34431",
+      "category": "housing",
+      "title": "大崎上島町空き家活用助成金交付事業",
+      "summary": "入居予定が確定している町内に存する空き家を改修しようとする所有者及び入居予定者に対し、改修工事に掛かる費用の一部を補助する。限度額：100万円、補助率：1/2（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の大崎上島町のページで確認すること。問合せ: 建設課 0846-65-3124）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.osakikamijima.hiroshima.jp/soshiki/kensetsu/1/2/3/711.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "hiroshima-akiya-34462-00",
+      "scope": "municipality",
+      "municipality": "34462",
+      "category": "housing",
+      "title": "移住者等住宅支援事業（世羅町）",
+      "summary": "移住者または世帯員全員が満45歳未満の町内在住者が空き家バンク登録物件を購入する場合、購入経費の一部を補助する。限度額：60万円、補助率：1/5。世帯員全員が満45歳未満の移住者は奨励額20万円加算（広島県「広島県内市町における空き家関係補助事業一覧」2026年4月1日掲載の記載。金額や受付期間は出典の世羅町のページで確認すること。問合せ: 企画課 0847-22-3206）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.sera.hiroshima.jp/soshiki/17/75.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19207-00",
+      "scope": "municipality",
+      "municipality": "19207",
+      "category": "housing",
+      "title": "空き家の家財処分補助（韮崎市空き家バンク事業）",
+      "summary": "空き家バンクに登録された物件に残置された電化製品、家具その他の家財道具の処分費に補助金を交付するもの。対象経費: 家財道具の処分費（総額5万円以上）。補助率：1/2 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は韮崎市の移住定住促進課（0551-45-9159）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19208-00",
+      "scope": "municipality",
+      "municipality": "19208",
+      "category": "housing",
+      "title": "空き家の家財処分補助（南アルプス市空き家活用定住促進事業補助金）",
+      "summary": "空き家バンクに登録された物件の家財道具等の片付け費用に補助金を交付するもの。対象経費: 家財道具等の片付けに要する費用。補助率：1/2 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は南アルプス市の管理住宅課（055-282-6397）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19211-00",
+      "scope": "municipality",
+      "municipality": "19211",
+      "category": "housing",
+      "title": "空き家の家財処分補助（笛吹市空き家バンク登録物件に係る改修等補助金）",
+      "summary": "空き家バンクに登録された物件に残置された電化製品、家具その他の家財道具の処分費に補助金を交付するもの。対象経費: 家財道具の処分費。補助率：1/2 限度額：20万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は笛吹市のまちづくり整備課（055-261-3334）で確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19212-00",
+      "scope": "municipality",
+      "municipality": "19212",
+      "category": "housing",
+      "title": "空き家の家財処分補助（上野原市空き家・空き店舗バンクリフォーム補助金）",
+      "summary": "空き家・空き店舗バンクに登録された物件残置された電化製品、家具その他の家財道具の処分費に補助金を交付するもの。対象経費: 家財道具の処分費（総額5万円以上）。補助率：1/2 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は上野原市の政策秘書課（0554-62-3191）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19214-00",
+      "scope": "municipality",
+      "municipality": "19214",
+      "category": "housing",
+      "title": "空き家の家財処分補助（中央市空き家バンク物件リフォーム等補助金）",
+      "summary": "空き家バンクに登録された物件に残置された電化製品、家具その他の家財道具の処分費に対して補助金を交付するもの。対象経費: 家財道具の処分費（総額5万円以上）。補助率：1/2 限度額：5万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は中央市の政策秘書課（055-274-8512）で確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19346-00",
+      "scope": "municipality",
+      "municipality": "19346",
+      "category": "housing",
+      "title": "空き家の家財処分補助（市川三郷町「空き家バンク」登録・利用促進事業補助金）",
+      "summary": "空き家バンクに登録された物件に残置された電化製品、家具その他の家財道具の処分費に補助金を交付するもの。対象経費: 家財道具の処分費（総額1万円以上）。補助率：1/2 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は市川三郷町の建設課（055-272-1136）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19423-00",
+      "scope": "municipality",
+      "municipality": "19423",
+      "category": "housing",
+      "title": "空き家の家財処分補助（西桂町空き家家財道具処分等補助金）",
+      "summary": "空き家バンクに登録された物件に残置された電化製品、家具その他の家財道具の処分費に補助金を交付するもの。対象経費: 家財道具の処分費。補助率：全額 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は西桂町の企画財政課（0555-25-2121）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19429-00",
+      "scope": "municipality",
+      "municipality": "19429",
+      "category": "housing",
+      "title": "空き家の家財処分補助（鳴沢村空家・空地バンク利用促進事業補助金）",
+      "summary": "空き家バンクに登録された物件に残置された家財道具の処分費に補助金を交付するもの。対象経費: 家財道具の処分費。補助率：2/3 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は鳴沢村の企画課（0555-85-2312）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19442-00",
+      "scope": "municipality",
+      "municipality": "19442",
+      "category": "housing",
+      "title": "空き家の家財処分補助（小菅村空き家改修等補助金）",
+      "summary": "登録された空き家に残置されたゴミの処分費に補助金を交付するもの。対象経費: ゴミ処分費。補助率：1/2 限度額：１０万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は小菅村の源流振興課（0428-87-0111）で確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19201-00",
+      "scope": "municipality",
+      "municipality": "19201",
+      "category": "housing",
+      "title": "空き家リフォーム補助（甲府市空き家バンク活用促進助成金）",
+      "summary": "空き家バンクに登録された物件の買い主が、自身の居住のために行うリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/3 限度額通常：30万円物件が居住誘導区域内、又は買主が子育て世帯 新婚世帯 市外からの移住世帯（以下「子育て世帯等」）：40万円物件がまちなかエリア内、又は物件が居住誘導区域内かつ買い主が子育て世帯等：50万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は甲府市の空き家対策課（055-237-5350）で確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19201-01",
+      "scope": "municipality",
+      "municipality": "19201",
+      "category": "housing",
+      "title": "空き家リフォーム補助（甲府市地域活性化施設整備費補助金）",
+      "summary": "空き家を利活用して、地域コミュニティの活性化や子育て支援など地域の交流拠点として改修を行う工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：2/3 限度額：200万円（耐震補強工事は100万円を加算）（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は甲府市の空き家対策課（055-237-5350）で確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19202-00",
+      "scope": "municipality",
+      "municipality": "19202",
+      "category": "housing",
+      "title": "空き家リフォーム補助（富士吉田市定住促進奨励金）",
+      "summary": "空き家・空き店舗バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：50万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は富士吉田市のふるさと魅力推進課（0555-22-1111（内線296））で確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19204-00",
+      "scope": "municipality",
+      "municipality": "19204",
+      "category": "housing",
+      "title": "空き家リフォーム補助（都留市空家等地域活性化拠点整備事業補助金）",
+      "summary": "リフォーム後の家屋及びその敷地を地域活性化のために活用する目的で行うリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：2/3 限度額：150万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は都留市の企画課（0554-43-1111（内線242））で確認すること）",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19205-00",
+      "scope": "municipality",
+      "municipality": "19205",
+      "category": "housing",
+      "title": "空き家リフォーム補助（山梨市住宅リフォーム補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用（総額10万円以上）。補助率：1/10 限度額：15万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は山梨市の商工労政課（0553-22-1111（内線2362））で確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19207-01",
+      "scope": "municipality",
+      "municipality": "19207",
+      "category": "housing",
+      "title": "空き家リフォーム補助（韮崎市空き家バンク事業）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用（総額20万円以上）。補助率：1/2 限度額：100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は韮崎市の移住定住促進課（0551-45-9159）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19207-02",
+      "scope": "municipality",
+      "municipality": "19207",
+      "category": "housing",
+      "title": "空き家リフォーム補助（南アルプス市空き家活用定住促進事業補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は韮崎市の移住定住促進課（0551-45-9159）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19207-03",
+      "scope": "municipality",
+      "municipality": "19207",
+      "category": "housing",
+      "title": "空き家リフォーム補助（北杜市空き家バンク活用促進リフォーム費等補助金）",
+      "summary": "空き家バンクに登録された物件の住宅としての機能回復を図るための修繕又は取替に係る工事に補助金を交付するもの。（建物の主要構造部の修繕工事、設備関係の改修工事等）。対象経費: 建物の主要構造部の修繕や設備関係の改修に係る費用等（総額5万円以上）。所有者 補助率：2/3 限度額：150万円購入者 借受者 補助率：2/3 限度額：100万円（所有者の家財処分事業と合算して）（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は韮崎市の移住定住促進課（0551-45-9159）で確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19210-00",
+      "scope": "municipality",
+      "municipality": "19210",
+      "category": "housing",
+      "title": "空き家リフォーム補助（甲斐市空き家バンクリフォーム補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に対して補助金を交付するもの。対象経費: リフォームに要する費用（総額20万円以上）。補助率1/2 限度額100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は甲斐市の建築住宅課（055-268-2336）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19211-01",
+      "scope": "municipality",
+      "municipality": "19211",
+      "category": "housing",
+      "title": "空き家リフォーム補助（笛吹市空き家バンク登録物件に係る改修等補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: 市内の施工業者に発注するリフォームに要する費用。補助率：1/2 限度額：100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は笛吹市のまちづくり整備課（055-261-3334）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19212-01",
+      "scope": "municipality",
+      "municipality": "19212",
+      "category": "housing",
+      "title": "空き家リフォーム補助（上野原市空き家・空き店舗バンクリフォーム補助金）",
+      "summary": "空き家・空き店舗バンクに登録された物件のリフォーム工事費及び残置物処理費に補助金を交付するもの。対象経費: リフォーム及び残置物処理に要する費用（リフォーム：総額20万円以上、残置物処理：総額5万円以上）。補助率：1/2 限度額：40万円（リフォーム）10万円（残置物処理）（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は上野原市の政策秘書課（0554-62-3191）で確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19214-01",
+      "scope": "municipality",
+      "municipality": "19214",
+      "category": "housing",
+      "title": "空き家リフォーム補助（中央市空き家バンク物件リフォーム等補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に対して補助金を交付するもの。対象経費: リフォームに要する費用（総額20万円以上）。補助率：1/2 限度額：20万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は中央市の政策秘書課（055-274-8512）で確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19346-01",
+      "scope": "municipality",
+      "municipality": "19346",
+      "category": "housing",
+      "title": "空き家リフォーム補助（市川三郷町「空き家バンク」登録・利用促進事業補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用（総額10万円以上）。補助率：1/2 限度額：100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は市川三郷町の建設課（055-272-1136）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19364-00",
+      "scope": "municipality",
+      "municipality": "19364",
+      "category": "housing",
+      "title": "空き家リフォーム補助（早川町移住者住宅改修費用補助金）",
+      "summary": "賃貸用の空き家で移住者との賃貸借契約が締結された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：50万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は早川町の総務課（0556-45-2513）で確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19366-00",
+      "scope": "municipality",
+      "municipality": "19366",
+      "category": "housing",
+      "title": "空き家リフォーム補助（南部町地域経済活性化対策支援補助金）",
+      "summary": "住宅（空き家を含む）のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用（施工費30万円/件以上、建築資材購入費10万円/件以上）。補助率：1/5 限度額：10万円※商品券による（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は南部町の企画課（0556-66-3402）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19366-01",
+      "scope": "municipality",
+      "municipality": "19366",
+      "category": "housing",
+      "title": "空き家リフォーム補助（南部町空き家バンク利用促進事業補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：50万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は南部町の企画課（0556-66-3402）で確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19368-00",
+      "scope": "municipality",
+      "municipality": "19368",
+      "category": "housing",
+      "title": "空き家リフォーム補助（富士川町空き家等改修費補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：25万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は富士川町の政策秘書課（0556-22-7216）で確認すること）",
+      "max_amount_yen": 250000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19423-01",
+      "scope": "municipality",
+      "municipality": "19423",
+      "category": "housing",
+      "title": "空き家リフォーム補助（西桂町移住促進住宅リフォーム工事補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：10万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は西桂町の企画財政課（0555-25-2121）で確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19429-01",
+      "scope": "municipality",
+      "municipality": "19429",
+      "category": "housing",
+      "title": "空き家リフォーム補助（鳴沢村空家・空地バンク利用促進事業補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する経費。補助率：2/3 限度額：100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は鳴沢村の企画課（0555-85-2312）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19430-00",
+      "scope": "municipality",
+      "municipality": "19430",
+      "category": "housing",
+      "title": "空き家リフォーム補助（富士河口湖町移住促進住宅リフォーム工事補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用（総額10万円以上）。補助率：1/2 限度額：20万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は富士河口湖町の政策企画課（0555-72-1129）で確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19443-00",
+      "scope": "municipality",
+      "municipality": "19443",
+      "category": "housing",
+      "title": "空き家リフォーム補助（丹波山村空き家バンクリフォーム補助金）",
+      "summary": "空き家バンクに登録された物件のリフォーム工事費に補助金を交付するもの。対象経費: リフォームに要する費用。補助率：1/2 限度額：100万円（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は丹波山村の振興課（0428-88-0211）で確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "yamanashi-akiya-19204-01",
+      "scope": "municipality",
+      "municipality": "19204",
+      "category": "housing",
+      "title": "空き家の取得等補助（都留市空き家バンク利活用事業補助金）",
+      "summary": "空き家バンクに登録された物件の取得費に補助金を交付するもの。対象経費: 取得に要する費用。補助率：移住者1/2、その他1/4 限度額：30万円【移住者加算】40歳未満夫婦（+10万円）、中学生以下（+10万円×人数）（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は都留市の企画課（0554-43-1111（内線242））で確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20"
     }
   ]
 }

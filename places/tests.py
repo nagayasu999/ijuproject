@@ -182,6 +182,21 @@ class ImportTests(TestCase):
         self.assertFalse(national.filter(municipality__prefecture__code="13").exists())  # 東京都は対象外
         self.assertFalse(national.filter(municipality__prefecture__code="20").exists())  # 長野県は県の資料で登録済み
 
+    def test_bundled_hiroshima_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="hiroshima-akiya-")
+        self.assertGreater(listed.count(), 40)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="34").exists())
+        self.assertFalse(listed.filter(title__contains="太陽光").exists())
+
+    def test_bundled_yamanashi_akiya_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="yamanashi-akiya-")
+        self.assertGreater(listed.count(), 25)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="19").exists())
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
