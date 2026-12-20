@@ -7331,6 +7331,2035 @@
       ],
       "source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/083/386/meibo.pdf",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09386-00",
+      "scope": "municipality",
+      "municipality": "09386",
+      "category": "housing",
+      "title": "高根沢町空家等活用支援補助金",
+      "summary": "高根沢町空き家バンクに登録された空家を取得した方に対し、その改修費用の一部を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の高根沢町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.takanezawa.tochigi.jp/life/bohan/akiya/akihozyokinn_katsuyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09386-01",
+      "scope": "municipality",
+      "municipality": "09386",
+      "category": "other",
+      "title": "結婚新生活支援事業補助金（高根沢町）",
+      "summary": "結婚に伴う新生活を支援するため、新婚世帯の住居及び引っ越しに要する費用の一部を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の高根沢町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.takanezawa.tochigi.jp/kosodate/shien/shien-jigyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09342-00",
+      "scope": "municipality",
+      "municipality": "09342",
+      "category": "trial",
+      "title": "益子町お試し移住宿泊費補助金",
+      "summary": "移住を検討されている方へ宿泊費の助成を実施しています。 人数 補助額 利用できる上限 1回の利用で4名まで 3,000円 通算2回、6泊を上限（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の益子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.mashiko.lg.jp/page/page004657.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09342-01",
+      "scope": "municipality",
+      "municipality": "09342",
+      "category": "work",
+      "title": "益子町若年層等UIJターン支援金",
+      "summary": "益子町に転入し、住宅またはマイカーを取得し、一定の要件を満たす方は、「益子町若年層等UIJターン支援金」が受けられます。 支援金の種類 金額 対象者 住宅取得（新築） 50万円 町外に3年以上継続して居住していた方で、本町へ転入した方。 住宅取得（中古） 10万円 マイカー取得 25万円 東京圏に3年以上継続して居住していた方で、本町へ転入した方。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の益子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.town.mashiko.lg.jp/page/page004647.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09208-00",
+      "scope": "municipality",
+      "municipality": "09208",
+      "category": "moving",
+      "title": "小山市若者・子育て世帯田園部移住支援補助金",
+      "summary": "一定の要件を満たす田園部の空き家に移住する若者・子育て世帯の方に家賃や空き家の取得費用、その関係費用等を補助します。 ・空き家の賃借の場合は、最大180万（最大５万円/月✕３６ヶ月） ・空き家の購入の場合は、最大50万円 ・空き家解体後新築の場合は、最大100万円 ・空き家の用途変更の場合は、最大50万円 各種制度に要件等があるため、詳細は担当部局にお問合せください。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の小山市のページで確認すること）",
+      "max_amount_yen": 1800000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.oyama.tochigi.jp/kurashi/sumai-hikkoshi/sumai/page009919.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09202-00",
+      "scope": "municipality",
+      "municipality": "09202",
+      "category": "work",
+      "title": "足利市就職移住者支援金",
+      "summary": "「足利で働きたい、暮らし続けたい」。 そんな想いを持つ若者の皆さんを後押しするため、足利市では「就職移住者支援金」を実施しています。あなたの新しい挑戦を、まち全体で全力でバックアップします！（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の足利市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.city.ashikaga.tochigi.jp/goverment/001039/001046/001130/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09216-00",
+      "scope": "municipality",
+      "municipality": "09216",
+      "category": "work",
+      "title": "下野市新規就農者移住支援補助金",
+      "summary": "新たな農業の担い手を確保し、地域農業の継続的な発展を促進するため、市外から下野市に移住して農業に従事する新規就農者に対し、家賃の一部を補助いたします。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の下野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.shimotsuke.lg.jp/0375/info-0000009755-3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09206-00",
+      "scope": "municipality",
+      "municipality": "09206",
+      "category": "other",
+      "title": "結婚新生活支援補助金（日光市）",
+      "summary": "新婚世帯（夫婦ともに３９歳以下）に対して婚姻に伴う新居の費用を補助します。 上限３０万円（夫婦ともに２９歳以下の世帯は上限６０万円） ※その他各種条件があります。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の日光市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.nikko.lg.jp/soshiki/3/1009/15/7612.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09206-01",
+      "scope": "municipality",
+      "municipality": "09206",
+      "category": "moving",
+      "title": "ようこそ日光応援金（日光市）",
+      "summary": "日光市への移住を歓迎、新生活を応援するため、令和8年4月1日以降に転入し、市内に住宅を取得した45歳以下の移住世帯を対象に、応援金を支給します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の日光市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.nikko.lg.jp/torikumi/nikkokurashi/5/5/11330.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09213-00",
+      "scope": "municipality",
+      "municipality": "09213",
+      "category": "moving",
+      "title": "移住応援補助金（那須塩原市）",
+      "summary": "条件不利地域を除く東京圏（東京都・埼玉県・神奈川県・千葉県）から那須塩原市に移住し、市内の賃貸住宅に入居した43歳未満の方を対象に、家賃の一部を補助します。 ・条件不利地域を除く東京圏から移住した43歳未満の賃貸物件契約者に対し、家賃の3分の1（月額最大2万円）を12か月間補助 ※ 条件不利地域を除く東京圏から転入し、かつ転入前直近1年間においても条件不利地域を除く東京圏に在住していたこと（住民票に基づいて判定）…（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須塩原市のページで確認すること）",
+      "max_amount_yen": 240000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.nasushiobara.lg.jp/soshikikarasagasu/kikakuseisakuka/citypromotion/3/1/6123.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09201-00",
+      "scope": "municipality",
+      "municipality": "09201",
+      "category": "housing",
+      "title": "若年夫婦，子育て世帯及び新卒採用者等家賃補助金（宇都宮市）",
+      "summary": "居住誘導区域にある民間賃貸住宅へ新たに転入・転居する新卒採用者・若年夫婦・子育て世帯（高校3年生相当）、結婚を希望する女性（とちぎ結婚支援センターの登録者等）世帯に対し，家賃の一部を補助 ＜補助額＞ 最大12万円＋子ども１人当たり１万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の宇都宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.utsunomiya.lg.jp/kurashi/machi/jutaku/1045406.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09201-01",
+      "scope": "municipality",
+      "municipality": "09201",
+      "category": "housing",
+      "title": "マイホーム取得支援事業補助制度（宇都宮市）",
+      "summary": "居住誘導区域や小学校周辺等の地域計画区域に新たに住宅を新築・購入した世帯に対し，購入費用の一部を助成 ＜補助額＞ 最大85万円＋子ども１人当たり５万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の宇都宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.utsunomiya.lg.jp/kurashi/machi/jutaku/1044423.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09201-02",
+      "scope": "municipality",
+      "municipality": "09201",
+      "category": "housing",
+      "title": "住宅改修事業費補助金（宇都宮市）",
+      "summary": "住宅の性能・機能を向上させる住宅改修を行う際の工事費の一部を補助 ＜補助額＞ 改修工事費の10％、上限額10万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の宇都宮市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.utsunomiya.lg.jp/kurashi/machi/jutaku/1044274.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09201-03",
+      "scope": "municipality",
+      "municipality": "09201",
+      "category": "trial",
+      "title": "みや暮らし体験事業（宇都宮市）",
+      "summary": "宇都宮市へ移住を検討されている方を対象に，移住検討熟度に応じた２つのコースによる体験事業を提供 原則無料で提供している。 ＜費用＞ 無料 ＜コース＞ ①日帰り見学コース 宇都宮市の生活関連施設やレジャースポットなどを添乗員付きのタクシーで巡る日帰りツアー ②お試し移住コース （１）テレワークプラン（１泊２日） 市内のホテルに宿泊し，コワーキングスペースでのリモートワークを体験しながら，観光・レジャーなどの魅力的なコンテンツ等を気軽に体験できる１泊２日のツアー （２）…（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の宇都宮市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.city.utsunomiya.lg.jp/kurashi/teijyu/1013748/1017075.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09202-01",
+      "scope": "municipality",
+      "municipality": "09202",
+      "category": "housing",
+      "title": "足利市空き家バンク改修費補助金",
+      "summary": "市外からの移住者を対象とし、足利市空き家・空き地バンクを利用して購入した空き家の改修費の一部を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の足利市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.ashikaga.tochigi.jp/urban/000068/000376/000761/p002956.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09202-02",
+      "scope": "municipality",
+      "municipality": "09202",
+      "category": "other",
+      "title": "足利市結婚新生活支援補助金",
+      "summary": "所得合計額が500万円未満で婚姻時の年齢がともに40歳未満の新婚夫婦に、住居取得やリフォーム費、家賃、引越費用の一部を助成します。 補助額：上限30万円（婚姻日において夫婦ともに29歳以下の場合は上限60万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の足利市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.ashikaga.tochigi.jp/health/000036/p005768.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09202-03",
+      "scope": "municipality",
+      "municipality": "09202",
+      "category": "work",
+      "title": "足利市創業者ステップアップ補助金",
+      "summary": "市内で新たに創業した方を対象に、事業の発展・改善を目的とした専門家相談・広告宣伝・スキルアップ（人材育成）に取り組んだ費用の一部を助成します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の足利市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.ashikaga.tochigi.jp/industory/000058/000305/000706/p002670.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09202-04",
+      "scope": "municipality",
+      "municipality": "09202",
+      "category": "work",
+      "title": "足利市通勤補助金",
+      "summary": "足利市に住民票を有し、新たに東京圏へ通勤する方に、対象区間の特急券及びグリーン券の購入費を補助 補助対象者 本市に居住の方で新たに東京圏へ通勤する方（足利市へ移住した方含む） 勤務する会社から特急券又はグリーン券に係る手当が支給されていない方 本市に5年以上定住する意思を有する方 市税の滞納がない方 暴力団員等でない方 ※東武鉄道特急列車の足利市駅から浅草駅までの区間、又は東日本旅客鉄道株式会社普通列車グリーン券を利用し、久喜駅を乗降駅として東京圏に通勤をする方が対象です。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の足利市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.ashikaga.tochigi.jp/living/000025/001064/001070/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-00",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "moving",
+      "title": "とちぎで暮らそIJU支援補助金（栃木市）",
+      "summary": "市外から転入し、住宅を取得した世帯に対する補助 基本額 新築 市街化区域30万円 市街化調整区域20万円 中古 10万円 加算項目あり（子ども加算など）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.tochigi.lg.jp/site/iju/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-01",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "housing",
+      "title": "空き家バンクリフォーム補助金（栃木市）",
+      "summary": "空き家バンクの登録物件を対象として、家財処分費の一部助成や売買が成立した場合にリフォーム工事費の一部を助成（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tochigi.lg.jp/site/iju/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-02",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "work",
+      "title": "栃木市新規就農サポート事業費補助金",
+      "summary": "新規就農者に対し農業経営に係る経費の一部を補助 補助額は事業対象経費の2分の1かつ上限60万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.tochigi.lg.jp/soshiki/34/84031.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-03",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "work",
+      "title": "栃木市新規就農者経営発展支援事業費補助金",
+      "summary": "就農後の経営発展のために必要な機械及び施設の導入等の取組に要する経費の一部を補助 補助額は事業費の100分の85以内 ※通常枠と地域計画早期実現支援枠あり（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.tochigi.lg.jp/soshiki/34/84022.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-04",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "work",
+      "title": "新規就農支援事業（栃木市）",
+      "summary": "（一財）栃木市農業公社において、就農準備校「とちぎ農業未来塾」就農準備専門研修Ⅰコースを受講する者に対し、市内いちご生産者の下での1年間の研修を実施（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.tochigiagri.or.jp/start/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-05",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "trial",
+      "title": "移住体験施設（栃木市）",
+      "summary": "栃木市への移住や二地域居住を考えている方へ、２種類の移住体験施設「IJUテラス蔵人館」・「蔵の街やどかりの家」をご用意 ・1泊：2,000円 から 1か月：30,000円 まで利用可能（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.iju-tochigicity.jp/life/iju-tochigicity/freepage-3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09203-06",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "work",
+      "title": "東京都通勤者支援補助金（栃木市）",
+      "summary": "本市から東京都内へ、鉄道を利用して通勤する方の通勤用特急券の購入費、新幹線定期券に対する補助金（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の栃木市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.tochigi.lg.jp/site/iju/59566.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09204-00",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "housing",
+      "title": "空き家改修費用補助金（佐野市）",
+      "summary": "市外在住者が空き家バンクを利用して空き家を購入した方に対する改修費の一部を助成します。 ・補助率は1/2、限度額50万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の佐野市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.sano.lg.jp/ijuteiju/sumu/housing_bank/943.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09204-01",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "other",
+      "title": "結婚新生活支援補助金（佐野市）",
+      "summary": "結婚して市内で新生活を始める新婚世帯に、 住宅費用や引越費用の一部を助成 します。 ・最大30万円（所得や年齢等の交付要件があります。）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の佐野市のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sano.lg.jp/soshikiichiran/kodomo/kodomoseisaku/gyomuannai/kekkon/17286.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09204-02",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "housing",
+      "title": "若者等移住定住促進奨励金（佐野市）",
+      "summary": "市外から転入して3年以内に、住宅等を取得した又は3世代同居をした40歳以下の世帯に助成します。 ・基本額10万円（その他要件により加算があります。）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の佐野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sano.lg.jp/soshikiichiran/sougou/sogosenryakusuishinshitsu/gyomuannai/3354.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09204-03",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "work",
+      "title": "特定創業者フォローアップ補助金（佐野市）",
+      "summary": "創業支援事業計画に位置付けた特定創業支援を受けた創業を目指す方に、創業する際にかかる経営 相談・広告宣伝費等の一部を助成します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の佐野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.sano.lg.jp/soshikiichiran/sangyou/sangyoritsushisuishinka/gyomuannai/2/3532.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09204-04",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "trial",
+      "title": "佐野市お試しサテライトオフィス",
+      "summary": "7日以上90日未満で利用可能です。 ・利用料無料（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の佐野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.city.sano.lg.jp/soshikiichiran/sangyou/kigyouyuchi/gyoumuannai/satelliteofficeas/20848.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09204-05",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "trial",
+      "title": "おためし住宅（佐野市）",
+      "summary": "まちなか（古民家）暮らしを体験できるおためし住宅があります。 ・１棟（佐野市金屋仲町 ） ・7日～30日以内 ・10,000円/7日毎 （上限30,000円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の佐野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.sano.lg.jp/soshikiichiran/sougou/sogosenryakusuishinshitsu/gyomuannai/16052.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09205-00",
+      "scope": "municipality",
+      "municipality": "09205",
+      "category": "housing",
+      "title": "空き家バンクリフォーム補助金（鹿沼市）",
+      "summary": "空き家バンク物件（住宅）をリフォームして居住する場合、50万円＋αを補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の鹿沼市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kanuma.tochigi.jp/0555/info-0000006111-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09205-01",
+      "scope": "municipality",
+      "municipality": "09205",
+      "category": "housing",
+      "title": "住宅リフォーム助成事業補助金（鹿沼市）",
+      "summary": "市内事業者に依頼した住宅リフォーム費用の10%以内、最大10万円を助成します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の鹿沼市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kanuma.tochigi.jp/0126/info-0000003668-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09205-02",
+      "scope": "municipality",
+      "municipality": "09205",
+      "category": "work",
+      "title": "創業支援制度（鹿沼市）",
+      "summary": "起業される方へ創業資金などを支援します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の鹿沼市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.city.kanuma.tochigi.jp/0246/info-0000001126-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09205-03",
+      "scope": "municipality",
+      "municipality": "09205",
+      "category": "trial",
+      "title": "おためしの家「いちごいち家（え）」（鹿沼市）",
+      "summary": "鹿沼暮らしを体験できる住宅をご用意しています（1ヵ月単位、利用料7,000円/週）。 管理人兼コーディネーターが移住相談にもお応えします。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の鹿沼市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kanuma.tochigi.jp/0595/info-0000004401-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09205-04",
+      "scope": "municipality",
+      "municipality": "09205",
+      "category": "trial",
+      "title": "移住体験「おためし宿泊」補助制度（鹿沼市）",
+      "summary": "求職や物件探しなどを行う人向けに市内の指定施設の宿泊費用を一部補助します（1人3,000円/泊）。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の鹿沼市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kanuma.tochigi.jp/0595/info-0000008677-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09206-02",
+      "scope": "municipality",
+      "municipality": "09206",
+      "category": "housing",
+      "title": "空き家バンクリフォーム補助金（日光市）",
+      "summary": "日光市の空き家バンク制度を利用して空き家を購入し、当該住宅のリフォーム工事を実施し転入をする際に、リフォーム工事にかかった経費の一部を補助（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の日光市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.nikko.lg.jp/soshiki/7/1035/6/1/713.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09206-03",
+      "scope": "municipality",
+      "municipality": "09206",
+      "category": "work",
+      "title": "起業者・事業承継者支援事業費補助金（日光市）",
+      "summary": "市内の空き店舗等を利用して起業しようとする方又は既存店舗の事業を承継しようとする方 が行う店舗の改装、改修等の工事費用や家賃の一部を補助（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の日光市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.nikko.lg.jp/soshiki/6/1029/5/1/11730.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09208-01",
+      "scope": "municipality",
+      "municipality": "09208",
+      "category": "housing",
+      "title": "小山市転入勤労者等住宅取得支援補助金",
+      "summary": "東京圏（東京都、埼玉県、千葉県、神奈川県）から市内への転入に伴い、自ら居住するための専用住宅を新築または購入した勤労者等を対象とした助成です。 ・最大50万円(若者世帯、居住地区加算、三世代同居、空き家バンク登録物件購入等の加算） ・定住誓約等の交付条件あり 各種制度に要件等があるため、詳細は担当部局にお問合せください。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の小山市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.city.oyama.tochigi.jp/site/shinsei-navi/1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09208-02",
+      "scope": "municipality",
+      "municipality": "09208",
+      "category": "work",
+      "title": "小山市新幹線通勤定期券購入補助金",
+      "summary": "新幹線で東京圏に通勤する新卒者又は転入者（本人または配偶者が39歳以下、もしくは同一世帯に中学生以下の子どもがいる方）に対して、月額１万円を上限に最大36月分補助します。 各種制度に要件等があるため、詳細は担当部局にお問合せください。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の小山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "job-change",
+        "young"
+      ],
+      "source_url": "http://www.city.oyama.tochigi.jp/site/shinsei-navi/12.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09208-03",
+      "scope": "municipality",
+      "municipality": "09208",
+      "category": "trial",
+      "title": "移住体験施設：おやま暮らしお試しの家（小山市）",
+      "summary": "小山市での生活を体験することを目的とした施設です。市南部の閑静な住宅街にある和風住宅で、生活に必要な家具、電化製品等を取り揃えています。 利用期間１か月 利用費3万円（光熱水費込） 各種制度に要件等があるため、詳細は担当部局にお問合せください。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の小山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.oyama.tochigi.jp/kurashi/sumai-hikkoshi/hikkoshi/page005255.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09208-04",
+      "scope": "municipality",
+      "municipality": "09208",
+      "category": "housing",
+      "title": "小山市空き家バンク利用促進補助金",
+      "summary": "空き家バンクの登録物件を対象に、各種経費の一部を助成します。 ・リフォーム工事の限度額50万円、家財処分の限度額10万円、空き家管理の限度額1万円、補助率は全て1/2 各種制度に要件等があるため、詳細は担当部局にお問合せください。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の小山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.oyama.tochigi.jp/shisei/torikumi/akiya/page000808.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09209-00",
+      "scope": "municipality",
+      "municipality": "09209",
+      "category": "housing",
+      "title": "真岡市空き家バンクリフォーム等補助制度",
+      "summary": "空き家バンクの建物を利用する場合、補助金が利用できます。 〇リフォーム費用の補助 補助額 対象工事費1/2以内、上限額50万円 〇家財道具処分費の補助 補助額 対象経費1/2以内、上限10万円 〇引越し費用の補助 補助額 対象経費1/2以内、上限10万円 （※中学生以下の子どもがいる世帯は、中学生以下の子ども一人につき10万円を加算）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の真岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09209-01",
+      "scope": "municipality",
+      "municipality": "09209",
+      "category": "housing",
+      "title": "若者・子育て世代定住促進住宅取得支援事業（真岡市）",
+      "summary": "「若者・子育て世代定住促進住宅取得支援事業」とは、子育て世代の市内定住促進と負担軽減を図るため、市内に新築住宅又は中古住宅を取得し定住する子育て世代に対し、住宅に係る固定資産税相当額の一部を補助する制度です。 補助限度額：1会計年度10万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の真岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.moka.lg.jp/kakuka/kensetsu/gyomu/iju_teiju/2317.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09209-02",
+      "scope": "municipality",
+      "municipality": "09209",
+      "category": "work",
+      "title": "真岡市新規就農者育成確保支援事業",
+      "summary": "真岡市では、新規に農業を開始する方を対象に補助事業を実施しています。 〇経営支援 内容 初期投資の一部を補助 補助額 施設・機械・農地取得等の初期投資額の合計額の30パーセント 又は、360万円のいずれか低い金額 〇家賃支援 内容 アパートなどの家賃の一部について補助 補助額 月額家賃の1/2、上限月額2万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の真岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.moka.lg.jp/kakuka/nosei/gyoumu/nougyou/hojoshien/syuunouninaite/1985.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09209-03",
+      "scope": "municipality",
+      "municipality": "09209",
+      "category": "work",
+      "title": "真岡市UIJターン就業定住助成制度",
+      "summary": "真岡市では、地場中小企業の人材の確保と本市への移住促進を図るため、UIJターン者の就業及び創業に対して助成します。 助成金額 10万円 （最大20万円※） ※扶養親族（同一世帯の配偶者等）を伴い、同時に転入した場合は、扶養親族1人あたり2万円を加算。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の真岡市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.moka.lg.jp/kakuka/shokokanko/gyomu/konnnatokiha/kojinmukesien/ijuusienn/23981.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09209-04",
+      "scope": "municipality",
+      "municipality": "09209",
+      "category": "trial",
+      "title": "真岡市移住体験応援事業",
+      "summary": "真岡市では、移住を検討されている方に対して、市が「個別オーダーメイド型移住体験事業」を実施し、その参加者に対して支出する補助金があります。実際に市を訪れて、自然環境や生活環境を見てみませんか？ 上限額：1世帯あたり1万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の真岡市のページで確認すること）",
+      "max_amount_yen": 10000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.moka.lg.jp/moka-ijyu/kentou/19516.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09210-00",
+      "scope": "municipality",
+      "municipality": "09210",
+      "category": "housing",
+      "title": "大田原市空き家改修費補助金",
+      "summary": "空き家バンクを通して取得した住宅の改修費の1/2、上限50万円を助成（市内の施工業者の場合は60万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の大田原市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.city.ohtawara.tochigi.jp/docs/2014062700028/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09210-01",
+      "scope": "municipality",
+      "municipality": "09210",
+      "category": "housing",
+      "title": "大田原市空き家利用子育て世帯家賃補助金",
+      "summary": "空き家バンクを通した賃貸物件に居住する子育て世帯（12歳以下の子ども）の家賃の一部を助成。 （月額1万円、最大36月分）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の大田原市のページで確認すること）",
+      "max_amount_yen": 360000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.city.ohtawara.tochigi.jp/docs/2014062700028/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09210-02",
+      "scope": "municipality",
+      "municipality": "09210",
+      "category": "work",
+      "title": "起業再出発支援事業補助金（大田原市）",
+      "summary": "中心市街地の活性化及びその他の商店街等地域の振興を図るため、物販業、飲食業、サービス業等で新 たに空き店舗に出店する方に、改修工事に係る費用の一部を補助（1/３以内、上限1０0万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の大田原市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.city.ohtawara.tochigi.jp/docs/2013082778703/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09210-03",
+      "scope": "municipality",
+      "municipality": "09210",
+      "category": "trial",
+      "title": "移住体験施設（大田原市）",
+      "summary": "大田原市の南側、湯津上エリアの湯けむりふれあいの丘内にある1棟貸しキャビン。短期滞在型の移住体験施設です。 冷蔵庫・調理器具・テレビ等を備えた全棟温泉付きの施設です。のんびりしながら大田原を知りたい方におすすめです。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の大田原市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.ohtawara.tochigi.jp/docs/2023031500040/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09211-00",
+      "scope": "municipality",
+      "municipality": "09211",
+      "category": "housing",
+      "title": "空家等活用支援補助金（矢板市）",
+      "summary": "空き家バンクを利用して住宅を取得し改修する場合、一部補助（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の矢板市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/akiya-katuyouhojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09211-01",
+      "scope": "municipality",
+      "municipality": "09211",
+      "category": "housing",
+      "title": "「暮らし」のびのび定住促進補助金（矢板市）",
+      "summary": "市内に住宅を取得（新築・建売住宅購入・中古住宅購入）する際に補助金を交付（条件による加算措置あり）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の矢板市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/kuranobi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09211-02",
+      "scope": "municipality",
+      "municipality": "09211",
+      "category": "work",
+      "title": "UIJターン林業従事者賃貸住宅家賃等支援事業（矢板市）",
+      "summary": "UIJターンで矢板市に転入して2年以上林業に従事する見込みの方に賃貸住宅家賃と引越し初期費用を補助します。 【林業研修及び資格取得等促進支援事業】 林業に必要な免許取得費用等を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の矢板市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.yaita.tochigi.jp/site/ijuuteiju/ringyouzyuuzisyasiennzigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09213-01",
+      "scope": "municipality",
+      "municipality": "09213",
+      "category": "work",
+      "title": "新幹線定期券購入補助（那須塩原市）",
+      "summary": "新幹線で通勤する転入者の方又は新規就労者に、最大で月額１万円を補助（令和５年度から補助期間を３年間から５年間に対象期間を拡充）しています。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須塩原市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.nasushiobara.lg.jp/soshikikarasagasu/kikakuseisakuka/citypromotion/3/1/5602.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09214-00",
+      "scope": "municipality",
+      "municipality": "09214",
+      "category": "housing",
+      "title": "空き家等情報バンク利用促進事業補助金（さくら市）",
+      "summary": "空き家バンクに登録となっている物件を購入した方を対象に、購入費用の一部を補助します。また、登録となっている物件を賃貸した方を対象に、リフォーム等費用の一部を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典のさくら市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tochigi-sakura.lg.jp/ijyu/living/000097/000379/p001697.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09214-01",
+      "scope": "municipality",
+      "municipality": "09214",
+      "category": "other",
+      "title": "結婚新生活支援補助金（さくら市）",
+      "summary": "結婚して新しい生活のスタートを応援するため、市内で新生活を始める新婚世帯に、新居の購入費やリフォーム、引っ越し費用の一部を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典のさくら市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.tochigi-sakura.lg.jp/life/000022/p000417.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09214-02",
+      "scope": "municipality",
+      "municipality": "09214",
+      "category": "work",
+      "title": "創業支援事業（さくら市）",
+      "summary": "「特定創業支援事業」による支援を受け、さくら市で創業した方に、登録免許税の軽減措置や信用保証枠の拡大などの 支援策が適用されます。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典のさくら市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.tochigi-sakura.lg.jp/business/000042/000250/p000850.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09215-00",
+      "scope": "municipality",
+      "municipality": "09215",
+      "category": "housing",
+      "title": "住宅リフォーム助成金（那須烏山市）",
+      "summary": "市内事業者による住宅のリフォーム工事を行う場合、その経費の一部を助成（工事費の10％、上限10万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須烏山市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.nasukara-teijyu.jp/privilege/renovation.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09215-01",
+      "scope": "municipality",
+      "municipality": "09215",
+      "category": "housing",
+      "title": "那須烏山市移住促進住宅取得奨励金",
+      "summary": "市内に住宅を取得し定住した49歳以下の市民の方に対し、最大50万円の奨励金を交付。 ・基本額10万円 ・移住者加算25万円 ・子育て世帯加算（18歳以下の子を扶養する世帯）15万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須烏山市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09215-02",
+      "scope": "municipality",
+      "municipality": "09215",
+      "category": "housing",
+      "title": "移住ファミリー家賃補助金（那須烏山市）",
+      "summary": "市内の民間賃貸住宅に転入した夫婦のいずれか一方が41歳未満の夫婦世帯又は50歳未満のひとり親世帯に対し、家賃 の一部を補助。 ・補助額：基本額と子育て加算の合計額（最大月額2万5千円）を最長12ケ月間補助。 基本額：補助対象経費（実質家賃から住居手当を控除した額）の2分の1以内の額（上限月額2万円） 子育て加算：18歳以下の子を扶養する世帯は1人につき月額１千円を加算。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須烏山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09215-03",
+      "scope": "municipality",
+      "municipality": "09215",
+      "category": "housing",
+      "title": "空き家バンク住宅改修補助金（那須烏山市）",
+      "summary": "空き家等情報バンク制度を利用して、登録された住宅を取得した利用登録者が当該物件の改修工事を行う場合、改修費 の一部を補助。 （改修費の10％、上限20万円） 定住要件を満たす場合、移住促進住宅取得奨励金と併せて交付。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須烏山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09215-04",
+      "scope": "municipality",
+      "municipality": "09215",
+      "category": "work",
+      "title": "創業者支援補助金（那須烏山市）",
+      "summary": "本市において創業する個人や法人等（特定創業支援等事業による支援又は同等の金融機関の支援を受 けている者）に対し経費の一部を補助 補助限度額：50万円、補助率1/2（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須烏山市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09216-01",
+      "scope": "municipality",
+      "municipality": "09216",
+      "category": "housing",
+      "title": "下野市空き家バンクリフォーム補助金",
+      "summary": "空き家バンクに登録された物件のリフォーム工事または家財処分を行った場合、費用の一部を助成します。 （要した経費の2分の1以内の額、上限はリフォーム工事：500,000円、家財処分：100,000円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の下野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shimotsuke.lg.jp/1438/info-0000005807-3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09216-02",
+      "scope": "municipality",
+      "municipality": "09216",
+      "category": "housing",
+      "title": "下野市永住促進保留地等購入補助金",
+      "summary": "保留地等を購入し、3年以内に自らの居住に供する住宅を新築する方に、1件50万円を補助します。 ※定住促進住宅新築等補助金制度との併用は不可。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の下野市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shimotsuke.lg.jp/1423/info-0000004963-3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09216-03",
+      "scope": "municipality",
+      "municipality": "09216",
+      "category": "housing",
+      "title": "定住促進住宅新築等補助金制度（下野市）",
+      "summary": "東京圏（東京都・神奈川県・埼玉県・千葉県）から下野市内に住宅を取得し、5年以上定住することを誓約した方に、住宅の新築及び購入費の一部を補助します。 補助金額は、新築住宅の取得に対し30万円、中古住宅の取得に対し10万円です。居住地加算・若年世帯加算・子ども加算・空き家バンク加算あり（+10万円）。 ※下野市永住促進保留地等購入補助金制度との併用は不可。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の下野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.city.shimotsuke.lg.jp/1423/info-0000006984-3.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09301-00",
+      "scope": "municipality",
+      "municipality": "09301",
+      "category": "housing",
+      "title": "上三川町定住促進住宅取得支援金",
+      "summary": "町内の対象地域に住宅を新築、建売住宅を購入又は町内全域の中古住宅を購入した方に対して、固定資産税相当額を支援金として交付 ※諸条件あり 初年度から3年間補助、上限10万円/年度 交付対象者 以下の要件をすべて満たす方が対象です。 (1) しらさぎ地区及び石橋駅東地区（※）に住宅を新築、建売住宅を購入、または、町内全域の中古住宅を取得した所有者であること。 (2) 世帯全員に町税等の滞納がないこと。…（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の上三川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09301-01",
+      "scope": "municipality",
+      "municipality": "09301",
+      "category": "housing",
+      "title": "上三川町空き家バンクリフォーム補助金",
+      "summary": "空き家バンクの登録物件を対象として、リフォーム工事費および家財処分費の一部を助成（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の上三川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09342-02",
+      "scope": "municipality",
+      "municipality": "09342",
+      "category": "other",
+      "title": "結婚新生活支援補助金（益子町）",
+      "summary": "所得合計額が500万円未満で婚姻時の年齢がともに39歳以下の新婚夫婦に、住居取得やリフォーム費、家賃、引越費用の 一部を助成。 補助額：上限30万円 ただし婚姻日において夫婦ともに29歳以下の場合は、最大60万円 1.令和5年3月1日から令和6年3月31日までの間に婚姻届を提出し、受理された夫婦の世帯 2.夫婦の令和4年(2022年)中における所得の合計額が500万円未満(世帯年収約660万円未満に相当)であり、婚姻時の年齢が夫婦とも39歳以下の世帯 ・貸与型奨学金(公的団体…（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の益子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.mashiko.lg.jp/page/page001874.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09342-03",
+      "scope": "municipality",
+      "municipality": "09342",
+      "category": "work",
+      "title": "起業支援補助金（益子町）",
+      "summary": "町内において、起業し、事業所を新設する方に対して事業費の一部を補助。 （1）新規起業準備補助金 限度額100万円（初期投資経費の1/3以内） （2）事業所賃借料補助金 限度額72万円(家賃の2分の1以内、限度3万円／月、24カ月以内)（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の益子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.town.mashiko.tochigi.jp/page/page000850.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09342-04",
+      "scope": "municipality",
+      "municipality": "09342",
+      "category": "work",
+      "title": "益子町新規就農者等支援事業費補助金",
+      "summary": "新たな農業の担い手を確保し地域農業の振興を図るため、新規就農者等に対し補助金を交付。 （1）家賃補助 補助額：月額家賃の1/2以内の額（上限2万円、3年以内） （2）農業機械等導入費補助 補助額：1/2以内（上限100万円） （3）種子・種苗購入費補助 補助額：1/2以内（対象者1人に対し上限5万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の益子町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.town.mashiko.lg.jp/page/page003016.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09343-00",
+      "scope": "municipality",
+      "municipality": "09343",
+      "category": "housing",
+      "title": "新築住宅に係る固定資産税補助制度（茂木町）",
+      "summary": "町内に住宅を新築した世帯に、固定資産税額を3年間補助（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の茂木町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=1536&amp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09343-01",
+      "scope": "municipality",
+      "municipality": "09343",
+      "category": "housing",
+      "title": "民間賃貸住宅家賃補助制度（茂木町）",
+      "summary": "茂木町に転入しアパート等で生活する者や結婚してアパート等で新生活を始める世帯を対象に助成 （期間：3年間、単身世帯：上限7,000円/月、家族世帯：上限15,000円/月、子育て世帯：上限20,000円/月（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の茂木町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "http://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=36500&amp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09343-02",
+      "scope": "municipality",
+      "municipality": "09343",
+      "category": "housing",
+      "title": "空き家改修補助（茂木町）",
+      "summary": "空き家情報バンクに登録された物件を売買、賃貸し、改修工事を行った場合に費用の1/2（上限50万円※子育て世帯は上限100万円）を補助（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の茂木町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=4493&amp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09343-03",
+      "scope": "municipality",
+      "municipality": "09343",
+      "category": "work",
+      "title": "新規就農者へ農機具等の補助（茂木町）",
+      "summary": "住宅改修や農機具購入に対する補助。上限10万円（原則として購入・修繕費等の1/2）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の茂木町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "http://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=000003348&amp",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09343-04",
+      "scope": "municipality",
+      "municipality": "09343",
+      "category": "trial",
+      "title": "移住おためし住宅（茂木町）",
+      "summary": "茂木町の移住体験施設。1泊～１カ月以内（年末年始除く） 1泊2,000円 16泊～30泊30,000円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の茂木町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-00",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "housing",
+      "title": "移住定住促進事業補助金 (住宅購入)（市貝町）",
+      "summary": "市貝町内にて住宅を購入した世帯に対する助成 ・夫婦どちらかが４５歳以下の世帯かつ住宅を取得した日から１年を経過していない者 ・新築住宅購入５０万円、中古住宅購入１０万円 ・加算額として、お子様（１８歳未満）お一人につき５万円を交付します。 ・町内建築業者による建築１０万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/1220",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-01",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "other",
+      "title": "結婚新生活支援事業補助金（市貝町）",
+      "summary": "市貝町に在住する新婚世帯に対する助成 ・当該年度に婚姻届けを提出し、ご夫婦ともに39歳以下、合計所得が500万円未満の世帯が対象 （新居の住居費、引越費用等が対象） ・該当する世帯に最大で600,000円を交付します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/1604",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-02",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "housing",
+      "title": "住宅リフォーム支援補助（市貝町）",
+      "summary": "町内の自己居住用物件で建築後１０年以上を経過している住宅にて町内事業者によるリフォームした物件で、総額が税込 み２０万円以上の工事が対象 (対象経費の５分の１また上限２０万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=43200",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-03",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "housing",
+      "title": "市貝町空き家バンクリフォーム補助金",
+      "summary": "市貝町空家バンクに登録のある空家を購入し、リフォームする場合、最大100万円を補助します！（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/1636",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-04",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "work",
+      "title": "移住定住促進事業補助金 (Ｕターン支援事業)（市貝町）",
+      "summary": "市貝町内にＵターンしてきた世帯に対する助成 ・就業のために町内にUターンしてきた１８歳以上３０歳以下の方かつ正職で就業している者 ・一人あたり100,000円を交付します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/Info/1220",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-05",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "work",
+      "title": "農業後継者支援事業費補助金（市貝町）",
+      "summary": "①18歳以上65歳未満の新規就農者（認定新規就農者・認定農業者）へ、農業用機械・施設及び設備の取得に要した経費の1/2（上限50万円）又は、賃貸住宅等の月額家賃の1/2以内の額（上限3万円）を3年間支給します。 ②18歳以上65歳未満の親元就農者へ年額10万円を3年間補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/info/1658",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09344-06",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "work",
+      "title": "創業・起業支援補助金（市貝町）",
+      "summary": "創業者の備品購入、店舗建築、リフォーム等に対し補助する。補助率1/2（上限60万円）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の市貝町のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=48680",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09345-00",
+      "scope": "municipality",
+      "municipality": "09345",
+      "category": "housing",
+      "title": "芳賀町定住促進補助",
+      "summary": "町内に住宅を新築又は購入する際の費用の一部や、賃貸住宅の家賃の一部を助成 ・新築又は購入：基本額５０万円、加算額１８歳未満の子供１人につき５万円、町内建築業者施行１０万円 ・賃貸：３６万円（月１万円、最大３６ヶ月）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の芳賀町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.haga.tochigi.jp/kurashi/sumai/teijusokushin/main.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09361-00",
+      "scope": "municipality",
+      "municipality": "09361",
+      "category": "housing",
+      "title": "壬生町空家バンクリフォーム補助金",
+      "summary": "空家バンクに登録された物件について、所有者もしくは入居者（入居予定者）がリフォーム工事や家財処分を行った場合、補助対象工事費の一部を補助します。 （補助金は1住宅につき1回限り。1申請者につき1回限り。事前申請が必要です。） <金額> ・補助対象工事費の2分の1 ・リフォーム工事費上限額：50万，家財処分費上限額：10万 ​[例]200万の工事を行い、うち150万円が補助対象として認められた場合、150万の2分の1は75万のため、上限額である50万の補助が受けられます。…（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の壬生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.mibu.tochigi.jp/docs/2018030800048/file_contents/flyer_hojokin.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09361-01",
+      "scope": "municipality",
+      "municipality": "09361",
+      "category": "work",
+      "title": "新規就農者支援事業（壬生町）",
+      "summary": "一定の条件を満たす新規就農者に農業用機械導入経費の一部助成行う事業（アグリサポート事業）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の壬生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.town.mibu.tochigi.jp/docs/2016122200011/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09364-00",
+      "scope": "municipality",
+      "municipality": "09364",
+      "category": "housing",
+      "title": "定住促進補助金（野木町）",
+      "summary": "町内に新たに新築・中古住宅を購入した場合下記金額を補助（※住宅を取得した時点で40歳以下の方） 基本額：10万円 加算額：①転入者の場合２万円、②18歳以下の子どもがいる場合３万円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の野木町のページで確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.nogi.lg.jp/ijyu/ijyu_live/live_shien/shien_ijyunoippo/page002746.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09364-01",
+      "scope": "municipality",
+      "municipality": "09364",
+      "category": "housing",
+      "title": "空き家バンクリフォーム補助金（野木町）",
+      "summary": "空き家バンクの登録物件を対象として、リフォーム工事費及び家財処分費の一部を助成 ・リフォーム工事：限度額50万円（費用の2分の1以内） ・家財処分：限度額10万円（費用の2分の1以内）（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の野木町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nogi.lg.jp/ijyu/ijyu_live/live_shien/shien_ijyunoippo/page002789.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09384-00",
+      "scope": "municipality",
+      "municipality": "09384",
+      "category": "housing",
+      "title": "塩谷町住宅リフォーム等助成金交付事業",
+      "summary": "建築後5年以上経った町内の住宅に、一定のリフォーム工事を町内業者に依頼した場合、費用の一部を 助成。 助成金額は10万円以上の工事で費用の10％（千円未満切り捨て）で上限が20万円です。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の塩谷町のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.shioya.tochigi.jp/info/2064",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09384-01",
+      "scope": "municipality",
+      "municipality": "09384",
+      "category": "housing",
+      "title": "塩谷町空き家改修事業補助金",
+      "summary": "空き家バンクに登録されている空き家の改修及び修繕に要した費用の一部を補助する制度です。 補助金額は経費の2分の1以内とし、50万円を限度とします。子育て世帯が入居する物件については、10万円を加算します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の塩谷町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.shioya.tochigi.jp/info/1830#:~:text=%2D%20%E6%A0%83%E6%9C%A8%E7%9C%8C%E5%A1%A9%E8%B0%B7%E7%94%BA%20%2D%E7%A9%BA%E3%81%8D%E5%AE%B6",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09384-02",
+      "scope": "municipality",
+      "municipality": "09384",
+      "category": "work",
+      "title": "塩谷町ふるさとビジネス創業支援事業費補助金",
+      "summary": "地域内経済の活性化及び移住・定住の促進を図るため、町内において地域資源を活かした 新たなビジネス及び雇用の創出を図る起業・創業をする者が行う事業費に対して一部補助。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の塩谷町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09386-02",
+      "scope": "municipality",
+      "municipality": "09386",
+      "category": "work",
+      "title": "新規就農者向けの支援（高根沢町）",
+      "summary": "認定新規就農者を対象として、新たに経営を開始する方に対して資金を助成するとともに、経営発展のための機械・施設等の導入を支援します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の高根沢町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09386-03",
+      "scope": "municipality",
+      "municipality": "09386",
+      "category": "work",
+      "title": "創業者支援補助制度（高根沢町）",
+      "summary": "町内において「特定創業支援を受けて新たに創業」した方に対し、事業を開始した月から24ヵ月以内、 賃借料（月額）の1/2以内（上限5万円/月）を補助します。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の高根沢町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.takanezawa.tochigi.jp/biz/sougyou/sougyou/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09407-00",
+      "scope": "municipality",
+      "municipality": "09407",
+      "category": "housing",
+      "title": "那須町移住定住促進住宅取得補助金",
+      "summary": "45歳未満の方が町内に住宅を新築又は中古住宅の取得及び既存住宅の増改築をした場合に費用の一部を助成します。（各種条件あり、上限50万円） ※住宅の改築または登記が完了した日から6箇月以内に申請する必要があります。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.nasu.lg.jp/0096/info-0000002273-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09407-01",
+      "scope": "municipality",
+      "municipality": "09407",
+      "category": "trial",
+      "title": "お試しサテライトオフィス（那須町）",
+      "summary": "本社とは別に従業員が就業できるサテライトオフィスの開設を検討している企業等を対象に那須町お試しサテライトオフィスを一定期間貸出しています。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那須町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.tochigi-iju.jp/support/support_city/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09411-00",
+      "scope": "municipality",
+      "municipality": "09411",
+      "category": "housing",
+      "title": "空き家取得費補助（那珂川町）",
+      "summary": "那珂川町地域資源情報バンクに登録された空き家を購入した場合、購入費用の2分の1を補助。 中学生以下の子どもが同居する世帯：50万円を限度。 上記以外の世帯：30万円を限度。※ただし５年以上居住が条件（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那珂川町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.tochigi-nakagawa.lg.jp/0074/info-0000000331-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09411-01",
+      "scope": "municipality",
+      "municipality": "09411",
+      "category": "housing",
+      "title": "空き家改修費補助（那珂川町）",
+      "summary": "那珂川町地域資源情報バンクに登録された空き家を賃借し、 20万円以上の改修を行う場合、改修費用の2分の1を補助。 中学生以下の子どもが同居する世帯：30万円を限度。 上記以外の世帯：20万円を限度。※ただし５年以上居住が条件（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那珂川町のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.tochigi-nakagawa.lg.jp/0074/info-0000000332-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09411-02",
+      "scope": "municipality",
+      "municipality": "09411",
+      "category": "trial",
+      "title": "那珂川町お試しサテライトオフィス",
+      "summary": "企業や個人を対象に、当町の多目的室を那珂川町お試しサテライトオフィスとして貸出しております。（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那珂川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.town.tochigi-nakagawa.lg.jp/0082/info-0000000384-0.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-iju-site-09411-03",
+      "scope": "municipality",
+      "municipality": "09411",
+      "category": "trial",
+      "title": "おためし田舎暮らし体験（那珂川町）",
+      "summary": "那珂川町の分譲地「高手の里」にある移住体験施設を3日間～60日以内で利用できます。1日あたり1,000円 3日間（最短貸出し期間）3,000円（栃木県の移住・定住促進サイト「ベリーマッチとちぎ」の市町別支援情報の記載。金額や受付期間は出典の那珂川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.sosei-nakagawa.com/takadenosato/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09201",
+      "scope": "municipality",
+      "municipality": "09201",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・宇都宮市）",
+      "summary": "宇都宮市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に宇都宮市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09202",
+      "scope": "municipality",
+      "municipality": "09202",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・足利市）",
+      "summary": "足利市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に足利市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09203",
+      "scope": "municipality",
+      "municipality": "09203",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・栃木市）",
+      "summary": "栃木市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に栃木市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09204",
+      "scope": "municipality",
+      "municipality": "09204",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・佐野市）",
+      "summary": "佐野市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に佐野市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09205",
+      "scope": "municipality",
+      "municipality": "09205",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・鹿沼市）",
+      "summary": "鹿沼市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に鹿沼市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09206",
+      "scope": "municipality",
+      "municipality": "09206",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・日光市）",
+      "summary": "日光市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に日光市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09208",
+      "scope": "municipality",
+      "municipality": "09208",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・小山市）",
+      "summary": "小山市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に小山市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09209",
+      "scope": "municipality",
+      "municipality": "09209",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・真岡市）",
+      "summary": "真岡市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に真岡市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09210",
+      "scope": "municipality",
+      "municipality": "09210",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・大田原市）",
+      "summary": "大田原市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に大田原市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09211",
+      "scope": "municipality",
+      "municipality": "09211",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・矢板市）",
+      "summary": "矢板市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に矢板市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09213",
+      "scope": "municipality",
+      "municipality": "09213",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・那須塩原市）",
+      "summary": "那須塩原市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に那須塩原市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09214",
+      "scope": "municipality",
+      "municipality": "09214",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・さくら市）",
+      "summary": "さくら市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内にさくら市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09215",
+      "scope": "municipality",
+      "municipality": "09215",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・那須烏山市）",
+      "summary": "那須烏山市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に那須烏山市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09216",
+      "scope": "municipality",
+      "municipality": "09216",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・下野市）",
+      "summary": "下野市は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に下野市の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09301",
+      "scope": "municipality",
+      "municipality": "09301",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・上三川町）",
+      "summary": "上三川町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に上三川町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09342",
+      "scope": "municipality",
+      "municipality": "09342",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・益子町）",
+      "summary": "益子町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に益子町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09343",
+      "scope": "municipality",
+      "municipality": "09343",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・茂木町）",
+      "summary": "茂木町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に茂木町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09344",
+      "scope": "municipality",
+      "municipality": "09344",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・市貝町）",
+      "summary": "市貝町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に市貝町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09345",
+      "scope": "municipality",
+      "municipality": "09345",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・芳賀町）",
+      "summary": "芳賀町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に芳賀町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09361",
+      "scope": "municipality",
+      "municipality": "09361",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・壬生町）",
+      "summary": "壬生町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に壬生町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09364",
+      "scope": "municipality",
+      "municipality": "09364",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・野木町）",
+      "summary": "野木町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に野木町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09384",
+      "scope": "municipality",
+      "municipality": "09384",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・塩谷町）",
+      "summary": "塩谷町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に塩谷町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09386",
+      "scope": "municipality",
+      "municipality": "09386",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・高根沢町）",
+      "summary": "高根沢町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に高根沢町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09407",
+      "scope": "municipality",
+      "municipality": "09407",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・那須町）",
+      "summary": "那須町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に那須町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "tochigi-ijuu-shienkin-09411",
+      "scope": "municipality",
+      "municipality": "09411",
+      "category": "moving",
+      "title": "移住支援金（栃木県移住支援事業・那珂川町）",
+      "summary": "那珂川町は栃木県移住支援事業の申請窓口のある市町。住民票を移す直前10年のうち通算5年以上、かつ直前1年、東京23区に住んでいたか東京圏から23区へ通勤していた人が、県のマッチングサイト「WORKWORKとちぎ」の対象求人への就業・テレワーク・県の地域課題解決型創業支援補助金の交付決定・専門人材・関係人口のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子ども1人につき最大100万円の子育て加算がある（市町により異なる）。申請は転入後1年以内に那珂川町の窓口へ。予算や年度の切り替えで受付を休むことがあるので、事前に相談すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://www.pref.tochigi.lg.jp/a03/iju_shien_jigyou.html",
+      "verified_on": "2026-12-20"
     }
   ]
 }

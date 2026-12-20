@@ -83,6 +83,19 @@ class ImportTests(TestCase):
         p = SupportProgram.objects.get(title="ハマライフ住宅取得費等助成事業費補助金（浜松市）")
         self.assertEqual(p.max_amount_yen, 1000000)
 
+    def test_bundled_tochigi_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="tochigi-ijuu-shienkin-")
+        # 県のページに申請窓口が載っている25市町すべて
+        self.assertEqual(shienkin.count(), 25)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="09").exists())
+        listed = SupportProgram.objects.filter(key__startswith="tochigi-iju-site-")
+        self.assertGreater(listed.count(), 80)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="09").exists())
+        self.assertEqual(Municipality.objects.get(code="09201").akiya_bank_url, "https://u-akiya.jp/")
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

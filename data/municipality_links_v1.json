@@ -416,6 +416,138 @@
       "akiya_bank_url": "https://sakae-v20602.akiya-athome.jp/",
       "verified_on": "2026-12-20",
       "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "09201",
+      "akiya_bank_url": "https://u-akiya.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09202",
+      "akiya_bank_url": "https://www.city.ashikaga.tochigi.jp/urban/000068/000376/000763/p002955.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09204",
+      "akiya_bank_url": "https://www.city.sano.lg.jp/cgi-bin/recruit.php/2/list",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09205",
+      "akiya_bank_url": "https://www.city.kanuma.tochigi.jp/0131/info-0000002394-1.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09208",
+      "akiya_bank_url": "https://www.city.oyama.tochigi.jp/shisei/torikumi/akiya/page005366.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09210",
+      "akiya_bank_url": "https://www.city.ohtawara.tochigi.jp/docs/2014062700028/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09211",
+      "akiya_bank_url": "https://www.city.yaita.tochigi.jp/site/akiya-bank/akiya-bank-toha.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09213",
+      "akiya_bank_url": "https://www.city.nasushiobara.tochigi.jp/kurashi_tetsuzuki/sumai_kurashi/akiya/2/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09214",
+      "akiya_bank_url": "https://www.city.tochigi-sakura.lg.jp/akiya/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09215",
+      "akiya_bank_url": "http://www.nasukara-teijyu.jp/housing/index.php",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09216",
+      "akiya_bank_url": "https://www.city.shimotsuke.lg.jp/0139/info-0000005223-3.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09342",
+      "akiya_bank_url": "https://www.town.mashiko.lg.jp/page/page001726.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09343",
+      "akiya_bank_url": "http://www.town.motegi.tochigi.jp/teiju/akiyabank",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09344",
+      "akiya_bank_url": "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=46376",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09345",
+      "akiya_bank_url": "https://www.town.tochigi-haga.lg.jp/kurashi/sumai/akiya_bank/top.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09361",
+      "akiya_bank_url": "https://www.town.mibu.tochigi.jp/docs/2018030800048/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09364",
+      "akiya_bank_url": "https://www.town.nogi.lg.jp/ijyu/ijyu_live/live_bukken/page002135.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09384",
+      "akiya_bank_url": "https://www.town.shioya.tochigi.jp/forms/info/info.aspx?info_id=43250",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09386",
+      "akiya_bank_url": "https://www.town.takanezawa.tochigi.jp/life/sumai/shien/2017-0330-2027-73.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09407",
+      "akiya_bank_url": "https://www.town.nasu.lg.jp/0094/info-0000000022-1.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09411",
+      "akiya_bank_url": "https://shigen.town.tochigi-nakagawa.lg.jp/?bukken=jsearch",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09206",
+      "akiya_bank_url": "https://www.city.nikko.lg.jp/torikumi/nikkokurashi/5/3/1/8001.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
     }
   ]
 }
