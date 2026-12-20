@@ -12183,6 +12183,3014 @@
       ],
       "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/ijyusuishin/iju-2chiiki/ijushienkin.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11219-00",
+      "scope": "municipality",
+      "municipality": "11219",
+      "category": "other",
+      "title": "結婚新生活支援事業（上尾市）",
+      "summary": "上尾市では、新婚世帯に対し、結婚を機に市内で新しく居住する住宅(新居)への引越費用や住宅購入費、家賃などの一部を最大60万円助成しています。 詳細についてはホームページでご確認ください。 29歳以下 600,000円 39歳以下 300,000円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の上尾市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.ageo.lg.jp/page/304984.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11207-00",
+      "scope": "municipality",
+      "municipality": "11207",
+      "category": "housing",
+      "title": "空き家リフォーム等工事助成金（秩父市）",
+      "summary": "移住または移住予定の方が、ちちぶ空き家バンクに登録された物件を購入後、市内事業者にてリフォーム工事をした際に工事費の一部を助成（50万円限度）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の秩父市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.chichibu-iju.com/shienseido/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11207-01",
+      "scope": "municipality",
+      "municipality": "11207",
+      "category": "childcare",
+      "title": "出産祝金事業（秩父市）",
+      "summary": "子育て世帯の経済的負担の軽減を図り、出産を奨励することを目的とする制度です。 第1子 12万円 第2子 30万円（基準日ごとに計3回の支給） 第3子以降 50万円（基準日ごとに計5回の支給）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の秩父市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.chichibu.lg.jp/9829.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11207-02",
+      "scope": "municipality",
+      "municipality": "11207",
+      "category": "work",
+      "title": "若者移住者就職奨励金（秩父市）",
+      "summary": "秩父地域外より秩父市に移住し、市内の企業に就職（正規雇用）した若者移住者に対し、1人あたり20万円の奨励金を交付（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の秩父市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.chichibu-iju.com/shienseido/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11207-03",
+      "scope": "municipality",
+      "municipality": "11207",
+      "category": "trial",
+      "title": "お試し居住住宅（秩父市）",
+      "summary": "秩父市へ移住を考えている方がリアルな移住体験をしていただく施設です。無料で7日まで（夏季は5日まで）ご利用いただけます。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の秩父市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.chichibu-iju.com/otameshi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11235-00",
+      "scope": "municipality",
+      "municipality": "11235",
+      "category": "housing",
+      "title": "富士見市空家移住定住促進補助金",
+      "summary": "市内の空家を購入し、自ら5年以上定住する場合、改修費用の一部を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の富士見市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/sumai/2018-0511-1113-58/akiyahojoseido.html#cmsijuuteijuu",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11235-01",
+      "scope": "municipality",
+      "municipality": "11235",
+      "category": "housing",
+      "title": "富士見市住宅改修工事補助金",
+      "summary": "市内にお住まいのかたが、市内の施工業者を利用して住宅のリフォームを行う場合に、その経費の一部を補助いたします。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の富士見市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/syoukou/rifomuhojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11235-02",
+      "scope": "municipality",
+      "municipality": "11235",
+      "category": "work",
+      "title": "富士見市創業者支援補助金",
+      "summary": "創業者にとって大きな資金が必要になる店舗（事務所）の改装工事や新規事業の販路開拓に必要な広告宣伝、商号（設立）登記にかかる経費の一部を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の富士見市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/work/sougyousyasienhojyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11235-03",
+      "scope": "municipality",
+      "municipality": "11235",
+      "category": "work",
+      "title": "富士見市新規創業者支援利子補給金",
+      "summary": "市内における産業競争力を強化するため、認定特定創業支援事業の支援を受けて市内で新たに創業される方に対し、創業資金を調達するために利用した融資制度の利子に対して、その一部を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の富士見市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/work/sinkisougyousyasienr.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11245-00",
+      "scope": "municipality",
+      "municipality": "11245",
+      "category": "work",
+      "title": "ふじみ野市商店街空き店舗対策事業補助金",
+      "summary": "市内の商店街の活性化を図るために、商店街の空き店舗を利用して事業を行う方に ①店舗改装費2分の1の額（限度額50万円） ②店舗賃借料2分の1の額（1カ月限度額5万円）×12カ月分を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のふじみ野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.fujimino.saitama.jp/soshikiichiran/sangyoshinkoka/shokoroseikakari/zigyousyanokatahe/2149.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11245-01",
+      "scope": "municipality",
+      "municipality": "11245",
+      "category": "work",
+      "title": "ふじみ野市創業支援事業ステップアップ補助金",
+      "summary": "創業時にかかる経費又は2年目以降にかかる経費について継続的に支援することで、新規創業者における安定した運営及び発展的な運営を推進します。 【補助対象者】 ・市内に店舗、事務所等（法人については本店）があるもの ・創業した日から5年以内のもの ・特定創業支援等事業により支援を受け証明書の発行があるもの 【補助金額】 1年目上限30万円／2年目上限10万円／3年目上限10万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のふじみ野市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.fujimino.saitama.jp/jigyoshanohohe/sangyoshinko/13392.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11218-00",
+      "scope": "municipality",
+      "municipality": "11218",
+      "category": "housing",
+      "title": "深谷市移住支援金",
+      "summary": "市外から転入した子育て世帯を中心とした若者世代を対象に、テレワーク支援・引越費用支援・新生活支援で「深谷暮らし」のスタートを応援しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の深谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "young"
+      ],
+      "source_url": "https://www.city.fukaya.saitama.jp/soshiki/kikakuzaisei/kikaku/tanto/teijyuu/14197.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11218-01",
+      "scope": "municipality",
+      "municipality": "11218",
+      "category": "childcare",
+      "title": "幼児教育・保育無償化制度（深谷市）",
+      "summary": "市内にお住まいで、子どもが保育園、認定こども園、小規模保育室、認可外保育施設に在園している方（認可外保育施設については保育の必要性があるかたのみ）を対象に、0歳児から2歳児までの保育料を無償化します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の深谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.fukaya.saitama.jp/soshiki/kodomomirai/hoiku/tanto/hoikushisetsu/musyouka/15546.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11218-02",
+      "scope": "municipality",
+      "municipality": "11218",
+      "category": "work",
+      "title": "起業家支援事業補助金（深谷市）",
+      "summary": "起業したかたに対して、起業に要する経費の一部を補助する制度です。 深谷市内にお住まいのかたが、新たに事業を始められ、市内に事業所等を設置した場合、事業所等開設経費、広告宣伝費の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の深谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.fukaya.saitama.jp/soshiki/sangyoshinko/shokoshinkou/tanto/shokogyo/shokogyoshaenosien/1391657173072.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11218-03",
+      "scope": "municipality",
+      "municipality": "11218",
+      "category": "trial",
+      "title": "深谷えん旅",
+      "summary": "深谷の特色やお店の魅力を生かした、多種多彩な体験プログラムを案内します。老舗の裏側を見学したり、職人の技を体験するなど、工夫を凝らした企画を行っています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の深谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/fukaya/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11206-00",
+      "scope": "municipality",
+      "municipality": "11206",
+      "category": "childcare",
+      "title": "3歳未満保育料無償化（行田市）",
+      "summary": "保育認定を受け、保育所等に通う3歳未満のお子さんの保育料を無償化しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の行田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.gyoda.lg.jp/kosodate_kyoiku/9967.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11206-01",
+      "scope": "municipality",
+      "municipality": "11206",
+      "category": "childcare",
+      "title": "未就園0・1・2歳児子育て家庭支援給付金（行田市）",
+      "summary": "保育所等に通っていない0・1・2歳のお子さんの保護者を対象に、ヴェールカフェ利用券3,000円分を配布しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の行田市のページで確認すること）",
+      "max_amount_yen": 3000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/gyoda/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11206-02",
+      "scope": "municipality",
+      "municipality": "11206",
+      "category": "work",
+      "title": "起業家支援事業（行田市）",
+      "summary": "空き店舗等を賃借して新たに事業を開始しようとする方に対し、出店にあたっての改装費用の一部等を助成しています。 空き店舗等改修助成：補助率1/2（市内事業者施工の場合：上限50万円、市外事業者施工の場合：上限25万円） 空き店舗等運営助成：補助率1/2（上限50万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の行田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.gyoda.lg.jp/soshiki/kankyokeizaibu/shoko_kanko/gyomu/sangyo_shinko/kigyo_sogyo/1942.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11209-00",
+      "scope": "municipality",
+      "municipality": "11209",
+      "category": "housing",
+      "title": "“農のある暮らし”「飯能住まい」（飯能市）",
+      "summary": "「飯能住まい」は、自然のなかで「農」にふれる毎日を通じ、ゆとりと潤いのある生活を満喫していただく制度です。 飯能市は“半農ライフ”を実現できる多彩なプログラムで移住者の皆さんをバックアップします。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の飯能市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/iju_teiju/nonoarukurashi_hannosumai/3952.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11209-01",
+      "scope": "municipality",
+      "municipality": "11209",
+      "category": "childcare",
+      "title": "赤ちゃんスマイル事業（飯能市）",
+      "summary": "赤ちゃんの健やかな成長を願うとともに、飯能市が一体となって子育てを応援するため、0歳児の保護者を対象として、育児用品等の購入に使用できる電子クーポン券を支給しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の飯能市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hanno.lg.jp/kosodate_kyoiku/kosodate_hoiku_jidofukushi/kakushuteate_kyufukin/5305.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11209-02",
+      "scope": "municipality",
+      "municipality": "11209",
+      "category": "childcare",
+      "title": "妊婦のための支援給付（飯能市）",
+      "summary": "妊婦の方の産前産後期間における経済的負担を軽減するため、妊婦であることの認定後に5万円を支給します。その後、妊娠しているこどもの人数の届出により、妊娠しているこどもの人数×5万円を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の飯能市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hanno.lg.jp/kosodate_kyoiku/ninshin_shussan/support_ninshin_shussan/11388.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11209-03",
+      "scope": "municipality",
+      "municipality": "11209",
+      "category": "work",
+      "title": "飯能市創業支援補助金",
+      "summary": "地域の創業を支援し、地域経 済の活性化や雇用の創出、商工業の振興につなげるため、市内で創業する方に創業時に必要になる経費の一部を補助します。(最大20万円)（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の飯能市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hanno.lg.jp/sangyo_jigyoshamuke/sangyoshinko/sogyo_kigyo_shuttenshien/4345.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11209-04",
+      "scope": "municipality",
+      "municipality": "11209",
+      "category": "work",
+      "title": "飯能市新規出店促進事業補助金",
+      "summary": "市内の新規の出店を促進し、地域経済や地域社会の活性化を図るため、市内への出店に係る店舗の新築や改修等の工事費の一部を補助します。(最大50万円)（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の飯能市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hanno.lg.jp/sangyo_jigyoshamuke/sangyoshinko/sogyo_kigyo_shuttenshien/4343.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11216-00",
+      "scope": "municipality",
+      "municipality": "11216",
+      "category": "housing",
+      "title": "住宅改修補助金（羽生市）",
+      "summary": "対象住宅の所有者や居住している方が、住宅改修工事を市内施工業者に依頼する場合の費用の一部を補助します。 ▼補助率 工事費の5％ ▼上限額 10万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の羽生市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hanyu.lg.jp/docs/2012040100150/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11216-01",
+      "scope": "municipality",
+      "municipality": "11216",
+      "category": "work",
+      "title": "創業支援事業補助金（羽生市）",
+      "summary": "市内に住所を移して1年以内の方が、市内で新たに創業する場合、創業に要する経費の一部（事業所等改装費、備品購入費、広報費など）を補助します。 ▼補助率 対象経費の2/3 ▼上限額 100万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の羽生市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hanyu.lg.jp/docs/2015091100025/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11238-00",
+      "scope": "municipality",
+      "municipality": "11238",
+      "category": "work",
+      "title": "起業家支援事業補助金（蓮田市）",
+      "summary": "特定創業支援等事業による支援を受けて起業した1年6か月未満の起業者（法人含む）に対し、事業所等運営経費、備品購入費、広告宣伝費、登記費の補助を行う制度です。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の蓮田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hasuda.saitama.jp/shoko/sangyo/sangyo/sougyoushienn/kigyoukahozyokinn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11348-00",
+      "scope": "municipality",
+      "municipality": "11348",
+      "category": "housing",
+      "title": "鳩山町子育て世帯移住・定住促進補助金",
+      "summary": "町内に居住することを目的に住宅を取得した子育て世帯（または出産予定世帯）に対して、補助金（1世帯：40万円）を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鳩山町のページで確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.hatoyama.saitama.jp/kurashi/sumai_hikkosi/page003315.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11348-01",
+      "scope": "municipality",
+      "municipality": "11348",
+      "category": "housing",
+      "title": "空き家のリフォーム・家財処分費用補助（鳩山町）",
+      "summary": "空き家に居住しようとする所有者等または入居者が行う、空き家のリフォームや家財処分に対して費用の一部を補助します。 リフォーム：対象費用の1/2（上限20万円） 家財処分：対象費用の1/2（上限10万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鳩山町のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.hatoyama.saitama.jp/kurashi/sumai_hikkosi/rifomujyokyakuhojyo/page003263.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11348-02",
+      "scope": "municipality",
+      "municipality": "11348",
+      "category": "childcare",
+      "title": "第2子以降保育料無償化（鳩山町）",
+      "summary": "町内在住で、第2子以降にあたるこどもの保育園等の保育料を無償化しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鳩山町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hatoyama/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11348-03",
+      "scope": "municipality",
+      "municipality": "11348",
+      "category": "childcare",
+      "title": "学校給食費の無償化（鳩山町）",
+      "summary": "保護者の負担軽減を図るため、町立幼・小・中学校の給食費を無償化しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鳩山町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hatoyama/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-00",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "housing",
+      "title": "ファミリーウエルカム住まいる支援金（日高市）",
+      "summary": "子育て世帯の転入または市内転居で、市内の事務所または事業所（市内に本社がある場合を含む）に勤務する方の住宅（新築中古問わず）を購入した際の転入（転居）に伴う費用を支援します。 転入（転居）後３か月以内に支払った仲介手数料、引っ越し費用、リフォーム工事費用、家具家電購入費用等の２分の１（上限10万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/kikakuchosei/information/22838.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-01",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "housing",
+      "title": "Uターンウエルカム住まいる支援金（日高市）",
+      "summary": "過去に日高市に住民票を置いたことのある方（Ｕターン者）の住宅（新築中古問わず）を購入した際の転入に伴う費用を支援します。 Ｕターン後３か月以内に支払った仲介手数料、引っ越し費用、リフォーム工事費用、家具家電購入費用等の２分の１（上限10万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/kikakuchosei/information/22838.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-02",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "housing",
+      "title": "Uターン住宅リフォーム支援金（日高市）",
+      "summary": "過去に日高市に住民票を置いたことのある方（Ｕターン者）の転入で親世帯、子世帯と同居のためにリフォームをする方の住宅リフォーム工事に係る費用を支援します。 Ｕターン後３か月以内に支払った住宅のリフォーム工事に係る費用の２分の１（上限30万円、ただし、市内事業者に依頼した場合は上限50万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/kikakuchosei/information/22838.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-03",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "childcare",
+      "title": "学校給食費の無償化・学校給食特例給付金（日高市）",
+      "summary": "子育て支援の一環として市内小・中・義務教育学校の児童生徒の保護者を対象に学校給食費の無償化を行っています。 また、食物アレルギー等で学校給食の提供を受けない児童生徒の保護者を対象に給食費相当額を給付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/kyoiku/kyoikusomu/gakkokyushoku/oshirase/32348.htmlhttps://www.city.hidaka.lg.jp/soshiki/kyoiku/kyoikusomu/gakkokyushoku/oshirase/32349.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-04",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "work",
+      "title": "テレワーク活用移住者支援（日高市）",
+      "summary": "転入し、週１回以上テレワーク勤務を実施している方を支援します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "telework"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/kikakuchosei/information/22838.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-05",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "work",
+      "title": "創業支援補助金（日高市）",
+      "summary": "市内で新たに創業する際に必要な経費の一部を補助します。 対象経費の2分の1（上限 法人10万円、個人5万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/shiminseikatsu/sangyoshinko/shokokanko/sangyo/18137.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-06",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "work",
+      "title": "移住者運転技術向上講習支援金（日高市）",
+      "summary": "日高市に転入し、ペーパードライバー講習を受けた方に支援金を交付します。 支援金額 ペーパードライバー講習受講費用の額 上限2万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": 20000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/seisakusuishin/information/22838.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-07",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "work",
+      "title": "奨学金返済支援金（日高市）",
+      "summary": "市内に在住し、市内の事務所または事業所（市内に本社がある場合を含む）に勤務する35歳未満の方の奨学金の返済を支援 申請日の属する年度における奨学金の返済額の２分の１（上限10万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/kikakuchosei/information/34766.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11242-08",
+      "scope": "municipality",
+      "municipality": "11242",
+      "category": "other",
+      "title": "結婚新生活応援（日高市）",
+      "summary": "恋たま利用者または市が関与する婚活イベント参加者で婚姻届を提出して日高市で新生活を始める方の新生活を応援します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の日高市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/kikakuchosei/information/34768.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11369-00",
+      "scope": "municipality",
+      "municipality": "11369",
+      "category": "housing",
+      "title": "空き家リフォーム補助金（東秩父村）",
+      "summary": "定住する目的で取得・賃貸した空き家に対してリフォームを実施する場合、最大50万円の補助金を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の東秩父村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/00/hojyoseido.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11369-01",
+      "scope": "municipality",
+      "municipality": "11369",
+      "category": "housing",
+      "title": "空き家子育て活用促進奨励金（東秩父村）",
+      "summary": "空き家を利用し移住した世帯に中学生以下のお子さんがいる場合、1世帯につき20万円の奨励金を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の東秩父村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/00/hojyoseido.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11369-02",
+      "scope": "municipality",
+      "municipality": "11369",
+      "category": "childcare",
+      "title": "出産祝い金支給事業（東秩父村）",
+      "summary": "お子様の誕生を祝い、最大1子につき、15万円を支給します。 生まれたお子さんが 第1子の場合：50,000円 第2子の場合：100,000円 第3子以降の場合：150,000円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の東秩父村のページで確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/04/syussaniwai.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11369-03",
+      "scope": "municipality",
+      "municipality": "11369",
+      "category": "childcare",
+      "title": "給食費無償化（東秩父村）",
+      "summary": "保育園、小・中学校の給食費を全額を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の東秩父村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/kyuusyokumusyouka.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11369-04",
+      "scope": "municipality",
+      "municipality": "11369",
+      "category": "trial",
+      "title": "移住体験施設MuLife（東秩父村）",
+      "summary": "古民家を改装して造られた、村の生活を体験するための施設です。村への移住を考えている方へ、移住前に東秩父村の雰囲気や 魅力をお伝えするために造られました。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の東秩父村のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.higashichichibu-akiya.jp/mulife/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11211-00",
+      "scope": "municipality",
+      "municipality": "11211",
+      "category": "childcare",
+      "title": "妊娠・出産応援交付金（妊婦のための支援給付金）（本庄市）",
+      "summary": "妊婦であることの認定後に、5万円を支給します。その後、妊娠しているこどもの人数×5万円を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の本庄市のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/honjo/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11211-01",
+      "scope": "municipality",
+      "municipality": "11211",
+      "category": "childcare",
+      "title": "子育て支援金（本庄市）",
+      "summary": "出生した子どもを養育する方に、初めて本庄市に住民登録される第1子・第2子には2万円、第3子以降は3万円を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の本庄市のページで確認すること）",
+      "max_amount_yen": 30000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.honjo.lg.jp/kosodate/mokutekidesagasu/kakushusapoto/josei_teate/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11211-02",
+      "scope": "municipality",
+      "municipality": "11211",
+      "category": "work",
+      "title": "中心市街地空き店舗対策補助制度（本庄市）",
+      "summary": "空き店舗を利用して営業を開始した事業主に対して、改装工事費の一部に最大50万円の補助金を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の本庄市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/kigyo_sogyoshien/1375760985821.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11211-03",
+      "scope": "municipality",
+      "municipality": "11211",
+      "category": "work",
+      "title": "創業スタートアップ支援補助金（本庄市）",
+      "summary": "これから創業する方、創業1年未満の方を対象に、事業の実施に必要な備品の購入費等について、最大10万円を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の本庄市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/kigyo_sogyoshien/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11211-04",
+      "scope": "municipality",
+      "municipality": "11211",
+      "category": "work",
+      "title": "本庄市創業者支援推進事業補助制度",
+      "summary": "インキュベーション・オン・キャンパス本庄早稲田V棟の入居家賃の一部について、1か月最大3万円を最大3年間補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の本庄市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/kigyo_sogyoshien/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11225-00",
+      "scope": "municipality",
+      "municipality": "11225",
+      "category": "work",
+      "title": "空き店舗活用創業等支援補助金（入間市）",
+      "summary": "入間市内の空き店舗を活用して事業を開始した場合に、店舗改修費や家賃を補助します。 〇店舗改修費補助額：改修工事費の1/2（25万円限度） 市内4商店街については、50万円限度 〇家賃補助額：月額家賃の1/2（月額45,000円限度）12か月分（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の入間市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.iruma.saitama.jp/soshiki/shokokankoka/shokogyo/1150.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11383-00",
+      "scope": "municipality",
+      "municipality": "11383",
+      "category": "other",
+      "title": "結婚新生活支援事業費補助金（神川町）",
+      "summary": "神川町では、結婚生活をスタートする新婚夫婦に、住居費や引越費用などの一部を補助します。なお、この補助金の活用を検討される方は、事前に町民福祉課へお問合せください。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の神川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "http://www.town.kamikawa.saitama.jp/soshiki/chominfukushi/kekkonsien/4051.html#:~:text=%E7%A5%9E%E5%B7%9D%E7%94%BA%E3%81%A7%E3%81%AF%E3%80%81%E7%B5%90%E5%A9%9A%E7%94%9F%E6%B4%BB,%E8%AA%B2%E3%81%B8%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&text=%E2%80%BB%E5%A4%AB%E5%A9%A6%E3%81%AE%E5%8F%8C%E6%96%B9%E3%81%BE%E3%81%9F%E3%81%AF,%E3%81%AA%E3%81%97%E3%80%8D%E3%81%A8%E3%81%97%E3%81%A6%E7%AE%97%E5%87%BA%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11383-01",
+      "scope": "municipality",
+      "municipality": "11383",
+      "category": "childcare",
+      "title": "多子出産祝金（神川町）",
+      "summary": "多子世帯の育児にかかる経済的負担を軽減し、子育てしやすい環境を提供することを目的として、出産に対し祝金を支給します。 第1子・第2子は3万円／第3子以降は5万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の神川町のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.town.kamikawa.saitama.jp/kosodate_kyouiku/shussan_kosodate/kosodateouen/1903.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11383-02",
+      "scope": "municipality",
+      "municipality": "11383",
+      "category": "childcare",
+      "title": "学校給食費の無償化（神川町）",
+      "summary": "神川町では、子育て支援推進のため、平成31年4月より町内の小中学生の給食費無償化を実施します。 学校給食費無償化の目的は、保護者においては経済的負担の軽減、町においては子育て環境の向上や少子化対策、転出を抑制し転入・定住を促進することなどです。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の神川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "http://www.town.kamikawa.saitama.jp/soshiki/gakumu/oshirase/2650.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11383-03",
+      "scope": "municipality",
+      "municipality": "11383",
+      "category": "work",
+      "title": "神川町起業支援補助事業",
+      "summary": "町内で新規起業を行う個人又は会社を対象に、起業に係る経費の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の神川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "http://www.town.kamikawa.saitama.jp/soshiki/keizaikan/nourinshokogyou/5200.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11385-00",
+      "scope": "municipality",
+      "municipality": "11385",
+      "category": "housing",
+      "title": "住宅改修資金補助金（上里町）",
+      "summary": "対象工事費の10％以内（上限5万円）を上里町商工会発行の上里町共通商品券により交付（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の上里町のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://www.town.kamisato.saitama.jp/1630.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11385-01",
+      "scope": "municipality",
+      "municipality": "11385",
+      "category": "childcare",
+      "title": "出産祝金・祝品（上里町）",
+      "summary": "町で生まれた新生児の保護者を対象に、祝金（1人につき10,000円）および祝品(多機能いす・食器セット)を支給（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の上里町のページで確認すること）",
+      "max_amount_yen": 10000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.kamisato.saitama.jp/5803.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11385-02",
+      "scope": "municipality",
+      "municipality": "11385",
+      "category": "childcare",
+      "title": "保育料完全無償化（上里町）",
+      "summary": "子育て世代の経済的負担の軽減、また、子育てと仕事の両立を応援するため、保育料を完全無償化（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の上里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.kamisato.saitama.jp/6909.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11385-03",
+      "scope": "municipality",
+      "municipality": "11385",
+      "category": "work",
+      "title": "起業者支援事業補助金（上里町）",
+      "summary": "町内で起業（独立開業）される方に初期費用として改装工事費補助事業や家賃等の助成（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の上里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.kamisato.saitama.jp/3226.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11214-00",
+      "scope": "municipality",
+      "municipality": "11214",
+      "category": "housing",
+      "title": "定住促進住宅取得補助金（春日部市）",
+      "summary": "「春日部市ふれあい家族住宅購入奨励事業」 子世帯と親世帯が近居または同居するために、初めて住宅を取得した世帯に対し、登記費用として司法書士などに支払った額の2分の1に相当する額を商品券で交付します。補助額：最大30万円 令和6年7月1日以降の申請は、登記費用として司法書士などに支払った額の3分の1（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の春日部市のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kasukabe.lg.jp/kurashi/sumai/sumainikansurujosei/10467.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11214-01",
+      "scope": "municipality",
+      "municipality": "11214",
+      "category": "work",
+      "title": "かすかベンチャー応援補助金（春日部市）",
+      "summary": "市が指定する区域の空き店舗を利用して創業を行う方・創業して5年未満の方に対し、創業の際にかかる費用の一部を補助します。 補助率：2分の1 補助限度額：100万円（かすかべビジネスプランコンテストで受賞した事業計画に基づき実施する事業の場合は150万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の春日部市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kasukabe.lg.jp/jigyoshamuke/keieishien/kasukabeshisogyoshienjigyo/15152.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11201-00",
+      "scope": "municipality",
+      "municipality": "11201",
+      "category": "trial",
+      "title": "農業体験（川越市）",
+      "summary": "農業体験を通し、都市住民が農に楽しみながら触れることができる「農のある生活」を提供しています。季節に応じた農業体験を通して、川越の魅力に触れてみませんか？（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の川越市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://kawagoe-gt.com/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11346-00",
+      "scope": "municipality",
+      "municipality": "11346",
+      "category": "housing",
+      "title": "住宅リフォーム補助金（川島町）",
+      "summary": "町内業者により住宅のリフォームを実施する者に対し、子育て世帯に対しては最大20万円、その他世帯に対しては、最大10万円の補助をします。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の川島町のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.kawajima.saitama.jp/1546.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11210-00",
+      "scope": "municipality",
+      "municipality": "11210",
+      "category": "housing",
+      "title": "引っ越し費用の一部助成（加須市）",
+      "summary": "市外から市内に自己用住宅を取得して転入する、中学生以下のお子さんと同居する親子に、引っ越し費用の10%（上限2万円）を助成（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の加須市のページで確認すること）",
+      "max_amount_yen": 20000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kazo.lg.jp/kazokuru/shien/14419.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11210-01",
+      "scope": "municipality",
+      "municipality": "11210",
+      "category": "housing",
+      "title": "三世代同居支援（加須市）",
+      "summary": "・三世代同居を目的とした住宅の取得またはリフォーム費用の一部を補助 ・三世代同居を目的とした住宅に対する固定資産税等を優遇（減額措置）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の加須市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kazo.lg.jp/kazokuru/shien/14419.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11210-02",
+      "scope": "municipality",
+      "municipality": "11210",
+      "category": "work",
+      "title": "新規就農者育成支援（加須市）",
+      "summary": "就農するときから5年以内に必要となった農業用設備の取得または農業用機械を購入する場合、費用の2分の1以内の額（上限100万円）を助成（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の加須市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.kazo.lg.jp/shigoto_sangyo/nogyo/2/32721.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11210-03",
+      "scope": "municipality",
+      "municipality": "11210",
+      "category": "trial",
+      "title": "移住体験ツアー（加須市）",
+      "summary": "加須市への移住を検討している方を対象に、市内外の生活に関連する様々な施設等を案内（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の加須市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kazo.lg.jp/soshiki/kyoudou_suishin/ijuu/29322.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11233-00",
+      "scope": "municipality",
+      "municipality": "11233",
+      "category": "housing",
+      "title": "住宅等リフォーム工事資金補助金（北本市）",
+      "summary": "市内の築10年以上経過している一戸建て、供用住宅（居住部分のみ）、分譲マンション（専有部分のみ）のリフォームを対象に、工事費の一部を補助します。 注）補助金額は加算要件を満たしたときの最大額になります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の北本市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kitamoto.lg.jp/soshiki/toshiseibi/kentiku/gyomu/akiyataisaku/akiyahojo/13687.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11233-01",
+      "scope": "municipality",
+      "municipality": "11233",
+      "category": "housing",
+      "title": "空き家等改修補助制度（北本市）",
+      "summary": "空き家に住もうとされている方等に、居住部分の改修工事費の一部を補助します。 注）補助金額は加算要件を満たしたときの最大額になります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の北本市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.kitamoto.lg.jp/soshiki/toshiseibi/kentiku/gyomu/akiyataisaku/akiyahojo/1505363407137.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11233-02",
+      "scope": "municipality",
+      "municipality": "11233",
+      "category": "childcare",
+      "title": "多子出産祝金（北本市）",
+      "summary": "第3子以降のお子さんが生まれた保護者などに、出産祝金を支給する制度です。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の北本市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kitamoto.lg.jp/soshiki/kodomokenko/kosodatesien/gyomu/g6/1462945382267.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11233-03",
+      "scope": "municipality",
+      "municipality": "11233",
+      "category": "work",
+      "title": "空き店舗等活用推進事業補助金制度（北本市）",
+      "summary": "空き店舗等を活用して新たに創業する方に、内外装の改修工事費や広告宣伝費等の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の北本市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/sangyou/gyomu/sougyou/1562029541416.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11222-00",
+      "scope": "municipality",
+      "municipality": "11222",
+      "category": "housing",
+      "title": "越谷市住宅・店舗改修促進補助金",
+      "summary": "市内の施工業者を利用し、機能の維持、向上等のための住宅又は店舗の改修工事を行う個人等に対して、費用の一部を助成（上限10万円）します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越谷市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sien/kaisyusokusin2026-1.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11222-01",
+      "scope": "municipality",
+      "municipality": "11222",
+      "category": "work",
+      "title": "越谷市創業者支援補助金",
+      "summary": "市内において創業または第二創業を行う中小企業者に対して、創業に係る初期費用等の一部を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/shienyushi/hojokin/sogyouhojokinn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11222-02",
+      "scope": "municipality",
+      "municipality": "11222",
+      "category": "work",
+      "title": "越谷市新規就農・農業後継者育成研修助成金",
+      "summary": "国の雇用就農資金の交付を受けた農業法人等が、新規就農者に対して、農業技術や経営ノウハウの習得を図るために実施した研修費用の一部を支援します。（研修指導に要する経費への補助）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nogyo/shinkishuno.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11217-00",
+      "scope": "municipality",
+      "municipality": "11217",
+      "category": "childcare",
+      "title": "こうのとり出産祝金支給事業（鴻巣市）",
+      "summary": "お子様の出生を祝福し、子育ての経済的負担の軽減と健全な育成を図るため、出産祝金として鴻巣市商工会が発行するお買い物券を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鴻巣市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kounosu.saitama.jp/page/2161.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11217-01",
+      "scope": "municipality",
+      "municipality": "11217",
+      "category": "work",
+      "title": "鴻巣市がんばる起業家支援補助金",
+      "summary": "市内商業の振興及び活性化を図るため、鴻巣市内で起業した方に対し、起業に要する経費（設備や備品購入等に係る費用、広告宣伝費）の一部（補助対象経費に2分の1を乗じた額で最大150,000円）を補助する制度です。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鴻巣市のページで確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kounosu.saitama.jp/page/1474.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11217-02",
+      "scope": "municipality",
+      "municipality": "11217",
+      "category": "work",
+      "title": "鴻巣市商店街空き店舗対策事業費補助金",
+      "summary": "市内の空き店舗を活用し、出店する新規事業者や魅力あるまちづくりを推進する商店街に対して、事業費の一部（上限50万円とし、改修等経費及び広告宣伝費の合計の2分の1以下）を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鴻巣市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kounosu.saitama.jp/page/1466.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11232-00",
+      "scope": "municipality",
+      "municipality": "11232",
+      "category": "childcare",
+      "title": "赤ちゃんスマイル祝金（久喜市）",
+      "summary": "出生した時点で久喜市に住民登録のあるお子さんの健やかな成長を応援するため、祝い金を支給します。 支給額：第1子・第2子 5,000円、第3子 3万円、第4子 4万円、第5子以降 5万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の久喜市のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kuki.lg.jp/kosodate/kosodateshien/teate/1003610.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11232-01",
+      "scope": "municipality",
+      "municipality": "11232",
+      "category": "work",
+      "title": "空き店舗活用創業等支援事業補助金（久喜市）",
+      "summary": "市内の空き店舗を活用した開業等に対して、賃借料等の一部を補助します。 補助金額：補助対象経費の1/2以内（限度額100万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の久喜市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kuki.lg.jp/shisei/jigyo/shienjyoho/1005799.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11232-02",
+      "scope": "municipality",
+      "municipality": "11232",
+      "category": "work",
+      "title": "通勤通学者特急券等購入費補助金（久喜市）",
+      "summary": "通勤又は通学で、久喜駅又は南栗橋駅を発着する特急列車（特急りょうもう・特急リバティ・特急スペーシア）又は、座席指定制列車（THライナー）を利用される方を対象に、特急券等の購入費の一部を補助します。 補助金額：特急券等の購入に要した費用の1/2（年間最大12万円まで）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の久喜市のページで確認すること）",
+      "max_amount_yen": 120000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.city.kuki.lg.jp/miryoku/iju/1011782.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11202-00",
+      "scope": "municipality",
+      "municipality": "11202",
+      "category": "housing",
+      "title": "三世代ふれあい家族住宅取得等応援事業（熊谷市）",
+      "summary": "親世帯と子世帯が、お互いに支援しあうために、市内で同居又は近居し、住宅を新築・購入や増改築した場合に、その費用の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の熊谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kumagaya.lg.jp/kenkouhukushi/koureisya/shien/sansedaidoukyohozyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11202-01",
+      "scope": "municipality",
+      "municipality": "11202",
+      "category": "childcare",
+      "title": "誕生祝金支給事業（熊谷市）",
+      "summary": "熊谷市に誕生して1年以内の児童の保護者（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の熊谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kumagaya.lg.jp/kosodate/teate/2021tanjouiwaikinn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11202-02",
+      "scope": "municipality",
+      "municipality": "11202",
+      "category": "work",
+      "title": "創業者応援補助金（熊谷市）",
+      "summary": "市内で新たに創業した方に最大20万円補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の熊谷市のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.kumagaya.lg.jp/about/jigyousya/sogyosyashien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11202-03",
+      "scope": "municipality",
+      "municipality": "11202",
+      "category": "work",
+      "title": "おいでよ、熊谷！新幹線通勤補助（熊谷市）",
+      "summary": "移住者限定。40歳未満で熊谷市に転入し、住宅を取得して新幹線定期券を利用し通勤する方に、月額最大2万円（最長2年）を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の熊谷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.city.kumagaya.lg.jp/kurasu/sumai/sinkansenhojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11465-00",
+      "scope": "municipality",
+      "municipality": "11465",
+      "category": "other",
+      "title": "結婚新生活支援事業補助金（松伏町）",
+      "summary": "松伏町内で結婚生活をスタートする新婚世帯に、住居費や引っ越し費用などの一部を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の松伏町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.matsubushi.lg.jp/www/contents/1648540468402/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11362-00",
+      "scope": "municipality",
+      "municipality": "11362",
+      "category": "housing",
+      "title": "子育て世帯等定住促進事業住宅取得奨励補助金（皆野町）",
+      "summary": "子育て・新婚世帯や転入者を対象に、新築住宅や中古住宅を取得する際の金額を補助します。子育て・新婚世帯の場合は補助金加算があります。 新築50万円／中古25万円／その他加算あり（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の皆野町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.minano.saitama.jp/section/kankou/18428/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11362-01",
+      "scope": "municipality",
+      "municipality": "11362",
+      "category": "childcare",
+      "title": "学校給食費無償化／皆野町学校給食費等補助金（皆野町）",
+      "summary": "学校給食費を無償化します。町外の学校に通う小・中学生には、給食費相当分の補助金を交付します。 小学生：毎月4,100円、中学生：毎月4,800円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の皆野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/minano/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11362-02",
+      "scope": "municipality",
+      "municipality": "11362",
+      "category": "childcare",
+      "title": "妊婦支援給付金（皆野町）",
+      "summary": "妊娠届を出された妊婦の方へ50,000円を支給します。また、出産予定日８週間前の日以降に胎児数の届を出された妊婦の方へ胎児１人あたり50,000円を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の皆野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/minano/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11362-03",
+      "scope": "municipality",
+      "municipality": "11362",
+      "category": "work",
+      "title": "空き家空き店舗等活用補助金（皆野町）",
+      "summary": "空き店舗等を活用して地域経済の発展に寄与すると認められる事業を出店する個人・法人を対象に、空き店舗等の購入費用、改装費用や賃借料を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の皆野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.minano.saitama.jp/section/kankou/28344/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11362-04",
+      "scope": "municipality",
+      "municipality": "11362",
+      "category": "trial",
+      "title": "お試し居住用住宅（皆野町）",
+      "summary": "皆野町への移住促進を図るため、秩父圏域以外から移住を検討する方に対して、町の気候風土や生活を体験できる施設として整備をしています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の皆野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.minano.saitama.jp/section/kankou/34276/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11237-00",
+      "scope": "municipality",
+      "municipality": "11237",
+      "category": "childcare",
+      "title": "出産・子育て応援給付金（三郷市）",
+      "summary": "安心して出産・子育てができるための相談支援と、妊産婦健診受診時の費用や、出産育児関連用品の購入、子育て支援サービスの利用等の経済的負担軽減を目的に「出産応援給付金」「子育て応援給付金」を支給しています。 妊娠分：5万円 子育て分：5万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の三郷市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.misato.lg.jp/soshiki/kodomomirai/kodomoshien/5/11190.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11237-01",
+      "scope": "municipality",
+      "municipality": "11237",
+      "category": "work",
+      "title": "きらりとひかれ起業家応援事業補助金（三郷市）",
+      "summary": "市内で新たに起業した方、または起業して一年以内の方に対して、要する費用の一部を補助しています。（補助対象経費の2分の1 上限30万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の三郷市のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.misato.lg.jp/soshiki/chiikishinko/shokokanko/1/1423.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11381-00",
+      "scope": "municipality",
+      "municipality": "11381",
+      "category": "other",
+      "title": "結婚新生活支援事業（美里町）",
+      "summary": "町内で結構生活をスタートする新婚世帯に、住居費や引っ越し費用などの一部を最大30万円補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の美里町のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.saitama-misato.lg.jp/0000000027.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11381-01",
+      "scope": "municipality",
+      "municipality": "11381",
+      "category": "childcare",
+      "title": "ミムリン出産祝金（美里町）",
+      "summary": "子育て世帯の経済的負担の軽減を図るため、出生したお子さんの保護者に対し、出産祝金を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の美里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.saitama-misato.lg.jp/0000001156.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11381-02",
+      "scope": "municipality",
+      "municipality": "11381",
+      "category": "work",
+      "title": "新幹線定期券購入補助金（美里町）",
+      "summary": "定住人口の増加を図るとともに、将来にわたって活力ある地域社会を実現するため、新幹線を利用して通勤通学するかたに、新幹線定期券1月当たりの額から、普通定期券相当額および町以外から支給される通勤手当等を差し引いた額の2分の1の額（月額2万円を上限）を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の美里町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.saitama-misato.lg.jp/0000001659.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11381-03",
+      "scope": "municipality",
+      "municipality": "11381",
+      "category": "work",
+      "title": "美里町奨学金返還支援事業補助金",
+      "summary": "美里町に定住する人を対象に、申請日の属する前年に支払った奨学金の返還金の額（当該奨学金の免除または他の公的な補助があるときは、当該返還金の額からその免除または補助された額を除いた額）に3分の2を乗じて得た額を補助します。（上限16万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の美里町のページで確認すること）",
+      "max_amount_yen": 160000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.saitama-misato.lg.jp/0000002067.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11442-00",
+      "scope": "municipality",
+      "municipality": "11442",
+      "category": "housing",
+      "title": "宮代町店舗・住宅リフォーム事業補助金",
+      "summary": "町内商工業者により町内の店舗または住宅の改修を行う方に対し、補助をします。（住宅：対象経費の5％ 上限10万円、店舗：対象経費の5％ 上限10万円）。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の宮代町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.miyashiro.lg.jp/0000021224.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11442-01",
+      "scope": "municipality",
+      "municipality": "11442",
+      "category": "childcare",
+      "title": "妊婦のための支援給付交付金（宮代町）",
+      "summary": "妊娠届出を行った妊婦の方に5万円を支給します。また、出生したお子様一人につき5万円を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の宮代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/miyashiro/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11442-02",
+      "scope": "municipality",
+      "municipality": "11442",
+      "category": "trial",
+      "title": "移住体験ツアー（宮代町）",
+      "summary": "移住を検討されている方、宮代町で住まいをお探しの方向けに、公共施設などを町職員が案内（2時間程度）します。ツアーのコースは事前に相談しながら決定し、気になるスポットや公共施設を回ります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の宮代町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.kuraso-miyashiro.com/tour/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11326-00",
+      "scope": "municipality",
+      "municipality": "11326",
+      "category": "housing",
+      "title": "毛呂山町定住促進補助金",
+      "summary": "移住及び定住の促進等を図るため、新築住宅・空き家を取得又は空き家のリフォーム工事を行う方に対して、補助金を交付します（新築住宅・空き家取得：取得に要した費用の1/10（上限30万円）、空き家のリフォーム工事：リフォームに要した費用の1/2（上限20万円））。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の毛呂山町のページで確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/kikakuzaiseika/kikakukakari/utilization_of_vacant_house/10008.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11326-01",
+      "scope": "municipality",
+      "municipality": "11326",
+      "category": "other",
+      "title": "毛呂山町結婚新生活支援事業補助金",
+      "summary": "毛呂山町での結婚や子育ての希望がかなえられるよう、少子化対策の一環として、結婚して新生活を始める新婚世帯の経済的負担を軽減するため、賃貸住宅の家賃等を補助します。 29歳以下 最大600,000円 39歳以下 最大300,000円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の毛呂山町のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/kikakuzaiseika/kikakukakari/kekkonshiennikansurukoto/12119.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11326-02",
+      "scope": "municipality",
+      "municipality": "11326",
+      "category": "childcare",
+      "title": "小中学校入学準備補助金（毛呂山町）",
+      "summary": "小・中学校入学時における新1年児童生徒の保護者の方の経済的負担を軽減するため、入学準備補助金を補助します。（小学校新入学児童1人あたり2万円、中学校新入学生徒1人あたり5万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の毛呂山町のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/kodomoka/jidougakari/teate_kyufukin/1495.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11326-03",
+      "scope": "municipality",
+      "municipality": "11326",
+      "category": "work",
+      "title": "毛呂山町空き店舗利活用創業チャレンジ支援補助金",
+      "summary": "町内の空き店舗を利用して新規創業を行う方に対して、備品購入・改修費補助（購入費等の1/2、上限20万円））及び家賃補助（家賃の1/2、1月あたり上限5万円、事業開始から半年間）を行う。（備品購入・改修：20万円、家賃：30万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の毛呂山町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/sangyoshinkoka/3/2/2708.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11326-04",
+      "scope": "municipality",
+      "municipality": "11326",
+      "category": "work",
+      "title": "毛呂山町未来応援奨学金返還支援補助金",
+      "summary": "大学等を卒業し本町に定住する人を対象に、在学時に借り入れた奨学金返還金額の一部を補助（年度内に返還した奨学金の3分の2以内の額、上限10万円、最大10年度分の補助）する。 ※町内の認可保育所に勤務する保育士の場合、加算措置あり（補助率10分の10以内、上限15万円に引き上げ）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の毛呂山町のページで確認すること）",
+      "max_amount_yen": 150000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.moroyama.saitama.jp/gyoseisite/oshirasebosyu/8609.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11363-00",
+      "scope": "municipality",
+      "municipality": "11363",
+      "category": "housing",
+      "title": "住宅取得補助金（長瀞町）",
+      "summary": "新たに住宅の取得を行う、新婚世帯、子育て世帯に対し、住宅取得に要した経費の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の長瀞町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.nagatoro.saitama.jp/life/h30_teiju/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11363-01",
+      "scope": "municipality",
+      "municipality": "11363",
+      "category": "childcare",
+      "title": "給食費無償化（長瀞町）",
+      "summary": "町内の小・中学校の学校給食費を町で全額負担します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の長瀞町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.nagatoro.saitama.jp/43936-2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11363-02",
+      "scope": "municipality",
+      "municipality": "11363",
+      "category": "childcare",
+      "title": "はつらつ！就学・通学応援金（長瀞町）",
+      "summary": "高校生の就学・通学に関わる費用の負担軽減を目的に年1万円を支給（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の長瀞町のページで確認すること）",
+      "max_amount_yen": 10000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.nagatoro.saitama.jp/43936-2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11363-03",
+      "scope": "municipality",
+      "municipality": "11363",
+      "category": "childcare",
+      "title": "はつらつ！こども応援金（長瀞町）",
+      "summary": "新学期の準備費・教材費の負担軽減を目的に小中学生を対象として年1万円を支給（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の長瀞町のページで確認すること）",
+      "max_amount_yen": 10000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.nagatoro.saitama.jp/43936-2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11341-00",
+      "scope": "municipality",
+      "municipality": "11341",
+      "category": "childcare",
+      "title": "給食費無償化（滑川町）",
+      "summary": "家庭の経済的支援の観点から、給食費の無償化を実施しています。対象者は、小中学生の義務教育だけでなく、実際に給食費等で負担が生じている幼稚園や保育園等に通う児童・生徒です。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の滑川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/namegawa/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11341-01",
+      "scope": "municipality",
+      "municipality": "11341",
+      "category": "trial",
+      "title": "農泊体験（滑川町）",
+      "summary": "農業体験を通し、都市住民と地元住民との交流を図っています。タケノコ掘りや田植え体験、しめ縄つくりなど季節ごとにイベントを開催しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の滑川町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "http://nouhaku-namegawa.com/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-00",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "housing",
+      "title": "民間賃貸住宅家賃助成金（小鹿野町）",
+      "summary": "新たに民間賃貸住宅に入居した「新婚世帯」又は「転入若年世帯」の家賃を助成します。（1万円／月、2年以内）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://ogano-iju.com/yachinhojo/?utm_source=sumunara&utm_medium=link",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-01",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "housing",
+      "title": "若者世帯マイホーム取得奨励金（小鹿野町）",
+      "summary": "町内に住宅を初めて取得し定住する「若者世帯」に奨励金を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://ogano-iju.com/wakamonohome/?utm_source=sumunara&utm_medium=link",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-02",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "housing",
+      "title": "空き家改修補助金（小鹿野町）",
+      "summary": "転入者が行う空き家の50万円以上の改修工事に対し補助金を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://ogano-iju.com/akiyakaishu/?utm_source=sumunara&utm_medium=link",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-03",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "childcare",
+      "title": "子育て支援金（小鹿野町）",
+      "summary": "次世代を担う児童の健全育成と、子育て家庭の経済的負担を軽減し、少子化対策を図ることを目的として、お子さんが生まれた家庭に子育て支援金を支給します。支援金額 第1子・第2子：50,000円／第3子以降：500,000円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.ogano.lg.jp/kosodate-kyouiku/kosodate-teate/kosodate-sienkin/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-04",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "work",
+      "title": "テレワーカー育成事業（小鹿野町）",
+      "summary": "子育て世代の働き方の選択肢の1つとして、テレワークを推進するため、テレワーカー育成講座を開催しています。 講座受講者がテレワーカーのお仕事を受注するためのアフターフォローも行っています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework"
+      ],
+      "source_url": "https://ogano-iju.com/telework/?utm_source=sumunara&utm_medium=link",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-05",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "trial",
+      "title": "小鹿野町お試し住宅",
+      "summary": "小鹿野町の生活を体験できる町営住宅を改装した施設です。お試し住宅で体験できるのは、古民家での理想の田舎暮らしではありません。リアルな田舎暮らしです。ぜひ一度当町の暮らしやすさを実感してください。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://ogano-iju.com/ijutaiken/?utm_source=sumunara&utm_medium=link",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11365-06",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "other",
+      "title": "結婚新生活支援事業費補助金（小鹿野町）",
+      "summary": "小鹿野町内で結婚生活をスタートする新婚世帯を支援するため、「結婚新生活支援事業費補助金」として、新婚世帯に対し住居費や引越費用など、新生活を始めるための費用の一部を助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小鹿野町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.ogano.lg.jp/kekkonsinseikatusienzigyou/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11343-00",
+      "scope": "municipality",
+      "municipality": "11343",
+      "category": "housing",
+      "title": "小川町空き家活用促進事業補助金",
+      "summary": "小川町空き家バンク登録物件を購入して利用する方へ、物件改修費用の一部を助成する制度を設けています。（上限額：20万円 ※別途加算要件あり）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小川町のページで確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/13/4/1498.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11343-01",
+      "scope": "municipality",
+      "municipality": "11343",
+      "category": "childcare",
+      "title": "小川町小中学校入学祝金",
+      "summary": "町内在住で4月に小学校又は中学校に入学予定のお子様の保護者の方に、就学にあたり必要となる学用品購入費相当額の地域通貨（町内の地域通貨取扱店で利用できる共通商品券）を支給しています。（※地域通貨券2万円分）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小川町のページで確認すること）",
+      "max_amount_yen": 20000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/9/10/1/352.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11343-02",
+      "scope": "municipality",
+      "municipality": "11343",
+      "category": "work",
+      "title": "小川町起業創業等支援補助金(空き店舗等利活用事業)",
+      "summary": "町内における商業の活性化を図り、町内のにぎわいを創出するため、指定区域内の空き店舗等を活用し、新規に出店する事業者に対し、予算の範囲内において店舗改修費を補助します。（上限100万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の小川町のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/11/9/1/29.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-00",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "housing",
+      "title": "空き家改修事業補助金（越生町）",
+      "summary": "空き家バンクに登録された物件を購入し、リフォームする方（要件に該当する方）を対象に補助金を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/ogoseikatsu/kurasu/1464238515216.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-01",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "housing",
+      "title": "住宅リフォーム補助制度（越生町）",
+      "summary": "地域経済の活性化及び雇用の安定に寄与するため、町民が自己の居住する住宅を町内の施工業者を利用して、リフォーム工事を行う場合、その経費の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/kamei/sangyokanko/kankoshoko/gyomuannai/1450770464967.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-02",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "childcare",
+      "title": "給食費無償化（越生町）",
+      "summary": "町内に住む幼稚園や保育園に通う3歳から5歳児と小中学生の給食費を全面無償化します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/kamei/kosodateshien/kodomo/gyomuannai/jidofukushi/1450770478309.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-03",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "childcare",
+      "title": "出生祝金制度（越生町）",
+      "summary": "お子さんの出生を祝福するとともに、その健やかな成長を祈念し祝金（第1子1万円、第2子3万円、第3子10万円）を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/kamei/kosodateshien/kodomo/gyomuannai/jidohoiku/1561112093679.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-04",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "childcare",
+      "title": "幼児教育・保育の無償化（越生町）",
+      "summary": "幼稚園や保育園などを利用する3歳から5歳までの児童と、保育の必要性がある非課税世帯の0歳から2歳までの児童の保育料が無償となります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/kamei/kosodateshien/kodomo/gyomuannai/jidofukushi/1450770478720.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-05",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "work",
+      "title": "移住者起業支援金（越生町）",
+      "summary": "東京23区に在住又は通勤の方が町に移住して就業等をした場合に支援金を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogose/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-06",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "work",
+      "title": "越生町起業者応援事業補助金",
+      "summary": "町内で新たに起業した方、起業しようとしている方に対して、起業に要する費用の一部を予算の範囲内で補助します。 補助額：対象経費の1/2以内で、上限50万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/kamei/sangyokanko/kankoshoko/gyomuannai/3314.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11327-07",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "trial",
+      "title": "越生町里山ふれあい留学（山村留学）",
+      "summary": "里山ふれあい留学を実施する梅園小学校は小さな学校です。少人数指導により学力をしっかり身につけさせたり、恵まれた自然環境を生かして野外活動や農林業体験を行ったりして、特色ある教育活動を実践しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.ogose.saitama.jp/kamei/gakumu/gakumutanto/gyomuannai/kyoiku/1450770402772.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11231-00",
+      "scope": "municipality",
+      "municipality": "11231",
+      "category": "housing",
+      "title": "住宅リフォーム資金補助金（桶川市）",
+      "summary": "市民の方が市内の施工業者を利用して、住宅のリフォームを行う場合に、その工事費用の一部を補助します。 住宅リフォーム：工事費用（税抜）の5％か10万円のどちらか少ない金額 塀などの撤去工事：工事費用（税抜）の50％か10万円のどちらか少ない金額 【詳しくは桶川市ホームページを御覧ください。】（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の桶川市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/sangyokankou/sumai/kojinjutaku/1690.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11231-01",
+      "scope": "municipality",
+      "municipality": "11231",
+      "category": "childcare",
+      "title": "学校給食費第3子以降無償化（桶川市）",
+      "summary": "多子世帯の経済的負担の軽減を図るため、桶川市立小・中学校に通う第3子以降の児童生徒の給食費を無償にします。適用を受ける場合は、申請書の提出が毎年度必要です。なお、小学校に通う第3子以降の児童は、.小学校給食費無償化事業が優先適用されます。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の桶川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/okegawa/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11231-02",
+      "scope": "municipality",
+      "municipality": "11231",
+      "category": "childcare",
+      "title": "小学校給食費無償化（桶川市）",
+      "summary": "国及び県の給食費負担軽減事業に市の支援を追加することで、令和８年度の小学校給食費を無償化とします。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の桶川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/okegawa/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11231-03",
+      "scope": "municipality",
+      "municipality": "11231",
+      "category": "work",
+      "title": "桶川市空店舗補助事業",
+      "summary": "市内商店会内の空店舗に新たに出店する方に対し、出店費用の一部を補助します。 対象業種：小売業・一般飲食店・生活関連サービス業 補助金額：改装費の1/2以内で補助上限額50万円 補助金額：家賃の1/2以内で補助上限額月額5万円（12か月以内） 【詳しくは桶川市ホームページを御覧ください。】（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の桶川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/sangyokankou/sangyo/sangyoshien/1716.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-00",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "housing",
+      "title": "多世代同居住宅改修等工事補助金（坂戸市）",
+      "summary": "親世代と子世代が同居を開始するために、親世代又は子世代の住宅を改修する場合や、建て替えして住む場合に、改修費用や建替費用を補助します。 最大100万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/37/28401.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-01",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "housing",
+      "title": "多世代近居住宅取得補助金（坂戸市）",
+      "summary": "親世代と市内近居するために子世代が住宅を取得した場合に、住宅取得費用を補助します。 最大80万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": 800000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/37/37195.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-02",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "housing",
+      "title": "空き家改修工事等補助金（坂戸市）",
+      "summary": "空き家に居住を始める場合の改修費用等の一部を補助します。※自己居住用が対象 最大50万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/37/28402.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-03",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "other",
+      "title": "結婚新生活住宅購入費等補助金（坂戸市）",
+      "summary": "結婚を機に本市に居住する年齢・要件等対象要件を満たす新婚世帯に対し、新生活のスタートアップに係る費用（新居の取得費、リフォーム費用、家賃、引っ越し費用等）を補助しています。 【補助上限額】夫婦共に39歳以下の場合は上限30万円 29歳以下の場合は上限60万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/27/22924.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-04",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "childcare",
+      "title": "学校給食費の無償化（坂戸市）",
+      "summary": "保護者の負担軽減を図るため、市内小・中学校の給食を無償で提供しています。 小学校：一人あたり年額61,600円（上限額） 中学校：一人あたり年額72,600円（上限額）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/45/25940.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-05",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "work",
+      "title": "創業支援事業助成金（坂戸市）",
+      "summary": "市内の空き店舗を利用して創業を計画している方に対し、予算の範囲内で助成金を交付。店舗改修費の1/2（上限50万円)、家賃の1/2（上限5万円／月 最大12か月分）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/25/843.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11239-06",
+      "scope": "municipality",
+      "municipality": "11239",
+      "category": "work",
+      "title": "奨学金返還支援補助金（坂戸市）",
+      "summary": "大学や専門学校等を卒業し、坂戸市に定住する意思がある方を対象に、在学時に借り入れた奨学金返還金額の一部補助を実施しています。 補助金額：前年度における奨学金の返還額の1/2以内 1 市内に住所を有し、坂戸市内の企業等で就業する方 上限10万円（年間） 2 市内に住所を有し、坂戸市外で就業する方 上限8万円（年間）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の坂戸市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sakado.lg.jp/soshiki/27/43815.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11240-00",
+      "scope": "municipality",
+      "municipality": "11240",
+      "category": "housing",
+      "title": "幸手市住宅リフォーム資金補助金",
+      "summary": "市内の施工・設計業者に依頼して住宅の工事や設計を行う市民に対し、その費用の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の幸手市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.satte.lg.jp/soshiki/kenchikushidou/1_1/13608.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11240-01",
+      "scope": "municipality",
+      "municipality": "11240",
+      "category": "childcare",
+      "title": "小・中学校給食費の無償化（幸手市）",
+      "summary": "市内小・中学校に通う児童・生徒の給食費を完全無償化！（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の幸手市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.satte.lg.jp/lifestyle/4scl/kosodate/9762.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11215-00",
+      "scope": "municipality",
+      "municipality": "11215",
+      "category": "housing",
+      "title": "狭山市店舗・住宅改修工事費補助金",
+      "summary": "市内の経済活性化を図ると共に、住環境の向上と空き店舗の活用を目的に、市内の施工業者を利用して、店舗・空き店舗・住宅のリフォームを行う場合、その経費の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の狭山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.sayama.saitama.jp/kankou/shogyoshien/reform.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11215-01",
+      "scope": "municipality",
+      "municipality": "11215",
+      "category": "housing",
+      "title": "狭山市親世帯安心同居・近居補助金",
+      "summary": "市内にお住まいの65歳以上の親世帯と同居、または近居するために、市外から転入する46歳未満の子世帯に、住宅の新築や取得、増改築などの費用の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の狭山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sayama.saitama.jp/kurashi/sumai/joseikin/oyasetianshin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11215-02",
+      "scope": "municipality",
+      "municipality": "11215",
+      "category": "housing",
+      "title": "狭山市若い世代の住宅ストック循環促進補助金",
+      "summary": "市内で一戸建ての築20年以上の中古住宅を購入した46歳未満の方に、住宅取得費用の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の狭山市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.sayama.saitama.jp/kurashi/sumai/joseikin/wakaisedaisutokku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11246-00",
+      "scope": "municipality",
+      "municipality": "11246",
+      "category": "housing",
+      "title": "住宅リフォーム事業（白岡市）",
+      "summary": "市内施工業者により住宅の改修を行う市民のかたに、補助金（補助対象経費×５％・上限７万円）を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の白岡市のページで確認すること）",
+      "max_amount_yen": 70000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.shiraoka.lg.jp/soshiki/seikatsukeizaibu/shokokankoka/zyutakurifomu/5549.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11246-01",
+      "scope": "municipality",
+      "municipality": "11246",
+      "category": "childcare",
+      "title": "白岡市妊婦支援給付金",
+      "summary": "妊娠期から出産・子育てまで切れ目のない支援の一環として、妊婦支援給付金を支給します。妊婦のための支援給付金（1回目）：妊婦1人につき5万円、妊婦のための支援給付金（2回目）：出生児1人につき5万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の白岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.shiraoka.lg.jp/soshiki/kenkofukushibu/kosodateshienka/2/2/3/5290.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11246-02",
+      "scope": "municipality",
+      "municipality": "11246",
+      "category": "work",
+      "title": "創業支援事業（白岡市）",
+      "summary": "白岡市は、平成28年5月20日に国(経済産業省・総務省)から「創業支援計画」の認定を受け、市内で創業を希望する方を支援しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の白岡市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.shiraoka.lg.jp/soshiki/seikatsukeizaibu/shokokankoka/2/2/746.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11246-03",
+      "scope": "municipality",
+      "municipality": "11246",
+      "category": "work",
+      "title": "駅周辺空き店舗出店支援事業（白岡市）",
+      "summary": "白岡駅及び新白岡駅周辺における新規出店者に、空き店舗の改修工事費（1/2以内・上限60万円）及び賃借料（1/2以内・上限10万円／月）の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の白岡市のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.shiraoka.lg.jp/soshiki/seikatsukeizaibu/shokokankoka/2/2/4636.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11464-00",
+      "scope": "municipality",
+      "municipality": "11464",
+      "category": "work",
+      "title": "杉戸町空き店舗等活用事業補助金",
+      "summary": "雇用の創出及び町の活性化、空き家・空き店舗の解消を目的に、空き店舗等で事業を開始する事業者に改修費・店舗賃借料の一部を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の杉戸町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.town.sugito.lg.jp/page/26092.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11224-00",
+      "scope": "municipality",
+      "municipality": "11224",
+      "category": "housing",
+      "title": "空き家バンク／空き家住み替え補助金（戸田市）",
+      "summary": "戸田市空き家バンク制度とは、市内の空き家に関する情報を市ホームページ等で公開し、空き家を「売りたい」所有者の方と、空き家を「買いたい」利用希望者の方とのマッチング支援を行う制度です。 空き家の所有者の方が宅地建物取引業者に支払う仲介手数料や、空き家を購入された方が行う改修工事や除却工事費の補助もあります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の戸田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.toda.saitama.jp/soshiki/272/matidukuri-akiyabank.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11224-01",
+      "scope": "municipality",
+      "municipality": "11224",
+      "category": "housing",
+      "title": "戸田市住宅改修資金助成金",
+      "summary": "市民が市内に本店のある施工業者に個人住宅等の改修工事を依頼したとき、工事費（税抜20万円以上が対象）の100分の5を補助する。（限度額10万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の戸田市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.toda.saitama.jp/soshiki/214/keizai-hojyo-jyuutaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11349-00",
+      "scope": "municipality",
+      "municipality": "11349",
+      "category": "housing",
+      "title": "ときがわ町定住促進住宅取得補助金",
+      "summary": "子育て世代等の移住定住を目的とした事業で、中学生以下の子どもや共に45歳未満の夫婦等が含まれる世帯が、住宅を取得した場合に補助金を交付する。 上記の例は、中学生以下の子ども2人で、全ての加算項目において該当する場合の補助金額。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のときがわ町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.tokigawa.lg.jp/menu/90",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11349-01",
+      "scope": "municipality",
+      "municipality": "11349",
+      "category": "housing",
+      "title": "ときがわ町移住定住促進リフォーム工事助成金",
+      "summary": "子育て世代等の移住定住を目的とした事業で、中学生以下の子どもや共に45歳未満の夫婦等が含まれる世帯が、購入や借りた家屋または当該世帯に貸すための家屋のリフォーム工事費に対し助成金（上限50万円）を交付する。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のときがわ町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.tokigawa.lg.jp/menu/90",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11349-02",
+      "scope": "municipality",
+      "municipality": "11349",
+      "category": "childcare",
+      "title": "出産祝い金（ときがわ町）",
+      "summary": "生まれた子を監護している母若しくは父又は養育者(町内に住所を１年以上有する者、町税等の滞納のない者)に対し、祝い金10万円を支給する制度。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のときがわ町のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.tokigawa.lg.jp/Info/757",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11349-03",
+      "scope": "municipality",
+      "municipality": "11349",
+      "category": "childcare",
+      "title": "妊婦のための支援給付（ときがわ町）",
+      "summary": "妊婦支援給付認定後５万円支給。出産後、妊娠している子どもの人数×５万円を支給する制度。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のときがわ町のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/tokigawa/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11349-04",
+      "scope": "municipality",
+      "municipality": "11349",
+      "category": "trial",
+      "title": "ときがわ町おためし住宅",
+      "summary": "移住定住を希望している者を対象に、一定期間、町の気候風土に触れながら生活の体験ができる施設。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典のときがわ町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://tokigawaotameshi.jimdofree.com/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11241-00",
+      "scope": "municipality",
+      "municipality": "11241",
+      "category": "housing",
+      "title": "鶴ヶ島市ちかづく住まい応援金",
+      "summary": "親世帯と子世帯が同居又は近居を始めるため市内に住宅を取得した場合に、費用の一部を補助します。 ※最大100万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鶴ヶ島市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tsurugashima.lg.jp/page/page011431.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11241-01",
+      "scope": "municipality",
+      "municipality": "11241",
+      "category": "housing",
+      "title": "鶴ヶ島市ひろがる住まい応援金",
+      "summary": "自宅を広げるため隣接狭小地等を取得した場合に、費用の一部を補助します。 ※最大100万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鶴ヶ島市のページで確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.tsurugashima.lg.jp/page/page011431.html#A2",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11241-02",
+      "scope": "municipality",
+      "municipality": "11241",
+      "category": "childcare",
+      "title": "鶴ヶ島市妊婦のための支援給付",
+      "summary": "妊娠から出産、子育て期の切れ目ない相談を充実させ、安心して妊娠・子育てを行えるよう、経済的支援として、出産応援金及び子育て応援金を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鶴ヶ島市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.tsurugashima.lg.jp/page/page011237.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11241-03",
+      "scope": "municipality",
+      "municipality": "11241",
+      "category": "work",
+      "title": "鶴ヶ島駅周辺地区まちづくり空き店舗等対策事業",
+      "summary": "鶴ヶ島駅周辺地区の空き店舗棟を活用した市内進出事業者及び創業者の方への補助制度です。 店舗改修補助：補助率1/2 補助限度額 100万円 家賃補助：補助率1/2 補助限度額 5万円/月 （補助期間:連続する12ヵ月以内）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の鶴ヶ島市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://www.city.tsurugashima.lg.jp/page/page010651.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11223-00",
+      "scope": "municipality",
+      "municipality": "11223",
+      "category": "housing",
+      "title": "蕨市三世代ふれあい家族住宅取得補助金",
+      "summary": "子育て中の子世帯及びその親世帯の同居又は近居を促進するため、住宅の取得に係る費用の一部を補助。 ◯同居または近居のための住宅購入：上限10万円 ◯同居のための建て替え：上限30～50万円（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の蕨市のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.warabi.saitama.jp/kurashi/sumai/hojo/1001494.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11223-01",
+      "scope": "municipality",
+      "municipality": "11223",
+      "category": "housing",
+      "title": "蕨市住宅改修資金助成金（住宅リフォーム）",
+      "summary": "市民の方が市内の施工業者に工事を発注して、現在お住いの住宅を改修される場合、その費用の一部を市で助成します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の蕨市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1005354.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11234-00",
+      "scope": "municipality",
+      "municipality": "11234",
+      "category": "housing",
+      "title": "住宅改修資金補助金（八潮市）",
+      "summary": "市内に本店等がある施工業者を利用し、お住まいの住宅改修工事を行う市内在住の方に対し、その費用の一部〈10万円（税別）以上の工事に対し30％（上限10万円）〉を補助します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の八潮市のページで確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.yashio.lg.jp/jigyosha/jigyosha/jyutakukaishu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11234-01",
+      "scope": "municipality",
+      "municipality": "11234",
+      "category": "childcare",
+      "title": "「八潮市誕生祝金」支給事業（八潮市）",
+      "summary": "子どもの誕生を祝い、健全な育成を支援するため、八潮市誕生祝金を支給しています。 ＜支給額＞ 子ども1人につき30,000円 ＜支給対象＞ 支給対象となる子の誕生日において、引き続き1年以上前から市内に住所がある父または母（市税等に未納がある場合は除外）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の八潮市のページで確認すること）",
+      "max_amount_yen": 30000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.yashio.lg.jp/kosodate/kosodate/teate/tanjyoiwaikin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11361-00",
+      "scope": "municipality",
+      "municipality": "11361",
+      "category": "housing",
+      "title": "横瀬町住宅環境改善及び空き家活用促進補助金",
+      "summary": "町民の居住環境の向上、クリーンエネルギーの普及及び空き家の有効活用の促進するために、住宅の修繕、改修工事など（リフォーム）や省エネルギー改修を行う方を対象に、補助金を交付（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の横瀬町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yokoze.saitama.jp/kurashi/teate/1032",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11361-01",
+      "scope": "municipality",
+      "municipality": "11361",
+      "category": "work",
+      "title": "定住就職促進奨励金（横瀬町）",
+      "summary": "移住者限定。U・J・Iターンを促進するため、就職に伴い町へ転入した方及び対象者を雇用した町内事業所に対し、奨励金を交付（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の横瀬町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.yokoze.saitama.jp/kurashi/teate/1127",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11408-00",
+      "scope": "municipality",
+      "municipality": "11408",
+      "category": "housing",
+      "title": "まちなか居住促進補助金（寄居町）",
+      "summary": "子育て世帯（18歳以下の子どもがいる世帯）または39歳以下の方で、居住誘導区域内で住宅を取得する方に対し、住宅取得費を補助します。 ➀子育て世帯かつ39歳以下の方：80万円 ②子育て世帯の方：60万円 ③39歳以下の方：40万円 ※中古住宅の取得の場合は補助金額の2分の1となります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の寄居町のページで確認すること）",
+      "max_amount_yen": 800000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.yorii.saitama.jp/soshiki/15/kyojyusokusin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11408-01",
+      "scope": "municipality",
+      "municipality": "11408",
+      "category": "other",
+      "title": "寄居町結婚新生活支援事業補助金",
+      "summary": "夫婦ともに婚姻日における年齢が39歳以下の新婚世帯に対し、住宅取得費・家賃・引っ越し費用等を補助します。 補助上限額：30万円（夫婦ともに婚姻日における年齢が29歳以下の世帯は60万円）（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の寄居町のページで確認すること）",
+      "max_amount_yen": 600000,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.town.yorii.saitama.jp/soshiki/02/kekkonshinseikatsu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11408-02",
+      "scope": "municipality",
+      "municipality": "11408",
+      "category": "childcare",
+      "title": "子育て支援交付金（寄居町）",
+      "summary": "町民として生まれた子どもの保護者に、お祝い金を『寄居町地域通貨Yori-Ca（ヨリカ）』ポイントで付与します。 第1・2子：3万円相当、第3子以降：5万円相当（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の寄居町のページで確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.yorii.saitama.jp/soshiki/07/kosodateouen-kohukin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11408-03",
+      "scope": "municipality",
+      "municipality": "11408",
+      "category": "childcare",
+      "title": "保育料等無償化（寄居町）",
+      "summary": "認可保育所等の利用に係る保育料を無償化します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の寄居町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.yorii.saitama.jp/soshiki/07/hoikuryo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11408-04",
+      "scope": "municipality",
+      "municipality": "11408",
+      "category": "trial",
+      "title": "よりい週末有機農業塾（寄居町）",
+      "summary": "これから有機農業に取り組みたいと考えている方、農ある暮らし、自給的な農業に興味のある方を対象に開催しています。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の寄居町のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "farming"
+      ],
+      "source_url": "https://www.town.yorii.saitama.jp/soshiki/12/yuukinougyoujyukusei.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11243-00",
+      "scope": "municipality",
+      "municipality": "11243",
+      "category": "housing",
+      "title": "住宅改修費補助（吉川市）",
+      "summary": "市内の施工業者を利用した住宅リフォームの工事費の一部を補助（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の吉川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/23,78535,129,735,html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11243-01",
+      "scope": "municipality",
+      "municipality": "11243",
+      "category": "housing",
+      "title": "三世代同居等支援補助（吉川市）",
+      "summary": "若者世帯のほか、地区居住者の子世帯等を中心とする三世代家族の同居や近居に要する住宅費用を補助（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の吉川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "young"
+      ],
+      "source_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/23,106350,230,1308,html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11243-02",
+      "scope": "municipality",
+      "municipality": "11243",
+      "category": "work",
+      "title": "吉川市産業振興事業費補助金",
+      "summary": "市内中小事業者等のチャレンジを支援するため、事業に係る経費の一部を補助します。支援メニューは全部で5つ（販路拡大、新商品開発、人材確保、創業、事業者連携）。※メニューによって補助上限額が異なります。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の吉川市のページで確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/23,67542,129,735,html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-sumunara-11347-00",
+      "scope": "municipality",
+      "municipality": "11347",
+      "category": "housing",
+      "title": "吉見町定住化促進奨励金",
+      "summary": "人口減少への対応と地域の活性化のため、町内に住宅を新築又は購入し、定住した方に 最大50万円 の奨励金を交付します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の吉見町のページで確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.yoshimi.saitama.jp/soshiki/sougou_seisaku/8/3936.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11207",
+      "scope": "municipality",
+      "municipality": "11207",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・秩父市）",
+      "summary": "秩父市は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に秩父市へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11209",
+      "scope": "municipality",
+      "municipality": "11209",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・飯能市）",
+      "summary": "飯能市は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に飯能市へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11211",
+      "scope": "municipality",
+      "municipality": "11211",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・本庄市）",
+      "summary": "本庄市は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に本庄市へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11327",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・越生町）",
+      "summary": "越生町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に越生町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11343",
+      "scope": "municipality",
+      "municipality": "11343",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・小川町）",
+      "summary": "小川町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に小川町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11346",
+      "scope": "municipality",
+      "municipality": "11346",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・川島町）",
+      "summary": "川島町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に川島町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11347",
+      "scope": "municipality",
+      "municipality": "11347",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・吉見町）",
+      "summary": "吉見町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に吉見町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11348",
+      "scope": "municipality",
+      "municipality": "11348",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・鳩山町）",
+      "summary": "鳩山町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に鳩山町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11349",
+      "scope": "municipality",
+      "municipality": "11349",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・ときがわ町）",
+      "summary": "ときがわ町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前にときがわ町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11361",
+      "scope": "municipality",
+      "municipality": "11361",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・横瀬町）",
+      "summary": "横瀬町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に横瀬町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11362",
+      "scope": "municipality",
+      "municipality": "11362",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・皆野町）",
+      "summary": "皆野町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に皆野町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11363",
+      "scope": "municipality",
+      "municipality": "11363",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・長瀞町）",
+      "summary": "長瀞町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に長瀞町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11365",
+      "scope": "municipality",
+      "municipality": "11365",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・小鹿野町）",
+      "summary": "小鹿野町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に小鹿野町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11369",
+      "scope": "municipality",
+      "municipality": "11369",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・東秩父村）",
+      "summary": "東秩父村は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に東秩父村へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "saitama-ijuu-shienkin-11383",
+      "scope": "municipality",
+      "municipality": "11383",
+      "category": "moving",
+      "title": "移住支援金（埼玉県の対象15市町村・神川町）",
+      "summary": "神川町は埼玉県の移住支援金の対象地域（県内15市町村）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、マッチングサイト掲載求人への就職、起業、テレワーク、関係人口、専門人材のいずれかに当てはまると対象になる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員を連れて移住すると30万〜100万円が加算される。埼玉県内でも条件不利地域以外から移る場合は要件に注意が必要。市町村の予算の範囲内で支給されるため、事前に神川町へ確認すること。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "telework",
+        "job-change",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/immigration/immigration-aid/",
+      "verified_on": "2026-12-20"
     }
   ]
 }

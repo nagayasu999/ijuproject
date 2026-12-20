@@ -108,6 +108,19 @@ class ImportTests(TestCase):
         self.assertFalse(listed.exclude(municipality__prefecture__code="08").exists())
         self.assertEqual(SupportProgram.objects.get(key="ibaraki-rebaraki-08231-00").max_amount_yen, 2000000)
 
+    def test_bundled_saitama_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="saitama-ijuu-shienkin-")
+        # 県の移住支援金は条件不利地域を中心とする15市町村だけが対象
+        self.assertEqual(shienkin.count(), 15)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="11").exists())
+        listed = SupportProgram.objects.filter(key__startswith="saitama-sumunara-")
+        self.assertGreater(listed.count(), 150)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="11").exists())
+        self.assertEqual(Municipality.objects.get(code="11207").akiya_bank_url, "https://chichibuakiyabank.com/")
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")

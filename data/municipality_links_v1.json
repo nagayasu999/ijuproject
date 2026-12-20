@@ -572,6 +572,222 @@
       "akiya_bank_url": "http://www.town.tone.ibaraki.jp/page/page004120.html",
       "verified_on": "2026-12-20",
       "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "11219",
+      "akiya_bank_url": "https://www.city.ageo.lg.jp/page/036118051602.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ageo/"
+    },
+    {
+      "code": "11227",
+      "akiya_bank_url": "https://www.city.asaka.lg.jp/soshiki/27/akiyabanku.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/asaka/"
+    },
+    {
+      "code": "11207",
+      "akiya_bank_url": "https://chichibuakiyabank.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/chichibu/"
+    },
+    {
+      "code": "11245",
+      "akiya_bank_url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kenchikuka/jutakuseisakukakari/akiyabank/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/fujimino/"
+    },
+    {
+      "code": "11206",
+      "akiya_bank_url": "https://www.city.gyoda.lg.jp/kurashi/iju_teiju/akiya_bank/5936.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/gyoda/"
+    },
+    {
+      "code": "11209",
+      "akiya_bank_url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/akiya_reform/akiyabank/3961.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hanno/"
+    },
+    {
+      "code": "11216",
+      "akiya_bank_url": "https://www.city.hanyu.lg.jp/docs/2014051500066/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hanyu/"
+    },
+    {
+      "code": "11238",
+      "akiya_bank_url": "http://www.city.hasuda.saitama.jp/kenchiku/akiyabanku.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hasuda/"
+    },
+    {
+      "code": "11348",
+      "akiya_bank_url": "https://www.town.hatoyama.saitama.jp/akiya_bank",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hatoyama/"
+    },
+    {
+      "code": "11242",
+      "akiya_bank_url": "https://www.city.hidaka.lg.jp/soshiki/toshiseibi/toshikeikaku/keikakusuishinkigyoyuchijyuutakuseisaku/sumai/akiya/10387.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hidaka/"
+    },
+    {
+      "code": "11369",
+      "akiya_bank_url": "http://www.higashichichibu-akiya.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/higashichichibu/"
+    },
+    {
+      "code": "11301",
+      "akiya_bank_url": "https://www.town.saitama-ina.lg.jp/0000004423.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ina/"
+    },
+    {
+      "code": "11225",
+      "akiya_bank_url": "https://www.city.iruma.saitama.jp/soshiki/toshikekakuka/7/akiya_bank/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/iruma/"
+    },
+    {
+      "code": "11214",
+      "akiya_bank_url": "https://www.city.kasukabe.lg.jp/kurashi/sumai/akiyataisaku/11060.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kasukabe/"
+    },
+    {
+      "code": "11201",
+      "akiya_bank_url": "https://www.city.kawagoe.saitama.jp/kurashi/jyutaku/1003031/1003032/1003033.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kawagoe/"
+    },
+    {
+      "code": "11210",
+      "akiya_bank_url": "https://www.city.kazo.lg.jp/kazokuru/shien/36968.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kazo/"
+    },
+    {
+      "code": "11222",
+      "akiya_bank_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/koshigaya/"
+    },
+    {
+      "code": "11217",
+      "akiya_bank_url": "https://www.city.kounosu.saitama.jp/page/3787.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kounosu/"
+    },
+    {
+      "code": "11362",
+      "akiya_bank_url": "https://chichibuakiyabank.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/minano/"
+    },
+    {
+      "code": "11237",
+      "akiya_bank_url": "https://www.city.misato.lg.jp/10142.htm",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/misato/"
+    },
+    {
+      "code": "11442",
+      "akiya_bank_url": "https://www.town.miyashiro.lg.jp/0000014061.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/miyashiro/"
+    },
+    {
+      "code": "11363",
+      "akiya_bank_url": "https://chichibuakiyabank.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/nagatoro/"
+    },
+    {
+      "code": "11365",
+      "akiya_bank_url": "https://chichibuakiyabank.com/search-results?trade=sell&area=ogano",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogano/"
+    },
+    {
+      "code": "11343",
+      "akiya_bank_url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/13/4/5191.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogawa/"
+    },
+    {
+      "code": "11327",
+      "akiya_bank_url": "https://www.town.ogose.saitama.jp/ogoseikatsu/kurasu/akiyabanku/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogose/"
+    },
+    {
+      "code": "11231",
+      "akiya_bank_url": "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/anshinanzen/akiyataisaku/akiyabannku/6145.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/okegawa/"
+    },
+    {
+      "code": "11342",
+      "akiya_bank_url": "http://www.town.ranzan.saitama.jp/0000003403.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ranzan/"
+    },
+    {
+      "code": "11240",
+      "akiya_bank_url": "https://www.city.satte.lg.jp/soshiki/shiminkyoudou/2_3/13192.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/satte/"
+    },
+    {
+      "code": "11228",
+      "akiya_bank_url": "https://www.city.shiki.lg.jp/soshiki/16/1193.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/shiki/"
+    },
+    {
+      "code": "11246",
+      "akiya_bank_url": "https://www.city.shiraoka.lg.jp/kurashi_tetsuzuki/iju_teiju/1/2978.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/shiraoka/"
+    },
+    {
+      "code": "11464",
+      "akiya_bank_url": "https://sugito-t11464.akiya-athome.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/sugito/"
+    },
+    {
+      "code": "11349",
+      "akiya_bank_url": "https://www.town.tokigawa.lg.jp/menu/90",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/tokigawa/"
+    },
+    {
+      "code": "11241",
+      "akiya_bank_url": "https://www.city.tsurugashima.lg.jp/page/page004141.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/tsurugashima/"
+    },
+    {
+      "code": "11234",
+      "akiya_bank_url": "https://www.city.yashio.lg.jp/shisei/machizukuri/akiyataisakusuisin/yashio_akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/yashio/"
+    },
+    {
+      "code": "11243",
+      "akiya_bank_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/23,65079,230,1052,html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/yoshikawa/"
+    },
+    {
+      "code": "11347",
+      "akiya_bank_url": "https://www.town.yoshimi.saitama.jp/soshiki/sougou_seisaku/828/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/yoshimi/"
     }
   ]
 }
