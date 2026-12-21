@@ -46437,6 +46437,34 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-26207-00",
+      "scope": "municipality",
+      "municipality": "26207",
+      "category": "housing",
+      "title": "空き家の家財処分等の費用を補助します（京都府城陽市）",
+      "summary": "公式ページには「空き家の清掃又は家財道具の処分に係る費用の2分の1（上限10万円）」とある。対象と受付期間は公式ページで確認すること。（京都府城陽市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府城陽市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.joyo.kyoto.jp/0000010991.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26209-00",
+      "scope": "municipality",
+      "municipality": "26209",
+      "category": "housing",
+      "title": "空き家と関係のある減税制度や補助金（京都府長岡京市）",
+      "summary": "「空き家と関係のある減税制度や補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府長岡京市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府長岡京市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagaokakyo.lg.jp/0000007939.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-26211-00",
       "scope": "municipality",
       "municipality": "26211",
