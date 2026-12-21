@@ -60736,21 +60736,6 @@
       "verified_on": "2026-12-20"
     },
     {
-      "key": "muni-03381-03",
-      "scope": "municipality",
-      "municipality": "03381",
-      "category": "moving",
-      "title": "移住支援事業補助金（岩手県金ケ崎町）",
-      "summary": "「移住支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（岩手県金ケ崎町の公式ページ（抜粋）の記載。最新の要件と受付状況は岩手県金ケ崎町に確認すること）",
-      "max_amount_yen": null,
-      "targets": [
-        "household",
-        "single"
-      ],
-      "source_url": "https://www.town.kanegasaki.iwate.jp/docs/2019090400018/",
-      "verified_on": "2026-12-20"
-    },
-    {
       "key": "muni-03402-00",
       "scope": "municipality",
       "municipality": "03402",
@@ -62030,21 +62015,6 @@
       "verified_on": "2026-12-20"
     },
     {
-      "key": "muni-12239-00",
-      "scope": "municipality",
-      "municipality": "12239",
-      "category": "moving",
-      "title": "大網白里市移住支援事業補助金（千葉県大網白里市）",
-      "summary": "「大網白里市移住支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（千葉県大網白里市の公式ページ（抜粋）の記載。最新の要件と受付状況は千葉県大網白里市に確認すること）",
-      "max_amount_yen": null,
-      "targets": [
-        "household",
-        "single"
-      ],
-      "source_url": "https://www.city.oamishirasato.lg.jp/0000015147.html",
-      "verified_on": "2026-12-20"
-    },
-    {
       "key": "muni-12322-00",
       "scope": "municipality",
       "municipality": "12322",
@@ -62142,21 +62112,6 @@
         "household"
       ],
       "source_url": "https://www.town.tohnosho.chiba.jp/kurashi_tetsuzuki/sumai/7788.html",
-      "verified_on": "2026-12-20"
-    },
-    {
-      "key": "muni-12349-03",
-      "scope": "municipality",
-      "municipality": "12349",
-      "category": "moving",
-      "title": "移住支援事業補助金（千葉県東庄町）",
-      "summary": "「移住支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（千葉県東庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は千葉県東庄町に確認すること）",
-      "max_amount_yen": null,
-      "targets": [
-        "household",
-        "single"
-      ],
-      "source_url": "https://www.town.tohnosho.chiba.jp/kurashi_tetsuzuki/iju_teiju/6180.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -63121,21 +63076,6 @@
       "verified_on": "2026-12-20"
     },
     {
-      "key": "muni-19213-00",
-      "scope": "municipality",
-      "municipality": "19213",
-      "category": "moving",
-      "title": "甲州市移住支援事業補助金（山梨県甲州市）",
-      "summary": "「甲州市移住支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（山梨県甲州市の公式ページ（抜粋）の記載。最新の要件と受付状況は山梨県甲州市に確認すること）",
-      "max_amount_yen": null,
-      "targets": [
-        "household",
-        "single"
-      ],
-      "source_url": "https://www.city.koshu.yamanashi.jp/docs/2021040200036/",
-      "verified_on": "2026-12-20"
-    },
-    {
       "key": "muni-19424-00",
       "scope": "municipality",
       "municipality": "19424",
@@ -63683,6 +63623,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-24212-00",
+      "scope": "municipality",
+      "municipality": "24212",
+      "category": "housing",
+      "title": "熊野材を利用した住宅にレインボー商品券（木材住宅建設促進対策事業費補助金）（三重県熊野市）",
+      "summary": "「熊野材を利用した住宅にレインボー商品券（木材住宅建設促進対策事業費補助金）」の詳しい対象・金額・受付期間は公式ページで確認すること。（三重県熊野市の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県熊野市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kumano.lg.jp/life/?content=2824",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-24343-00",
       "scope": "municipality",
       "municipality": "24343",
@@ -63726,6 +63680,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-24561-00",
+      "scope": "municipality",
+      "municipality": "24561",
+      "category": "housing",
+      "title": "御浜町空き家利活用推進補助金制度（三重県御浜町）",
+      "summary": "空き家の利活用促進のため、空き家の改修工事または残置物処理(家財道具の片付け）にかかる費用を補助しています。（三重県御浜町の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県御浜町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "http://www.town.mihama.mie.jp/kurashinojoho/iju_teiju/1678.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-24562-00",
       "scope": "municipality",
       "municipality": "24562",
@@ -63738,6 +63706,62 @@
         "single"
       ],
       "source_url": "https://www.town.kiho.lg.jp/tourism/migration/trial/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25203-00",
+      "scope": "municipality",
+      "municipality": "25203",
+      "category": "housing",
+      "title": "長浜市空き家活用地域活性化事業助成金（滋賀県長浜市）",
+      "summary": "「長浜市空き家活用地域活性化事業助成金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県長浜市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県長浜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagahama.lg.jp/0000006322.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25203-01",
+      "scope": "municipality",
+      "municipality": "25203",
+      "category": "housing",
+      "title": "ながはま次世代住宅新築リフォーム支援事業補助金（滋賀県長浜市）",
+      "summary": "「ながはま次世代住宅新築リフォーム支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県長浜市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県長浜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagahama.lg.jp/0000015227.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25203-02",
+      "scope": "municipality",
+      "municipality": "25203",
+      "category": "housing",
+      "title": "長浜市住宅関連補助制度（滋賀県長浜市）",
+      "summary": "「長浜市住宅関連補助制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県長浜市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県長浜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagahama.lg.jp/0000006656.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25203-03",
+      "scope": "municipality",
+      "municipality": "25203",
+      "category": "housing",
+      "title": "長浜市産材を利用した新築住宅等への支援（長浜市産材利用促進事業補助金）（滋賀県長浜市）",
+      "summary": "「長浜市産材を利用した新築住宅等への支援（長浜市産材利用促進事業補助金）」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県長浜市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県長浜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagahama.lg.jp/0000002122.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -63757,6 +63781,724 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-25209-00",
+      "scope": "municipality",
+      "municipality": "25209",
+      "category": "work",
+      "title": "創業支援補助金（滋賀県甲賀市）",
+      "summary": "「創業支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県甲賀市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県甲賀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.koka.lg.jp/11014.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25209-01",
+      "scope": "municipality",
+      "municipality": "25209",
+      "category": "housing",
+      "title": "民間賃貸住宅家賃補助事業（滋賀県甲賀市）",
+      "summary": "次回は令和９年１０月頃、募集の予定をしています。（滋賀県甲賀市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県甲賀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.koka.lg.jp/10842.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25214-00",
+      "scope": "municipality",
+      "municipality": "25214",
+      "category": "housing",
+      "title": "滋賀県内でのZEH（ネット・ゼロ・エネルギー・ハウス）の新築を支援（補助）します（滋賀県米原市）",
+      "summary": "「滋賀県内でのZEH（ネット・ゼロ・エネルギー・ハウス）の新築を支援（補助）します」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県米原市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県米原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.maibara.lg.jp/kurashi/sumai/22490.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25214-01",
+      "scope": "municipality",
+      "municipality": "25214",
+      "category": "work",
+      "title": "新規就農者等支援費補助金（滋賀県米原市）",
+      "summary": "「新規就農者等支援費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県米原市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県米原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/nousei/ninaite/shunousha_shien/120.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25214-02",
+      "scope": "municipality",
+      "municipality": "25214",
+      "category": "work",
+      "title": "米原市伴走型創業促進補助金（滋賀県米原市）",
+      "summary": "米原市では、市内における創業を促進し、産業振興を図るため、中小企業者の創業に要する経費の一部を補助しています。（滋賀県米原市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県米原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/syoko/sougyou_sien/17730.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25214-03",
+      "scope": "municipality",
+      "municipality": "25214",
+      "category": "housing",
+      "title": "米原市空家地域活性化活用補助金（滋賀県米原市）",
+      "summary": "「米原市空家地域活性化活用補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県米原市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県米原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/ijyu/1akiyasien/16306.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25214-04",
+      "scope": "municipality",
+      "municipality": "25214",
+      "category": "housing",
+      "title": "びわ湖の素・米原 空家リフォーム補助金（滋賀県米原市）",
+      "summary": "「びわ湖の素・米原 空家リフォーム補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県米原市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県米原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/ijyu/1akiyasien/17569.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25443-00",
+      "scope": "municipality",
+      "municipality": "25443",
+      "category": "housing",
+      "title": "空き家改修費補助金（滋賀県多賀町）",
+      "summary": "「空き家改修費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県多賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県多賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.taga.lg.jp/kurashi_tetsuzuki_guide/josekin_hojokin/5/1939.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25443-01",
+      "scope": "municipality",
+      "municipality": "25443",
+      "category": "housing",
+      "title": "令和8年度多賀町住宅リフォーム促進事業補助金（滋賀県多賀町）",
+      "summary": "令和8年4月1日より受付開始します 地域経済の活性化および安全で安心した暮らしの促進を図るため、修繕・補修等の住宅リフォーム工事を行う場合に、その経費の一部を助成します。（滋賀県多賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県多賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.taga.lg.jp/kurashi_tetsuzuki_guide/josekin_hojokin/5/1917.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26203-00",
+      "scope": "municipality",
+      "municipality": "26203",
+      "category": "work",
+      "title": "（子育て支援課受付分）保育所等に就職されたUIターン者への家賃の補助（京都府綾部市）",
+      "summary": "「（子育て支援課受付分）保育所等に就職されたUIターン者への家賃の補助」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府綾部市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府綾部市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "job-change"
+      ],
+      "source_url": "https://www.city.ayabe.lg.jp/0000002598.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26203-01",
+      "scope": "municipality",
+      "municipality": "26203",
+      "category": "moving",
+      "title": "綾部市定住促進事業費補助金（京都府綾部市）",
+      "summary": "「綾部市定住促進事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府綾部市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府綾部市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.ayabe.lg.jp/0000001759.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26204-00",
+      "scope": "municipality",
+      "municipality": "26204",
+      "category": "work",
+      "title": "宇治市空き家等利活用推進補助金 （就業場所の確保）（京都府宇治市）",
+      "summary": "空き家等を活用し就業場所の確保につながる取り組みに対して、改築・改修に要する経費を補助します。（京都府宇治市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府宇治市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change"
+      ],
+      "source_url": "https://www.city.uji.kyoto.jp/soshiki/48/41715.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26204-01",
+      "scope": "municipality",
+      "municipality": "26204",
+      "category": "housing",
+      "title": "令和8年度宇治市子育て世帯住宅確保おうえん事業補助金（京都府宇治市）",
+      "summary": "※上記補助対象工事スペース以外の工事、改修ではなく単なる設備機器の更新や老朽更新などは対象外です。（京都府宇治市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府宇治市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.uji.kyoto.jp/soshiki/48/87999.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26205-00",
+      "scope": "municipality",
+      "municipality": "26205",
+      "category": "housing",
+      "title": "子育て世帯リフォーム支援補助金（京都府宮津市）",
+      "summary": "「子育て世帯リフォーム支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府宮津市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府宮津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.miyazu.kyoto.jp/site/ijuteiju/18285.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26205-01",
+      "scope": "municipality",
+      "municipality": "26205",
+      "category": "housing",
+      "title": "＼新築補助あり（京都府宮津市）",
+      "summary": "「＼新築補助あり」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府宮津市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府宮津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.miyazu.kyoto.jp/site/ijuteiju/1014.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26211-00",
+      "scope": "municipality",
+      "municipality": "26211",
+      "category": "work",
+      "title": "京田辺市大学連携型起業家育成施設入居支援事業補助金 募集案内（京都府京田辺市）",
+      "summary": "「京田辺市大学連携型起業家育成施設入居支援事業補助金 募集案内」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府京田辺市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府京田辺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.kyotanabe.lg.jp/0000010992.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26211-01",
+      "scope": "municipality",
+      "municipality": "26211",
+      "category": "work",
+      "title": "京田辺市起業家育成施設卒業企業立地促進事業補助金 募集案内（京都府京田辺市）",
+      "summary": "「京田辺市起業家育成施設卒業企業立地促進事業補助金 募集案内」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府京田辺市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府京田辺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.kyotanabe.lg.jp/0000009308.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26212-00",
+      "scope": "municipality",
+      "municipality": "26212",
+      "category": "trial",
+      "title": "お試し住宅（京都府京丹後市）",
+      "summary": "「お試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（京都府京丹後市の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府京丹後市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kyotango.lg.jp/top/kurashi/iju/16902.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-26365-00",
+      "scope": "municipality",
+      "municipality": "26365",
+      "category": "housing",
+      "title": "和束町子育て世帯住宅リフォーム等支援事業補助金（京都府和束町）",
+      "summary": "和束町役場まちづくり応援課において配布も行っております。（京都府和束町の公式ページ（抜粋）の記載。最新の要件と受付状況は京都府和束町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.wazuka.lg.jp/kosodate_kyoiku/oshirase/3992.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-27203-00",
+      "scope": "municipality",
+      "municipality": "27203",
+      "category": "housing",
+      "title": "居住サポート住宅家賃補助 豊中市（大阪府豊中市）",
+      "summary": "本事業では、要件を満たす居住サポート住宅について大家が家賃を減額した場合、その減額分を補助することで単身高齢世帯の居住費負担を軽減します。（大阪府豊中市の公式ページ（抜粋）の記載。最新の要件と受付状況は大阪府豊中市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.toyonaka.osaka.jp/kurashi/jutaku/registration/yachinhozyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28100-00",
+      "scope": "municipality",
+      "municipality": "28100",
+      "category": "trial",
+      "title": "神戸市：無料のお試し期間で解約したつもりだったが…(サブスクのトラブル)（兵庫県神戸市）",
+      "summary": "「神戸市：無料のお試し期間で解約したつもりだったが…(サブスクのトラブル)」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県神戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県神戸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kobe.lg.jp/a07153/kurashi/lifestyle/soudan/sabusuku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28202-00",
+      "scope": "municipality",
+      "municipality": "28202",
+      "category": "housing",
+      "title": "民間賃貸住宅住替え補助（兵庫県尼崎市）",
+      "summary": "「民間賃貸住宅住替え補助」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県尼崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県尼崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.amagasaki.hyogo.jp/kurashi/sumai/tintai/1038346.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28213-00",
+      "scope": "municipality",
+      "municipality": "28213",
+      "category": "trial",
+      "title": "兵庫県外から移住を希望される方の宿泊費を補助します（兵庫県西脇市）",
+      "summary": "西脇市お試し滞在支援事業補助金 兵庫県外から移住を目的に西脇市へ訪問される方の宿泊費を補助します。（兵庫県西脇市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県西脇市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nishiwaki.lg.jp/iju/topics/1466155978826.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28213-01",
+      "scope": "municipality",
+      "municipality": "28213",
+      "category": "moving",
+      "title": "東京23区在住・在勤の方が西脇市に移住された場合に補助金（兵庫県西脇市）",
+      "summary": "西脇市移住支援事業補助金 西脇市に移住された方のうち、以下の要件を全て満たしている場合に補助金を交付します。（兵庫県西脇市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県西脇市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nishiwaki.lg.jp/iju/topics/1561005203610.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28213-02",
+      "scope": "municipality",
+      "municipality": "28213",
+      "category": "housing",
+      "title": "若者向けの移住定住促進事業補助金が開始されました（兵庫県西脇市）",
+      "summary": "若者の移住及び定住の促進を目的として、市有地（茜が丘分譲宅地）を購入し住宅を建築するものに対し、建築費の一部を市が助成するものです。（兵庫県西脇市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県西脇市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.city.nishiwaki.lg.jp/iju/topics/29752.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28214-00",
+      "scope": "municipality",
+      "municipality": "28214",
+      "category": "housing",
+      "title": "住宅支援・補助金（兵庫県宝塚市）",
+      "summary": "「住宅支援・補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県宝塚市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県宝塚市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.takarazuka.hyogo.jp/1060678/1060691/1061537/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28222-00",
+      "scope": "municipality",
+      "municipality": "28222",
+      "category": "work",
+      "title": "養父市創業・第二創業補助金の申請受付（兵庫県養父市）",
+      "summary": "養父市の地方創生の取組の一環として、産業振興と経済の活性化、新たな雇用の創出を目的に、市内における多様な創業・第二創業を支援します。（兵庫県養父市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県養父市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.yabu.hyogo.jp/jigyosha/hojokin/13739.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28301-00",
+      "scope": "municipality",
+      "municipality": "28301",
+      "category": "trial",
+      "title": "お試し居住、はじめました。（兵庫県猪名川町）",
+      "summary": "【申請方法】 1.補助対象宿泊施設に宿泊（2連泊以上）を申し込みます。（兵庫県猪名川町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県猪名川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.inagawa.lg.jp/kurashi_tetsuzuki/kanko_iju_teiju/6144.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28442-00",
+      "scope": "municipality",
+      "municipality": "28442",
+      "category": "housing",
+      "title": "兵庫県市川町 兵庫県市川町 市川町若者定住促進住宅取得奨励金の制度（兵庫県市川町）",
+      "summary": "また、令和８年度より補助金額の拡充等の改正をしています。（兵庫県市川町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県市川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.ichikawa.lg.jp/info/657",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28442-01",
+      "scope": "municipality",
+      "municipality": "28442",
+      "category": "housing",
+      "title": "兵庫県市川町 兵庫県市川町 空き家の家財道具等の片付け費用を補助します ～ 市川町空き家片付け支援事業 ～（兵庫県市川町）",
+      "summary": "「兵庫県市川町 兵庫県市川町 空き家の家財道具等の片付け費用を補助します ～ 市川町空き家片付け支援事業 ～」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県市川町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県市川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ichikawa.lg.jp/info/1427",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28585-00",
+      "scope": "municipality",
+      "municipality": "28585",
+      "category": "housing",
+      "title": "香美町住宅改修費助成金（兵庫県香美町）",
+      "summary": "「香美町住宅改修費助成金」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県香美町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県香美町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mikata-kami.lg.jp/soshiki/kikaku/18/403.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28585-01",
+      "scope": "municipality",
+      "municipality": "28585",
+      "category": "housing",
+      "title": "香美町住宅取得奨励金（兵庫県香美町）",
+      "summary": "「香美町住宅取得奨励金」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県香美町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県香美町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mikata-kami.lg.jp/soshiki/kikaku/18/259.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28585-02",
+      "scope": "municipality",
+      "municipality": "28585",
+      "category": "housing",
+      "title": "空き家利活用促進支援補助金（空き家の家財道具等搬出・処分補助）（兵庫県香美町）",
+      "summary": "空き家バンク登録物件に現存する家財道具等の搬出・処分や屋内・屋外の清掃に必要となる経費の一部を助成します。（兵庫県香美町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県香美町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mikata-kami.lg.jp/soshiki/kikaku/4/267.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30207-00",
+      "scope": "municipality",
+      "municipality": "30207",
+      "category": "housing",
+      "title": "和歌山県新宮市 新宮市空き家改修助成金の案内（和歌山県新宮市）",
+      "summary": "新宮市空き家改修助成金の案内について 本市への移住定住を推進するとともに、不良空き家の未然防止につなげることを目的として、移住を伴う空き家改修における和歌山県空き家改修補助金の対象者に対し、市が上乗せ補助を行います。（和歌山県新宮市の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県新宮市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.shingu.lg.jp/info/2712",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30208-00",
+      "scope": "municipality",
+      "municipality": "30208",
+      "category": "housing",
+      "title": "若者定住促進住宅取得奨励金（和歌山県紀の川市）",
+      "summary": "「若者定住促進住宅取得奨励金」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県紀の川市の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県紀の川市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.city.kinokawa.lg.jp/006/2020032724.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30208-01",
+      "scope": "municipality",
+      "municipality": "30208",
+      "category": "housing",
+      "title": "空き家仲介手数料補助金（和歌山県紀の川市）",
+      "summary": "「空き家仲介手数料補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県紀の川市の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県紀の川市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kinokawa.lg.jp/006/2021-0730-2000-73.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30208-02",
+      "scope": "municipality",
+      "municipality": "30208",
+      "category": "moving",
+      "title": "定住促進支援事業補助金（和歌山県紀の川市）",
+      "summary": "交付要綱(383KB) ※要綱は改正される場合があります。（和歌山県紀の川市の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県紀の川市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kinokawa.lg.jp/006/2021-0803-1600-73.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30208-03",
+      "scope": "municipality",
+      "municipality": "30208",
+      "category": "moving",
+      "title": "移住促進支援事業補助金（和歌山県紀の川市）",
+      "summary": "交付要綱(147KB) ※要綱は改正される場合があります。（和歌山県紀の川市の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県紀の川市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kinokawa.lg.jp/006/2021-0729-1915-73.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30304-00",
+      "scope": "municipality",
+      "municipality": "30304",
+      "category": "moving",
+      "title": "移住に役立つ補助金一覧（和歌山県紀美野町）",
+      "summary": "「移住に役立つ補助金一覧」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県紀美野町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県紀美野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kimino.wakayama.jp/sabusaito/izyuuteizyuu/hizyokinnitirann/3269.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30343-00",
+      "scope": "municipality",
+      "municipality": "30343",
+      "category": "housing",
+      "title": "民間賃貸住宅入居者家賃補助（和歌山県九度山町）",
+      "summary": "「民間賃貸住宅入居者家賃補助」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県九度山町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県九度山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kudoyama.lg.jp/kensetsu/yachin-hojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30343-01",
+      "scope": "municipality",
+      "municipality": "30343",
+      "category": "housing",
+      "title": "九度山町定住促進支援補助金制度（和歌山県九度山町）",
+      "summary": "平成23年4月1日から、九度山町への定住と活力あるまちづくりを目指し、九度山町内に住宅を新築または建売住宅を購入される方の住宅取得に対し、九度山町定住促進支援補助金を交付します。（和歌山県九度山町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県九度山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kudoyama.lg.jp/kikaku/seisaku/teiju-sokushin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30361-00",
+      "scope": "municipality",
+      "municipality": "30361",
+      "category": "work",
+      "title": "創業支援事業補助金について（二次募集）（和歌山県湯浅町）",
+      "summary": "補助金額 1事業につき上限100万円まで ※補助金の額に1,000円未満の端数が生じたときは、切り捨てとなります。（和歌山県湯浅町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県湯浅町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.yuasa.wakayama.jp/soshiki/4/6699.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30362-00",
+      "scope": "municipality",
+      "municipality": "30362",
+      "category": "housing",
+      "title": "広川町空き家改修事業補助金交付要綱の制定（和歌山県広川町）",
+      "summary": "広川町空き家改修事業補助金は、空き家を活用し、住居として改修する場合、その改修費を補助する制度です。（和歌山県広川町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県広川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hirogawa.wakayama.jp/soumu/akiyakaisyuu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30362-01",
+      "scope": "municipality",
+      "municipality": "30362",
+      "category": "housing",
+      "title": "広川町住宅リフォーム補助金交付制度（和歌山県広川町）",
+      "summary": "補助を受けられる方（補助対象者） 以下のすべての条件に該当する方が対象となります。（和歌山県広川町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県広川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hirogawa.wakayama.jp/soumu/reformhojokin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30362-02",
+      "scope": "municipality",
+      "municipality": "30362",
+      "category": "housing",
+      "title": "広川町定住促進奨励金交付制度（和歌山県広川町）",
+      "summary": "広川町の人口減少を抑制し、定住促進と地域の活性化を図るため、町内に居住しようとする方の住宅取得に対して「広川町定住促進奨励金」を交付します。（和歌山県広川町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県広川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hirogawa.wakayama.jp/soumu/2022-0329-1004-18.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30362-03",
+      "scope": "municipality",
+      "municipality": "30362",
+      "category": "housing",
+      "title": "広川町事業所リフォーム補助金交付制度（和歌山県広川町）",
+      "summary": "補助を受けられる方（補助対象者） 以下の１から５すべてに該当する方が対象となります。（和歌山県広川町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県広川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hirogawa.wakayama.jp/sangyou/Hojo_OfficeReform.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30362-04",
+      "scope": "municipality",
+      "municipality": "30362",
+      "category": "work",
+      "title": "起業支援事業補助金（和歌山県広川町）",
+      "summary": "「起業支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県広川町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県広川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.hirogawa.wakayama.jp/sangyou/kigyoushien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30383-00",
+      "scope": "municipality",
+      "municipality": "30383",
+      "category": "trial",
+      "title": "由良町移住体験住宅への登録（和歌山県由良町）",
+      "summary": "令和7年度から移住体験事業を実施します。（和歌山県由良町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県由良町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "http://www.town.yura.wakayama.jp/kurashi/03/03/2025060500015.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30406-00",
+      "scope": "municipality",
+      "municipality": "30406",
+      "category": "moving",
+      "title": "すさみ町定住支援事業補助金（和歌山県すさみ町）",
+      "summary": "「すさみ町定住支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県すさみ町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県すさみ町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.susami.lg.jp/kurashi/09/2021093000041.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30428-00",
+      "scope": "municipality",
+      "municipality": "30428",
+      "category": "housing",
+      "title": "串本町紀州材利用定住促進住宅等建築費補助金（和歌山県串本町）",
+      "summary": "下記の条件を満たして自己の住宅を建築する場合、最大で80万円の補助金を交付します。（和歌山県串本町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県串本町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kushimoto.wakayama.jp/sangyo/ringyou/kisyuzai-hojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-31203-00",
       "scope": "municipality",
       "municipality": "31203",
@@ -63768,6 +64510,2489 @@
         "job-change"
       ],
       "source_url": "https://www.city.kurayoshi.lg.jp/1520.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31328-00",
+      "scope": "municipality",
+      "municipality": "31328",
+      "category": "housing",
+      "title": "智頭町定住促進対策事業費補助金（住宅改修及び新築支援事業）（鳥取県智頭町）",
+      "summary": "※令和８年度から、住宅の新築または購入の場合、取得した住宅に住所を移してから１年以内の申請であれば本補助金の対象となります。（鳥取県智頭町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県智頭町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www1.town.chizu.tottori.jp/chizu/town/emigration/01/m161/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31364-00",
+      "scope": "municipality",
+      "municipality": "31364",
+      "category": "work",
+      "title": "三朝町創業支援補助金（鳥取県三朝町）",
+      "summary": "「三朝町創業支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県三朝町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県三朝町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "http://www.town.misasa.tottori.jp/315/319/374/1587/28258.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31364-01",
+      "scope": "municipality",
+      "municipality": "31364",
+      "category": "housing",
+      "title": "三朝町空き家利活用流通促進事業補助金（鳥取県三朝町）",
+      "summary": "「三朝町空き家利活用流通促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県三朝町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県三朝町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.misasa.tottori.jp/315/319/2054/2002/2021/28452.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31364-02",
+      "scope": "municipality",
+      "municipality": "31364",
+      "category": "housing",
+      "title": "三朝町空き家家財道具等処分費補助金（鳥取県三朝町）",
+      "summary": "「三朝町空き家家財道具等処分費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県三朝町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県三朝町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.misasa.tottori.jp/315/319/2054/2002/2021/19395.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31364-03",
+      "scope": "municipality",
+      "municipality": "31364",
+      "category": "housing",
+      "title": "三朝町住宅取得等支援事業補助金（鳥取県三朝町）",
+      "summary": "の利用者（移住促進区分該当者）が、 住宅金融支援機構と民間金融機関が連携して提供する住宅ローン【フラット３５】を 利用する場合に、当初５年間、年０．２５％の引き下げを受けることができます。（鳥取県三朝町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県三朝町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.misasa.tottori.jp/315/319/2054/2018/1325/24840.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31364-04",
+      "scope": "municipality",
+      "municipality": "31364",
+      "category": "trial",
+      "title": "三朝町移住お試し住宅（鳥取県三朝町）",
+      "summary": "「三朝町移住お試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県三朝町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県三朝町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.misasa.tottori.jp/315/319/2054/34339.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31372-00",
+      "scope": "municipality",
+      "municipality": "31372",
+      "category": "trial",
+      "title": "「北栄町おためし住宅」（鳥取県北栄町）",
+      "summary": "「「北栄町おためし住宅」」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県北栄町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県北栄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.e-hokuei.net/site/ijuu-teijuu/1725.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31386-00",
+      "scope": "municipality",
+      "municipality": "31386",
+      "category": "moving",
+      "title": "大山町未来につながる移住定住助成金事業（鳥取県大山町）",
+      "summary": "「大山町未来につながる移住定住助成金事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県大山町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県大山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.daisen.jp/10/2/9/a141/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31386-01",
+      "scope": "municipality",
+      "municipality": "31386",
+      "category": "housing",
+      "title": "大山町空き家家財道具処分費補助金（鳥取県大山町）",
+      "summary": "「大山町空き家家財道具処分費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県大山町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県大山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.daisen.jp/10/2/9/c142/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31389-00",
+      "scope": "municipality",
+      "municipality": "31389",
+      "category": "moving",
+      "title": "定住促進奨励金制度（２年目・３年目の方のみ）（鳥取県南部町）",
+      "summary": "定住促進奨励金制度 ※こちらは定住促進奨励金の申請「2年目」および「3年目」の方のみのご案内です。（鳥取県南部町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県南部町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.nanbu.tottori.jp/admin/mirai/permanent/teijusokushin/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-31402-00",
+      "scope": "municipality",
+      "municipality": "31402",
+      "category": "trial",
+      "title": "日野町お試し住宅（鳥取県日野町）",
+      "summary": "「日野町お試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（鳥取県日野町の公式ページ（抜粋）の記載。最新の要件と受付状況は鳥取県日野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.hino.tottori.jp/3107.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32203-00",
+      "scope": "municipality",
+      "municipality": "32203",
+      "category": "moving",
+      "title": "2026年度『いずもで新生活応援助成金』のご案内【縁結び定住課】（島根県出雲市）",
+      "summary": "「2026年度『いずもで新生活応援助成金』のご案内【縁結び定住課】」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県出雲市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県出雲市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.izumo.shimane.jp/www/contents/1742774950960/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32203-01",
+      "scope": "municipality",
+      "municipality": "32203",
+      "category": "moving",
+      "title": "2026年度『いずも暮らしＩターン応援助成金』募集のお知らせ【縁結び定住課】（島根県出雲市）",
+      "summary": "「2026年度『いずも暮らしＩターン応援助成金』募集のお知らせ【縁結び定住課】」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県出雲市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県出雲市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.izumo.shimane.jp/www/contents/1742862261411/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32203-02",
+      "scope": "municipality",
+      "municipality": "32203",
+      "category": "housing",
+      "title": "2026年度「出雲市移住促進住まいづくり助成金」の募集について【縁結び定住課】（島根県出雲市）",
+      "summary": "「2026年度「出雲市移住促進住まいづくり助成金」の募集について【縁結び定住課】」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県出雲市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県出雲市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.izumo.shimane.jp/www/contents/1774319670707/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32203-03",
+      "scope": "municipality",
+      "municipality": "32203",
+      "category": "housing",
+      "title": "2026年度「いずも移住リフォーム助成金」の募集について【縁結び定住課】（島根県出雲市）",
+      "summary": "「2026年度「いずも移住リフォーム助成金」の募集について【縁結び定住課】」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県出雲市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県出雲市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.izumo.shimane.jp/www/contents/1774318589930/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32203-04",
+      "scope": "municipality",
+      "municipality": "32203",
+      "category": "moving",
+      "title": "2026年度『いずもで仕事探し宿泊助成金』のご案内【縁結び定住課】（島根県出雲市）",
+      "summary": "「2026年度『いずもで仕事探し宿泊助成金』のご案内【縁結び定住課】」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県出雲市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県出雲市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.izumo.shimane.jp/www/contents/1773883368984/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32207-00",
+      "scope": "municipality",
+      "municipality": "32207",
+      "category": "housing",
+      "title": "江津市空き家バンク登録支援補助金（島根県江津市）",
+      "summary": "「江津市空き家バンク登録支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県江津市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県江津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.gotsu.lg.jp/soshiki/3/36296.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32207-01",
+      "scope": "municipality",
+      "municipality": "32207",
+      "category": "housing",
+      "title": "Ｕ・Ｉターンのための空き家改修費補助金（島根県江津市）",
+      "summary": "「Ｕ・Ｉターンのための空き家改修費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県江津市の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県江津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.gotsu.lg.jp/soshiki/3/1545.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32343-00",
+      "scope": "municipality",
+      "municipality": "32343",
+      "category": "housing",
+      "title": "奥出雲町空き家バンク登録促進補助金（島根県奥出雲町）",
+      "summary": "「奥出雲町空き家バンク登録促進補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県奥出雲町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県奥出雲町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.okuizumo.shimane.jp/kurashi/1771229615481.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32386-00",
+      "scope": "municipality",
+      "municipality": "32386",
+      "category": "trial",
+      "title": "お試し暮らし（島根県飯南町）",
+      "summary": "「お試し暮らし」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県飯南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県飯南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.iinan.jp/site/ijyuu/1369.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32386-01",
+      "scope": "municipality",
+      "municipality": "32386",
+      "category": "housing",
+      "title": "住宅環境整備助成（旧住宅リフォーム助成）（島根県飯南町）",
+      "summary": "「住宅環境整備助成（旧住宅リフォーム助成）」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県飯南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県飯南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.iinan.jp/soshiki/10/3310.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32386-02",
+      "scope": "municipality",
+      "municipality": "32386",
+      "category": "housing",
+      "title": "町産材住宅活用促進事業費補助金（島根県飯南町）",
+      "summary": "注意事項 次に該当する人は、補助金の交付決定額の全部または一部を取り消します。（島根県飯南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県飯南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.iinan.jp/soshiki/7/3679.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32386-03",
+      "scope": "municipality",
+      "municipality": "32386",
+      "category": "housing",
+      "title": "個人向け住宅建築に係る新たな助成制度を創設しました（島根県飯南町）",
+      "summary": "また、林業振興施策として、町産材を利用した住宅を建設した場合にも補助制度を設け、町産材の利活用を推進します。（島根県飯南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県飯南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.iinan.jp/soshiki/6/3594.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32386-04",
+      "scope": "municipality",
+      "municipality": "32386",
+      "category": "housing",
+      "title": "定住のための助成金制度（島根県飯南町）",
+      "summary": "おおむね40歳以下の夫婦、、又は同居の親族に中学生以下の子どもが居る40歳以下の方 住宅新築支援事業（まちづくり推進課） 飯南町に新築の自宅を建設する場合、新築工事費及び造成費の一部を助成します。（島根県飯南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県飯南町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.iinan.jp/site/ijyuu/1360.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32505-00",
+      "scope": "municipality",
+      "municipality": "32505",
+      "category": "housing",
+      "title": "水とすむまち 吉賀町:民間賃貸住宅等建設補助金（島根県吉賀町）",
+      "summary": "「水とすむまち 吉賀町:民間賃貸住宅等建設補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県吉賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県吉賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yoshika.lg.jp/sangyou/minkanchintaijyutaku/minkanchintaijyutaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32505-01",
+      "scope": "municipality",
+      "municipality": "32505",
+      "category": "housing",
+      "title": "島根県吉賀町移住交流ポータルサイト 吉賀町でくらす:空き家関係補助金（島根県吉賀町）",
+      "summary": "「島根県吉賀町移住交流ポータルサイト 吉賀町でくらす:空き家関係補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県吉賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県吉賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yoshika.lg.jp/iju/stay/akiyabank/hojokin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32526-00",
+      "scope": "municipality",
+      "municipality": "32526",
+      "category": "housing",
+      "title": "町営住宅の高額家賃に対する助成（島根県西ノ島町）",
+      "summary": "町営住宅入居者で、月額４０，０００円を超えて家賃を支払う入居者を対象に毎月助成します。（島根県西ノ島町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県西ノ島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nishinoshima.shimane.jp/bunya/b_sumai/b_jutaku/15",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32526-01",
+      "scope": "municipality",
+      "municipality": "32526",
+      "category": "trial",
+      "title": "お試し暮らし体験施設（島根県西ノ島町）",
+      "summary": "「お試し暮らし体験施設」の詳しい対象・金額・受付期間は公式ページで確認すること。（島根県西ノ島町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県西ノ島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.nishinoshima.shimane.jp/teiju/iju-taiken/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32528-00",
+      "scope": "municipality",
+      "municipality": "32528",
+      "category": "housing",
+      "title": "隠岐の島町産木材を生かした住宅づくり補助金（島根県隠岐の島町）",
+      "summary": "また、子育て世帯に対し重点的に支援する為の加算補助をいたします。（島根県隠岐の島町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県隠岐の島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.okinoshima.shimane.jp/kurashi/sumai/5265.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32528-01",
+      "scope": "municipality",
+      "municipality": "32528",
+      "category": "housing",
+      "title": "空家活用助成制度【空家所有者向け】（島根県隠岐の島町）",
+      "summary": "空き家・空き地バンク制度のご案内 空家等改修・再生事業補助金 隠岐の島町では、活力ある地域づくり及び居住環境の改善を図るため、空家住宅及び空き建築物を改修しようとする方に対し、改修費の補助制度をご用意しています。（島根県隠岐の島町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県隠岐の島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.okinoshima.shimane.jp/kurashi/sumai/akiya_taisaku/4795.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32528-02",
+      "scope": "municipality",
+      "municipality": "32528",
+      "category": "moving",
+      "title": "「交通費助成」「引越し費用割引」制度(UIターン希望者向け)（島根県隠岐の島町）",
+      "summary": "ふるさと島根定住財団から「くらしまねっと」に関するご案内 「くらしまねっと」とは、島根県の魅力や仕事・住まい探し情報、移住支援制度など、U・Iターン（移住）を検討する際、役立つ情報をまとめてお届けするサイトです。（島根県隠岐の島町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県隠岐の島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.okinoshima.shimane.jp/ijyu/joseiseido/7956.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-32528-03",
+      "scope": "municipality",
+      "municipality": "32528",
+      "category": "moving",
+      "title": "ふるさと定住奨励金（島根県隠岐の島町）",
+      "summary": "交付対象者 奨励金の交付を受けることができる方は、本町に定住の意思をもって居住される方で、次のいずれかに該当する方です。（島根県隠岐の島町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県隠岐の島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.okinoshima.shimane.jp/kurashi/iju-teiju/iju-teiju_shien/2/5323.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35216-00",
+      "scope": "municipality",
+      "municipality": "35216",
+      "category": "trial",
+      "title": "山陽小野田市で「お試し暮らし」をしてみませんか（山口県山陽小野田市）",
+      "summary": "「お試し暮らし」の概要 山陽小野田市への移住者を増やすことを目的として、移住検討者が移住に向けて市内で活動するための滞在に要した費用の一部に対し、市が独自に補助金を交付します。（山口県山陽小野田市の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県山陽小野田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.sanyo-onoda.lg.jp/soshiki/81/smilecity-life-otameshigurashi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35216-01",
+      "scope": "municipality",
+      "municipality": "35216",
+      "category": "work",
+      "title": "山陽小野田市創業応援事業補助金（山口県山陽小野田市）",
+      "summary": "「山陽小野田市創業応援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（山口県山陽小野田市の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県山陽小野田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.sanyo-onoda.lg.jp/soshiki/23/sougyou-ouen.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35216-02",
+      "scope": "municipality",
+      "municipality": "35216",
+      "category": "housing",
+      "title": "空き家家財道具等処分費補助金（山口県山陽小野田市）",
+      "summary": "※交付決定後に必要な書類は、交付決定通知書等とあわせて市から送付します。（山口県山陽小野田市の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県山陽小野田市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sanyo-onoda.lg.jp/soshiki/84/reiwa7kazai.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35321-00",
+      "scope": "municipality",
+      "municipality": "35321",
+      "category": "moving",
+      "title": "やまぐち若者定住応援事業補助金（山口県和木町）",
+      "summary": "「やまぐち若者定住応援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（山口県和木町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県和木町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.waki.lg.jp/soshiki/3/8480.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35321-01",
+      "scope": "municipality",
+      "municipality": "35321",
+      "category": "housing",
+      "title": "和木町住宅建設奨励金制度（山口県和木町）",
+      "summary": "交付の対象の住宅 床面積が50平方メートル以上280平方メートル以下で、町内に新築され、新たに固定資産税が課せられることとなった住宅で、地方税法による固定資産税の減額の対象となる住宅です。（山口県和木町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県和木町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.waki.lg.jp/soshiki/2/2381.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35321-02",
+      "scope": "municipality",
+      "municipality": "35321",
+      "category": "housing",
+      "title": "令和8年度 住宅環境改善支援事業補助金募集（山口県和木町）",
+      "summary": "※令和8年度分の交付申請の受付は、令和8年4月1日から令和9年1月29日までです。（山口県和木町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県和木町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.waki.lg.jp/soshiki/3/185.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35341-00",
+      "scope": "municipality",
+      "municipality": "35341",
+      "category": "housing",
+      "title": "空き家バンク登録物件における空き家改修費助成金制度等（山口県上関町）",
+      "summary": "「空き家バンク登録物件における空き家改修費助成金制度等」の詳しい対象・金額・受付期間は公式ページで確認すること。（山口県上関町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県上関町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kaminoseki.lg.jp/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF%E7%99%BB%E9%8C%B2%E7%89%A9%E4%BB%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%A9%BA%E3%81%8D%E5%AE%B6%E6%94%B9%E4%BF%AE.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35341-01",
+      "scope": "municipality",
+      "municipality": "35341",
+      "category": "moving",
+      "title": "上関町移住・定住支援事業【各種補助金情報】（山口県上関町）",
+      "summary": "上関町役場 この事業は、上関町への移住・定住促進と、地域の人材不足、少子化の解消を図るために実施する様々な支援策を盛り込んだ事業群の総称で、令和7年度からスタートする新しい支援制度です。（山口県上関町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県上関町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kaminoseki.lg.jp/mig-set_support.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35341-02",
+      "scope": "municipality",
+      "municipality": "35341",
+      "category": "trial",
+      "title": "上関町おためし移住宿泊補助金（山口県上関町）",
+      "summary": "「上関町おためし移住宿泊補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（山口県上関町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県上関町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kaminoseki.lg.jp/otameshiijusyukuhaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35341-03",
+      "scope": "municipality",
+      "municipality": "35341",
+      "category": "housing",
+      "title": "上関町新築戸建住宅取得補助金（山口県上関町）",
+      "summary": "「上関町新築戸建住宅取得補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（山口県上関町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県上関町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kaminoseki.lg.jp/shinchikukodate.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35341-04",
+      "scope": "municipality",
+      "municipality": "35341",
+      "category": "housing",
+      "title": "上関町Ｕターン者持家等改修補助金（山口県上関町）",
+      "summary": "「上関町Ｕターン者持家等改修補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（山口県上関町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県上関町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kaminoseki.lg.jp/uturnmochiie.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35343-00",
+      "scope": "municipality",
+      "municipality": "35343",
+      "category": "moving",
+      "title": "結婚新生活応援補助金交付事業（山口県田布施町）",
+      "summary": "引越し費用 引越し業者または、運送業者への支払いの実費 ただし、個人への謝礼金は補助対象外とします。（山口県田布施町の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県田布施町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tabuse.lg.jp/soshiki/3/1448.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-36202-00",
+      "scope": "municipality",
+      "municipality": "36202",
+      "category": "housing",
+      "title": "リフォームに対する助成の補助対象工事は何ですか？（徳島県鳴門市）",
+      "summary": "住宅安心リフォーム支援事業についてはほとんどのリフォーム工事が対象です。（徳島県鳴門市の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県鳴門市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.naruto.lg.jp/faq/369/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-36202-01",
+      "scope": "municipality",
+      "municipality": "36202",
+      "category": "housing",
+      "title": "リフォームに対する助成はありますか？（徳島県鳴門市）",
+      "summary": "「リフォームに対する助成はありますか？」の詳しい対象・金額・受付期間は公式ページで確認すること。（徳島県鳴門市の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県鳴門市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.naruto.lg.jp/faq/368/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-36202-02",
+      "scope": "municipality",
+      "municipality": "36202",
+      "category": "housing",
+      "title": "戸建住宅向けの補助支援制度はありますか？（徳島県鳴門市）",
+      "summary": "「戸建住宅向けの補助支援制度はありますか？」の詳しい対象・金額・受付期間は公式ページで確認すること。（徳島県鳴門市の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県鳴門市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.naruto.lg.jp/faq/365/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-36368-00",
+      "scope": "municipality",
+      "municipality": "36368",
+      "category": "trial",
+      "title": "Hola！スペインからこんにちは！～おためし移住～（徳島県那賀町）",
+      "summary": "滞在中は萬福寺さんで庭掃き、障子の張替などを体験します。（徳島県那賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県那賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tokushima-naka.lg.jp/iju/news/723910.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-36388-00",
+      "scope": "municipality",
+      "municipality": "36388",
+      "category": "housing",
+      "title": "海陽町空き家改修支援補助金（徳島県海陽町）",
+      "summary": "「海陽町空き家改修支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（徳島県海陽町の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県海陽町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kaiyo.lg.jp/docs/2024052300015/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-36388-01",
+      "scope": "municipality",
+      "municipality": "36388",
+      "category": "trial",
+      "title": "お試し居住（徳島県海陽町）",
+      "summary": "「お試し居住」の詳しい対象・金額・受付期間は公式ページで確認すること。（徳島県海陽町の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県海陽町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kaiyo.lg.jp/tag/%E3%81%8A%E8%A9%A6%E3%81%97%E5%B1%85%E4%BD%8F/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37202-00",
+      "scope": "municipality",
+      "municipality": "37202",
+      "category": "housing",
+      "title": "丸亀市離島空き家リフォーム補助金（香川県丸亀市）",
+      "summary": "「丸亀市離島空き家リフォーム補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県丸亀市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県丸亀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.marugame.lg.jp/page/1668.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37202-01",
+      "scope": "municipality",
+      "municipality": "37202",
+      "category": "trial",
+      "title": "瀬戸内中讃定住自立圏くらし体験支援事業補助金（香川県丸亀市）",
+      "summary": "「瀬戸内中讃定住自立圏くらし体験支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県丸亀市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県丸亀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.marugame.lg.jp/site/iju/41599.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37203-00",
+      "scope": "municipality",
+      "municipality": "37203",
+      "category": "housing",
+      "title": "令和8年度坂出市移住促進・空き家改修補助金（香川県坂出市）",
+      "summary": "補助対象事業費 坂出市内に事業所を有する事業者が実施する次の工事に要する経費が対象となります。（香川県坂出市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県坂出市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sakaide.lg.jp/soshiki/seisaku/akiyakaisyuu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37203-01",
+      "scope": "municipality",
+      "municipality": "37203",
+      "category": "housing",
+      "title": "令和8年度坂出市移住促進・空き家活用型事業所整備補助金（香川県坂出市）",
+      "summary": "坂出市移住促進・空き家活用型事業所整備補助金の概要 市内にある空き家の利活用を図り、本市への移住を促進するため、法人事業者または個人事業主が購入した空き家バンク登録物件を、事業所として改修する工事に対し、補助金を交付します。（香川県坂出市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県坂出市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sakaide.lg.jp/soshiki/seisaku/akiyakatsuyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37203-02",
+      "scope": "municipality",
+      "municipality": "37203",
+      "category": "trial",
+      "title": "令和8年度坂出市移住体験宿泊補助金（香川県坂出市）",
+      "summary": "概要 香川県外から坂出市への移住を検討しているかたが、暮らしの体験や情報収集などを目的に一時滞在することを支援する制度です。（香川県坂出市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県坂出市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.sakaide.lg.jp/soshiki/seisaku/ijutaikensyukuhaku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37204-00",
+      "scope": "municipality",
+      "municipality": "37204",
+      "category": "housing",
+      "title": "善通寺市移住者支援家賃補助金（香川県善通寺市）",
+      "summary": "「善通寺市移住者支援家賃補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県善通寺市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県善通寺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.zentsuji.kagawa.jp/site/ijyu/izyuuyatin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37205-00",
+      "scope": "municipality",
+      "municipality": "37205",
+      "category": "housing",
+      "title": "観音寺市空き家利活用促進事業補助金（香川県観音寺市）",
+      "summary": "「観音寺市空き家利活用促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県観音寺市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県観音寺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kanonji.kagawa.jp/soshiki/48/14825.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37205-01",
+      "scope": "municipality",
+      "municipality": "37205",
+      "category": "work",
+      "title": "令和8年度観音寺市創業者支援事業補助金（香川県観音寺市）",
+      "summary": "「令和8年度観音寺市創業者支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県観音寺市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県観音寺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.kanonji.kagawa.jp/site/kigyo/13661.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37205-02",
+      "scope": "municipality",
+      "municipality": "37205",
+      "category": "trial",
+      "title": "観音寺市おためし暮らし宿泊費補助金（香川県観音寺市）",
+      "summary": "「観音寺市おためし暮らし宿泊費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県観音寺市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県観音寺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kanonji.kagawa.jp/site/ijyu/20437.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37205-03",
+      "scope": "municipality",
+      "municipality": "37205",
+      "category": "moving",
+      "title": "観音寺市中小企業移住者雇用支援事業補助金交付（香川県観音寺市）",
+      "summary": "「観音寺市中小企業移住者雇用支援事業補助金交付」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県観音寺市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県観音寺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kanonji.kagawa.jp/site/kigyo/23659.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37205-04",
+      "scope": "municipality",
+      "municipality": "37205",
+      "category": "work",
+      "title": "就農者向け家賃補助（香川県観音寺市）",
+      "summary": "新規就農者活動支援事業補助金（新規就農者定住支援事業） 観音寺市では新しく農業を始める方の住まいも応援しています。（香川県観音寺市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県観音寺市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.city.kanonji.kagawa.jp/site/ijyu/7011.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37206-00",
+      "scope": "municipality",
+      "municipality": "37206",
+      "category": "moving",
+      "title": "若者世代・学生の定住を応援します!「さぬき暮らし応援補助金」(総合)（香川県さぬき市）",
+      "summary": "「若者世代・学生の定住を応援します!「さぬき暮らし応援補助金」(総合)」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県さぬき市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県さぬき市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.sanuki.lg.jp/soshiki/seisaku/gyomu/4/3/680.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37206-01",
+      "scope": "municipality",
+      "municipality": "37206",
+      "category": "housing",
+      "title": "さぬき市定住奨励金（香川県さぬき市）",
+      "summary": "交付期間の各年度において、その年度の住宅に係る固定資産税額（地方税法の減額の適用を受けるものは、減額後の固定資産税額）の2分の1に相当する額（千円未満切捨て）を交付します。（香川県さぬき市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県さぬき市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sanuki.lg.jp/soshiki/seisaku/gyomu/4/3/1683.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37324-00",
+      "scope": "municipality",
+      "municipality": "37324",
+      "category": "housing",
+      "title": "空き家の家財道具処分補助金（香川県小豆島町）",
+      "summary": "小豆島町では空き家の流動性の向上と有効活用を図るとともに、移住定住を促進することを目的として、「空き家バンク」に登録された物件の家財道具の処分などに要する費用を補助する制度を行っています。（香川県小豆島町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県小豆島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.shodoshima.lg.jp/gyousei/kurashi/ijyu_teiju/9497.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37324-01",
+      "scope": "municipality",
+      "municipality": "37324",
+      "category": "trial",
+      "title": "「島暮らし」移住体験サポート事業補助金（香川県小豆島町）",
+      "summary": "「「島暮らし」移住体験サポート事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県小豆島町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県小豆島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.shodoshima.lg.jp/gyousei/kurashi/ijyu_teiju/9489.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37324-02",
+      "scope": "municipality",
+      "municipality": "37324",
+      "category": "housing",
+      "title": "空き家を事業所に整備するための補助金（香川県小豆島町）",
+      "summary": "小豆島町では、空き家の有効活用を図り町内への移住・定住を促進するため、法人事業者又は個人事業主が購入した空き家を、事業所として改修する際に要する経費の一部を補助します。（香川県小豆島町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県小豆島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.shodoshima.lg.jp/gyousei/kurashi/ijyu_teiju/5619.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37324-03",
+      "scope": "municipality",
+      "municipality": "37324",
+      "category": "housing",
+      "title": "小豆島町移住促進家賃等補助金（香川県小豆島町）",
+      "summary": "「小豆島町移住促進家賃等補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県小豆島町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県小豆島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.shodoshima.lg.jp/gyousei/kurashi/ijyu_teiju/2610.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37386-00",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "trial",
+      "title": "宇多津町お試し移住滞在補助制度（香川県宇多津町）",
+      "summary": "香川県外在住者が、本町への移住を検討するため、本町での暮らしの体験や情報収集等を目的として、一時滞在する際の宿泊費の一部を補助するものです。（香川県宇多津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県宇多津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.utazu.lg.jp/site/iju/5121.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37386-01",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "work",
+      "title": "宇多津町起業促進・空き家改修等補助制度（香川県宇多津町）",
+      "summary": "「宇多津町起業促進・空き家改修等補助制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県宇多津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県宇多津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.utazu.lg.jp/page/1328.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37386-02",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "work",
+      "title": "宇多津町創業支援補助制度（香川県宇多津町）",
+      "summary": "ただし、次の各号いずれかに該当する場合は補助対象者から除きます。（香川県宇多津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県宇多津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.utazu.lg.jp/page/1189.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37386-03",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "housing",
+      "title": "宇多津町空き家改修等補助制度（香川県宇多津町）",
+      "summary": "補助金の交付 補助金は口座振込により交付します。（香川県宇多津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県宇多津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.utazu.lg.jp/page/1192.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37386-04",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "housing",
+      "title": "宇多津町新婚等世帯家賃補助制度（香川県宇多津町）",
+      "summary": "「宇多津町新婚等世帯家賃補助制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県宇多津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県宇多津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.utazu.lg.jp/page/1193.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37386-05",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "housing",
+      "title": "宇多津町空き家活用型事業所整備補助制度（香川県宇多津町）",
+      "summary": "補助金の交付 補助金は口座振込により交付します。（香川県宇多津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県宇多津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.utazu.lg.jp/page/1358.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37403-00",
+      "scope": "municipality",
+      "municipality": "37403",
+      "category": "moving",
+      "title": "移住・定住補助金一覧リーフレット（香川県琴平町）",
+      "summary": "「移住・定住補助金一覧リーフレット」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県琴平町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県琴平町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kotohira.kagawa.jp/site/ijyuu/8762.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37403-01",
+      "scope": "municipality",
+      "municipality": "37403",
+      "category": "housing",
+      "title": "ことひらハッピーリフォーム助成事業（香川県琴平町）",
+      "summary": "「ことひらハッピーリフォーム助成事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県琴平町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県琴平町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kotohira.kagawa.jp/site/ijyuu/1084.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37403-02",
+      "scope": "municipality",
+      "municipality": "37403",
+      "category": "housing",
+      "title": "琴平町店舗等リフォーム助成金事業（香川県琴平町）",
+      "summary": "本助成事業は、着手前に申請していただく必要がありますので、ご注意願います。（香川県琴平町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県琴平町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kotohira.kagawa.jp/site/ijyuu/1353.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37403-03",
+      "scope": "municipality",
+      "municipality": "37403",
+      "category": "housing",
+      "title": "琴平町若者住宅取得助成事業（香川県琴平町）",
+      "summary": "「琴平町若者住宅取得助成事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県琴平町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県琴平町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.kotohira.kagawa.jp/site/ijyuu/4180.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37403-04",
+      "scope": "municipality",
+      "municipality": "37403",
+      "category": "trial",
+      "title": "瀬戸内中讃定住自立圏くらし体験支援事業補助金（香川県琴平町）",
+      "summary": "瀬戸内中讃定住自立圏（丸亀市・善通寺市・琴平町・多度津町・まんのう町）では、地域とのつながりづくりや、移住を考えている方を応援するため、くらし体験中の宿泊費の一部を補助しています。（香川県琴平町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県琴平町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kotohira.kagawa.jp/soshiki/0/11405.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37404-00",
+      "scope": "municipality",
+      "municipality": "37404",
+      "category": "housing",
+      "title": "移住促進家賃補助金（香川県多度津町）",
+      "summary": "「移住促進家賃補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県多度津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県多度津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tadotsu.kagawa.jp/kurashi_tetsuzuki/iju_teiju/3139.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37404-01",
+      "scope": "municipality",
+      "municipality": "37404",
+      "category": "housing",
+      "title": "多度津町空き家等を活用した地域創生事業補助金（香川県多度津町）",
+      "summary": "「多度津町空き家等を活用した地域創生事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県多度津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県多度津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tadotsu.kagawa.jp/kurashi_tetsuzuki/iju_teiju/2758.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37404-02",
+      "scope": "municipality",
+      "municipality": "37404",
+      "category": "housing",
+      "title": "多度津町空き家改修支援事業補助金（香川県多度津町）",
+      "summary": "「多度津町空き家改修支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（香川県多度津町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県多度津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tadotsu.kagawa.jp/kurashi_tetsuzuki/iju_teiju/2754.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37406-00",
+      "scope": "municipality",
+      "municipality": "37406",
+      "category": "housing",
+      "title": "若者住宅取得補助事業（香川県まんのう町）",
+      "summary": "夫と妻の共有名義で契約を交わした場合は、どちらか一方が補助対象者となり申請することができます。（香川県まんのう町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県まんのう町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.manno.lg.jp/site/miryoku-hasshin/1478.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37406-01",
+      "scope": "municipality",
+      "municipality": "37406",
+      "category": "housing",
+      "title": "空き家リフォーム事業補助事業（香川県まんのう町）",
+      "summary": "空き家リフォーム補助事業について この事業は、空き家のリフォーム等に要する費用を補助することで、まんのう町内の空き家の有効活用及び町内への地域の活性化を図るものです。（香川県まんのう町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県まんのう町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.manno.lg.jp/site/miryoku-hasshin/1326.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37406-02",
+      "scope": "municipality",
+      "municipality": "37406",
+      "category": "trial",
+      "title": "お試し移住補助事業（香川県まんのう町）",
+      "summary": "補助対象者 補助金の申請が出来る者は、(1)〜(3)の全ての条件を満たす者です。（香川県まんのう町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県まんのう町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.manno.lg.jp/site/miryoku-hasshin/4630.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38488-00",
+      "scope": "municipality",
+      "municipality": "38488",
+      "category": "trial",
+      "title": "鬼北町お試し移住体験住宅（愛媛県鬼北町）",
+      "summary": "「鬼北町お試し移住体験住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（愛媛県鬼北町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛媛県鬼北町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kihoku.ehime.jp/soshiki/kikaku/12918.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39201-00",
+      "scope": "municipality",
+      "municipality": "39201",
+      "category": "housing",
+      "title": "高知市地域木材活用住宅推進事業費補助金（高知県高知市）",
+      "summary": "「高知市地域木材活用住宅推進事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県高知市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県高知市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kochi.kochi.jp/soshiki/103/mokukatsu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39203-00",
+      "scope": "municipality",
+      "municipality": "39203",
+      "category": "moving",
+      "title": "安芸市 : 県外から安芸市へ移住する方を支援します！（安芸市引越し支援事業補助金）（高知県安芸市）",
+      "summary": "「安芸市 : 県外から安芸市へ移住する方を支援します！（安芸市引越し支援事業補助金）」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県安芸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県安芸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6445",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39203-01",
+      "scope": "municipality",
+      "municipality": "39203",
+      "category": "trial",
+      "title": "安芸市 : 県外から安芸市にお試し訪問される方を支援します！（安芸市お試し訪問活動支援事業補助金）（高知県安芸市）",
+      "summary": "「安芸市 : 県外から安芸市にお試し訪問される方を支援します！（安芸市お試し訪問活動支援事業補助金）」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県安芸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県安芸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=8427",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39203-02",
+      "scope": "municipality",
+      "municipality": "39203",
+      "category": "moving",
+      "title": "安芸市 : 安芸市は新婚さんを応援しています！(住居費・引越し費用を最大60万円まで補助)（高知県安芸市）",
+      "summary": "※補助金の額に1，000円未満の端数がある場合は、切り捨て て算出します。（高知県安芸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県安芸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=8096",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39204-00",
+      "scope": "municipality",
+      "municipality": "39204",
+      "category": "moving",
+      "title": "令和8年度南国市ＵＩＪターン移住支援補助金（高知県南国市）",
+      "summary": "南国市への移住及び定住を促進することを目的とし、高知県外から南国市への移住に要した引っ越し費用の一部について補助します。（高知県南国市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県南国市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nankoku.lg.jp/life/life_dtl.php?hdnKey=9289",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39204-01",
+      "scope": "municipality",
+      "municipality": "39204",
+      "category": "trial",
+      "title": "南国市空き家活用住宅（移住お試し住宅）の利用者を募集しています（高知県南国市）",
+      "summary": "「南国市空き家活用住宅（移住お試し住宅）の利用者を募集しています」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県南国市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県南国市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nankoku.lg.jp/ijyu/info/dtl.php?id=9612",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39206-00",
+      "scope": "municipality",
+      "municipality": "39206",
+      "category": "housing",
+      "title": "須崎市住家リフォーム補助金（高知県須崎市）",
+      "summary": "/04/01 須崎市では、現在居住している住宅に係るリフォーム工事に対し、工事費の一部を補助します。（高知県須崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県須崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=5568",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39206-01",
+      "scope": "municipality",
+      "municipality": "39206",
+      "category": "moving",
+      "title": "令和８年度須崎市結婚新生活応援事業費補助金（高知県須崎市）",
+      "summary": "/05/01 須崎市で新生活を始めるお２人を応援するため、新居の家賃や引越費用等を支援します。（高知県須崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県須崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=5064",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39206-02",
+      "scope": "municipality",
+      "municipality": "39206",
+      "category": "housing",
+      "title": "令和８年度須崎市定住促進新築住宅取得奨励金（高知県須崎市）",
+      "summary": "/05/01 須崎市では人口減少対策を目的として、定住促進及び子育て世帯の支援を図るため、須崎市内に自らが定住する新築住宅を取得(建築または購入)された人を対象に、新築住宅取得奨励金を交付します。（高知県須崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県須崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=5522",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39206-03",
+      "scope": "municipality",
+      "municipality": "39206",
+      "category": "housing",
+      "title": "須崎市空き家リフォーム補助金（高知県須崎市）",
+      "summary": "/06/01 須崎市では、これから居住予定の空き家に係るリフォーム工事に対し、工事費を補助します。（高知県須崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県須崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=5642",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39212-00",
+      "scope": "municipality",
+      "municipality": "39212",
+      "category": "trial",
+      "title": "香美市お試し移住体験住宅（高知県香美市）",
+      "summary": "「香美市お試し移住体験住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県香美市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県香美市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.kami.lg.jp/soshiki/11/otameshi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39303-00",
+      "scope": "municipality",
+      "municipality": "39303",
+      "category": "moving",
+      "title": "田野町移住希望者等支援交通費補助金（高知県田野町）",
+      "summary": "「田野町移住希望者等支援交通費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県田野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県田野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=580",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39303-01",
+      "scope": "municipality",
+      "municipality": "39303",
+      "category": "trial",
+      "title": "田野町移住体験住宅（高知県田野町）",
+      "summary": "「田野町移住体験住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県田野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県田野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=359",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39303-02",
+      "scope": "municipality",
+      "municipality": "39303",
+      "category": "housing",
+      "title": "田野町空き家等活用支援事業補助金（高知県田野町）",
+      "summary": "「田野町空き家等活用支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県田野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県田野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=585",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39303-03",
+      "scope": "municipality",
+      "municipality": "39303",
+      "category": "work",
+      "title": "田野町起業支援事業費補助金（高知県田野町）",
+      "summary": "「田野町起業支援事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県田野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県田野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=587",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39303-04",
+      "scope": "municipality",
+      "municipality": "39303",
+      "category": "moving",
+      "title": "田野町UIターン等引越し支援事業費補助金（高知県田野町）",
+      "summary": "「田野町UIターン等引越し支援事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県田野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県田野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=581",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39303-05",
+      "scope": "municipality",
+      "municipality": "39303",
+      "category": "housing",
+      "title": "田野町移住定住促進新築住宅建設奨励金制度（高知県田野町）",
+      "summary": "田野町では、新築住宅を建設される方に奨励金を交付する事業を行っております。（高知県田野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県田野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://tanocho.jp/life/detail.php?hdnKey=477",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39306-00",
+      "scope": "municipality",
+      "municipality": "39306",
+      "category": "moving",
+      "title": "定住補助制度（村の移住支援策）（高知県馬路村）",
+      "summary": "「定住補助制度（村の移住支援策）」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県馬路村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県馬路村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://vill.umaji.lg.jp/emigration/1252/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39307-00",
+      "scope": "municipality",
+      "municipality": "39307",
+      "category": "trial",
+      "title": "空き家再生住宅（お試し滞在住宅）（高知県芸西村）",
+      "summary": "「空き家再生住宅（お試し滞在住宅）」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県芸西村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県芸西村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.geisei.kochi.jp/pages/m000765.php",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39307-01",
+      "scope": "municipality",
+      "municipality": "39307",
+      "category": "housing",
+      "title": "みらい輝く住まい応援奨励金（住宅取得支援事業）（高知県芸西村）",
+      "summary": "など 【奨励金額】 ・住宅取得価格の10分の1以内で1,000,000円を限度に奨励金として助成します。（高知県芸西村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県芸西村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.geisei.kochi.jp/pages/m001739.php",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39363-00",
+      "scope": "municipality",
+      "municipality": "39363",
+      "category": "moving",
+      "title": "移住・定住支援事業費補助金（高知県土佐町）",
+      "summary": "「移住・定住支援事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=338",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39363-01",
+      "scope": "municipality",
+      "municipality": "39363",
+      "category": "trial",
+      "title": "土佐町お試し滞在支援事業補助金（高知県土佐町）",
+      "summary": "「土佐町お試し滞在支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=222",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39363-02",
+      "scope": "municipality",
+      "municipality": "39363",
+      "category": "moving",
+      "title": "土佐町移住促進引越支援事業補助金（高知県土佐町）",
+      "summary": "「土佐町移住促進引越支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=229",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39363-03",
+      "scope": "municipality",
+      "municipality": "39363",
+      "category": "moving",
+      "title": "土佐町移住促進事業費補助金（高知県土佐町）",
+      "summary": "「土佐町移住促進事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tosa.kochi.jp/iju/info/detail.php?hdnKey=220",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39364-00",
+      "scope": "municipality",
+      "municipality": "39364",
+      "category": "trial",
+      "title": "移住体験（お試し滞在施設を利用）してみませんか？（高知県大川村）",
+      "summary": "「移住体験（お試し滞在施設を利用）してみませんか？」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県大川村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県大川村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1586&routekbn=S",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39387-00",
+      "scope": "municipality",
+      "municipality": "39387",
+      "category": "housing",
+      "title": "令和８年度「仁淀川町子育て世帯等移住・定住促進奨励金」「仁淀川町子育て世帯等定住用住宅リフォーム奨励金」（高知県仁淀川町）",
+      "summary": "/07/01 仁淀川町では、町内への定住・移住を応援するために、「住宅（新築・中古）を取得した方」、「家のリフォームを行いたい方」に奨励金を交付します。（高知県仁淀川町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県仁淀川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.niyodogawa.lg.jp/life/life_dtl.php?hdnKey=3382",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39401-00",
+      "scope": "municipality",
+      "municipality": "39401",
+      "category": "housing",
+      "title": "中土佐町新婚及び子育て世帯等住宅取得補助金（高知県中土佐町）",
+      "summary": "申込み期間 募集件数に達するまでの間、随時募集します。（高知県中土佐町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県中土佐町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=778",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39401-01",
+      "scope": "municipality",
+      "municipality": "39401",
+      "category": "housing",
+      "title": "中土佐町空き家活用のための補助金（高知県中土佐町）",
+      "summary": "【流動化促進事業】 賃貸等を目的とした空き家の購入費を補助することで、空き家の流動化促進及び町内での賃貸物件の確保を図る事業です。（高知県中土佐町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県中土佐町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=1766",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39403-00",
+      "scope": "municipality",
+      "municipality": "39403",
+      "category": "trial",
+      "title": "お試し住宅（高知県越知町）",
+      "summary": "「お試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県越知町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県越知町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.ochi.kochi.jp/ijyu/otamesi",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39424-00",
+      "scope": "municipality",
+      "municipality": "39424",
+      "category": "housing",
+      "title": "大月町移住定住希望者住宅改修事業費補助金（高知県大月町）",
+      "summary": "/12/11 補助金について 大月町では、空き家の有効活用を図るとともに、移住及び定住を促進することを目的として、移住者に空き家を提供しようとする方が行う空き家の改修事業および荷物処分等に要する経費に対し、補助金を交付します。（高知県大月町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県大月町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=2157",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39427-00",
+      "scope": "municipality",
+      "municipality": "39427",
+      "category": "childcare",
+      "title": "「三原村子育て世帯支援金・定住促進事業奨励金」（高知県三原村）",
+      "summary": "「「三原村子育て世帯支援金・定住促進事業奨励金」」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県三原村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県三原村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=166",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39427-01",
+      "scope": "municipality",
+      "municipality": "39427",
+      "category": "trial",
+      "title": "お試し住宅（高知県三原村）",
+      "summary": "「お試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県三原村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県三原村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.mihara.kochi.jp/iju/info/otameshi.php",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40130-00",
+      "scope": "municipality",
+      "municipality": "40130",
+      "category": "work",
+      "title": "福岡市 令和8年度福岡市新規創業促進補助金（福岡県福岡市）",
+      "summary": "補助金の申請を希望される方を対象に、オンラインで整理番号の発行を行っています。（福岡県福岡市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県福岡市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.fukuoka.lg.jp/keizai/r-support/business/tokutei-sougyou-sientoujigyou_08.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40205-00",
+      "scope": "municipality",
+      "municipality": "40205",
+      "category": "housing",
+      "title": "飯塚市筑豊地域外からの移住者住宅取得奨励金制度（福岡県飯塚市）",
+      "summary": "※本奨励金は事業費の一部に国庫補助金を活用しています。（福岡県飯塚市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県飯塚市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.iizuka.lg.jp/site/ijyuiizuka/1146.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40205-01",
+      "scope": "municipality",
+      "municipality": "40205",
+      "category": "housing",
+      "title": "飯塚市戸建て中古住宅取得補助金制度（福岡県飯塚市）",
+      "summary": "交付対象者の要件（飯塚市外からの転入、飯塚市内での転居のどちらでも対象となります。（福岡県飯塚市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県飯塚市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.iizuka.lg.jp/site/ijyuiizuka/1147.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40205-02",
+      "scope": "municipality",
+      "municipality": "40205",
+      "category": "housing",
+      "title": "飯塚市空家再生促進支援補助金制度（福岡県飯塚市）",
+      "summary": "福岡県 「空き家再生子育て応援事業」について＜外部リンク＞ ※空き家（今後空き家になるおそれのある住宅を含む）の売却をご検討されているすべての所有者様が対象となります。（福岡県飯塚市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県飯塚市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.iizuka.lg.jp/soshiki/46/19902.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40217-00",
+      "scope": "municipality",
+      "municipality": "40217",
+      "category": "housing",
+      "title": "住宅用エコエネルギー導入促進事業補助金を受け付けています（福岡県筑紫野市）",
+      "summary": "補助対象者 以下の要件をすべて満たす必要があります。（福岡県筑紫野市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県筑紫野市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.chikushino.fukuoka.jp/soshiki/29/25863.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40225-00",
+      "scope": "municipality",
+      "municipality": "40225",
+      "category": "housing",
+      "title": "令和８年度 うきは市の住宅関係補助金メニュー 一覧（福岡県うきは市）",
+      "summary": "住宅金融支援機構 0120-0860-35 ※３：中古住宅や実家を改修（リノベーション）する子育て世帯等には、福岡県の補助金があります。（福岡県うきは市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県うきは市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.ukiha.fukuoka.jp/kiji0038514/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40225-01",
+      "scope": "municipality",
+      "municipality": "40225",
+      "category": "housing",
+      "title": "New！Uターン実家等改修補助金（福岡県うきは市）",
+      "summary": "※補助金交付決定後に事業着手となります。（福岡県うきは市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県うきは市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ukiha.fukuoka.jp/kiji0038563/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40225-02",
+      "scope": "municipality",
+      "municipality": "40225",
+      "category": "housing",
+      "title": "★一部増額★空き家リフォーム事業費補助金（福岡県うきは市）",
+      "summary": "「★一部増額★空き家リフォーム事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県うきは市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県うきは市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ukiha.fukuoka.jp/kiji0036968/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40226-00",
+      "scope": "municipality",
+      "municipality": "40226",
+      "category": "housing",
+      "title": "住宅や地域公民館の改修工事をする人に補助金（福岡県宮若市）",
+      "summary": "皆さんの快適な住環境の整備及び地域経済の活性化を図るために、市内に本店がある施工業者によって住宅や地域公民館の改修工事を行う場合に、経費の一部を補助金として交付します。（福岡県宮若市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県宮若市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.miyawaka.lg.jp/kiji003445500/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40226-01",
+      "scope": "municipality",
+      "municipality": "40226",
+      "category": "housing",
+      "title": "「宮若市住宅等改修補助金」補助対象工事の一部変更について【令和7年度から】（福岡県宮若市）",
+      "summary": "令和7年度（令和7年4月1日）から住宅等改修補助金の補助対象工事が一部変更となりますので、申請の際はご注意をお願いします。（福岡県宮若市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県宮若市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.miyawaka.lg.jp/kiji003448833/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40226-02",
+      "scope": "municipality",
+      "municipality": "40226",
+      "category": "housing",
+      "title": "住宅設備改善に対する助成（住みよか事業）（福岡県宮若市）",
+      "summary": "重度障がい者または保護者が住宅設備をその障がい者に適するよう改善する場合、その改善工事の費用を助成します。（福岡県宮若市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県宮若市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.miyawaka.lg.jp/kiji003444721/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40228-00",
+      "scope": "municipality",
+      "municipality": "40228",
+      "category": "housing",
+      "title": "空き家バンク成約奨励金（福岡県朝倉市）",
+      "summary": "「空き家バンク成約奨励金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県朝倉市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県朝倉市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.asakura.lg.jp/site/iju/2960.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40228-01",
+      "scope": "municipality",
+      "municipality": "40228",
+      "category": "housing",
+      "title": "あさ暮らし住宅リフォーム補助金交付事業（福岡県朝倉市）",
+      "summary": "補助対象者 補助対象者は、次に掲げる全ての要件を満たすことが必要です。（福岡県朝倉市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県朝倉市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.asakura.lg.jp/soshiki/31/1177.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40228-02",
+      "scope": "municipality",
+      "municipality": "40228",
+      "category": "housing",
+      "title": "あさ暮らし住宅補助金交付事業（福岡県朝倉市）",
+      "summary": "※ただし、補助金額の算出には消費税を含む総事業費で行います。（福岡県朝倉市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県朝倉市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.asakura.lg.jp/soshiki/31/1178.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40228-03",
+      "scope": "municipality",
+      "municipality": "40228",
+      "category": "moving",
+      "title": "令和8年度 朝倉市移住定住促進奨励金（福岡県朝倉市）",
+      "summary": "「朝倉市移住定住促進奨励金」は、原則、令和8年4月1日以降に朝倉市外から朝倉市に転入した方が対象です。（福岡県朝倉市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県朝倉市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.asakura.lg.jp/site/iju/3471.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40228-04",
+      "scope": "municipality",
+      "municipality": "40228",
+      "category": "moving",
+      "title": "令和8年度 あさ暮らし移住・定住支援金（福岡県朝倉市）",
+      "summary": "朝倉市では、市外から朝倉市へ移住・定住を考えている人に、移住・定住支援金を交付します。（福岡県朝倉市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県朝倉市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.asakura.lg.jp/site/iju/12202.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40228-05",
+      "scope": "municipality",
+      "municipality": "40228",
+      "category": "trial",
+      "title": "長期お試し居住事業（福岡県朝倉市）",
+      "summary": "市外に在住し、朝倉市への移住・定住を検討している方やそのご家族に、2週間から1か月間、実際に朝倉市で暮らしていただき、地域の風土や人とのつながり、働き方を体験していただく事業です。（福岡県朝倉市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県朝倉市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.asakura.lg.jp/site/iju/16073.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40381-00",
+      "scope": "municipality",
+      "municipality": "40381",
+      "category": "housing",
+      "title": "子育て世帯の民間賃貸住宅家賃補助制度（福岡県芦屋町）",
+      "summary": "日：2026年11月26日更新 芦屋町に転入し、民間賃貸住宅に住む子育て世帯に対して最大72万円の補助金を交付します 子育て世帯の定住促進をはかるため、新たに町内の民間賃貸住宅(アパート、借家など)に転入する子育て世帯に対し、家賃の一部として月額上限1万円を最長72か月、芦屋町商工会が発行する商品券で補助します。（福岡県芦屋町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県芦屋町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.ashiya.lg.jp/soshiki/7/16158.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40381-01",
+      "scope": "municipality",
+      "municipality": "40381",
+      "category": "housing",
+      "title": "新婚世帯の民間賃貸住宅家賃補助制度（福岡県芦屋町）",
+      "summary": "日：2026年11月26日更新 芦屋町内の民間賃貸住宅に住む新婚世帯に最大72万円の補助金を交付します 新婚世帯の定住促進をはかるため、町内の民間賃貸住宅（アパート、借家など）に住む新婚世帯に対し、家賃の一部として最長72か月(6年間)最大72万円を商工会が発行する商品券で補助します。（福岡県芦屋町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県芦屋町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.ashiya.lg.jp/soshiki/7/16175.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40381-02",
+      "scope": "municipality",
+      "municipality": "40381",
+      "category": "housing",
+      "title": "芦屋町で住宅を取得すると3年間で最大45万円の奨励金（福岡県芦屋町）",
+      "summary": "交付申請 申請期間は、毎年10月1日から11月30日までとします。（福岡県芦屋町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県芦屋町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ashiya.lg.jp/soshiki/7/1222.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40381-03",
+      "scope": "municipality",
+      "municipality": "40381",
+      "category": "housing",
+      "title": "新婚・子育て世帯民間賃貸住宅家賃補助金の期間を延長します（福岡県芦屋町）",
+      "summary": "日：2024年2月22日更新 芦屋町新婚世帯及び子育ての世帯民間賃貸住宅家賃補助金について、令和5年度(令和6年3月末)をもって期間を満了することとしておりましたが、令和9年度(令和10年3月末)まで延長します。（福岡県芦屋町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県芦屋町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.ashiya.lg.jp/soshiki/7/31078.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40503-00",
+      "scope": "municipality",
+      "municipality": "40503",
+      "category": "housing",
+      "title": "大刀洗町住宅改修事業補助金制度（福岡県大刀洗町）",
+      "summary": "大刀洗町住宅改修事業補助金について 事業概要 この制度は、現在お住まいの住宅を町内の施工業者によって改修する場合に、その費用の一部を町が補助する制度です。（福岡県大刀洗町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県大刀洗町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tachiarai.fukuoka.jp/kiji003323/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40503-01",
+      "scope": "municipality",
+      "municipality": "40503",
+      "category": "housing",
+      "title": "大刀洗町住宅改修事業補助金関係申請書（福岡県大刀洗町）",
+      "summary": "「大刀洗町住宅改修事業補助金関係申請書」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県大刀洗町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県大刀洗町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tachiarai.fukuoka.jp/kiji0032225/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40503-02",
+      "scope": "municipality",
+      "municipality": "40503",
+      "category": "housing",
+      "title": "空き家関連の補助・助成（福岡県大刀洗町）",
+      "summary": "「空き家関連の補助・助成」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県大刀洗町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県大刀洗町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tachiarai.fukuoka.jp/list00736.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40642-00",
+      "scope": "municipality",
+      "municipality": "40642",
+      "category": "moving",
+      "title": "新婚世帯への住居費等の補助をしています（福岡県吉富町）",
+      "summary": "補助金を受給できる方 次の全ての項目に当てはまる新婚夫婦を生計の中心とする世帯(新婚世帯)が対象となります。（福岡県吉富町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県吉富町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/kikakuzaisei/x991/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40646-00",
+      "scope": "municipality",
+      "municipality": "40646",
+      "category": "housing",
+      "title": "上毛町民間賃貸住宅建設促進事業補助金（福岡県上毛町）",
+      "summary": "「上毛町民間賃貸住宅建設促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県上毛町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県上毛町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.koge.lg.jp/ijyu_teiju/4876.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40646-01",
+      "scope": "municipality",
+      "municipality": "40646",
+      "category": "moving",
+      "title": "上毛町定住促進奨励金（福岡県上毛町）",
+      "summary": "「上毛町定住促進奨励金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県上毛町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県上毛町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.koge.lg.jp/ijyu_teiju/2141.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40646-02",
+      "scope": "municipality",
+      "municipality": "40646",
+      "category": "moving",
+      "title": "上毛町定住促進結婚祝金（福岡県上毛町）",
+      "summary": "「上毛町定住促進結婚祝金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県上毛町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県上毛町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.koge.lg.jp/ijyu_teiju/2140.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40646-03",
+      "scope": "municipality",
+      "municipality": "40646",
+      "category": "childcare",
+      "title": "上毛町新婚世帯・子育て世帯新生活応援補助金（福岡県上毛町）",
+      "summary": "「上毛町新婚世帯・子育て世帯新生活応援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県上毛町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県上毛町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.koge.lg.jp/ijyu_teiju/2139.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40646-04",
+      "scope": "municipality",
+      "municipality": "40646",
+      "category": "housing",
+      "title": "上毛町空き家解消事業補助金（福岡県上毛町）",
+      "summary": "「上毛町空き家解消事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県上毛町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県上毛町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.koge.lg.jp/ijyu_teiju/2792.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41201-00",
+      "scope": "municipality",
+      "municipality": "41201",
+      "category": "housing",
+      "title": "空き家事前診断費助成制度（佐賀県佐賀市）",
+      "summary": "「空き家事前診断費助成制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県佐賀市の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県佐賀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.saga.lg.jp/kurashi/sumai/1/1158.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41201-01",
+      "scope": "municipality",
+      "municipality": "41201",
+      "category": "housing",
+      "title": "空き家改修費助成制度（佐賀県佐賀市）",
+      "summary": "「空き家改修費助成制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県佐賀市の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県佐賀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.saga.lg.jp/kurashi/sumai/1/1157.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41201-02",
+      "scope": "municipality",
+      "municipality": "41201",
+      "category": "housing",
+      "title": "空き家助成など（佐賀県佐賀市）",
+      "summary": "「空き家助成など」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県佐賀市の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県佐賀市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.saga.lg.jp/kurashi/sumai/2/3/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41208-00",
+      "scope": "municipality",
+      "municipality": "41208",
+      "category": "housing",
+      "title": "小城市：住宅改修に関する助成制度（佐賀県小城市）",
+      "summary": "常生活において、重度身体障がい者の在宅生活の支援や介助者の軽減を図るため、現在居住する住宅を改修する場合に、その費用の一部を助成します。（佐賀県小城市の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県小城市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ogi.lg.jp/main/1651.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41341-00",
+      "scope": "municipality",
+      "municipality": "41341",
+      "category": "housing",
+      "title": "最大10万円！ 空家の家財道具等の処分費用を補助します！～家財処分等費用補助金～（佐賀県基山町）",
+      "summary": "町内の空家の利活用を促進するために、家財道具の処分にかかる費用の一部を補助します。（佐賀県基山町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県基山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kiyama.lg.jp/kiji0032116/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41341-01",
+      "scope": "municipality",
+      "municipality": "41341",
+      "category": "housing",
+      "title": "☆基山町空家活用補助金（佐賀県基山町）",
+      "summary": "基山町空家活用補助金 基山町では、町内に所在する空家を有効活用することにより、本町への定住促進及び地域の活性化を図るため、不動産売買契約を締結した空家を改修して居住する者に対し、費用の一部を補助しています。（佐賀県基山町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県基山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kiyama.lg.jp/kiji0036454/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41341-02",
+      "scope": "municipality",
+      "municipality": "41341",
+      "category": "work",
+      "title": "佐賀県地域活性化等起業支援事業補助金「佐賀起業支援金」の応募（佐賀県基山町）",
+      "summary": "地域課題の解決を目的とした起業等とその資金をサポートする「佐賀起業支援金」の対象を募集しています。（佐賀県基山町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県基山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.kiyama.lg.jp/kiji0036509/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41341-03",
+      "scope": "municipality",
+      "municipality": "41341",
+      "category": "housing",
+      "title": "基山町住宅改修工事費補助金のご案内【お早めにご申請ください】（佐賀県基山町）",
+      "summary": "基山町では、町民の住環境の向上を図るとともに、町内建設関連の中小事業者への受注機会の拡大を通じて、地域経済の活性化を図ることを目的とし、町内の施工業者によって、住宅改修工事（リフォーム工事）を行う場合、その経費の一部を補助します。（佐賀県基山町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県基山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kiyama.lg.jp/kiji0036446/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41341-04",
+      "scope": "municipality",
+      "municipality": "41341",
+      "category": "work",
+      "title": "基山町創業者支援事業補助金（佐賀県基山町）",
+      "summary": "「基山町創業者支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県基山町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県基山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.kiyama.lg.jp/kiji0035329/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41341-05",
+      "scope": "municipality",
+      "municipality": "41341",
+      "category": "housing",
+      "title": "基山町子育て・若者世帯の住宅取得補助金を交付します（最大80万円）（佐賀県基山町）",
+      "summary": "補助金額は、一律10万円、町外居住者加算30万円、町内業者利用加算10万円、Uターン者加算10万円、若基小学校区加算10万円、多子世帯加算の最大80万円となっています。（佐賀県基山町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県基山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.kiyama.lg.jp/kiji0036418/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41387-00",
+      "scope": "municipality",
+      "municipality": "41387",
+      "category": "housing",
+      "title": "玄海町空き家バンクリフォーム等促進事業補助金（佐賀県玄海町）",
+      "summary": "「玄海町空き家バンクリフォーム等促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県玄海町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県玄海町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.genkai.lg.jp/soshiki/8/73094.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41387-01",
+      "scope": "municipality",
+      "municipality": "41387",
+      "category": "moving",
+      "title": "定住促進奨励金（佐賀県玄海町）",
+      "summary": "「定住促進奨励金」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県玄海町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県玄海町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.genkai.lg.jp/soshiki/8/1306.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41423-00",
+      "scope": "municipality",
+      "municipality": "41423",
+      "category": "housing",
+      "title": "民間賃貸住宅等建築費用補助（佐賀県大町町）",
+      "summary": "「民間賃貸住宅等建築費用補助」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県大町町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県大町町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.omachi.lg.jp/list00201.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41423-01",
+      "scope": "municipality",
+      "municipality": "41423",
+      "category": "housing",
+      "title": "賃貸住宅を新築される事業者さまへの補助（佐賀県大町町）",
+      "summary": "印刷 子育て世帯が住みやすい2LDK以上のアパート等の建築に対し補助をします。（佐賀県大町町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県大町町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.omachi.lg.jp/kiji00336/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41423-02",
+      "scope": "municipality",
+      "municipality": "41423",
+      "category": "housing",
+      "title": "定住奨励金の期限が延長されました（佐賀県大町町）",
+      "summary": "転入奨励金 3年以上大町町以外の市区町村に居住している方が、大町町内に定住することを目的として、新築住宅又は中古住宅を取得した場合に交付します。（佐賀県大町町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県大町町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.omachi.lg.jp/kiji00360/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41441-00",
+      "scope": "municipality",
+      "municipality": "41441",
+      "category": "housing",
+      "title": "太良町民間賃貸住宅等建設促進事業補助金（佐賀県太良町）",
+      "summary": "「太良町民間賃貸住宅等建設促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県太良町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県太良町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tara.lg.jp/kurashi/_1649/_4179.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41441-01",
+      "scope": "municipality",
+      "municipality": "41441",
+      "category": "moving",
+      "title": "太良町移住定住促進事業補助金（佐賀県太良町）",
+      "summary": "「太良町移住定住促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（佐賀県太良町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県太良町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tara.lg.jp/kurashi/_3629/_3480.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42201-00",
+      "scope": "municipality",
+      "municipality": "42201",
+      "category": "trial",
+      "title": "長崎市内でのお試し暮らしを応援します（長崎県長崎市）",
+      "summary": "長崎市内にお試しで暮らす際の交通費・滞在費の補助だけでなく、「ながさき移住ウェルカムプラザ」の移住相談員が、滞在中に移住相談を受けたり、市内をご案内したり、関係機関とつないだり、地域の企業や人との接点づくりをお手伝いします。（長崎県長崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nagasaki.lg.jp/page/5921.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42201-01",
+      "scope": "municipality",
+      "municipality": "42201",
+      "category": "trial",
+      "title": "お試し暮らしの滞在先候補（長崎県長崎市）",
+      "summary": "「お試し暮らしの滞在先候補」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県長崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nagasaki.lg.jp/site/nagasakijin/list30-161.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42201-02",
+      "scope": "municipality",
+      "municipality": "42201",
+      "category": "trial",
+      "title": "ながさきお試し暮らし応援事業（移住体験）（長崎県長崎市）",
+      "summary": "「ながさきお試し暮らし応援事業（移住体験）」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県長崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nagasaki.lg.jp/site/nagasakijin/list30-147.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42201-03",
+      "scope": "municipality",
+      "municipality": "42201",
+      "category": "trial",
+      "title": "ながさきお試し暮らし応援事業費補助金（長崎県長崎市）",
+      "summary": "「ながさきお試し暮らし応援事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県長崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nagasaki.lg.jp/site/nagasakijin/list28-143.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42201-04",
+      "scope": "municipality",
+      "municipality": "42201",
+      "category": "housing",
+      "title": "長崎市子育て住まいづくり支援費補助金（長崎県長崎市）",
+      "summary": "「長崎市子育て住まいづくり支援費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県長崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.nagasaki.lg.jp/page/5259.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42201-05",
+      "scope": "municipality",
+      "municipality": "42201",
+      "category": "housing",
+      "title": "長崎市快適住まいづくり支援費補助金（長崎県長崎市）",
+      "summary": "※ 空き家（申請日（申請者が申請日の1年前に当たる日から申請日までの間に補助対象住宅に転居をした場合にあっては、転居をした日）の1年以上前から引き続き居住していない一戸建て住宅で耐震性能を有するもの）を改修する場合は上限金額が20 万円になります。（長崎県長崎市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長崎市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagasaki.lg.jp/page/1816.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42203-00",
+      "scope": "municipality",
+      "municipality": "42203",
+      "category": "housing",
+      "title": "移住促進空き家改修費補助金（長崎県島原市）",
+      "summary": "「移住促進空き家改修費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県島原市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県島原市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.shimabara.lg.jp/page3626.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -63783,6 +67008,1451 @@
         "single"
       ],
       "source_url": "https://www.city.tsushima.nagasaki.jp/ijyu/kurashi/sumai/otameshi.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42210-00",
+      "scope": "municipality",
+      "municipality": "42210",
+      "category": "housing",
+      "title": "壱岐市移住者住宅等支援事業補助金（長崎県壱岐市）",
+      "summary": "「壱岐市移住者住宅等支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県壱岐市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県壱岐市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.iki.nagasaki.jp/mokuteki/hikkoshi/5910.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42212-00",
+      "scope": "municipality",
+      "municipality": "42212",
+      "category": "work",
+      "title": "新規就農者を支援する「新たな就農者支援事業」補助金（長崎県西海市）",
+      "summary": "◎目的 西海市では、令和2年度から県下トップクラスの新規就農者支援制度を新設しています。（長崎県西海市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県西海市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.city.saikai.nagasaki.jp/topics/5146.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42307-00",
+      "scope": "municipality",
+      "municipality": "42307",
+      "category": "work",
+      "title": "長与町子育て世帯移住支援補助金【長崎県外からのUIターン者向け】（長崎県長与町）",
+      "summary": "長崎県外から長与町へ移住し、就業または創業をした子育て世帯※に対して補助金（世帯：35万円）を交付します。（長崎県長与町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長与町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "startup"
+      ],
+      "source_url": "https://webtown.nagayo.jp/kiji0033523/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42307-01",
+      "scope": "municipality",
+      "municipality": "42307",
+      "category": "housing",
+      "title": "長与町店舗リフォーム助成事業（長崎県長与町）",
+      "summary": "町では地域経済の活性化の促進及び町内事業者の経営改善を目的として、町内の店舗のリフォーム工事を、町内の業者に発注する場合に工事費の一部を助成します。（長崎県長与町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県長与町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://webtown.nagayo.jp/kiji0033756/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42322-00",
+      "scope": "municipality",
+      "municipality": "42322",
+      "category": "housing",
+      "title": "住宅改修費助成[福祉]（長崎県川棚町）",
+      "summary": "「住宅改修費助成[福祉]」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県川棚町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県川棚町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.kawatana.jp/cat01/c1-04/post_310/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42322-01",
+      "scope": "municipality",
+      "municipality": "42322",
+      "category": "housing",
+      "title": "10.空き家改修等事業費補助金について[移住・定住]（長崎県川棚町）",
+      "summary": "令和7年12月12日 川棚町空き家改修等事業費補助金とは 空き家バンクに登録されている空き家を改修等する場合、町から補助を行います。（長崎県川棚町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県川棚町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.kawatana.jp/c5-07/10/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42322-02",
+      "scope": "municipality",
+      "municipality": "42322",
+      "category": "trial",
+      "title": "09.移住体験宿泊費補助金について[移住・定住]（長崎県川棚町）",
+      "summary": "令和8年07月23日 川棚町移住体験宿泊費補助金（令和3年10月1日～）とは 川棚町への移住・定住の準備活動等で川棚町を訪問した場合の「宿泊費」について一部を助成します。（長崎県川棚町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県川棚町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.kawatana.jp/c5-07/09/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42323-00",
+      "scope": "municipality",
+      "municipality": "42323",
+      "category": "housing",
+      "title": "波佐見町空き家等（空き工房）改修事業補助金（長崎県波佐見町）",
+      "summary": "「波佐見町空き家等（空き工房）改修事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県波佐見町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県波佐見町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hasami.lg.jp/kiji0031131/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42323-01",
+      "scope": "municipality",
+      "municipality": "42323",
+      "category": "housing",
+      "title": "波佐見町定住奨励金（長崎県波佐見町）",
+      "summary": "申請者（奨励金を受ける方）は、住宅の登記名義人となります。（長崎県波佐見町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県波佐見町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hasami.lg.jp/kiji0031117/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42391-00",
+      "scope": "municipality",
+      "municipality": "42391",
+      "category": "childcare",
+      "title": "佐々町子育て世帯移住支援補助金（長崎県佐々町）",
+      "summary": "「佐々町子育て世帯移住支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県佐々町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県佐々町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.sazacho-nagasaki.jp/kiji0033752/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42391-01",
+      "scope": "municipality",
+      "municipality": "42391",
+      "category": "moving",
+      "title": "佐々町移住・定住促進支援補助金（長崎県佐々町）",
+      "summary": "「佐々町移住・定住促進支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（長崎県佐々町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県佐々町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.sazacho-nagasaki.jp/kiji0034523/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43100-00",
+      "scope": "municipality",
+      "municipality": "43100",
+      "category": "housing",
+      "title": "住宅に関する補助・助成（熊本県熊本市）",
+      "summary": "「住宅に関する補助・助成」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県熊本市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県熊本市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kumamoto.jp/list04114.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43208-00",
+      "scope": "municipality",
+      "municipality": "43208",
+      "category": "housing",
+      "title": "「令和８年熊本地震」により住宅被害を受けた方への支援金（支援金の受給には申請が必要です）（熊本県山鹿市）",
+      "summary": "「令和８年熊本地震」により住宅に被災を受けた場合、その被害程度に応じて被災者生活再建支援金が支給されます。（熊本県山鹿市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県山鹿市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.yamaga.kumamoto.jp/kiji0033172/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43208-01",
+      "scope": "municipality",
+      "municipality": "43208",
+      "category": "work",
+      "title": "山鹿市創業・開業チャレンジ応援事業補助金（熊本県山鹿市）",
+      "summary": "印刷 市内商工団体の支援を受けて新たに創業または開業する方を支援します。（熊本県山鹿市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県山鹿市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.yamaga.kumamoto.jp/kiji0031278/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43211-00",
+      "scope": "municipality",
+      "municipality": "43211",
+      "category": "housing",
+      "title": "令和８年度宇土市住宅リフォーム助成事業の申請受付（熊本県宇土市）",
+      "summary": "熊本地震による被災者支援制度利用者について 宇土市熊本地震災害対策義援金、被災者生活再建支援金を受給された方も助成対象となります。（熊本県宇土市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県宇土市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.uto.lg.jp/article/view/1007/12355.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43211-01",
+      "scope": "municipality",
+      "municipality": "43211",
+      "category": "housing",
+      "title": "空き家バンクの登録物件補助金（熊本県宇土市）",
+      "summary": "※本内容は、令和8年度の事業実施について掲載しています。（熊本県宇土市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県宇土市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.uto.lg.jp/article/view/1207/8835.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43211-02",
+      "scope": "municipality",
+      "municipality": "43211",
+      "category": "housing",
+      "title": "住宅リフォーム助成事業商品券取扱事業所一覧及び取扱事業所（熊本県宇土市）",
+      "summary": "「住宅リフォーム助成事業商品券取扱事業所一覧及び取扱事業所」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県宇土市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県宇土市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.uto.lg.jp/article/view/1206/13173.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43211-03",
+      "scope": "municipality",
+      "municipality": "43211",
+      "category": "housing",
+      "title": "宇土市外からの移住子育て世帯入居者へ 助成金（最大48万円）を交付します（特定公共賃貸住宅）（熊本県宇土市）",
+      "summary": "特定公共賃貸住宅(入地団地の一部)の入居者を募集しています（サイト内リンク） 助成金の交付対象者 以下の条件を全て満たしている世帯の方が対象となります。（熊本県宇土市の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県宇土市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.uto.lg.jp/article/view/1205/12157.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43369-00",
+      "scope": "municipality",
+      "municipality": "43369",
+      "category": "housing",
+      "title": "空き家バンク活用促進事業補助金（熊本県和水町）",
+      "summary": "「空き家バンク活用促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県和水町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県和水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagomi.lg.jp/iju/hojyokin/akiyahojyokin/kiji00377",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43369-01",
+      "scope": "municipality",
+      "municipality": "43369",
+      "category": "moving",
+      "title": "新婚さん定住促進奨励金（熊本県和水町）",
+      "summary": "「新婚さん定住促進奨励金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県和水町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県和水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.nagomi.lg.jp/iju/hojyokin/shinkon/kiji00337/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43369-02",
+      "scope": "municipality",
+      "municipality": "43369",
+      "category": "housing",
+      "title": "住宅みらい支援補助金（熊本県和水町）",
+      "summary": "「住宅みらい支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県和水町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県和水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagomi.lg.jp/iju/hojyokin/mirai/kiji00376/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43369-03",
+      "scope": "municipality",
+      "municipality": "43369",
+      "category": "trial",
+      "title": "お試し暮らし住宅予約状況（熊本県和水町）",
+      "summary": "「お試し暮らし住宅予約状況」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県和水町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県和水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.nagomi.lg.jp/iju/teijyuu/otameshi/174090293328980",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43369-04",
+      "scope": "municipality",
+      "municipality": "43369",
+      "category": "trial",
+      "title": "お試し暮らし住宅の利用申込み（熊本県和水町）",
+      "summary": "「お試し暮らし住宅の利用申込み」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県和水町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県和水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.nagomi.lg.jp/iju/teijyuu/otameshi/kiji00394/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43369-05",
+      "scope": "municipality",
+      "municipality": "43369",
+      "category": "trial",
+      "title": "お試し暮らし住宅で田舎暮らしを体験してみませんか（熊本県和水町）",
+      "summary": "「お試し暮らし住宅で田舎暮らしを体験してみませんか」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県和水町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県和水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.nagomi.lg.jp/iju/teijyuu/otameshi/kiji00340/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43403-00",
+      "scope": "municipality",
+      "municipality": "43403",
+      "category": "work",
+      "title": "大津町創業サポート補助金（熊本県大津町）",
+      "summary": "「大津町創業サポート補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県大津町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県大津町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.ozu.kumamoto.jp/page/25560.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43404-00",
+      "scope": "municipality",
+      "municipality": "43404",
+      "category": "housing",
+      "title": "菊陽町定住促進補助金制度（熊本県菊陽町）",
+      "summary": "菊陽町では、対象地区の活性化を促進するため、対象地区に定住する子育て世帯に対して、住宅の新築・購入、リフォーム等又は転入・転居、出生児の養育に要する費用の一部を補助します。（熊本県菊陽町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県菊陽町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.kikuyo.lg.jp/kiji0031553/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43425-00",
+      "scope": "municipality",
+      "municipality": "43425",
+      "category": "housing",
+      "title": "リフォーム補助（熊本県産山村）",
+      "summary": "「リフォーム補助」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県産山村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県産山村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.ubuyama-v.jp/kurashi_tetsuzuki/sumai_iju/reform/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43425-01",
+      "scope": "municipality",
+      "municipality": "43425",
+      "category": "trial",
+      "title": "お試し住宅（熊本県産山村）",
+      "summary": "「お試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県産山村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県産山村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "http://www.ubuyama-v.jp/kurashi_tetsuzuki/sumai_iju/otameshijutaku/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43425-02",
+      "scope": "municipality",
+      "municipality": "43425",
+      "category": "housing",
+      "title": "住宅関連補助金（熊本県産山村）",
+      "summary": "「住宅関連補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県産山村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県産山村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.ubuyama-v.jp/kurashi_tetsuzuki/seikatsukankyo/reformsupport/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43425-03",
+      "scope": "municipality",
+      "municipality": "43425",
+      "category": "housing",
+      "title": "空き家改修費補助金（熊本県産山村）",
+      "summary": "産山村では、「産山村空き家バンク」に登録された空き家において、一定の条件を満たしていれば物件改修費の300万円を限度として補助します。（熊本県産山村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県産山村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.ubuyama-v.jp/kurashinojoho/kakushuhozyokin/jyuutaku/1779.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43425-04",
+      "scope": "municipality",
+      "municipality": "43425",
+      "category": "housing",
+      "title": "住宅リフォーム等助成事業（熊本県産山村）",
+      "summary": "「住宅リフォーム等助成事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県産山村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県産山村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "http://www.ubuyama-v.jp/kurashinojoho/kakushuhozyokin/jyuutaku/746.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43443-00",
+      "scope": "municipality",
+      "municipality": "43443",
+      "category": "housing",
+      "title": "市街化調整区域における地区計画（住宅系）整備促進補助金制度（熊本県益城町）",
+      "summary": "この制度は、補助金を交付することにより、市街化調整区域において計画的で秩序ある土地利用を誘導し、もって町の復興を促進することを目的としています。（熊本県益城町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県益城町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mashiki.lg.jp/kiji0035412/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43443-01",
+      "scope": "municipality",
+      "municipality": "43443",
+      "category": "work",
+      "title": "起業する方を応援します！令和8年度益城町起業創業事業費補助金（熊本県益城町）",
+      "summary": "※本補助金の実績報告期限は、令和9年1月29日（金曜日）となります。（熊本県益城町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県益城町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.mashiki.lg.jp/kiji0037304/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43443-02",
+      "scope": "municipality",
+      "municipality": "43443",
+      "category": "housing",
+      "title": "地域連携型について（益城町子育て世帯移住定住促進補助金の申請をお考えの方へ）（熊本県益城町）",
+      "summary": "印刷 【フラット35】地域連携型について 町では、独立行政法人住宅金融支援機構と連携し、益城町子育て世帯移住定住促進補助金事業の対象になる方が、【フラット35】地域連携型による住宅ローンの借入契約を締結した場合、住宅ローン借入金利が引下げとなります。（熊本県益城町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県益城町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.mashiki.lg.jp/kiji0033951/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43443-03",
+      "scope": "municipality",
+      "municipality": "43443",
+      "category": "housing",
+      "title": "益城町子育て世帯移住定住促進補助金（熊本県益城町）",
+      "summary": "益城町では、対象地域への子育て世帯の移住・定住を目的として、一戸建て住宅を新築または購入し、転入・転居された方に補助金を交付します。（熊本県益城町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県益城町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.mashiki.lg.jp/kiji0032106/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43468-00",
+      "scope": "municipality",
+      "municipality": "43468",
+      "category": "housing",
+      "title": "住宅リフォーム事業のご案内（リフォーム費用に対して補助しています！）（熊本県氷川町）",
+      "summary": "印刷 氷川町では、住環境の向上と地域経済の活性化を図るため、町民の皆さんが町内の住宅リフォーム等促進事業登録事業所（※1）に依頼して住宅リフォーム等工事を行う場合、その経費の一部を補助しています。（熊本県氷川町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県氷川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hikawa.kumamoto.jp/kiji0032590/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43484-00",
+      "scope": "municipality",
+      "municipality": "43484",
+      "category": "moving",
+      "title": "津奈木町定住促進補助金制度（熊本県津奈木町）",
+      "summary": "「津奈木町定住促進補助金制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県津奈木町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県津奈木町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tsunagi.lg.jp/page4538.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43501-00",
+      "scope": "municipality",
+      "municipality": "43501",
+      "category": "trial",
+      "title": "移住お試し体験申し込みフォーム（熊本県錦町）",
+      "summary": "「移住お試し体験申し込みフォーム」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県錦町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県錦町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kumamoto-nishiki.lg.jp/ijyuu/list00526.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43501-01",
+      "scope": "municipality",
+      "municipality": "43501",
+      "category": "trial",
+      "title": "移住お試し体験（熊本県錦町）",
+      "summary": "「移住お試し体験」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県錦町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県錦町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kumamoto-nishiki.lg.jp/ijyuu/list00511.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43506-00",
+      "scope": "municipality",
+      "municipality": "43506",
+      "category": "trial",
+      "title": "湯前町でお試し移住を体験してみませんか（熊本県湯前町）",
+      "summary": "お試し住宅で湯前町の暮らしが体験できます 湯前町お試し住宅について 湯前町では、移住を検討している人を対象に、一定期間内で湯前町の日常生活を体験できる「お試し住宅」があります。（熊本県湯前町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県湯前町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.yunomae.lg.jp/kiji0032645/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43507-00",
+      "scope": "municipality",
+      "municipality": "43507",
+      "category": "trial",
+      "title": "水上村お試し住宅で暮らしを体験してみませんか（熊本県水上村）",
+      "summary": "「水上村お試し住宅で暮らしを体験してみませんか」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県水上村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県水上村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.mizukami.lg.jp/kiji0031158/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43514-00",
+      "scope": "municipality",
+      "municipality": "43514",
+      "category": "housing",
+      "title": "あさぎり町個人用住宅新増築及びリフォーム助成事業（熊本県あさぎり町）",
+      "summary": "「あさぎり町個人用住宅新増築及びリフォーム助成事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県あさぎり町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県あさぎり町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.asagiri.lg.jp/kiji0033879/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43514-01",
+      "scope": "municipality",
+      "municipality": "43514",
+      "category": "moving",
+      "title": "あさぎり町移住定住促進奨励事業補助金（熊本県あさぎり町）",
+      "summary": "「あさぎり町移住定住促進奨励事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県あさぎり町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県あさぎり町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.asagiri.lg.jp/kiji003570/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44202-00",
+      "scope": "municipality",
+      "municipality": "44202",
+      "category": "work",
+      "title": "別府市創業支援事業補助金（大分県別府市）",
+      "summary": "「別府市創業支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（大分県別府市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県別府市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.beppu.oita.jp/sangyou/sangyousinkou/sougyou/sogyo_shien.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44202-01",
+      "scope": "municipality",
+      "municipality": "44202",
+      "category": "housing",
+      "title": "別府市空き家利活用補助金交付制度（大分県別府市）",
+      "summary": "令和8年度の補助金申請は5月7日から受付を開始します。（大分県別府市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県別府市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.beppu.oita.jp/sisei/ijyuu/kyojyuu_hojyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44203-00",
+      "scope": "municipality",
+      "municipality": "44203",
+      "category": "moving",
+      "title": "移住・定住支援にかかる補助金（大分県中津市）",
+      "summary": "【重要】令和8年度10月1日より中津市移住補助金制度が変わります（事前登録制の導入など） 中津市の移住補助金制度（「移住支援金」、「移住応援給付金」）について、公平な制度とするため、制度を一部見直します。（大分県中津市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県中津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city-nakatsu.jp/doc/2026040700012/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44203-01",
+      "scope": "municipality",
+      "municipality": "44203",
+      "category": "housing",
+      "title": "中津市でおこなっている住宅に関する補助金一覧（大分県中津市）",
+      "summary": "現在、中津市でおこなっている住宅に関する補助金の一覧です。（大分県中津市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県中津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city-nakatsu.jp/doc/2026051400048/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44205-00",
+      "scope": "municipality",
+      "municipality": "44205",
+      "category": "work",
+      "title": "市内で新たに創業する人を応援します！【創業等支援事業補助金】（大分県佐伯市）",
+      "summary": "佐伯市創業等支援事業補助金とは 佐伯市内で新たに創業する人に対し、創業に係る費用の一部を助成します。（大分県佐伯市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県佐伯市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.saiki.oita.jp/kiji0034686/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44214-00",
+      "scope": "municipality",
+      "municipality": "44214",
+      "category": "housing",
+      "title": "Uターン支援住宅改修補助金（国東市移住定住総合支援事業）（大分県国東市）",
+      "summary": "国東市移住定住総合支援事業では、Uターン者への支援として、実家の改修費用（最大50万円まで）の補助を行っています。（大分県国東市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県国東市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kunisaki.oita.jp/site/ijyu/uturn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44214-01",
+      "scope": "municipality",
+      "municipality": "44214",
+      "category": "housing",
+      "title": "空き家活用補助金について（移住定住総合支援事業）（大分県国東市）",
+      "summary": "国東市移住定住総合支援事業のうち、国東市空き家バンクにて成約された方または空き家バンクで物件を登録された方がご利用いただける補助金制度について紹介します。（大分県国東市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県国東市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kunisaki.oita.jp/site/ijyu/akiyakatsuyou.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44214-02",
+      "scope": "municipality",
+      "municipality": "44214",
+      "category": "work",
+      "title": "令和8年度国東市創業支援公募補助金（大分県国東市）",
+      "summary": "「令和8年度国東市創業支援公募補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（大分県国東市の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県国東市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.kunisaki.oita.jp/site/shinko/r8-sougyou-hojyokin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44322-00",
+      "scope": "municipality",
+      "municipality": "44322",
+      "category": "work",
+      "title": "姫島村創業支援事業補助金（大分県姫島村）",
+      "summary": "交付要綱」及び「姫島村補助金等交付規則」の規定に従っていただきます。（大分県姫島村の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県姫島村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.himeshima.jp/kurashi/sogyosien_hojokin/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44322-01",
+      "scope": "municipality",
+      "municipality": "44322",
+      "category": "moving",
+      "title": "姫島村移住応援給付事業費補助金（大分県姫島村）",
+      "summary": "「姫島村移住応援給付事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（大分県姫島村の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県姫島村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.himeshima.jp/kurashi/iju_ouen/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44322-02",
+      "scope": "municipality",
+      "municipality": "44322",
+      "category": "housing",
+      "title": "姫島村空き家利活用事業費補助金（大分県姫島村）",
+      "summary": "「姫島村空き家利活用事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（大分県姫島村の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県姫島村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.himeshima.jp/kurashi/akiyahojokin/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44341-00",
+      "scope": "municipality",
+      "municipality": "44341",
+      "category": "trial",
+      "title": "ひじ暮らし体験住宅（大分県日出町）",
+      "summary": "「ひじ暮らし体験住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（大分県日出町の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県日出町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.hiji.lg.jp/kurashi_tetsuzuki/iju_teijujoho/436.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-44461-00",
+      "scope": "municipality",
+      "municipality": "44461",
+      "category": "housing",
+      "title": "九重町若者・子育て世帯移住定住支援補助金（大分県九重町）",
+      "summary": "補助金額 100万円 ※新築住宅・建売住宅・中古住宅（空き家・土地バンク登録物件含む）いずれも対象です。（大分県九重町の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県九重町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.kokonoe.oita.jp/docs/2026051000019/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45203-00",
+      "scope": "municipality",
+      "municipality": "45203",
+      "category": "housing",
+      "title": "（R8年度） 住まい取得・定住促進事業補助金（旧：移住・子育て住まい支援事業）（宮崎県延岡市）",
+      "summary": "​ 1.補助金概要 延岡市では、空き家対策・定住対策として、以下の住宅取得者に対して補助金を支援しています。（宮崎県延岡市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県延岡市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.nobeoka.miyazaki.jp/site/miryoku/48275.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45206-00",
+      "scope": "municipality",
+      "municipality": "45206",
+      "category": "housing",
+      "title": "日向市空き家利活用促進事業補助金（宮崎県日向市）",
+      "summary": "「日向市空き家利活用促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県日向市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県日向市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.hyugacity.jp/kiji003455/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45206-01",
+      "scope": "municipality",
+      "municipality": "45206",
+      "category": "trial",
+      "title": "お試し滞在施設の案内（宮崎県日向市）",
+      "summary": "「お試し滞在施設の案内」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県日向市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県日向市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.hyugacity.jp/kiji003427/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45206-02",
+      "scope": "municipality",
+      "municipality": "45206",
+      "category": "moving",
+      "title": "若者UIJターン補助金の案内（宮崎県日向市）",
+      "summary": "「若者UIJターン補助金の案内」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県日向市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県日向市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.hyugacity.jp/kiji0031475/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45206-03",
+      "scope": "municipality",
+      "municipality": "45206",
+      "category": "moving",
+      "title": "宮崎県UIJターン「就活応援補助金」「引っ越し補助金」があります（宮崎県日向市）",
+      "summary": "「宮崎県UIJターン「就活応援補助金」「引っ越し補助金」があります」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県日向市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県日向市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.hyugacity.jp/kiji0031449/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45206-04",
+      "scope": "municipality",
+      "municipality": "45206",
+      "category": "work",
+      "title": "新たに創業する方に対して創業にかかる経費の一部を助成します（宮崎県日向市）",
+      "summary": "「新たに創業する方に対して創業にかかる経費の一部を助成します」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県日向市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県日向市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.hyugacity.jp/kiji003925/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45206-05",
+      "scope": "municipality",
+      "municipality": "45206",
+      "category": "housing",
+      "title": "ホームページの新規開設・改修した費用の一部を助成します（宮崎県日向市）",
+      "summary": "※ ECサイトの新規開設等も補助対象です。（宮崎県日向市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県日向市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.hyugacity.jp/kiji003790/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45404-00",
+      "scope": "municipality",
+      "municipality": "45404",
+      "category": "trial",
+      "title": "「来て・見て・感じて」 お試し移住体験inきじょう（宮崎県木城町）",
+      "summary": "レンタカーをご利用されている場合は、面談終了後に助成金をお支払いいたします。（宮崎県木城町の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県木城町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kijo.lg.jp/sosikikarasagasu/tiikiseisakuka/3/try_immifgration/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45404-01",
+      "scope": "municipality",
+      "municipality": "45404",
+      "category": "moving",
+      "title": "ふるさと回帰・きじょう暮らし定住促進奨励金（宮崎県木城町）",
+      "summary": "本町では、定住の促進および人口の増加を願い、標記の奨励金制度を推進しています。（宮崎県木城町の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県木城町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kijo.lg.jp/sosikikarasagasu/tiikiseisakuka/3/264.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45421-00",
+      "scope": "municipality",
+      "municipality": "45421",
+      "category": "housing",
+      "title": "空き家等情報バンクに関する補助制度（宮崎県門川町）",
+      "summary": "空き家利活用促進事業補助金制度 空き家バンクに登録された物件について、移住者と賃貸または売買契約される場合、家財道具の処分の費用の一部を補助します。（宮崎県門川町の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県門川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kadogawa.lg.jp/live/akiya/page003582.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45421-01",
+      "scope": "municipality",
+      "municipality": "45421",
+      "category": "trial",
+      "title": "門川町お試し移住施設（宮崎県門川町）",
+      "summary": "「門川町お試し移住施設」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県門川町の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県門川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kadogawa.lg.jp/live/town_planning/migration-support/page005132.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45429-00",
+      "scope": "municipality",
+      "municipality": "45429",
+      "category": "trial",
+      "title": "自然と人間味あふれる諸塚村で「お試し滞在（生活体験）」ができます。（宮崎県諸塚村）",
+      "summary": "諸塚村は、お試し滞在事業を通じて、地域づくりの仲間を広く募集しています。（宮崎県諸塚村の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県諸塚村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.morotsuka.miyazaki.jp/iju/887.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45431-00",
+      "scope": "municipality",
+      "municipality": "45431",
+      "category": "trial",
+      "title": "お試し滞在（宮崎県美郷町）",
+      "summary": "「お試し滞在」の詳しい対象・金額・受付期間は公式ページで確認すること。（宮崎県美郷町の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県美郷町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.miyazaki-misato.lg.jp/kiji003479/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46206-00",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "moving",
+      "title": "阿久根市移住促進レンタカー補助金（鹿児島県阿久根市）",
+      "summary": "交付請求書(Wordファイル:20.1KB) 5 請求書に記載された口座にお支払いします。（鹿児島県阿久根市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県阿久根市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/2/6337.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46206-01",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "trial",
+      "title": "お試し移住体験住宅（入居者募集中）（鹿児島県阿久根市）",
+      "summary": "移住体験住宅とは 移住を希望または検討されているかたが、本市の風土や日常生活を体験できるよう、短期間の滞在ができる住宅です。（鹿児島県阿久根市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県阿久根市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/2/6335.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46206-02",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "housing",
+      "title": "阿久根市空き家・空き店舗改修事業補助金（鹿児島県阿久根市）",
+      "summary": "補助金の対象となる事業 空き家、空き店舗を店舗または事業所に改修する事業が対象です。（鹿児島県阿久根市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県阿久根市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/2/5047.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46206-03",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "housing",
+      "title": "地元企業就労者賃貸住宅家賃支援補助金（鹿児島県阿久根市）",
+      "summary": "「地元企業就労者賃貸住宅家賃支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県阿久根市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県阿久根市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/2/3195.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46206-04",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "housing",
+      "title": "阿久根市空き家バンク利用促進補助金（鹿児島県阿久根市）",
+      "summary": "「阿久根市空き家バンク利用促進補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県阿久根市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県阿久根市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/2/5917.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46216-00",
+      "scope": "municipality",
+      "municipality": "46216",
+      "category": "housing",
+      "title": "県産木材を用いたDIYリフォームによる滞在施設整備事業費補助金（鹿児島県日置市）",
+      "summary": "「県産木材を用いたDIYリフォームによる滞在施設整備事業費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県日置市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県日置市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hioki.kagoshima.jp/teiju/ijuteju/akiya/diyreform.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46216-01",
+      "scope": "municipality",
+      "municipality": "46216",
+      "category": "housing",
+      "title": "過疎地域移住定住促進事業費補助金（市外転入者向け）（鹿児島県日置市）",
+      "summary": "補助対象地区において、移住定住するために住宅取得（新築・物件購入）やリフォームを行い市外から転入した方に、補助金を交付します。（鹿児島県日置市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県日置市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hioki.kagoshima.jp/teiju/ijuteju/shien/sinnijyuuhojokinn.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46216-02",
+      "scope": "municipality",
+      "municipality": "46216",
+      "category": "housing",
+      "title": "空き家改修事業費補助金（鹿児島県日置市）",
+      "summary": "本補助金対象者に該当する方で、住宅金融支援機構が定めた要件を満たすことができる方は、フラット35の金利が当初5年間、年0.50％引下げられます。（鹿児島県日置市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県日置市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hioki.kagoshima.jp/teiju/ijuteju/shien/akiya.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46216-03",
+      "scope": "municipality",
+      "municipality": "46216",
+      "category": "trial",
+      "title": "オススメはお試し滞在！お試し住宅カメハウスを紹介します（鹿児島県日置市）",
+      "summary": "「オススメはお試し滞在！お試し住宅カメハウスを紹介します」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県日置市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県日置市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.hioki.kagoshima.jp/teiju/otamesijyuutakukamehausu.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46217-00",
+      "scope": "municipality",
+      "municipality": "46217",
+      "category": "housing",
+      "title": "住宅取得祝金等支給制度（鹿児島県曽於市）",
+      "summary": "の目的と金品の詳細 市内に居住するため住宅を新築又は購入された方に対して，住宅取得祝金を支給しております。（鹿児島県曽於市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県曽於市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.soo.kagoshima.jp/kurashi/kurashisumai/teizyuusokusinn/zyuutakusyutokuhozyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46217-01",
+      "scope": "municipality",
+      "municipality": "46217",
+      "category": "work",
+      "title": "移住就業支援金制度（鹿児島県曽於市）",
+      "summary": "ツイート 概要 東京圏23区（在住者又は通勤者）から鹿児島県内に移住し，移住支援金の就業要件を満たす就業をした方，又は起業支援金の交付決定を受けた方に，移住先の市町村への申請に基づき移住支援金が交付される制度です。（鹿児島県曽於市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県曽於市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.soo.kagoshima.jp/kurashi/kurashisumai/teizyuusokusinn/2023-1218-1602-10.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46220-00",
+      "scope": "municipality",
+      "municipality": "46220",
+      "category": "moving",
+      "title": "移住に関する補助金（鹿児島県南さつま市）",
+      "summary": "「移住に関する補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県南さつま市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県南さつま市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.minamisatsuma.lg.jp/living/sumai-tochi/iju-teiju/sokushinhojokin/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46221-00",
+      "scope": "municipality",
+      "municipality": "46221",
+      "category": "housing",
+      "title": "令和8年度 住宅リフォーム助成事業 募集案内（鹿児島県志布志市）",
+      "summary": "令和8年度リフォーム助成事業は、4月8日（水曜日）より募集受付を開始いたします。（鹿児島県志布志市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県志布志市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.shibushi.lg.jp/soshiki/12/29634.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46392-00",
+      "scope": "municipality",
+      "municipality": "46392",
+      "category": "housing",
+      "title": "家賃補助（鹿児島県さつま町）",
+      "summary": "「家賃補助」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県さつま町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県さつま町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.satsuma-net.jp/teiju/ijushien/2/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46392-01",
+      "scope": "municipality",
+      "municipality": "46392",
+      "category": "trial",
+      "title": "移住体験住宅「さつま体験宿」（鹿児島県さつま町）",
+      "summary": "地方への移住をご検討されている方は、さつま体験宿をご利用いただき、ゆっくりと滞在しながら地方移住を検討してみませんか？ご利用者には町の担当者が移住に関するご相談、各種体験等のご案内も行っています。（鹿児島県さつま町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県さつま町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.satsuma-net.jp/teiju/shiru/5/131.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46404-00",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "housing",
+      "title": "様式第９号 長島町空き家改修費補助金交付請求書（鹿児島県長島町）",
+      "summary": "「様式第９号 長島町空き家改修費補助金交付請求書」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県長島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県長島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2025/09/様式第９号-長島町空き家改修費補助金交付請求書.rtf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46404-01",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "housing",
+      "title": "様式第７号 長島町空き家改修費補助金実績報告書（鹿児島県長島町）",
+      "summary": "「様式第７号 長島町空き家改修費補助金実績報告書」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県長島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県長島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2025/09/様式第７号-長島町空き家改修費補助金実績報告書-1.rtf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46404-02",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "housing",
+      "title": "様式第５号 長島町空き家改修費補助金変更等承認申請書（鹿児島県長島町）",
+      "summary": "「様式第５号 長島町空き家改修費補助金変更等承認申請書」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県長島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県長島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2025/09/様式第５号-長島町空き家改修費補助金変更等承認申請書.rtf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46404-03",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "housing",
+      "title": "様式第１号 長島町空き家改修費補助金交付申請書（鹿児島県長島町）",
+      "summary": "「様式第１号 長島町空き家改修費補助金交付申請書」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県長島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県長島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2025/09/様式第１号-長島町空き家改修費補助金交付申請書.rtf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46404-04",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "housing",
+      "title": "空き家改修費補助金交付要綱<…（鹿児島県長島町）",
+      "summary": "「空き家改修費補助金交付要綱<…」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県長島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県長島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2025/09/空き家改修費補助金交付要綱.rtf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46452-00",
+      "scope": "municipality",
+      "municipality": "46452",
+      "category": "housing",
+      "title": "湧水町空家リフォーム支援事業（鹿児島県湧水町）",
+      "summary": "「湧水町空家リフォーム支援事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県湧水町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県湧水町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yusui.kagoshima.jp/soshiki/34/768.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46482-00",
+      "scope": "municipality",
+      "municipality": "46482",
+      "category": "moving",
+      "title": "移住促進事業補助金（鹿児島県東串良町）",
+      "summary": "「移住促進事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県東串良町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県東串良町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.higashikushira.com/docs/2018061300012/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46505-00",
+      "scope": "municipality",
+      "municipality": "46505",
+      "category": "housing",
+      "title": "移住者住宅取得事業等補助事業（鹿児島県屋久島町）",
+      "summary": "「移住者住宅取得事業等補助事業」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県屋久島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県屋久島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yakushima.kagoshima.jp/iju_teiju/sumu/1474.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46505-01",
+      "scope": "municipality",
+      "municipality": "46505",
+      "category": "trial",
+      "title": "暮らし体験住宅（鹿児島県屋久島町）",
+      "summary": "町内は公共交通機関もご利用できますが、車があると便利です。（鹿児島県屋久島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県屋久島町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.yakushima.kagoshima.jp/iju_teiju/sumu/1481.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47210-00",
+      "scope": "municipality",
+      "municipality": "47210",
+      "category": "housing",
+      "title": "住宅改修工事補助金制度（沖縄県糸満市）",
+      "summary": "「住宅改修工事補助金制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（沖縄県糸満市の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県糸満市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.itoman.lg.jp/life/2/6/37/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47301-00",
+      "scope": "municipality",
+      "municipality": "47301",
+      "category": "trial",
+      "title": "国頭村移住体験住宅（沖縄県国頭村）",
+      "summary": "「国頭村移住体験住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（沖縄県国頭村の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県国頭村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.kunigami.okinawa.jp/emigration/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47315-00",
+      "scope": "municipality",
+      "municipality": "47315",
+      "category": "trial",
+      "title": "[イベント]2025年7月2日（水）生LIVE配信～おきなわ移住セミナー「お試し移住を大研究！」（沖縄県伊江村）",
+      "summary": "今回のテ－マは「お試し移住体験」と「沖縄のお仕事」です。（沖縄県伊江村の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県伊江村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.iejima.org/document/2025062500013/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47325-00",
+      "scope": "municipality",
+      "municipality": "47325",
+      "category": "housing",
+      "title": "令和８年度第二種区域防音住宅空調機器稼働費補助金について（沖縄県嘉手納町）",
+      "summary": "対象世帯 以下の全ての条件を満たす世帯が補助金の支給対象となります。（沖縄県嘉手納町の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県嘉手納町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kadena.okinawa.jp/info/n9170.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47325-01",
+      "scope": "municipality",
+      "municipality": "47325",
+      "category": "housing",
+      "title": "令和８年度 住宅リフォーム支援事業補助金（沖縄県嘉手納町）",
+      "summary": "「令和８年度 住宅リフォーム支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（沖縄県嘉手納町の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県嘉手納町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kadena.okinawa.jp/life/kur7885.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47325-02",
+      "scope": "municipality",
+      "municipality": "47325",
+      "category": "moving",
+      "title": "嘉手納町定住促進事業 ≪奨励金について≫対象者へお知らせ（沖縄県嘉手納町）",
+      "summary": "「嘉手納町定住促進事業 ≪奨励金について≫対象者へお知らせ」の詳しい対象・金額・受付期間は公式ページで確認すること。（沖縄県嘉手納町の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県嘉手納町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kadena.okinawa.jp/life/kur8487.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47325-03",
+      "scope": "municipality",
+      "municipality": "47325",
+      "category": "moving",
+      "title": "定住促進 補助金の種類と相談窓口（沖縄県嘉手納町）",
+      "summary": "「定住促進 補助金の種類と相談窓口」の詳しい対象・金額・受付期間は公式ページで確認すること。（沖縄県嘉手納町の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県嘉手納町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kadena.okinawa.jp/life/kur8570.html",
       "verified_on": "2026-12-20"
     }
   ]
