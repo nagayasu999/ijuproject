@@ -47981,6 +47981,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-30205-00",
+      "scope": "municipality",
+      "municipality": "30205",
+      "category": "housing",
+      "title": "空き家仲介手数料補助金（和歌山県御坊市）",
+      "summary": "わかやま空き家バンクに登録された空き家の売買又は賃貸借契約に要する仲介手数料を支払った者に対して、予算の範囲内において補助金を交付します。 金額は「売買の場合 10万円（上限）」「賃貸の場合 5万円（上限）」とある。（和歌山県御坊市の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県御坊市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.gobo.lg.jp/sosiki/kikakuseisaku/kikaku/tanto/migration/8381.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-30206-00",
       "scope": "municipality",
       "municipality": "30206",
@@ -48411,6 +48425,35 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-30401-00",
+      "scope": "municipality",
+      "municipality": "30401",
+      "category": "moving",
+      "title": "白浜町移住希望者滞在費補助金（和歌山県白浜町）",
+      "summary": "白浜町日置川地域内への移住者の増加を図るため、地域内への移住を目的として住居及び仕事を探し、又は暮らしを体験する等の活動をおこなうために滞在する世帯に対して、予算の範囲内において滞在費の一部を補助します。（和歌山県白浜町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県白浜町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.shirahama.wakayama.jp/soshiki/hikigawa/sangyo/gyomu/ijyuusienjyouhou/3206.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30404-00",
+      "scope": "municipality",
+      "municipality": "30404",
+      "category": "housing",
+      "title": "上富田町紀州材活用住宅支援事業補助金（和歌山県上富田町）",
+      "summary": "林業・木材産業の活性化、住宅産業の振興及び移住・定住促進並びに空き家対策を目的とした補助制度です。（和歌山県上富田町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県上富田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kamitonda.lg.jp/soshiki/shinkou/nourinsuisan/ringyo/3836.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-30406-00",
       "scope": "municipality",
       "municipality": "30406",
@@ -48423,6 +48466,20 @@
         "single"
       ],
       "source_url": "https://www.town.susami.lg.jp/kurashi/09/2021093000041.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-30421-00",
+      "scope": "municipality",
+      "municipality": "30421",
+      "category": "housing",
+      "title": "那智勝浦町空き家改修支援事業補助金（和歌山県那智勝浦町）",
+      "summary": "「那智勝浦町空き家改修支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（和歌山県那智勝浦町の公式ページ（抜粋）の記載。最新の要件と受付状況は和歌山県那智勝浦町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nachikatsuura.wakayama.jp/Info/1401",
       "verified_on": "2026-12-20"
     },
     {
@@ -50929,6 +50986,49 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-34545-00",
+      "scope": "municipality",
+      "municipality": "34545",
+      "category": "housing",
+      "title": "空き家及び住宅改修補助金交付事業（広島県神石高原町）",
+      "summary": "18歳以上65歳未満の方で、新規転入者、新婚世帯、空き家バンク登録物件を購入又は賃貸借して転居予定の方が、自宅改修工事をする場合、50万円以上の改修工事費の1/2（上限50万円まで）を予算の範囲内で補助します。（広島県神石高原町の公式ページ（抜粋）の記載。最新の要件と受付状況は広島県神石高原町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.jinsekigun.jp/town/formation/mirai/01/jyutakushien/kaisyu/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-34545-01",
+      "scope": "municipality",
+      "municipality": "34545",
+      "category": "housing",
+      "title": "住宅取得促進奨励金交付事業（広島県神石高原町）",
+      "summary": "住宅を新築又は取得された方を対象に、5年間固定資産税額の1/2相当額を奨励金として支給します。（広島県神石高原町の公式ページ（抜粋）の記載。最新の要件と受付状況は広島県神石高原町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.jinsekigun.jp/town/formation/mirai/01/jyutakushien/syutoku/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-34545-02",
+      "scope": "municipality",
+      "municipality": "34545",
+      "category": "housing",
+      "title": "子育て応援住宅等取得支援事業（広島県神石高原町）",
+      "summary": "子育て世帯・新婚世帯・新規転入世帯、3世代同居・近居世帯が、町内に新たに住宅を取得（新築・購入）し居住する場合、最高150万円を予算の範囲内で助成します。 金額は「150万円を限度額とします。」とある。（広島県神石高原町の公式ページ（抜粋）の記載。最新の要件と受付状況は広島県神石高原町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.jinsekigun.jp/town/formation/mirai/01/jyutakushien/kenchiku/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-35201-00",
       "scope": "municipality",
       "municipality": "35201",
@@ -51161,6 +51261,50 @@
         "single"
       ],
       "source_url": "https://www.city.iwakuni.lg.jp/site/shienseido-jyoseikin/91705.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35210-00",
+      "scope": "municipality",
+      "municipality": "35210",
+      "category": "moving",
+      "title": "ひかり移住支援補助金（山口県光市）",
+      "summary": "東京圏から本市に移住した方のスムーズな移住を支援するため、以下のような対象者に対し補助金を交付します。（山口県光市の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県光市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.hikari.lg.jp/soshiki/7/kanko_1/ijyu_teijyu/ijushienshigoto/2480.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35210-01",
+      "scope": "municipality",
+      "municipality": "35210",
+      "category": "work",
+      "title": "ひかりテレワーク等移住支援補助金（県制度分）（山口県光市）",
+      "summary": "大都市圏から本市へ就業、創業、または、テレワークのために移住された方を支援するため、「ひかりテレワーク等移住支援補助金」により補助金を交付します。（山口県光市の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県光市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup",
+        "telework"
+      ],
+      "source_url": "https://www.city.hikari.lg.jp/soshiki/7/kanko_1/ijyu_teijyu/ijushienshigoto/13489.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-35210-02",
+      "scope": "municipality",
+      "municipality": "35210",
+      "category": "housing",
+      "title": "光においでよ！住まいる補助金事業（山口県光市）",
+      "summary": "光市では、そんな皆さんを応援するため、新築に係る経費を補助する「光においでよ！住まいる補助金事業」を展開しています。（山口県光市の公式ページ（抜粋）の記載。最新の要件と受付状況は山口県光市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hikari.lg.jp/soshiki/7/kanko_1/ijyu_teijyu/ijushienshigoto/15937.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -51937,6 +52081,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-36383-00",
+      "scope": "municipality",
+      "municipality": "36383",
+      "category": "work",
+      "title": "牟岐町創業促進補助金（徳島県牟岐町）",
+      "summary": "牟岐町の産業の振興及び活性化を図るため、牟岐町内で創業する者に対し、必要な経費の一部を補助する。 金額は「補助対象となる経費の2分の1以内、限度額30万円」とある。（徳島県牟岐町の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県牟岐町に確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.tokushima-mugi.lg.jp/doc/2026063000014/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-36388-00",
       "scope": "municipality",
       "municipality": "36388",
@@ -52118,6 +52276,80 @@
         "startup"
       ],
       "source_url": "https://iju.pref.tokushima.lg.jp/wp-content/themes/minde/pdf/iju_handbook.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37201-00",
+      "scope": "municipality",
+      "municipality": "37201",
+      "category": "trial",
+      "title": "高松市お試し移住促進事業補助金（香川県高松市）",
+      "summary": "県外から高松市への移住又は二地域居住を検討している方が、高松市での暮らしの体験や情報収集等を目的に一時滞在することを支援する制度です。 金額は「申請者及び同行者1名に対し、それぞれ1泊あたり2,000円に、連続する宿泊日数（最大7日）を乗じた額」とある。（香川県高松市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県高松市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/iju/iju_koryu/seido/otameshiiju.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37201-01",
+      "scope": "municipality",
+      "municipality": "37201",
+      "category": "moving",
+      "title": "高松市東京圏UJIターン移住支援補助金（香川県高松市）",
+      "summary": "イ 申請者を含む2人以上の世帯員が補助金の交付申請時において、同一世帯に属していること。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（香川県高松市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県高松市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/shinotorikumi/iju/iju_koryu/seido/ijushienkin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37201-02",
+      "scope": "municipality",
+      "municipality": "37201",
+      "category": "moving",
+      "title": "高松市テレワーク移住補助金（香川県高松市）",
+      "summary": "イ 申請者を含む2人以上の世帯員が補助金の交付の申請の日において、同一世帯に属していること。（香川県高松市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県高松市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "telework",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/iju/iju_koryu/seido/teleworkiju.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37201-03",
+      "scope": "municipality",
+      "municipality": "37201",
+      "category": "housing",
+      "title": "空き家改修補助事業（香川県高松市）",
+      "summary": "空き家の利活用と高松市内への移住の促進を図るため、「香川県空き家バンクサイト:かがわ住まいネット」（以下、「香川県空き家バンク」といいます）登録物件の改修工事に対し、補助金を交付します。 金額は「限度額:50万円」「※ 高松市立地適正化計画における居住誘導区域内の空き家に対する補助は限度額が60万円となります。」とある。（香川県高松市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県高松市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/sumai/akiya/kaishu_hojyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37201-04",
+      "scope": "municipality",
+      "municipality": "37201",
+      "category": "housing",
+      "title": "空き家家財道具処分補助事業（香川県高松市）",
+      "summary": "空き家の利活用と高松市内への移住の促進を図るため、「香川県空き家バンクサイト:かがわ住まいネット」（以下、「香川県空き家バンク」といいます）登録物件の家財道具の処分に対し、補助金を交付します。 金額は「限度額:10万円」とある。（香川県高松市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県高松市に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/sumai/akiya/kazaishobun_hojyo.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -52379,6 +52611,108 @@
         "single"
       ],
       "source_url": "https://www.higashikagawa.jp/hojokin_joseikin/sumai/2836.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37208-00",
+      "scope": "municipality",
+      "municipality": "37208",
+      "category": "housing",
+      "title": "空き家バンク物件のリフォーム補助金（香川県三豊市）",
+      "summary": "公式ページには「上限100万円」とある。対象と受付期間は公式ページで確認すること。（香川県三豊市の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県三豊市に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.mitoyo.lg.jp/mitoyo_kurashitecho/shien/7701.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37322-00",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "housing",
+      "title": "土庄町移住定住促進賃貸住宅家賃等補助金（香川県土庄町）",
+      "summary": "令和8年度から各年度の補助対象期間が次のとおり変更になりました。 金額は「2分の1に相当する額で、月額上限20,000円を補助。」「2分の1に相当する額で、上限60,000円を補助。」とある。（香川県土庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県土庄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kikaku/2/2/281.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37322-01",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "trial",
+      "title": "島ぐらし体験支援補助金（香川県土庄町）",
+      "summary": "この補助金は、土庄町への移住・定住の促進を図ることを目的に、移住希望者が「島ぐらし体験」を行った際の宿泊費用及び交通費の一部を補助する制度です。 金額は「（6,000円に補助対象者の人数及び宿泊日数を乗じた額が上限）」「1泊10,000円の宿泊費で2泊した場合の補助額」とある。（香川県土庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県土庄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kikaku/2/2/4086.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37322-02",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "housing",
+      "title": "空き家利活用促進等補助金（住居用）（香川県土庄町）",
+      "summary": "空き家バンク物件利用者で、土庄町内に住民票を移して2年を経過していない者であること（補助金交付申請日において、物件の契約締結日から2年以内の方）。 金額は「50万円を超える額の2分の1」「（補助限度額100万円）（※算出した額の1,000 円未満は切り捨てになります）」とある。（香川県土庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県土庄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kikaku/2/akiyabanku/1448.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37322-03",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "housing",
+      "title": "空き家利活用促進等補助金（事業所用）（香川県土庄町）",
+      "summary": "当該補助事業により改修工事を行った空き家（以下「対象住宅」という）を補助金の交付を受けた日から起算して3年以内に取り壊し、又は空き家バンク を通じないで売却したとき。 金額は「400万円を限度」とある。（香川県土庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県土庄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tonosho.kagawa.jp/gyosei/iju/akiyabanku2/2394.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37322-04",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "housing",
+      "title": "若者世代のUターン者と同居する際のリフォーム費用の一部を補助します（土庄町Uターン者同居リフォーム支援事業補助金）（香川県土庄町）",
+      "summary": "若者世代のUターンを促進するとともに、世代間で互いに支え合いながら、子どもを安心して生み育てられ、高齢者が健康で快適に暮らせる住環境の充実を図り、定住人口の増加及び地域コミュニティの活性化を目的として、Uターン者が町内に居住する親族と同居するため、現住宅をリフォームする際の費用の一部を補助します。 金額は「を補助し、100万円を補助限度額とします。」「Uターン者の家族世帯員がいる場合、Uターン者を除いた世帯員1人につき、補助限度額20万円を加算します。」とある。（香川県土庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県土庄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.tonosho.kagawa.jp/gyosei/iju/ijyukurasi/3031.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-37322-05",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "housing",
+      "title": "若者世代の住宅取得に対して支援します（土庄町若者住宅取得支援事業補助金）（香川県土庄町）",
+      "summary": "土庄町への定住を促進し、地域の活性化を図ることを目的として、40歳未満の若者世代の住宅取得に対して、その費用の一部を補助します。 金額は「補助対象経費の10%で、100万円を補助限度額とします。」「ただし、次の補助金額加算要件のいずれかに該当する場合は、それぞれ補助金額を加算し、200万円を補助限度額とします。」とある。（香川県土庄町の公式ページ（抜粋）の記載。最新の要件と受付状況は香川県土庄町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.tonosho.kagawa.jp/gyosei/iju/ijyukurasi/3030.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -53024,6 +53358,35 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-38215-00",
+      "scope": "municipality",
+      "municipality": "38215",
+      "category": "moving",
+      "title": "東温市への移住視察を検討している方必見！宿泊費・交通費を補助します（愛媛県東温市）",
+      "summary": "東温市への移住を考えている県外在住者が、移住後の生活を現実的にイメージするため、東温市内の宿泊施設に1泊以上滞在して、東温市の移住視察を行う場合、交通費や宿泊費、東温市内移動費を助成する「とうおん移住視察宿泊費・交通費応援補助金」を支給します。（愛媛県東温市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛媛県東温市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.toon.ehime.jp/soshiki/13/29019.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38215-01",
+      "scope": "municipality",
+      "municipality": "38215",
+      "category": "housing",
+      "title": "東温市空き家等活用定住支援事業補助金を活用しませんか（愛媛県東温市）",
+      "summary": "東温市では、空き家の有効活用のため、東温市空き家バンク又は愛媛県空き家バンクに登録されている物件に限り、改修に係る費用や建て替えに係る解体費の補助を行っています。（愛媛県東温市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛媛県東温市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.toon.ehime.jp/soshiki/17/6668.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-38356-00",
       "scope": "municipality",
       "municipality": "38356",
@@ -53066,6 +53429,20 @@
         "household"
       ],
       "source_url": "https://www.kumakogen.jp/site/iju/23691.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38401-00",
+      "scope": "municipality",
+      "municipality": "38401",
+      "category": "housing",
+      "title": "移住者住宅改修事業費補助金制度（愛媛県松前町）",
+      "summary": "空家等を有効活用するため、移住者が空家等を改修し、居住する場合に補助金を交付します。 金額は「空家等の改修・・・上限100万円」「家財道具の搬出など・・・上限20万円」とある。（愛媛県松前町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛媛県松前町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.masaki.ehime.jp/soshiki/2/akiya.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -53155,6 +53532,34 @@
         "single"
       ],
       "source_url": "https://www.town.ikata.ehime.jp/soshiki/23/17654.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38484-00",
+      "scope": "municipality",
+      "municipality": "38484",
+      "category": "housing",
+      "title": "住宅・空き家関連補助金 一覧（愛媛県松野町）",
+      "summary": "「住宅・空き家関連補助金 一覧」の詳しい対象・金額・受付期間は公式ページで確認すること。（愛媛県松野町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛媛県松野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.matsuno.ehime.jp/soshiki/3/10109.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-38484-01",
+      "scope": "municipality",
+      "municipality": "38484",
+      "category": "housing",
+      "title": "松野町住宅リフォーム補助金（愛媛県松野町）",
+      "summary": "松野町では、住環境整備の推進と地域活性化を促進するため、平成27年より住宅リフォームを行う方への補助制度を実施してまいりました。 金額は「最高 200,000円 補助率 対象経費の1/10」「最高 500,000円 補助率 対象経費の1/4」とある。（愛媛県松野町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛媛県松野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.matsuno.ehime.jp/soshiki/3/9635.html",
       "verified_on": "2026-12-20"
     },
     {
