@@ -53592,6 +53592,48 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-39202-00",
+      "scope": "municipality",
+      "municipality": "39202",
+      "category": "housing",
+      "title": "室戸市空き家改修費補助金等（高知県室戸市）",
+      "summary": "室戸市空き家改修費補助金は室戸市空き家バンクに登録し、移住者の場合は10年以上。 金額は「補助率:10/10 最高240.0万円まで」「補助率:1/2 最高10万円まで」とある。（高知県室戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県室戸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.muroto.kochi.jp/pages/page0021.php",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39202-01",
+      "scope": "municipality",
+      "municipality": "39202",
+      "category": "housing",
+      "title": "室戸市内に民間賃貸住宅を建設する費用を補助します（高知県室戸市）",
+      "summary": "室戸市では、良好な民間賃貸住宅の供給を促進することにより、本市における移住・定住人口の増加を図ることを目的に、民間事業者が実施する賃貸を目的とした住宅の整備に要する経費を、予算の範囲内で補助します。（高知県室戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県室戸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.muroto.kochi.jp/pages/page3365.php",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39202-02",
+      "scope": "municipality",
+      "municipality": "39202",
+      "category": "work",
+      "title": "室戸市で創業を目指す方へ〜室戸市創業支援事業費補助金のご案内〜（高知県室戸市）",
+      "summary": "室戸市内における創業及び第二創業を促進し、市の産業及び経済の活性化を図ることを目的として、本市で創業等をされる方に対し、創業等に要する経費について、予算の範囲内で補助金を交付します。（高知県室戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県室戸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.muroto.kochi.jp/pages/page2922.php",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-39203-00",
       "scope": "municipality",
       "municipality": "39203",
@@ -53668,6 +53710,50 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-39205-00",
+      "scope": "municipality",
+      "municipality": "39205",
+      "category": "moving",
+      "title": "移住支援補助金（高知県土佐市）",
+      "summary": "「移住支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5161",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39205-01",
+      "scope": "municipality",
+      "municipality": "39205",
+      "category": "housing",
+      "title": "土佐市移住希望者等空き家活用費補助金（高知県土佐市）",
+      "summary": "「土佐市移住希望者等空き家活用費補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5156",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39205-02",
+      "scope": "municipality",
+      "municipality": "39205",
+      "category": "housing",
+      "title": "土佐市子育て世帯移住促進家賃支援事業補助金（高知県土佐市）",
+      "summary": "「土佐市子育て世帯移住促進家賃支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県土佐市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県土佐市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5154",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-39206-00",
       "scope": "municipality",
       "municipality": "39206",
@@ -53724,6 +53810,50 @@
         "household"
       ],
       "source_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=5642",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39208-00",
+      "scope": "municipality",
+      "municipality": "39208",
+      "category": "moving",
+      "title": "宿毛市移住応援事業費補助金（高知県宿毛市）",
+      "summary": "移住者や移住希望者が暮らそうとする個人所有の住宅改修等の費用、および引越費用の一部を補助します。 金額は「【補助上限額:25万円、個人負担1/2】」「※世帯員に40歳未満の者が同居の場合は上限75万円」とある。（高知県宿毛市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県宿毛市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.sukumo.kochi.jp/docs-05/46499.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39208-01",
+      "scope": "municipality",
+      "municipality": "39208",
+      "category": "housing",
+      "title": "宿毛市空き家活用事業費補助金（高知県宿毛市）",
+      "summary": "補助することで、宿毛市への移住及び定住を促進することを目的とした補助金になります。 金額は「空き家改修に要する金額の5分の4以内とし、1,857,000円を上限とする。」とある。（高知県宿毛市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県宿毛市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.sukumo.kochi.jp/docs-05/41776.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39208-02",
+      "scope": "municipality",
+      "municipality": "39208",
+      "category": "trial",
+      "title": "移住者向けお試し住宅（高知県宿毛市）",
+      "summary": "「移住者向けお試し住宅」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県宿毛市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県宿毛市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.sukumo.kochi.jp/docs-05/p040306.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -53948,6 +54078,79 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-39304-00",
+      "scope": "municipality",
+      "municipality": "39304",
+      "category": "trial",
+      "title": "安田町のお試し滞在施設等を利用した移住活動を行う方への支援策（高知県安田町）",
+      "summary": "安田町への移住・定住促進を目的に、高知県外に居住する移住希望者に対し、安田町を訪れ移住活動を行う際に必要となる居住地から安田町までの交通費の一部を支援します。 金額は「補助限度額:1人あたり5万円（※世帯上限15万円）」とある。（高知県安田町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県安田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.yasuda.kochi.jp/life/dtl.php?hdnKey=1904",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39304-01",
+      "scope": "municipality",
+      "municipality": "39304",
+      "category": "work",
+      "title": "起業・事業承継を行った移住者の方に事業継続のための奨励金を交付します（高知県安田町）",
+      "summary": "本町への移住促進及び地域経済の持続的な発展を図ることを目的に、本町へ移住し、起業等又は事業承継を行う者に対して、予算の範囲内で事業継続のための奨励金を交付します。（高知県安田町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県安田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.yasuda.kochi.jp/life/dtl.php?hdnKey=1890",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39304-02",
+      "scope": "municipality",
+      "municipality": "39304",
+      "category": "housing",
+      "title": "移住・定住のための住まいの確保に対して奨励金（高知県安田町）",
+      "summary": "本町への移住及び定住を促進し、人口維持・増加を図るため、新築住宅や中古住宅の取得、親世帯と同居するためのリフォーム等を実施する若者・子育て世帯等に対して、予算の範囲内で奨励金を交付します。 金額は「上記「1 住居確保支援」の項目について申請する者で、以下に該当する場合は、それぞれ500千円を奨励金額に加算する」とある。（高知県安田町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県安田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yasuda.kochi.jp/life/dtl.php?hdnKey=1894",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39305-00",
+      "scope": "municipality",
+      "municipality": "39305",
+      "category": "moving",
+      "title": "北川村若者定住促進補助金（高知県北川村）",
+      "summary": "北川村内に40歳以下の夫婦が新たな住宅を新築、もしくは村内に所有する住宅を定住を目的として増築・改修する費用について補助を行う。 金額は「住宅新築費:上限7,000千円（交付対象経費の総額の1/3以内）」「住宅増築・改修費:上限4,000千円（交付対象経費の総額の1/3以内）（下限:30万円）」とある。（高知県北川村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県北川村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.kitagawamura.jp/life/dtl.php?hdnKey=1878",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39305-01",
+      "scope": "municipality",
+      "municipality": "39305",
+      "category": "housing",
+      "title": "北川村空き家バンクに登録して『空き家改修費等補助金』で 空き家を活用しませんか？（高知県北川村）",
+      "summary": "空き家を改修して北川村に定住しようとする移住者などに対して、その改修及び家財道具等の処分に要する費用の一部を補助することにより、空き家の有効活用を図るとともに、移住促進を目的としています。 金額は「補助限度額2,700,000円（補助率10/10以内）」「補助限度額100,000円（補助率1/2以内）」とある。（高知県北川村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県北川村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.kitagawamura.jp/life/dtl.php?hdnKey=1422",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-39306-00",
       "scope": "municipality",
       "municipality": "39306",
@@ -53989,6 +54192,35 @@
         "household"
       ],
       "source_url": "https://www.vill.geisei.kochi.jp/pages/m001739.php",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39341-00",
+      "scope": "municipality",
+      "municipality": "39341",
+      "category": "housing",
+      "title": "空き家活用補助事業（高知県本山町）",
+      "summary": "空き家の所有者、その所有者から空き家を借り受ける個人又はNPO法人等が住宅確保要支援者の居住に使用する住居として活用するために行う改修設計、改修工事などに係る費用を補助します。 金額は「空き家改修費:2,700千円、耐震改修費:1,650千円を上限に補助します。」とある。（高知県本山町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県本山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.motoyama.kochi.jp/soshikikarasagasu/kensetsuka/809.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39341-01",
+      "scope": "municipality",
+      "municipality": "39341",
+      "category": "trial",
+      "title": "本山町お試し滞在住宅（高知県本山町）",
+      "summary": "本山町では、本町への移住・定住を促進し、人口の増加による町の活性化を図るため、移住希望者の生活体験及び移住準備に供する施設として、お試し滞在施設を設置しています。（高知県本山町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県本山町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.motoyama.kochi.jp/soshikikarasagasu/seisakukikakuka/iju_teiju/2596.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -54124,6 +54356,22 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-39386-00",
+      "scope": "municipality",
+      "municipality": "39386",
+      "category": "moving",
+      "title": "いの町結婚新生活応援事業補助金（高知県いの町）",
+      "summary": "補助対象経費である新居の住宅費、引越費用、リフォーム費用を合わせて、。 金額は「29歳以下の新婚世帯上限60万円」「上記以外の新婚世帯上限30万円」とある。（高知県いの町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県いの町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.ino.kochi.jp/chosei/chouseijoho/5417/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-39387-00",
       "scope": "municipality",
       "municipality": "39387",
@@ -54240,6 +54488,106 @@
         "single"
       ],
       "source_url": "https://www.town.ochi.kochi.jp/ijyu/otamesi",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39410-00",
+      "scope": "municipality",
+      "municipality": "39410",
+      "category": "housing",
+      "title": "日高村移住希望者等住宅改修費補助金（高知県日高村）",
+      "summary": "補助事業終了後10 年間は移住者及び地域活性に資する居住用住宅とすること。（高知県日高村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県日高村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.hidaka.kochi.jp/kurashi/child_category_free_page.cgi?SITE_ID=1&CATEGORY_ID=3&CATEGORY_ID2=13&CATEGORY_ID3=1&CATEGORY_ID4=5&FREE_PAGE_ID=473",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39410-01",
+      "scope": "municipality",
+      "municipality": "39410",
+      "category": "childcare",
+      "title": "日高村子育て世帯等移住・定住促進事業奨励金（高知県日高村）",
+      "summary": "移住又は定住の目的をもって住宅を購入し、当該住宅に居住する者に対して、予算の範囲内で奨励金を交付します。（高知県日高村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県日高村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.hidaka.kochi.jp/kurashi/child_category_free_page.cgi?SITE_ID=1&CATEGORY_ID=3&CATEGORY_ID2=13&CATEGORY_ID3=1&CATEGORY_ID4=5&FREE_PAGE_ID=807",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39410-02",
+      "scope": "municipality",
+      "municipality": "39410",
+      "category": "moving",
+      "title": "日高村Uターン引越補助金（高知県日高村）",
+      "summary": "Uターン者の経済的負担を軽減するとともに、村出身者等の移住及び定住促進を図るため、下記のとおりUターンをする際の引っ越し荷物の運搬に要する経費に対し補助金を交付します。 金額は「引越業者等及び運送業者に支払った費用に対し、2分の1を乗じて得た額（上限額10万円）」とある。（高知県日高村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県日高村に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.vill.hidaka.kochi.jp/kurashi/child_category_free_page.cgi?SITE_ID=1&CATEGORY_ID=3&CATEGORY_ID2=13&CATEGORY_ID3=1&CATEGORY_ID4=5&FREE_PAGE_ID=669",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39410-03",
+      "scope": "municipality",
+      "municipality": "39410",
+      "category": "housing",
+      "title": "スマイルひだか住宅建築促進補助金（高知県日高村）",
+      "summary": "「スマイルひだか住宅建築促進補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（高知県日高村の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県日高村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.hidaka.kochi.jp/kurashi/child_category_free_page.cgi?SITE_ID=1&CATEGORY_ID=3&CATEGORY_ID2=13&CATEGORY_ID3=1&CATEGORY_ID4=1&FREE_PAGE_ID=17",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39411-00",
+      "scope": "municipality",
+      "municipality": "39411",
+      "category": "moving",
+      "title": "津野町UIターン引越し支援事業費補助金（高知県津野町）",
+      "summary": "津野町では、移住定住の促進を図るため、移住者（UIターン）が引越しのために要した費用に対して、補助金を交付しています。 金額は「補助金上限額 10万円（1,000円未満は切り捨て）」とある。（高知県津野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県津野町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://town.kochi-tsuno.lg.jp/section/post_7362",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39411-01",
+      "scope": "municipality",
+      "municipality": "39411",
+      "category": "housing",
+      "title": "津野町空き家改修等支援事業費補助金（高知県津野町）",
+      "summary": "津野町の空き家を移住者や子育て世帯、新婚世帯が居住するための住宅へ改修するにあたり、工事等に要する費用に対し、補助金を交付します。（高知県津野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県津野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://town.kochi-tsuno.lg.jp/section/post_8082?a8=-_VYE_Q1r4oTMcVX5I9BPcPBPJDio1VyyI9cBDKy5yZ1r4VlL5V1A59dA4MBeB3vqyf5KOVHq_VYhs00000024633001",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-39411-02",
+      "scope": "municipality",
+      "municipality": "39411",
+      "category": "housing",
+      "title": "津野町民間賃貸住宅建設補助金（高知県津野町）",
+      "summary": "良好な民間賃貸住宅の供給を促進し、津野町の定住人口の増加を図るため、民間事業者が実施する居住を目的とした賃貸住宅の整備を支援します。（高知県津野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県津野町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://town.kochi-tsuno.lg.jp/section/post_9413",
       "verified_on": "2026-12-20"
     },
     {
@@ -54494,6 +54842,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-40206-00",
+      "scope": "municipality",
+      "municipality": "40206",
+      "category": "housing",
+      "title": "田川市住宅リフォーム工事補助金制度（福岡県田川市）",
+      "summary": "「田川市住宅リフォーム工事補助金制度」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県田川市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県田川市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.joho.tagawa.fukuoka.jp/ijuu/kiji0032215/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-40207-00",
       "scope": "municipality",
       "municipality": "40207",
@@ -54698,6 +55060,20 @@
         "household"
       ],
       "source_url": "https://www.city.nakama.lg.jp/life/sub/8/4/24/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40216-00",
+      "scope": "municipality",
+      "municipality": "40216",
+      "category": "housing",
+      "title": "小郡市空き家バンク補助金（福岡県小郡市）",
+      "summary": "空き家バンク登録物件の流通を促進することにより、管理不全な空き家等の発生及び増加を抑制すること並びに管理不全な空き家等の状況を改善することを目的として、補助金を交付する制度です。 金額は「200,000円を上限」とある。（福岡県小郡市の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県小郡市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ogori.fukuoka.jp/akiya/226",
       "verified_on": "2026-12-20"
     },
     {
@@ -55195,6 +55571,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-40401-00",
+      "scope": "municipality",
+      "municipality": "40401",
+      "category": "housing",
+      "title": "小竹町移住者住宅取得補助金（福岡県小竹町）",
+      "summary": "「小竹町移住者住宅取得補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県小竹町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県小竹町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=2213&bk=slist",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-40402-00",
       "scope": "municipality",
       "municipality": "40402",
@@ -55251,6 +55641,64 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-40448-00",
+      "scope": "municipality",
+      "municipality": "40448",
+      "category": "childcare",
+      "title": "東峰村移住・定住支援金について（若年層・子育て世帯向け）（福岡県東峰村）",
+      "summary": "東峰村では、移住・定住の促進及び中小企業等における人手不足の解消のため、令和4年1月1日より東峰村に移住した若年層・子育て世帯に対し、東峰村移住・定住支援金を交付する制度を制定しています。（福岡県東峰村の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県東峰村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://vill.toho-info.com/10000/10600/10603/post-744.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40448-01",
+      "scope": "municipality",
+      "municipality": "40448",
+      "category": "childcare",
+      "title": "助成制度（移住支援事業）（福岡県東峰村）",
+      "summary": "東峰村で暮らすためのさまざまな支援を用意しています。 金額は「学生の方・求職中のかた:上限5万円」「就労されている方:上限2万5千円」とある。（福岡県東峰村の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県東峰村に確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://vill.toho-info.com/iju/move/support/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40448-02",
+      "scope": "municipality",
+      "municipality": "40448",
+      "category": "moving",
+      "title": "東峰村移住・定住支援金（福岡県東峰村）",
+      "summary": "東峰村では、第2 期東峰村まち・ひと・しごと創生総合戦略に基づき、移住・定住の促進及び中小企業等における人手不足の解消のため、令和4 年1 月1日より東峰村に移住した若年層に対し、東峰村移住・定住支援金を交付する制度を新たに制定しました。（福岡県東峰村の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県東峰村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://vill.toho-info.com/iju/move/post-8.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40448-03",
+      "scope": "municipality",
+      "municipality": "40448",
+      "category": "housing",
+      "title": "空き家改修補助金（福岡県東峰村）",
+      "summary": "空き家を有効活用し定住促進を図るため、空き家バンク事業に登録された物件の改修費用を助成します。 金額は「改修に要した経費の2分の1以内（上限 50万円）」とある。（福岡県東峰村の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県東峰村に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://vill.toho-info.com/iju/move/support/post-22.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-40503-00",
       "scope": "municipality",
       "municipality": "40503",
@@ -55290,6 +55738,21 @@
         "household"
       ],
       "source_url": "https://www.town.ooki.lg.jp/kurashi/1/8530.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40544-00",
+      "scope": "municipality",
+      "municipality": "40544",
+      "category": "trial",
+      "title": "お試し居住事業（福岡県広川町）",
+      "summary": "町外に住んでいて、広川町への移住を検討している人が、広川町での日常生活を体験できる取組みです。（福岡県広川町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県広川町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.hirokawa.fukuoka.jp/iju/sumu/3/6170.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -55350,6 +55813,63 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-40604-00",
+      "scope": "municipality",
+      "municipality": "40604",
+      "category": "housing",
+      "title": "移住者住宅補助事業（福岡県糸田町）",
+      "summary": "糸田町外から糸田町内への移住を目的に住宅を購入又は新たに住宅を建築し居住しようとする世帯向けに、土地の購入・住宅の解体、購入、建築、リフォーム等に係る費用の一部を補助する制度です。 金額は「土地の購入・住宅の解体、購入、建築、リフォーム等に係る費用の半額（上限50万円）。」「町内業者による住宅建築、解体、リフォームの場合は上限60万円。」とある。（福岡県糸田町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県糸田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.itoda.lg.jp/administration/project/page_00373_00676_01306.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40604-01",
+      "scope": "municipality",
+      "municipality": "40604",
+      "category": "housing",
+      "title": "糸田町三世代同居住宅支援補助金（福岡県糸田町）",
+      "summary": "三世代家族の形成及び本町への定住促進の実現に向け、三世代同居を目的とした住宅の新築、改修、購入等に要する費用の一部を補助します。（福岡県糸田町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県糸田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.itoda.lg.jp/residents/living/households/page_00452.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40604-02",
+      "scope": "municipality",
+      "municipality": "40604",
+      "category": "housing",
+      "title": "糸田町空き家等バンク活用事業助成金（福岡県糸田町）",
+      "summary": "糸田町空き家等バンクを利用して空き家を提供する者、および購入又は貸借して居住する者を支援することにより、糸田町空き家バンクの利用の活性化を図り、良好な空き家の市場への流通促進並びに空き家を活用した本町への移住及び定住を促進します。 金額は「空き家バンクを活用し、売買または貸借契約を締結した双方に、奨励金として各5万円を助成。」「空き家バンクを活用した買主等が、町内事業者により家屋（敷地内工作物を含む）の改修等を実施した場合、その費用に対し50万円を限度に助成。」とある。（福岡県糸田町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県糸田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.itoda.lg.jp/news/detail/876/year:2022/back:1",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40605-00",
+      "scope": "municipality",
+      "municipality": "40605",
+      "category": "trial",
+      "title": "お試し移住（福岡県川崎町）",
+      "summary": "「お試し移住」の詳しい対象・金額・受付期間は公式ページで確認すること。（福岡県川崎町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県川崎町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town-kawasaki.com/kawasakinosaki/ijyu/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-40610-00",
       "scope": "municipality",
       "municipality": "40610",
@@ -55361,6 +55881,35 @@
         "farming"
       ],
       "source_url": "http://www.town.fukuchi.lg.jp/soudan/1886.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40621-00",
+      "scope": "municipality",
+      "municipality": "40621",
+      "category": "moving",
+      "title": "苅田町移住検討下見補助金（福岡県苅田町）",
+      "summary": "苅田町では、東京圏（※1）、名古屋圏（※2）又は大阪圏（※3）から苅田町への移住を検討している方に対し、現地の生活環境などの下見に要する経費を補助することにより、移住に向けた現地下見に伴う経済的負担の軽減を図る目的から「苅田町移住検討下見補助金」制度を開始しました。 金額は「日帰りコース（平日限定）はレンタカー代を最大10,000円、宿泊コースはレンタカー代と宿泊費の合算で最大で27,000円」「1日あたり10,000円を上限」とある。（福岡県苅田町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県苅田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kanda.lg.jp/page/18462.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-40621-01",
+      "scope": "municipality",
+      "municipality": "40621",
+      "category": "housing",
+      "title": "空き家改修等補助金（福岡県苅田町）",
+      "summary": "東京圏（埼玉県・千葉県・東京都・神奈川県）からの移住者の方が、苅田町空家バンクに登録された空き家を購入して、リフォーム工事または建替えのための解体工事を行う場合に、工事に要した費用の一部を補助します。 金額は「リフォーム工事 対象経費の50%（上限100万円）」「解体工事 対象経費の50%（上限150万円）」とある。（福岡県苅田町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県苅田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kanda.lg.jp/page/16857.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -55669,6 +56218,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-41208-00",
+      "scope": "municipality",
+      "municipality": "41208",
+      "category": "housing",
+      "title": "過疎地域（芦刈町）空き家改修費助成補助金（佐賀県小城市）",
+      "summary": "公式ページには「補助対象事業費に2分の1を乗じて得た額とし、150万円を限度とする。」とある。対象と受付期間は公式ページで確認すること。（佐賀県小城市の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県小城市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ogi.lg.jp/main/39364.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-41209-00",
       "scope": "municipality",
       "municipality": "41209",
@@ -55754,6 +56317,35 @@
         "household"
       ],
       "source_url": "https://www.city.kanzaki.saga.jp/main/10073.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41327-00",
+      "scope": "municipality",
+      "municipality": "41327",
+      "category": "moving",
+      "title": "吉野ヶ里町定住奨励金（佐賀県吉野ヶ里町）",
+      "summary": "定住奨励金制度の対象となる方は「定住促進住宅ローン」をご利用できます。 金額は「基本額 自己の居住用の住宅用地の取得に要した額（上限5万円）」とある。（佐賀県吉野ヶ里町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県吉野ヶ里町に確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.yoshinogari.lg.jp/lifeinfo/soshiki/kikaku_chosei/machidukuri/ijyu_teijyu/1824.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-41327-01",
+      "scope": "municipality",
+      "municipality": "41327",
+      "category": "housing",
+      "title": "空家バンク登録者向け補助制度（佐賀県吉野ヶ里町）",
+      "summary": "吉野ヶ里町の空家バンクに空家を登録される方に補助金を交付します。 金額は「4/5（上限15万円）」「4/5（上限10万円）」とある。（佐賀県吉野ヶ里町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県吉野ヶ里町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yoshinogari.lg.jp/lifeinfo/soshiki/kankyo/1/1/1_1/hojokin/1189.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -56090,6 +56682,36 @@
         "household"
       ],
       "source_url": "https://www.city.nagasaki.lg.jp/page/1816.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42202-00",
+      "scope": "municipality",
+      "municipality": "42202",
+      "category": "housing",
+      "title": "子育て世帯の中古住宅購入費への補助事業（長崎県佐世保市）",
+      "summary": "中古住宅の流通促進や持続可能な市民生活の確保、子育て世帯の住環境の向上を目的として、子育て世帯が、居住誘導区域内の中古住宅を取得して居住する場合に取得費用の一部を補助します。 金額は「（税抜）の5分の1（最大40万円）」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（長崎県佐世保市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県佐世保市に確認すること）",
+      "max_amount_yen": 400000,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.city.sasebo.lg.jp/tosiseibi/jyutak/3sedaidoukyokinkyo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42202-02",
+      "scope": "municipality",
+      "municipality": "42202",
+      "category": "trial",
+      "title": "させぼ暮らしを体験してみませんか。〜移住お試し住宅〜（長崎県佐世保市）",
+      "summary": "公式ページの記載では、対象者は長崎県外から佐世保市への移住を検討されている方 2.入居期間 2日以上60日以内...、利用料は無料。詳しい要件は公式ページで確認すること。（長崎県佐世保市の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県佐世保市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.sasebo.lg.jp/tiikimirai/wakamono/ijuuootamesijuutaku.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -56496,6 +57118,48 @@
         "household"
       ],
       "source_url": "https://www.town.hasami.lg.jp/kiji0031117/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42383-00",
+      "scope": "municipality",
+      "municipality": "42383",
+      "category": "housing",
+      "title": "小値賀町空き家活用移住促進事業補助金（長崎県小値賀町）",
+      "summary": "小値賀町では、空き家の有効活用によって移住者用住宅を確保し、移住希望者の町内への移住促進を図るため、小値賀町への移住定住を目的とした空き家の改修に要する経費に対して、予算の範囲内において、小値賀町空き家活用移住促進事業補助金を交付しています。（長崎県小値賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県小値賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ojika.lg.jp/soshiki/kensetu/1/hozyo_kensetsuka/1355.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42383-01",
+      "scope": "municipality",
+      "municipality": "42383",
+      "category": "housing",
+      "title": "小値賀町空き家改修事業補助金（長崎県小値賀町）",
+      "summary": "本町では、小値賀町への定住を促進するとともに空き家の有効利用を図るため、小値賀町への定住を目的とした空き家改修の費用に対し、予算の範囲内で小値賀町空き家改修事業補助金を交付しています。（長崎県小値賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県小値賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ojika.lg.jp/soshiki/kensetu/1/hozyo_kensetsuka/1356.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-42383-02",
+      "scope": "municipality",
+      "municipality": "42383",
+      "category": "housing",
+      "title": "小値賀町民間賃貸住宅建設助成事業補助金（長崎県小値賀町）",
+      "summary": "本町では、今年度より民間賃貸住宅の供給を促進し、住環境の向上と移住・定住人口の確保及び地域経済の活性化を図るために、小値賀町内に賃貸住宅を建設する個人及び法人に対して、建設費用の一部を助成することとしています。（長崎県小値賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県小値賀町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ojika.lg.jp/soshiki/kensetu/1/hozyo_kensetsuka/1357.html",
       "verified_on": "2026-12-20"
     },
     {
