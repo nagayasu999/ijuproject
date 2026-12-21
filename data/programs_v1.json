@@ -44782,6 +44782,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-23217-00",
+      "scope": "municipality",
+      "municipality": "23217",
+      "category": "work",
+      "title": "就業者等移住支援補助金（愛知県江南市）",
+      "summary": "以下に同じ）から市内へ移住した方に対して移住支援補助金を支給します。（愛知県江南市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県江南市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change"
+      ],
+      "source_url": "https://www.city.konan.lg.jp/jigyou/shoukou/1005754/1012924.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-23219-00",
       "scope": "municipality",
       "municipality": "23219",
@@ -44866,6 +44880,20 @@
         "household"
       ],
       "source_url": "https://www.city.obu.aichi.jp/kurashi/hojyokin/jyutaku/1030474.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-23227-00",
+      "scope": "municipality",
+      "municipality": "23227",
+      "category": "work",
+      "title": "高浜市移住定住就業支援事業補助金（愛知県高浜市）",
+      "summary": "「移住支援金対象」のマークが付いている求人が、移住支援金対象求人となります。（愛知県高浜市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県高浜市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change"
+      ],
+      "source_url": "https://www.city.takahama.lg.jp/soshiki/keizai/12790.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -45084,6 +45112,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-23441-00",
+      "scope": "municipality",
+      "municipality": "23441",
+      "category": "work",
+      "title": "創業チャレンジ支援補助金（愛知県阿久比町）",
+      "summary": "阿久比町で創業して事業所を開設しようとする個人及び新たな取り組みにチャレンジする創業後5年以内の事業者に対し、初期投資費用の一部を補助することにより、地域経済の活性化、雇用創出ならびに産業振興に資することを目的として、阿久比町創業チャレンジ支援補助金を交付します。 金額は「2分の1以内とし、50万円を上限とします。」とある。（愛知県阿久比町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県阿久比町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.agui.lg.jp/0000008333.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-23442-00",
       "scope": "municipality",
       "municipality": "23442",
@@ -45124,6 +45166,78 @@
         "household"
       ],
       "source_url": "https://www.town.aichi-mihama.lg.jp/kurashi-tetsuzuki/zumai/hojokin-joseikin/1487.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-23447-00",
+      "scope": "municipality",
+      "municipality": "23447",
+      "category": "work",
+      "title": "武豊町創業支援補助金（愛知県武豊町）",
+      "summary": "商工業の振興、地域経済の活性化及び雇用の確保を図るため、中小企業者等が行う創業に必要な初期投資に対して交付する補助金です。 金額は「※1月あたりの上限額5万円」とある。（愛知県武豊町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県武豊町に確認すること）",
+      "max_amount_yen": 50000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.taketoyo.lg.jp/kurashi/1001508/1001593/1004805.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-23501-00",
+      "scope": "municipality",
+      "municipality": "23501",
+      "category": "moving",
+      "title": "移住等支援補助金（愛知県幸田町）",
+      "summary": "幸田町への移住・定住の促進及び中小企業等における人手不足の解消に資するため、東京圏（埼玉県、千葉県、東京都、神奈川県）から幸田町に移住して就業又は起業等しようとするものが、要件を満たす場合に、補助金を支給します。（愛知県幸田町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県幸田町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.kota.lg.jp/soshiki/13/25626.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-23561-00",
+      "scope": "municipality",
+      "municipality": "23561",
+      "category": "housing",
+      "title": "設楽町若者定住促進住宅補助金（愛知県設楽町）",
+      "summary": "「設楽町若者定住促進住宅補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（愛知県設楽町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県設楽町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household"
+      ],
+      "source_url": "https://www.town.shitara.lg.jp/soshiki/5/1219.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-23561-01",
+      "scope": "municipality",
+      "municipality": "23561",
+      "category": "housing",
+      "title": "設楽町空家・空店舗家財道具等処分補助金（愛知県設楽町）",
+      "summary": "設楽町では、設楽町空地・空家バンク制度または設楽町空店舗バンク制度の台帳に登録された空家または空店舗の家財道具等を対象となる方が処分したときに、補助金を交付します。（愛知県設楽町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県設楽町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.shitara.lg.jp/soshiki/5/1166.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-23561-02",
+      "scope": "municipality",
+      "municipality": "23561",
+      "category": "housing",
+      "title": "住宅リフォーム事業補助金（愛知県設楽町）",
+      "summary": "町民が安心して住み続けられる住まいづくりと良質な住宅ストックの形成を促進するため、既存住宅の性能維持・向上並びに省エネルギー化のためのリフォームを行うものに対し、予算の範囲内において補助金を交付します。 金額は「補助対象経費の2分の1、上限50万円」「補助対象費の5分の1、上限10万円」とある。（愛知県設楽町の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県設楽町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.shitara.lg.jp/soshiki/8/8184.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -45240,6 +45354,34 @@
         "startup"
       ],
       "source_url": "https://www.info.city.tsu.mie.jp/www/contents/1493090641450/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24202-00",
+      "scope": "municipality",
+      "municipality": "24202",
+      "category": "housing",
+      "title": "四日市市空き家取得活用補助金（三重県四日市市）",
+      "summary": "空き家の活用を促進することを目的に空き家を取得した際のリフォームにかかる費用を補助します。 金額は「リフォーム工事に要した費用の3分の1に相当する額（ただし、50万円を上限とする）」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（三重県四日市市の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県四日市市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.yokkaichi.lg.jp/www/contents/1697682654159/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24202-01",
+      "scope": "municipality",
+      "municipality": "24202",
+      "category": "housing",
+      "title": "四日市市市街化調整区域における空き家賃貸活用補助金（三重県四日市市）",
+      "summary": "補助対象の空き家に3年以上定住する意思があること。 金額は「リフォーム工事に要する費用の3分の1に相当する額（上限50万円）」「※令和8年4月1日より、上限額を10万円から30万円に引き上げました。」とある。（三重県四日市市の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県四日市市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.yokkaichi.lg.jp/www/contents/1697688007348/index.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -45460,6 +45602,21 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-24215-00",
+      "scope": "municipality",
+      "municipality": "24215",
+      "category": "moving",
+      "title": "移住定住支援関係補助金（三重県志摩市）",
+      "summary": "「移住定住支援関係補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（三重県志摩市の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県志摩市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.shima.mie.jp/kakuka/sangyoshinkobu/shoko/sumai/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-24216-00",
       "scope": "municipality",
       "municipality": "24216",
@@ -45517,6 +45674,35 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-24324-00",
+      "scope": "municipality",
+      "municipality": "24324",
+      "category": "moving",
+      "title": "東員町定住促進奨励金の交付に関する条例（三重県東員町）",
+      "summary": "を交付することにより、住宅取得の増加及び人口の増加を図り、もつて本町の活力に満ちた持続的な発展に資することを目的とする。 金額は「新築住宅・建売り住宅 当該住宅に係る固定資産の課税標準額に税率を乗じた額の2分の1とし、限度額10万円」「（月額5千円を限度とする）」とある。（三重県東員町の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県東員町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.toin.lg.jp/section/reiki/reiki_honbun/i621RG00000436.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24442-00",
+      "scope": "municipality",
+      "municipality": "24442",
+      "category": "housing",
+      "title": "空家対策支援事業補助金（三重県明和町）",
+      "summary": "地域活性化のために空家を取得し活用される場合や町外からの移住のために空家を取得される場合、リフォーム資金の一部を支援しています。（三重県明和町の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県明和町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.meiwa.mie.jp/main/soshiki/seikatu/jyutaku/3854.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-24443-00",
       "scope": "municipality",
       "municipality": "24443",
@@ -45556,6 +45742,21 @@
         "household"
       ],
       "source_url": "https://kizuna.town.tamaki.mie.jp/kurashi/ijyuteijyu/akiyahojo.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-24470-00",
+      "scope": "municipality",
+      "municipality": "24470",
+      "category": "moving",
+      "title": "度会町移住・定住促進事業補助金（三重県度会町）",
+      "summary": "度会町では、子育て世帯の移住・定住を促進するため、定住を目的として町内に住宅を取得される方に対して「度会町移住・定住促進事業補助金」を交付しています。（三重県度会町の公式ページ（抜粋）の記載。最新の要件と受付状況は三重県度会町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.watarai.lg.jp/contents_detail.php?co=cat&frmId=2208&frmCd=1-13-2-0-0",
       "verified_on": "2026-12-20"
     },
     {
@@ -45632,6 +45833,48 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-25201-00",
+      "scope": "municipality",
+      "municipality": "25201",
+      "category": "housing",
+      "title": "大津市定住促進リフォーム補助金（滋賀県大津市）",
+      "summary": "大津市は、空き家等の有効活用・定住促進などのため、市外から転入される世帯の方が、あるいは、市外から子・孫世帯が転入して世帯同居をされる世帯の方が、空き家等（建築後1年以上経過した住宅）の改修工事を行うのに要する経費の一部に対し、予算の範囲内において補助金を交付しています。（滋賀県大津市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県大津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.otsu.lg.jp/soshiki/035/1810/g/at/1522910180529.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25201-01",
+      "scope": "municipality",
+      "municipality": "25201",
+      "category": "work",
+      "title": "大津市創業促進事業費補助金について（令和8年度2次募集）（滋賀県大津市）",
+      "summary": "新たに事業を開始する者に対し、予算の範囲内において、当該事業の開始当初に要する経費の一部を補助することにより、市内における創業を促進し、もって地域の賑わいの創出及び地域経済の活性化を図ることを目的とする。 金額は「一般:上限50万円」「若者:上限100万円（令和9年3月31日時点で35歳以下の方、平成3年（1991年）4月1日以降の生まれの方）」とある。（滋賀県大津市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県大津市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.otsu.lg.jp/soshiki/025/1601/g/hojo/48891.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25202-00",
+      "scope": "municipality",
+      "municipality": "25202",
+      "category": "housing",
+      "title": "住宅取得費補助金（滋賀県彦根市）",
+      "summary": "からの移住者が、市内に住宅を取得（新築または購入）して居住する場合、取得費用の一部を補助しています。 金額は「補助対象経費の10分の1相当額（上限50万円）」とある。（滋賀県彦根市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県彦根市に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hikone.lg.jp/ijyu/shien/hojyokin/12998.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-25203-01",
       "scope": "municipality",
       "municipality": "25203",
@@ -45688,6 +45931,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-25208-00",
+      "scope": "municipality",
+      "municipality": "25208",
+      "category": "housing",
+      "title": "リフォーム補助制度（滋賀県栗東市）",
+      "summary": "栗東市内にある建築物等を対象とするリフォームへの補助制度を紹介しています。（滋賀県栗東市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県栗東市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ritto.lg.jp/soshiki/toshiseibi/jutaku/shitumon/12746.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-25209-00",
       "scope": "municipality",
       "municipality": "25209",
@@ -45713,6 +45970,20 @@
         "household"
       ],
       "source_url": "https://www.city.koka.lg.jp/10842.htm",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-25210-00",
+      "scope": "municipality",
+      "municipality": "25210",
+      "category": "work",
+      "title": "野洲市創業支援補助金（滋賀県野洲市）",
+      "summary": "「野洲市創業支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（滋賀県野洲市の公式ページ（抜粋）の記載。最新の要件と受付状況は滋賀県野洲市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.yasu.lg.jp/soshiki/keizai/jigyousha/8114.html",
       "verified_on": "2026-12-20"
     },
     {
