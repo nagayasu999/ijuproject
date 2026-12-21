@@ -46744,6 +46744,34 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-28100-00",
+      "scope": "municipality",
+      "municipality": "28100",
+      "category": "housing",
+      "title": "住宅支援や補助金など（兵庫県神戸市）",
+      "summary": "「住宅支援や補助金など」の詳しい対象・金額・受付期間は公式ページで確認すること。（兵庫県神戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県神戸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kobe.lg.jp/a01110/hojokin.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28100-01",
+      "scope": "municipality",
+      "municipality": "28100",
+      "category": "housing",
+      "title": "空き家地域利用補助（空き家活用応援制度）（兵庫県神戸市）",
+      "summary": "空き家を地域活動や交流の拠点、または社会貢献のために活用する場合、片付けや改修などの費用を補助します。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（兵庫県神戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県神戸市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kobe.lg.jp/a94208/kurashi/sumai/jutaku/information/akiya-riyobank/renovation.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-28201-00",
       "scope": "municipality",
       "municipality": "28201",
@@ -47629,6 +47657,22 @@
         "single"
       ],
       "source_url": "https://iju.town.kamigori.hyogo.jp/ijutaiken/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-28501-00",
+      "scope": "municipality",
+      "municipality": "28501",
+      "category": "moving",
+      "title": "佐用町若者定住応援金（兵庫県佐用町）",
+      "summary": "町では若者の定住を応援するため、若者の住宅新築、中古住宅の購入、新規学卒者の就職に際し応援金、奨励金を交付しています。 金額は「支給額:50万円」「支給額:30万円」とある。（兵庫県佐用町の公式ページ（抜粋）の記載。最新の要件と受付状況は兵庫県佐用町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=5288",
       "verified_on": "2026-12-20"
     },
     {
