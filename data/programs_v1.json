@@ -57492,6 +57492,77 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-43368-00",
+      "scope": "municipality",
+      "municipality": "43368",
+      "category": "housing",
+      "title": "空き家の改修費などを補助します！〜長洲町空家改修費等補助金〜（熊本県長洲町）",
+      "summary": "町では、空き家バンクの利用促進と空き家の有効活用を図るため、空き家バンクにより成約に至った空き家の改修工事や引越し費用の一部を補助します。 金額は「補助対象経費の2分の1（上限30万円）」とある。（熊本県長洲町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県長洲町に確認すること）",
+      "max_amount_yen": 300000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagasu.lg.jp/soshiki/machizukuri/teiju/kiji0037437/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43368-01",
+      "scope": "municipality",
+      "municipality": "43368",
+      "category": "housing",
+      "title": "空き家バンクで売買成約した所有者に奨励金を交付します！〜長洲町空家等成約奨励金〜（熊本県長洲町）",
+      "summary": "町では、空き家バンクの利用促進と空き家の有効活用を図るため、空き家バンクに登録された空き家が、売買契約の成約に至った場合にその所有者（売主）に対して奨励金を交付します。（熊本県長洲町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県長洲町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagasu.lg.jp/soshiki/machizukuri/teiju/kiji0037439/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43368-02",
+      "scope": "municipality",
+      "municipality": "43368",
+      "category": "housing",
+      "title": "空き家の家財道具の処分などにかかる費用を補助します！〜長洲町空家家財道具等撤去促進事業補助金〜（熊本県長洲町）",
+      "summary": "町では、空き家バンクの利用促進と空き家の有効活用を図るため、空き家バンクに登録された空き家の家財道具の処分などにかかる費用の一部を補助します。 金額は「補助対象経費の2分の1（上限10万円）」とある。（熊本県長洲町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県長洲町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagasu.lg.jp/soshiki/machizukuri/teiju/kiji0037438/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43368-03",
+      "scope": "municipality",
+      "municipality": "43368",
+      "category": "housing",
+      "title": "住宅リフォーム工事費用を補助します（熊本県長洲町）",
+      "summary": "長洲町では、町内住宅の長寿命化、質の向上を図り、皆さんがこれからも安心して住み続けられる環境づくりを目的に、町内の施工業者により自身が住んでいる家をリフォーム工事する際にかかる費用の一部を補助します。 金額は「対象リフォーム工事費用の1/10（上限10万円）」とある。（熊本県長洲町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県長洲町に確認すること）",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagasu.lg.jp/soshiki/machizukuri/teiju/175677286914918/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43368-04",
+      "scope": "municipality",
+      "municipality": "43368",
+      "category": "work",
+      "title": "就職した若者の長洲町での新生活を応援します！！ 〜長洲町若者定住就職奨励金〜（熊本県長洲町）",
+      "summary": "長洲町では、長洲町内在住者または就職を機に定住する意思をもって本町に転入した人が、正規雇用として就職した場合に、若者定住就職奨励金を交付します。（熊本県長洲町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県長洲町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "job-change"
+      ],
+      "source_url": "https://www.town.nagasu.lg.jp/soshiki/machizukuri/teiju/kiji0032012/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-43369-00",
       "scope": "municipality",
       "municipality": "43369",
@@ -57680,6 +57751,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-43428-00",
+      "scope": "municipality",
+      "municipality": "43428",
+      "category": "housing",
+      "title": "高森町移住・定住促進新築住宅建設・中古住宅取得補助金（熊本県高森町）",
+      "summary": "高森町の人口減少を抑制し、地域の活性化を図るため、「新たに新築住宅・中古住宅の取得を行う者」に対して補助金を交付するもの。（熊本県高森町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県高森町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kumamoto-takamori.lg.jp/page/10556.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-43432-00",
       "scope": "municipality",
       "municipality": "43432",
@@ -57692,6 +57777,90 @@
         "household"
       ],
       "source_url": "https://www.vill.nishihara.kumamoto.jp/ijyu/kiji003262/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43433-00",
+      "scope": "municipality",
+      "municipality": "43433",
+      "category": "housing",
+      "title": "南阿蘇村移住促進住宅補助金制度が始まりました（熊本県南阿蘇村）",
+      "summary": "「南阿蘇村移住促進住宅補助金制度が始まりました」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県南阿蘇村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県南阿蘇村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.minamiaso.lg.jp/kiji0034613/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43433-01",
+      "scope": "municipality",
+      "municipality": "43433",
+      "category": "housing",
+      "title": "空き家の家財道具処分費用の一部を助成します（熊本県南阿蘇村）",
+      "summary": "「空き家の家財道具処分費用の一部を助成します」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県南阿蘇村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県南阿蘇村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.minamiaso.lg.jp/kiji003434/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43433-02",
+      "scope": "municipality",
+      "municipality": "43433",
+      "category": "housing",
+      "title": "空き家の改修工事費用の一部を補助します（熊本県南阿蘇村）",
+      "summary": "「空き家の改修工事費用の一部を補助します」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県南阿蘇村の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県南阿蘇村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.minamiaso.lg.jp/kiji003432/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43441-00",
+      "scope": "municipality",
+      "municipality": "43441",
+      "category": "housing",
+      "title": "御船町空き家改修等補助金（熊本県御船町）",
+      "summary": "「御船町空き家改修等補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県御船町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県御船町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mifune.kumamoto.jp/iju/page5495.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43441-01",
+      "scope": "municipality",
+      "municipality": "43441",
+      "category": "housing",
+      "title": "御船町中山間空き家家賃支援事業補助金（熊本県御船町）",
+      "summary": "「御船町中山間空き家家賃支援事業補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県御船町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県御船町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mifune.kumamoto.jp/iju/page8649.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43441-02",
+      "scope": "municipality",
+      "municipality": "43441",
+      "category": "housing",
+      "title": "御船町空き家活用支援補助金（熊本県御船町）",
+      "summary": "「御船町空き家活用支援補助金」の詳しい対象・金額・受付期間は公式ページで確認すること。（熊本県御船町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県御船町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.mifune.kumamoto.jp/iju/page7377.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -57808,6 +57977,20 @@
         "single"
       ],
       "source_url": "https://www.town.kumamoto-nishiki.lg.jp/ijyuu/list00511.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-43505-00",
+      "scope": "municipality",
+      "municipality": "43505",
+      "category": "housing",
+      "title": "多良木町住宅リフォーム事業補助金（熊本県多良木町）",
+      "summary": "さて、本年度も「町民の住環境の向上、定住促進」を目的とし、リフォーム工事に係る費用の一部を補助します。（熊本県多良木町の公式ページ（抜粋）の記載。最新の要件と受付状況は熊本県多良木町に確認すること）",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.taragi.lg.jp/gyousei/soshiki/kensetsu/download/1673.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -58664,6 +58847,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-44462-00",
+      "scope": "municipality",
+      "municipality": "44462",
+      "category": "housing",
+      "title": "空き家バンク利用者への補助金（大分県玖珠町）",
+      "summary": "大分県外からの移住者が住宅として玖珠町空き家バンク物件を利活用するために必要な費用を補助します。 金額は「補足1:子育て世帯に該当する場合は、空き家購入補助と空き家改修補助の補助限度額を1物件につき150万円とする。」「補足2:空き家購入補助と空き家改修補助を併用する場合は、1物件につき100万円（移住者等が子育て世帯の場合は150万円）を限度とする。」とある。（大分県玖珠町の公式ページ（抜粋）の記載。最新の要件と受付状況は大分県玖珠町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kusu.oita.jp/iju/sumai/4298.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-45202-00",
       "scope": "municipality",
       "municipality": "45202",
@@ -58790,6 +58987,34 @@
         "with-children"
       ],
       "source_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/iju_teiju/3627.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45205-00",
+      "scope": "municipality",
+      "municipality": "45205",
+      "category": "work",
+      "title": "「宮崎県UIJターン就活応援補助金」の申請受付を開始しました（宮崎県小林市）",
+      "summary": "県外から宮崎県へUIJターン就職・転職を支援するため、就職活動のためにかかった交通費等の一部を宮崎県が補助するものです。 金額は「金額は、1回あたり最大5万円×年間2回まで、最大10万円となります。」とある。（宮崎県小林市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県小林市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "job-change"
+      ],
+      "source_url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/sogoseisakubuchihososeika/oshirase/kyuupe-zi/8628.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45205-01",
+      "scope": "municipality",
+      "municipality": "45205",
+      "category": "housing",
+      "title": "空き家バンク活動事業補助金（宮崎県小林市）",
+      "summary": "空き家所有者と移住者の間で賃貸借契約が締結され、移住者が3年以上定住する見込みがある場合、空き家の所有者が行う家屋の改修等に対してその経費を補助します。 金額は「補助対象事業に要する費用（この額が80万円を超えるときは、80万円を限度）」とある。（宮崎県小林市の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県小林市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/sogoseisakubuchihososeika/oshirase/kyuupe-zi/3/961.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -59116,6 +59341,20 @@
         "single"
       ],
       "source_url": "https://life-takanabe.jp/trial/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-45402-00",
+      "scope": "municipality",
+      "municipality": "45402",
+      "category": "work",
+      "title": "新富町創業支援補助金（宮崎県新富町）",
+      "summary": "新富町では、創業・第二創業を行い、また、移住・定住を行う意欲ある事業者を支援するため、新富町創業支援補助金を交付することとしております。（宮崎県新富町の公式ページ（抜粋）の記載。最新の要件と受付状況は宮崎県新富町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.shintomi.lg.jp/soshiki/sangyoshinko/gyomu/1/kigyoshinkojyoho/3271.html",
       "verified_on": "2026-12-20"
     },
     {
@@ -59476,6 +59715,51 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-46213-00",
+      "scope": "municipality",
+      "municipality": "46213",
+      "category": "moving",
+      "title": "地域を支える定住促進補助事業（鹿児島県西之表市）",
+      "summary": "公式ページには「1.民間賃貸住宅の家賃補助（月家賃の1/2以内、限度額2万円/月）」「2.購入住宅のリフォーム補助（工事費の1/2以内、補助限度額50万円~100万円※地域によって補助金額が異なります）」とある。対象と受付期間は公式ページで確認すること。（鹿児島県西之表市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県西之表市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "young",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nishinoomote.lg.jp/admin/soshiki/tiikishien/kyoudousuishin/ijuuteijuu/4306.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46213-01",
+      "scope": "municipality",
+      "municipality": "46213",
+      "category": "housing",
+      "title": "空き家バンクリフォーム補助事業（鹿児島県西之表市）",
+      "summary": "補助金の交付対象者は、空き家の所有者等で次の各号のいずれにも該当する者であること。 金額は「（1）リフォーム工事にあっては、工事費用の3分の2に相当する額又は150万円のうちいずれか少ない額」「（2）家財処分費用の2分の1に相当する額又は10万円のうちいずれか少ない額」とある。（鹿児島県西之表市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県西之表市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nishinoomote.lg.jp/admin/soshiki/tiikishien/kyoudousuishin/ijuuteijuu/5926.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46213-02",
+      "scope": "municipality",
+      "municipality": "46213",
+      "category": "trial",
+      "title": "交流体験住宅（短期滞在型）（鹿児島県西之表市）",
+      "summary": "体験期間中に、たくさんの島民の方々と交流し、種子島生活の準備を始めてみませんか。（鹿児島県西之表市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県西之表市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.nishinoomote.lg.jp/admin/soshiki/tiikishien/kyoudousuishin/ijuuteijuu/3533.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-46215-00",
       "scope": "municipality",
       "municipality": "46215",
@@ -59750,6 +60034,109 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-46223-00",
+      "scope": "municipality",
+      "municipality": "46223",
+      "category": "moving",
+      "title": "南九州市の移住支援・補助金一覧：九州で移住するなら（みな、くる）（鹿児島県南九州市）",
+      "summary": "南九州市では、新しい暮らしを始める方を応援する、さまざまな支援制度をご用意しています。（鹿児島県南九州市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県南九州市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.minamikyushu.lg.jp/ijuteijusite/otokuniijusuru/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46223-01",
+      "scope": "municipality",
+      "municipality": "46223",
+      "category": "housing",
+      "title": "南九州市で家を建てる：注文住宅・新築の取得支援補助金（鹿児島県南九州市）",
+      "summary": "住宅を取得される方に取得費用の一部を補助します！【マイホーム取得支援補助金】。（鹿児島県南九州市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県南九州市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.minamikyushu.lg.jp/ijuteijusite/otokuniijusuru/2/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46223-02",
+      "scope": "municipality",
+      "municipality": "46223",
+      "category": "housing",
+      "title": "マイホーム取得支援補助金（鹿児島県南九州市）",
+      "summary": "南九州市では、移住・定住の促進、地域及び市内経済の活性化を図るため、南九州市内において住宅の取得等を行い転居される方に補助を行っております。 金額は「A:定額:30万円」「A:定額:30万円（※購入金額が200万円以上のため、交付対象）」とある。（鹿児島県南九州市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県南九州市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/3/225.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46223-03",
+      "scope": "municipality",
+      "municipality": "46223",
+      "category": "trial",
+      "title": "南九州市の暮らしを体験（南九州市移住・交流お試し居住事業）（鹿児島県南九州市）",
+      "summary": "自然豊かな南九州市の移住をご検討されている方を対象に、「お試し体験住宅」をご用意しました。（鹿児島県南九州市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県南九州市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.minamikyushu.lg.jp/ijuteijusite/sonotanojyouhou/sumai_jutaku/2647.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46223-04",
+      "scope": "municipality",
+      "municipality": "46223",
+      "category": "housing",
+      "title": "住宅をリフォームして転居される世帯向けの補助金（住み替え住宅リフォーム補助金）（鹿児島県南九州市）",
+      "summary": "南九州市では、定住化の促進、自治会及び市内経済の活性化を図るため、市内建築業者を利用して、市内の住宅の性能向上等のリフォーム（対象工事200万円以上）を行う方に対し補助金を交付します。（鹿児島県南九州市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県南九州市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.minamikyushu.lg.jp/ijuteijusite/otokuniijusuru/3849.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46224-00",
+      "scope": "municipality",
+      "municipality": "46224",
+      "category": "trial",
+      "title": "移住体験住宅を活用した伊佐の暮らし体験（鹿児島県伊佐市）",
+      "summary": "『田舎暮らしを希望されている方』に、一定期間、市が所有する「移住体験住宅」で実際に田舎暮らしを体験して伊佐市を知っていただき、その後に伊佐市で定住していただくことを目的としています。（鹿児島県伊佐市の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県伊佐市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.city.isa.kagoshima.jp/teiju/taiken/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46304-00",
+      "scope": "municipality",
+      "municipality": "46304",
+      "category": "moving",
+      "title": "テレワーク移住で最大50万円の助成金！-十島村テレワーク移住助成制度（鹿児島県十島村）",
+      "summary": "村外から移住して、移住後もテレワークでお仕事を継続するときに20万円（単身世帯）または30万円（2人以上の世帯）を助成します。 金額は「テレワーク移住で最大50万円の助成金！-十島村テレワーク移住助成制度のご案内-」「移住者はインターネット接続料が最大5,000円割引！（※ 移住後3年間、協定事業者に限る）」とある。（鹿児島県十島村の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県十島村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "telework",
+        "household",
+        "single"
+      ],
+      "source_url": "https://www.tokara.jp/2023/01/04/16284/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-46392-00",
       "scope": "municipality",
       "municipality": "46392",
@@ -59776,6 +60163,20 @@
         "single"
       ],
       "source_url": "https://www.satsuma-net.jp/teiju/shiru/5/131.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46404-00",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "housing",
+      "title": "空き家改修費補助金制度（令和8年度版）（鹿児島県長島町）",
+      "summary": "町では、空き家バンクに登録のある物件を改修して、住居等として利活用するための補助制度を実施しています。 金額は「補助対象事業に要した経費の総額3分の2を補助（上限333万円）」とある。（鹿児島県長島町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県長島町に確認すること）",
+      "max_amount_yen": 3330000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nagashima.lg.jp/info_chisei/%E7%A9%BA%E3%81%8D%E5%AE%B6%E6%94%B9%E4%BF%AE%E8%B2%BB%E8%A3%9C%E5%8A%A9%E9%87%91%E5%88%B6%E5%BA%A6%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E7%89%88%EF%BC%89/",
       "verified_on": "2026-12-20"
     },
     {
@@ -59925,6 +60326,48 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-46523-00",
+      "scope": "municipality",
+      "municipality": "46523",
+      "category": "housing",
+      "title": "新築住宅助成金（鹿児島県大和村）",
+      "summary": "大和村では、定住人口の増加を図るため、大和村内に50m2以上の住居を新築された方に助成金100万円を交付しています。（鹿児島県大和村の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県大和村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "http://www.vill.yamato.lg.jp/kikaku/kurashi/iju/jyoseiseido/shinchiku.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46523-01",
+      "scope": "municipality",
+      "municipality": "46523",
+      "category": "housing",
+      "title": "大和村民間賃貸住宅整備助成金（鹿児島県大和村）",
+      "summary": "「大和村民間賃貸住宅整備助成金」の詳しい対象・金額・受付期間は公式ページで確認すること。（鹿児島県大和村の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県大和村に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.yamato.lg.jp/kikaku/kurashi/iju/jyoseiseido/minkanchintai.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-46523-02",
+      "scope": "municipality",
+      "municipality": "46523",
+      "category": "housing",
+      "title": "大和村住宅改修助成金（鹿児島県大和村）",
+      "summary": "大和村では、定住人口の増加を図るため、大和村内にある住宅や空き家を改修される方に助成金を交付しています。 金額は「10万円以上の工事を対象に、費用の半額（上限50万円）を助成します。」とある。（鹿児島県大和村の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県大和村に確認すること）",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.yamato.lg.jp/kikaku/kurashi/iju/shisakushokai/jutakukaishujyosei.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-46524-00",
       "scope": "municipality",
       "municipality": "46524",
@@ -59997,6 +60440,20 @@
       "verified_on": "2026-12-20"
     },
     {
+      "key": "muni-46534-00",
+      "scope": "municipality",
+      "municipality": "46534",
+      "category": "work",
+      "title": "知名町稼ぐ力の向上に向けた創業・事業拡大支援事業補助金（鹿児島県知名町）",
+      "summary": "奄美群島の稼ぐ力の重点分野（農林水産業・観光業）で創業・事業拡大を行うための融資を受けた事業者等に対して、事業実施に係る初期費用の支援を図るため、知名町補助金等交付規則（令和4年規則第2号）に定めるもののほか、この要綱の定めるところにより、予算の範囲内において知名町稼ぐ力の向上に向けた創業・事業拡大支援事業の補助金を交付します。（鹿児島県知名町の公式ページ（抜粋）の記載。最新の要件と受付状況は鹿児島県知名町に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.china.lg.jp/soshiki/1002/10/39.html",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "muni-46535-00",
       "scope": "municipality",
       "municipality": "46535",
@@ -60036,6 +60493,20 @@
         "startup"
       ],
       "source_url": "https://www.yoron.jp/kiji0038655/index.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47208-00",
+      "scope": "municipality",
+      "municipality": "47208",
+      "category": "housing",
+      "title": "浦添市産業振興補助金（家賃補助・空き店舗リフォーム補助・雇用支援補助）（沖縄県浦添市）",
+      "summary": "市内で事業所を新設又は新設してから3年以内の事業者の方を対象として、予算の範囲内で経費の一部を補助する制度です。 金額は「月額5万〜10万円以内」「上限20万円」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（沖縄県浦添市の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県浦添市に確認すること）",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.urasoe.lg.jp/doc/2026032700082/",
       "verified_on": "2026-12-20"
     },
     {
@@ -60195,6 +60666,35 @@
         "household"
       ],
       "source_url": "https://www.town.yonabaru.okinawa.jp/life/1/5/33/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47357-00",
+      "scope": "municipality",
+      "municipality": "47357",
+      "category": "housing",
+      "title": "新築住宅建築資材輸送補助金（沖縄県南大東村）",
+      "summary": "南大東村では、住宅建築時に必要となる建築資材の輸送費負担を軽減し、定住促進を図るため、補助金制度を開始しました。 金額は「上限額:300万円」とある。（沖縄県南大東村の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県南大東村に確認すること）",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.minamidaito.okinawa.jp/page/1190.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-47361-00",
+      "scope": "municipality",
+      "municipality": "47361",
+      "category": "housing",
+      "title": "空き家改修・活用を支援します（補助金のご案内）（沖縄県久米島町）",
+      "summary": "町内の空き家を活用し、移住定住の促進や子育て世帯の居住水準の向上と住宅不足の緩和を推進するため、要件を満たした空き家の改修に係る費用の一部を補助します。 金額は「補助対象経費の2/3以内かつ上限100万円」とある。（沖縄県久米島町の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県久米島町に確認すること）",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "with-children",
+        "household"
+      ],
+      "source_url": "https://www.town.kumejima.okinawa.jp/docs/2026060200028/",
       "verified_on": "2026-12-20"
     },
     {
