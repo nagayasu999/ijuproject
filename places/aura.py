@@ -2,6 +2,8 @@
 
 どの場所のリンクから AURA へ来たかを AURA 側の Google アナリティクスで見分けられるよう、
 リンクには必ず link() で utm を付ける（utm_content が場所の名前）。
+AURA は言語の指定が無いと前回選んだ言語（cookie）で開き、一度 EN にした人には英語で出る。
+このサイトは日本語なので、link() は lang=ja も付ける。
 """
 import datetime as dt
 import json
@@ -19,7 +21,7 @@ KINDS = {"aji": "名物", "machi": "町並み", "events": "催し", "onsen": "�
 
 def link(path, place):
     """AURA の path への URL。place は画面上の場所（detail_side など）。"""
-    query = urlencode({"utm_source": UTM_SOURCE, "utm_medium": "referral", "utm_content": place})
+    query = urlencode({"lang": "ja", "utm_source": UTM_SOURCE, "utm_medium": "referral", "utm_content": place})
     return f"{settings.AURA_BASE_URL.rstrip('/')}{path}?{query}"
 
 

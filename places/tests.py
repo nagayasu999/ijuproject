@@ -1,5 +1,6 @@
 import datetime as dt
 import json
+import re
 import tempfile
 from pathlib import Path
 
@@ -305,12 +306,17 @@ class SiteTests(TestCase):
         self._link_hakodate()
         with self.settings(AURA_BASE_URL="https://aura.example.com/"):
             res = self.client.get(self.hakodate.get_absolute_url())
-        self.assertContains(res, 'href="https://aura.example.com/area/muni-hokkaido-hakodate/?utm_source=ijuproject'
+        self.assertContains(res, 'href="https://aura.example.com/area/muni-hokkaido-hakodate/?lang=ja&amp;utm_source=ijuproject'
                                  '&amp;utm_medium=referral&amp;utm_content=detail_side"')
         self.assertContains(res, aura.lead("01202"))
         first = aura.nearby("01202", "detail_nearby")[0]
         self.assertContains(res, first["title"])
         self.assertContains(res, 'utm_content=detail_nearby"')
+        # AURA へのリンクはどれも日本語ページを指定する
+        links = re.findall(r'href="(https://aura\.example\.com[^"]*)"', res.content.decode())
+        self.assertGreater(len(links), 2)
+        for url in links:
+            self.assertIn("?lang=ja&amp;utm_source=", url)
         # slug の無い自治体にはリンクを出さない
         res = self.client.get(self.sapporo.get_absolute_url())
         self.assertNotContains(res, "どんな所")
@@ -395,7 +401,9 @@ class SiteTests(TestCase):
         self.assertEqual(items["01202"]["local"], 1)
         self.assertEqual(items["01202"]["max"], 500000)
         self.assertEqual(items["02201"]["count"], 0)
-        self.assertIn("utm_content=map_popup", self.client.get(reverse("places:map_points")).json()["aura_link"])
+        aura_link = self.client.get(reverse("places:map_points")).json()["aura_link"]
+        self.assertIn("utm_content=map_popup", aura_link)
+        self.assertIn("lang=ja", aura_link)
         # 同じ自治体に分類の違う制度が2つあっても1行にまとまる
         SupportProgram.objects.create(scope="municipality", municipality=self.hakodate, category="housing",
                                       title="函館の住宅補助", summary="x", max_amount_yen=800000,

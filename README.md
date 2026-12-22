@@ -36,6 +36,7 @@ python manage.py load_municipality_links # --dry-run で検査だけ
 ## AURA への導線
 
 AURA へのリンクは `{% aura_link パス 場所 %}`（`places/aura.py`）で作り、どこから来たかを `utm_content` に入れる。
+AURA は前回選んだ言語で開くため、`lang=ja` も付けて必ず日本語ページを開く。
 AURA の Google アナリティクスで、セッションの参照元が `ijuproject` のものを「セッションの手動広告コンテンツ」で分けて見る。
 
 | 場所の名前 | 画面 |
