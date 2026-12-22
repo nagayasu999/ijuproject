@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load ijuu %}
 {% block title %}{{ muni.name }}の移住支援｜AURA移住・多拠点まとめ情報{% endblock %}
 {% block description %}{{ muni.name }}へ移住するときに使える支援制度（移住支援金・住まい・子育てなど）と相談窓口をまとめています。{% endblock %}
 {% block content %}
@@ -30,11 +31,12 @@
         {% if not muni.official_site_url and not muni.official_ijuu_url and not muni.consultation_url and not muni.akiya_bank_url and not muni.trial_stay_url and not muni.prefecture.ijuu_portal_url %}<li class="muted">窓口の情報は準備中です。</li>{% endif %}
       </ul>
     </div>
-    {% if muni.aura_url %}
-    <a class="aura-card" href="{{ muni.aura_url }}" target="_blank" rel="noopener">
+    {% if muni.aura_path %}
+    <a class="aura-card" href="{% aura_link muni.aura_path 'detail_side' %}" target="_blank" rel="noopener">
       <span class="aura-card-label">AURA</span>
-      <span class="aura-card-title">AURAで{{ muni.short_name }}の物語を読む</span>
-      <span class="aura-card-text">風景や暮らし、季節の催しを紹介する姉妹サイトです。</span>
+      <span class="aura-card-title">{{ muni.short_name }}は、どんな所？</span>
+      {% if muni.aura_lead %}<span class="aura-card-lead">{{ muni.aura_lead }}</span>{% else %}<span class="aura-card-text">風景や暮らし、季節の催しを紹介する姉妹サイトです。</span>{% endif %}
+      <span class="aura-more">{% if muni.aura_lead %}続きを{% endif %}AURAで読む<span aria-hidden="true"> ↗</span></span>
     </a>
     {% endif %}
     {% if muni.intro %}<div class="side-card"><h2>{{ muni.short_name }}について</h2><p>{{ muni.intro|linebreaksbr }}</p></div>{% endif %}
@@ -46,6 +48,15 @@
         <div class="pgrid pgrid-2">{% for p in programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
       </section>
     {% empty %}<p class="empty">登録済みの制度はまだありません。</p>{% endfor %}
+    {% if aura_nearby %}
+    <section class="cat-section">
+      <h2 class="cat-heading">{{ muni.short_name }}で暮らすと、近くにあるもの</h2>
+      <ul class="near-grid">
+        {% for n in aura_nearby %}<li><a href="{{ n.url }}" target="_blank" rel="noopener"><span class="near-kind near-{{ n.kind }}">{{ n.label }}</span><span class="near-title">{{ n.title }}</span>{% if n.km %}<span class="near-km">役所から約{{ n.km|floatformat:0 }}km</span>{% endif %}</a></li>{% endfor %}
+      </ul>
+      <p class="note">姉妹サイトAURAの紹介ページが開きます。<a href="{% aura_link muni.aura_path 'detail_nearby_more' %}" target="_blank" rel="noopener">{{ muni.short_name }}のページですべて見る ↗</a></p>
+    </section>
+    {% endif %}
   </div>
 </div>
 {% endblock %}

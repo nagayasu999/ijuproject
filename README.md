@@ -25,11 +25,27 @@ AURA の姉妹サイトとして独立して運用する（コード・Heroku �
 - `data/programs_v1.json` … 制度と対象タグの初期データ。`key` で upsert する
 - `data/municipality_links_v1.json` … 自治体ごとの移住ページ・相談窓口・空き家バンク・お試し移住のURL。開いて確認できたものだけ書く
 
+- `data/aura_teasers_v1.json` … AURA の自治体ページの書き出しの一文と、近くの名物・町並み・催し・温泉。画面はこのファイルを直接読む（DB への取り込みは不要）
+
 ```bash
 python manage.py import_municipalities   # --dry-run で件数だけ確認
 python manage.py load_programs           # --dry-run で検査だけ
 python manage.py load_municipality_links # --dry-run で検査だけ
 ```
+
+## AURA への導線
+
+AURA へのリンクは `{% aura_link パス 場所 %}`（`places/aura.py`）で作り、どこから来たかを `utm_content` に入れる。
+AURA の Google アナリティクスで、セッションの参照元が `ijuproject` のものを「セッションの手動広告コンテンツ」で分けて見る。
+
+| 場所の名前 | 画面 |
+|---|---|
+| `detail_side` / `detail_nearby` / `detail_nearby_more` | 自治体ページの紹介カード / 近くにあるもの / 「すべて見る」 |
+| `program_card` / `search_pref` | 検索結果などの制度カード / 県で絞ったときの県の案内 |
+| `list_pref` | 自治体一覧の県の案内 |
+| `compare` / `map_popup` / `home_town` / `footer` | 比較表 / 地図の吹き出し / トップの日替わりの町 / フッター |
+
+AURA の文章や催しが変わったら `python manage.py fetch_aura_teasers`（10分ほど）で取り直し、JSON をコミットする。
 
 ## ローカル起動
 

@@ -6,8 +6,10 @@ from django.core.paginator import Paginator
 from django.db.models import Count, Max, Q
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils import timezone
 from django.views.decorators.http import require_POST
 
+from . import aura
 from .models import Municipality, Prefecture, SupportProgram, Target
 
 COMPARE_KEY = "compare_codes"
@@ -15,6 +17,27 @@ COMPARE_KEY = "compare_codes"
 
 def _compare_codes(request):
     return list(request.session.get(COMPARE_KEY, []))
+
+
+def _pref_aura_path(pref_code):
+    """AURA の都道府県ページ。県の slug は自治体の slug から取る。"""
+    slug = Municipality.objects.filter(prefecture__code=pref_code).exclude(aura_slug="").values_list("aura_slug", flat=True).first()
+    pref = aura.pref_slug(slug or "")
+    return f"/pref/{pref}/" if pref else ""
+
+
+def _towns_of_day():
+    """トップで紹介する町。独自の制度があり、AURA に物語がある自治体から日替わりで選ぶ。"""
+    codes = (
+        SupportProgram.objects.published()
+        .filter(scope=SupportProgram.Scope.MUNICIPALITY)
+        .exclude(municipality__aura_slug="")
+        .order_by().values_list("municipality__code", flat=True).distinct()
+    )
+    picked = aura.pick_of_day(codes, today=timezone.localdate())
+    return Municipality.objects.filter(code__in=picked).select_related("prefecture").annotate(
+        program_count=Count("programs", filter=Q(programs__is_published=True))
+    ).order_by("code")
 
 
 def home(request):
@@ -30,6 +53,7 @@ def home(request):
             "recent_programs": SupportProgram.objects.published()
             .select_related("prefecture", "municipality")
             .order_by("-updated_at")[:6],
+            "towns_of_day": _towns_of_day(),
         },
     )
 
@@ -48,7 +72,14 @@ def municipality_list(request):
     return render(
         request,
         "places/municipality_list.html",
-        {"page": page, "prefectures": Prefecture.objects.all(), "pref": pref, "q": q},
+        {
+            "page": page,
+            "prefectures": Prefecture.objects.all(),
+            "pref": pref,
+            "q": q,
+            "aura_pref": Prefecture.objects.filter(code=pref).first() if pref else None,
+            "aura_pref_path": _pref_aura_path(pref) if pref else "",
+        },
     )
 
 
@@ -65,6 +96,7 @@ def municipality_detail(request, code):
             "grouped": [(k, v) for k, v in grouped.items() if v],
             "program_total": sum(len(v) for v in grouped.values()),
             "in_compare": muni.code in _compare_codes(request),
+            "aura_nearby": aura.nearby(muni.code, "detail_nearby") if muni.aura_slug else [],
         },
     )
 
@@ -95,6 +127,8 @@ def program_search(request):
             "prefectures": Prefecture.objects.all(),
             "categories": SupportProgram.Category.choices,
             "targets": Target.objects.all(),
+            "aura_pref": Prefecture.objects.filter(code=pref).first() if pref else None,
+            "aura_pref_path": _pref_aura_path(pref) if pref else "",
             "f": {"pref": pref, "category": category, "target": target, "q": q},
         },
     )
@@ -193,4 +227,4 @@ def map_points(request):
             "akiya": bool(m["akiya_bank_url"]),
             "aura": m["aura_slug"],
         })
-    return JsonResponse({"items": items, "aura_base": settings.AURA_BASE_URL.rstrip("/")}, json_dumps_params={"ensure_ascii": False})
+    return JsonResponse({"items": items, "aura_link": aura.link("/area/SLUG/", "map_popup")}, json_dumps_params={"ensure_ascii": False})

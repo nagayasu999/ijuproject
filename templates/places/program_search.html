@@ -5,7 +5,8 @@
 <div class="container">
   <div class="panel">{% include "places/_search_form.html" %}</div>
   <p class="result-count"><strong>{{ page.paginator.count }}</strong>件の制度</p>
-  <div class="pgrid">{% for p in page %}{% include "places/_program_card.html" %}{% empty %}<p class="empty">条件に合う制度は見つかりませんでした。条件を減らしてお試しください。</p>{% endfor %}</div>
+  <div class="pgrid">{% for p in page %}{% include "places/_program_card.html" with show_town=True %}{% empty %}<p class="empty">条件に合う制度は見つかりませんでした。条件を減らしてお試しください。</p>{% endfor %}</div>
   {% include "places/_pager.html" %}
+  {% include "places/_aura_pref.html" with place="search_pref" %}
 </div>
 {% endblock %}

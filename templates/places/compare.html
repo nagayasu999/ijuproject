@@ -9,9 +9,9 @@
   <thead><tr><th scope="col"><span class="sr">項目</span></th>{% for m in munis %}<th scope="col"><span class="muni-pref">{{ m.prefecture.name }}</span><a href="{{ m.get_absolute_url }}">{{ m.short_name }}</a>
     <form method="post" action="{% url 'places:compare_toggle' m.code %}">{% csrf_token %}<button type="submit" class="link-btn">外す</button></form></th>{% endfor %}</tr></thead>
   <tbody>
+  <tr class="cmp-town"><th scope="row">どんな所か</th>{% for m in munis %}<td>{% if m.aura_path %}{% if m.aura_lead %}<p>{{ m.aura_lead }}</p>{% endif %}<a href="{% aura_link m.aura_path 'compare' %}" target="_blank" rel="noopener">{% if m.aura_lead %}続きを{% endif %}AURAで読む ↗</a>{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>
   {% for row in rows %}<tr><th scope="row">{{ row.label }}</th>{% for c in row.cells %}<td>{% if c.count %}<span class="cmp-count">{{ c.count }}件</span>{% if c.max_amount %}<span class="cmp-amount">最大 {{ c.max_amount|man_yen }}</span>{% endif %}{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}
   <tr><th scope="row">空き家バンク</th>{% for m in munis %}<td>{% if m.akiya_bank_url %}<a href="{{ m.akiya_bank_url }}" target="_blank" rel="noopener">あり ↗</a>{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>
-  <tr><th scope="row">AURA</th>{% for m in munis %}<td>{% if m.aura_url %}<a href="{{ m.aura_url }}" target="_blank" rel="noopener">物語を読む ↗</a>{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>
   </tbody>
 </table></div>
 {% else %}
