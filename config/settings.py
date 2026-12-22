@@ -111,6 +111,10 @@ if not DEBUG:
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
 
+# Django の既定（same-origin）だとリンク先に参照元が一切届かず、AURA の解析で「直接アクセス」に見えてしまう。
+# 他サイトへはドメイン名だけを渡す（どのページから来たかは渡さない）
+SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
+
 # 比較リストに入れられる自治体の上限
 COMPARE_LIMIT = 4
 

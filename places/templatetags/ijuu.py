@@ -1,5 +1,7 @@
 from django import template
 
+from places import aura
+
 register = template.Library()
 
 
@@ -14,3 +16,9 @@ def man_yen(value):
     if value >= 10000 and value % 1000 == 0:
         return f"{value / 10000:,.1f}万円"
     return f"{value:,}円"
+
+
+@register.simple_tag
+def aura_link(path, place):
+    """姉妹サイト AURA へのリンク。place は計測用の場所の名前（places/aura.py）。"""
+    return aura.link(path, place)

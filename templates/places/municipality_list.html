@@ -14,5 +14,6 @@
   {% for m in page %}<li><a href="{{ m.get_absolute_url }}"><span class="muni-pref">{{ m.prefecture.name }}</span><span class="muni-name">{{ m.short_name }}</span>{% if m.program_count %}<span class="chip">独自制度 {{ m.program_count }}</span>{% endif %}</a></li>{% empty %}<li class="empty">見つかりませんでした。</li>{% endfor %}
   </ul>
   {% include "places/_pager.html" %}
+  {% include "places/_aura_pref.html" with place="list_pref" %}
 </div>
 {% endblock %}

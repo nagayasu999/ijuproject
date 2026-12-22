@@ -1,7 +1,8 @@
-from django.conf import settings
 from django.db import models
 from django.db.models import Q
 from django.urls import reverse
+
+from . import aura
 
 
 class Prefecture(models.Model):
@@ -45,11 +46,14 @@ class Municipality(models.Model):
         return reverse("places:municipality_detail", args=[self.code])
 
     @property
-    def aura_url(self):
-        """AURA（姉妹サイト）の同じ自治体のページ。"""
-        if not self.aura_slug:
-            return ""
-        return f"{settings.AURA_BASE_URL.rstrip('/')}/area/{self.aura_slug}/"
+    def aura_path(self):
+        """AURA（姉妹サイト）の同じ自治体のページ。URL にするときは {% aura_link %} か aura.link() を使う。"""
+        return f"/area/{self.aura_slug}/" if self.aura_slug else ""
+
+    @property
+    def aura_lead(self):
+        """AURA の物語の書き出しの一文。"""
+        return aura.lead(self.code) if self.aura_slug else ""
 
     def applicable_programs(self):
         """この自治体へ移住する人が使える可能性のある制度（国・県・市町村）。"""

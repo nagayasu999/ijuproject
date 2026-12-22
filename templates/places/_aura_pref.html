@@ -1,0 +1,6 @@
+{% load ijuu %}{% if aura_pref_path %}<a class="aura-band" href="{% aura_link aura_pref_path place %}" target="_blank" rel="noopener">
+  <span class="aura-card-label">AURA</span>
+  <span class="aura-band-title">{{ aura_pref.name }}は、どんな所？</span>
+  <span class="aura-card-text">名物、町並み、祭り、温泉。制度だけでは見えない土地の顔を、姉妹サイトのAURAで紹介しています。</span>
+  <span class="aura-more">{{ aura_pref.name }}のページを読む<span aria-hidden="true"> ↗</span></span>
+</a>{% endif %}

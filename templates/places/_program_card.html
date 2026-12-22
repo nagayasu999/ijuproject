@@ -1,6 +1,6 @@
 {% load ijuu %}<article class="pcard">
   <header class="pcard-head">
-    <span class="owner owner-{{ p.scope }}">{{ p.owner_label }}</span>
+    {% if show_town and p.scope == "municipality" and p.municipality %}<a class="owner owner-{{ p.scope }}" href="{{ p.municipality.get_absolute_url }}">{{ p.owner_label }}</a>{% else %}<span class="owner owner-{{ p.scope }}">{{ p.owner_label }}</span>{% endif %}
     <span class="cat cat-{{ p.category }}">{{ p.get_category_display }}</span>
   </header>
   <h3 class="pcard-title">{{ p.title }}</h3>
@@ -14,4 +14,5 @@
     </dl>
     <a class="source" href="{{ p.source_url }}" target="_blank" rel="noopener">出典<span aria-hidden="true"> ↗</span></a>
   </footer>
+  {% if show_town and p.scope == "municipality" and p.municipality.aura_path %}<p class="pcard-town"><a href="{{ p.municipality.get_absolute_url }}">ほかの制度</a><a href="{% aura_link p.municipality.aura_path 'program_card' %}" target="_blank" rel="noopener">{{ p.municipality.short_name }}はどんな所？<span aria-hidden="true"> ↗</span></a></p>{% endif %}
 </article>
