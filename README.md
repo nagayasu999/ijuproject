@@ -22,14 +22,15 @@ AURA の姉妹サイトとして独立して運用する（コード・Heroku �
 - `data/municipalities_v1.json` … 1,741 市区町村のコードと代表点。AURA の `data/culture/muni_point_v2.json` を複製
   （Wikidata P625、境界外は国土数値情報 N03 の重心）
 - `data/aura_slugs_v1.json` … 市区町村コード → AURA の自治体ページ（`/area/<slug>/`）。AURA の `search_index_v1.json` から作成。`import_municipalities` が一緒に取り込む（リンク先は環境変数 `AURA_BASE_URL`、既定は https://aurapoetry.com）
-- `data/programs_v1.json` … 制度と対象タグの初期データ。`key` で upsert する
+- `data/programs_v1.json` … 制度と対象タグの初期データ。`key` で upsert する。
+  説明文（`summary`）で読む人へ案内するときは「〜でご確認ください」「〜へご相談ください」と書き、「〜で確認すること」とは書かない（テストで検査する）
 - `data/municipality_links_v1.json` … 自治体ごとの移住ページ・相談窓口・空き家バンク・お試し移住のURL。開いて確認できたものだけ書く
 
 - `data/aura_teasers_v1.json` … AURA の自治体ページの書き出しの一文と、近くの名物・町並み・催し・温泉。画面はこのファイルを直接読む（DB への取り込みは不要）
 
 ```bash
 python manage.py import_municipalities   # --dry-run で件数だけ確認
-python manage.py load_programs           # --dry-run で検査だけ
+python manage.py load_programs           # --dry-run で検査と、DB と違う件数の確認だけ
 python manage.py load_municipality_links # --dry-run で検査だけ
 ```
 
@@ -85,6 +86,7 @@ heroku run python manage.py createsuperuser
    `python manage.py load_municipality_links` を順に実行（合わせて1分ほど）。管理画面を使うなら `python manage.py createsuperuser`
 
 取り込みは key で upsert するので、データを更新したら再デプロイ後に `load_programs` をもう一度流せばよい。
+JSON にある制度は管理画面で直した内容も JSON の値に戻るため、先に `load_programs --dry-run` で変わる項目を見る。
 Postgres は文字数の上限を守る（SQLite は守らない）ので、`places.tests` の列長テストを通してからデプロイする。
 
 独自ドメインを使うときは `ALLOWED_HOSTS` と `CSRF_TRUSTED_ORIGINS` にそのドメインを足す。

@@ -1,5 +1,7 @@
 import datetime as dt
+import io
 import json
+import re
 import tempfile
 from pathlib import Path
 
@@ -249,6 +251,36 @@ class ImportTests(TestCase):
         with self.assertRaisesMessage(Exception, "未定義の対象"):
             call_command("load_programs", path=f.name, verbosity=0)
         Path(f.name).unlink()
+
+    def test_load_programs_dry_run_reports_changes(self):
+        def dry_run():
+            out = io.StringIO()
+            call_command("load_programs", path=f.name, dry_run=True, stdout=out)
+            return out.getvalue()
+
+        data = {"targets": [{"slug": "single", "label": "単身"}], "programs": [{
+            "key": "x", "scope": "national", "category": "moving", "title": "t", "summary": "新しい説明",
+            "source_url": "https://example.com", "verified_on": "2026-12-20", "targets": ["single"]}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(data, f)
+        self.assertIn("新規 1 件 / 変更 0 件（項目ごと: なし）", dry_run())
+        self.assertFalse(SupportProgram.objects.exists())
+        call_command("load_programs", path=f.name, verbosity=0)
+        self.assertIn("新規 0 件 / 変更 0 件（項目ごと: なし）", dry_run())
+        SupportProgram.objects.update(summary="前の説明")
+        self.assertIn("新規 0 件 / 変更 1 件（項目ごと: summary 1）", dry_run())
+        self.assertEqual(SupportProgram.objects.get().summary, "前の説明")
+        Path(f.name).unlink()
+
+
+class ProgramWordingTests(SimpleTestCase):
+    def test_notes_to_readers_are_polite(self):
+        # 読む人への案内は「〜でご確認ください」の形で書く。
+        # 制度の要件としての「〜すること」（同居すること、同意すること など）は対象にしない
+        path = Path(settings.BASE_DIR) / "data" / "programs_v1.json"
+        programs = json.loads(path.read_text(encoding="utf-8"))["programs"]
+        blunt = re.compile(r"(確認する|問い合わせる|相談する|参照する|参照の)こと(?=$|[。）])")
+        self.assertEqual([p["key"] for p in programs if blunt.search(p["summary"])], [])
 
 
 class SiteTests(TestCase):
