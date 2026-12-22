@@ -327,6 +327,16 @@ class SiteTests(TestCase):
         self.assertNotContains(self.client.get(reverse("places:program_search"), {"pref": "02"}), "search_pref")
         self.assertContains(self.client.get(reverse("places:municipality_list"), {"pref": "01"}), "utm_content=list_pref")
 
+    def test_card_has_full_summary(self):
+        """説明文はサーバー側で切らずに全文を渡す（たたむのは画面側だけ）。"""
+        text = "長い説明。" * 200 + "ここまで全文"
+        SupportProgram.objects.create(scope="municipality", municipality=self.hakodate, category="housing",
+                                      title="長い説明の制度", summary=text, source_url="https://example.com/long")
+        for url in (reverse("places:program_search"), reverse("places:home"), self.hakodate.get_absolute_url()):
+            res = self.client.get(url)
+            self.assertContains(res, text)
+            self.assertContains(res, "js/pcard.js")
+
     def test_compare_and_home_introduce_town(self):
         self._link_hakodate()
         self.client.post(reverse("places:compare_toggle", args=["01202"]))
