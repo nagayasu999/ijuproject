@@ -115,6 +115,12 @@ h1,h2,h3{line-height:1.4;margin:0}
 .amount-label{font-size:12px;color:var(--muted)}
 .amount-value{font-size:24px;font-weight:700;color:var(--green);letter-spacing:.01em}
 .pcard-summary{color:var(--ink-2);font-size:14px;line-height:1.8;margin:12px 0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.pcard.is-long{cursor:pointer}
+.pcard.is-open .pcard-summary{display:block}
+.pcard-more{align-self:flex-start;margin:-6px 0 12px;padding:4px 0;background:none;border:0;color:var(--green);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.pcard-more:hover{text-decoration:underline;text-underline-offset:3px}
+.pcard-more[hidden]{display:none}
+@media (scripting:none){.pcard-summary{display:block}}
 .targets{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px}
 .targets li{font-size:11px;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
 .pcard-foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;border-top:1px dashed var(--line);padding-top:12px;gap:8px}

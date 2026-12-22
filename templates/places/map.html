@@ -23,7 +23,7 @@
     </ul>
   </div>
 </div>
-<p class="note">円の色は、県と市区町村の独自制度の件数です（国の移住支援金はどこでも同じなので数えていません）。円を押すと概要が出ます。</p>
+<p class="note">円の色は、県と市区町村の独自制度の件数です（国の移住支援金はどこでも同じなので数えていません）。円を押すと概要が出ます。広い範囲を表示しているときは、円が重ならないように制度の多い自治体から順に出しています。拡大すると残りの自治体も出てきます。</p>
 <section class="section-tight">
   <h2 class="cat-heading">独自制度が多い自治体</h2>
   <ol class="rank" id="map-rank"></ol>
@@ -53,12 +53,88 @@
                  paint: { "raster-saturation": -0.85, "raster-contrast": -0.15, "raster-brightness-min": 0.08 } }]
     },
     bounds: [[128.5, 30.5], [146.0, 45.6]],
-    fitBoundsOptions: { padding: 20 }
+    fitBoundsOptions: { padding: 20 },
+    minZoom: 3
   });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
   window.ijuuMap = map;
 
+  // --- 円を重ならせないための計算 ---
+  // 円は拡大率に合わせて大きくする。それでも重なる所は制度の多い自治体から順に置き、
+  // 置けなかった自治体は、重ならずに置ける拡大率（STOPS の番号 = step）になってから出す。
+  // 半径は [6件以上, 3〜5件, 1〜2件, 登録なし] の順。拡大率1あたりの伸びは2倍未満にすること
+  // （2倍以上にすると、一度離れた円が拡大でまた重なる）
+  var R_FAR = [2.2, 1.8, 1.4, 0.8], R_NEAR = [13, 10.5, 8, 3.5];
+  var RING_FAR = 0.4, RING_NEAR = 2;
+  var Z_FAR = 3, Z_NEAR = 9, GAP = 0.6;
+  var STOPS = [];
+  for (var z = Z_FAR; z <= 13; z += 0.5) STOPS.push(z);
+
+  // 地図は「自治体ごとに違う大きさ」を整数の拡大率でだけ計算し、間は直線でつなぐ。
+  // 重なりの計算を実際の表示と合わせるため、ここでも同じつなぎ方をする
+  function scale(zoom, far, near) {
+    var at = function (n) { return far * Math.pow(near / far, Math.min(1, Math.max(0, (n - Z_FAR) / (Z_NEAR - Z_FAR)))); };
+    var base = Math.floor(zoom);
+    return at(base) + (at(base + 1) - at(base)) * (zoom - base);
+  }
+  function rank(count) { return count >= 6 ? 0 : count >= 3 ? 1 : count > 0 ? 2 : 3; }
+
+  function assignSteps(items) {
+    var pts = items.map(function (d) {
+      var c = maplibregl.MercatorCoordinate.fromLngLat([d.lng, d.lat]);
+      return { d: d, x: c.x, y: c.y, k: rank(d.count) };
+    }).sort(function (a, b) {
+      return b.d.count - a.d.count || (b.d.max || 0) - (a.d.max || 0) || (a.d.code < b.d.code ? -1 : 1);
+    });
+    var shown = [], waiting = pts;
+    STOPS.forEach(function (zoom, step) {
+      var px = 512 * Math.pow(2, zoom);
+      var ring = scale(zoom, RING_FAR, RING_NEAR);
+      var radius = R_FAR.map(function (r, k) { return scale(zoom, r, R_NEAR[k]) + ring + GAP / 2; });
+      var cell = radius[0] * 2, grid = {};
+      var put = function (p) {
+        var key = Math.floor(p.x * px / cell) + ":" + Math.floor(p.y * px / cell);
+        (grid[key] = grid[key] || []).push(p);
+      };
+      var fits = function (p) {
+        var cx = Math.floor(p.x * px / cell), cy = Math.floor(p.y * px / cell);
+        for (var i = cx - 1; i <= cx + 1; i++) for (var j = cy - 1; j <= cy + 1; j++) {
+          var near = grid[i + ":" + j] || [];
+          for (var n = 0; n < near.length; n++) {
+            var q = near[n];
+            if (Math.hypot(p.x - q.x, p.y - q.y) * px < radius[p.k] + radius[q.k]) return false;
+          }
+        }
+        return true;
+      };
+      shown.forEach(put);
+      var last = step === STOPS.length - 1;
+      waiting = waiting.filter(function (p) {
+        if (!last && !fits(p)) return true;
+        p.d.step = step;
+        put(p);
+        shown.push(p);
+        return false;
+      });
+    });
+  }
+
+  function byZoom(value) {
+    var expr = ["interpolate", ["linear"], ["zoom"]];
+    for (var n = Z_FAR; n <= Z_NEAR; n++) expr.push(n, value(n));
+    return expr;
+  }
+  function radiusAt(zoom) {
+    var r = R_FAR.map(function (far, k) { return scale(zoom, far, R_NEAR[k]); });
+    return ["step", ["get", "count"], r[3], 1, r[2], 3, r[1], 6, r[0]];
+  }
+  function ringAt(zoom) {
+    var ring = scale(zoom, RING_FAR, RING_NEAR);
+    return ["case", [">", ["get", "count"], 0], ring, ring * 0.6];
+  }
+
   function toGeojson(items) {
+    assignSteps(items);
     return { type: "FeatureCollection", features: items.map(function (d) {
       return { type: "Feature", geometry: { type: "Point", coordinates: [d.lng, d.lat] }, properties: d };
     }) };
@@ -85,55 +161,61 @@
       var src = map.getSource("munis");
       if (src) { src.setData(toGeojson(items)); return; }
       map.addSource("munis", { type: "geojson", data: toGeojson(items) });
-      var Z = ["zoom"];
-      // 独自制度なし: 小さな白抜きの点（「データなし」と読めるように、ピンらしく見せない）
-      map.addLayer({
-        id: "munis-none", type: "circle", source: "munis", filter: ["==", ["get", "count"], 0],
-        paint: {
-          "circle-color": "#ffffff",
-          "circle-radius": ["interpolate", ["linear"], Z, 4, 1.6, 9, 4],
-          "circle-stroke-color": "#8a8478",
-          "circle-stroke-width": ["interpolate", ["linear"], Z, 4, 0.6, 9, 1.2],
-          "circle-opacity": 0.9, "circle-stroke-opacity": 0.7
-        }
-      });
+      // 出す拡大率（step）ごとにレイヤーを分け、minzoom で出し分ける。
       // 独自制度あり: 件数で色と大きさの両方を変える。白い縁取りで背景から浮かせる
-      map.addLayer({
-        id: "munis", type: "circle", source: "munis", filter: [">", ["get", "count"], 0],
-        paint: {
-          "circle-color": ["step", ["get", "count"], "#E3A23B", 3, "#C8562D", 6, "#7A1F3D"],
-          "circle-radius": ["interpolate", ["linear"], Z,
-            4, ["step", ["get", "count"], 4.5, 3, 6, 6, 7.5],
-            9, ["step", ["get", "count"], 9, 3, 12, 6, 15]],
-          "circle-stroke-color": "#ffffff",
-          "circle-stroke-width": ["interpolate", ["linear"], Z, 4, 1.2, 9, 2.2],
-          "circle-opacity": 0.95
-        }
+      // 独自制度なし: 小さな白抜きの点（「データなし」と読めるように、ピンらしく見せない）
+      var layerIds = STOPS.map(function (zoom, step) {
+        var id = "munis-" + step;
+        map.addLayer({
+          id: id, type: "circle", source: "munis", minzoom: step === 0 ? 0 : zoom, filter: ["==", ["get", "step"], step],
+          paint: {
+            "circle-color": ["step", ["get", "count"], "#ffffff", 1, "#E3A23B", 3, "#C8562D", 6, "#7A1F3D"],
+            "circle-radius": byZoom(radiusAt),
+            "circle-stroke-color": ["case", [">", ["get", "count"], 0], "#ffffff", "#8a8478"],
+            "circle-stroke-width": byZoom(ringAt),
+            "circle-stroke-opacity": ["case", [">", ["get", "count"], 0], 1, 0.7],
+            "circle-opacity": 0.95
+          }
+        });
+        return id;
       });
       map.addLayer({
         id: "munis-hover", type: "circle", source: "munis", filter: ["==", ["get", "code"], ""],
         paint: {
           "circle-color": "rgba(0,0,0,0)",
-          "circle-radius": ["interpolate", ["linear"], Z, 4, 9, 9, 19],
+          "circle-radius": byZoom(radiusAt),
           "circle-stroke-color": "#1A1814", "circle-stroke-width": 2
         }
       });
-      map.on("mousemove", "munis", function (e) {
-        map.getCanvas().style.cursor = "pointer";
-        map.setFilter("munis-hover", ["==", ["get", "code"], e.features[0].properties.code]);
+      // 円が小さいときも押しやすいように、少し外側でも一番近い円を選ぶ
+      var pick = function (point) {
+        var m = 6, best = null, min = Infinity;
+        map.queryRenderedFeatures([[point.x - m, point.y - m], [point.x + m, point.y + m]], { layers: layerIds })
+          .forEach(function (f) {
+            if (!f.properties.count) return;
+            var c = map.project(f.geometry.coordinates), dist = Math.hypot(c.x - point.x, c.y - point.y);
+            if (dist < min) { min = dist; best = f; }
+          });
+        return best;
+      };
+      var hover = function (code) { map.setFilter("munis-hover", ["==", ["get", "code"], code]); };
+      map.on("mousemove", function (e) {
+        var f = pick(e.point);
+        map.getCanvas().style.cursor = f ? "pointer" : "";
+        hover(f ? f.properties.code : "");
       });
-      map.on("mouseleave", "munis", function () {
-        map.getCanvas().style.cursor = "";
-        map.setFilter("munis-hover", ["==", ["get", "code"], ""]);
-      });
-      map.on("click", "munis", function (e) {
-        var p = e.features[0].properties;
+      map.on("mouseout", function () { hover(""); });
+      map.on("zoomstart", function () { hover(""); });
+      map.on("click", function (e) {
+        var f = pick(e.point);
+        if (!f) return;
+        var p = f.properties;
         var html = "<strong>" + esc(p.name) + "</strong><br>独自制度 " + p.count + "件" +
           (p.max && p.max !== "null" ? "（" + yen(Number(p.max)) + "）" : "") +
           (p.akiya === true || p.akiya === "true" ? "<br>空き家バンクあり" : "") +
           '<br><a href="' + DETAIL.replace("00000", p.code) + '">制度を見る</a>' +
           (p.aura ? '<br><a href="' + esc(auraLink.replace("SLUG", encodeURIComponent(p.aura))) + '" target="_blank" rel="noopener">どんな所かを読む（AURA）↗</a>' : "");
-        new maplibregl.Popup({ offset: 8 }).setLngLat(e.lngLat).setHTML(html).addTo(map);
+        new maplibregl.Popup({ offset: 8 }).setLngLat(f.geometry.coordinates).setHTML(html).addTo(map);
       });
     });
   }
