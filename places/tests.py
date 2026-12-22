@@ -3,11 +3,14 @@ import json
 import tempfile
 from pathlib import Path
 
+from django.conf import settings
 from django.core.management import call_command
 from django.db import IntegrityError
-from django.test import TestCase
+from django.test import SimpleTestCase, TestCase
 from django.urls import reverse
 
+from . import aura
+from .management.commands.fetch_aura_teasers import parse
 from .models import Municipality, Prefecture, SupportProgram, Target
 
 
@@ -22,8 +25,7 @@ class ImportTests(TestCase):
         self.assertEqual(sapporo.aura_slug, "muni-hokkaido-sapporo")
         self.assertTrue(sapporo.official_site_url.startswith("http"))
         self.assertEqual(Municipality.objects.filter(aura_slug="").count(), 0)
-        self.assertEqual(Municipality.objects.get(code="20202").aura_url,
-                         "https://aurapoetry.com/area/muni-nagano-matsumoto/")
+        self.assertEqual(Municipality.objects.get(code="20202").aura_path, "/area/muni-nagano-matsumoto/")
         # 2回流しても件数は変わらない
         call_command("import_municipalities", verbosity=0)
         self.assertEqual(Municipality.objects.count(), 1741)
@@ -295,14 +297,49 @@ class SiteTests(TestCase):
         self.assertContains(res, "未確認")
         self.assertNotContains(res, "非公開の制度")
 
-    def test_detail_links_to_aura(self):
+    def _link_hakodate(self):
         self.hakodate.aura_slug = "muni-hokkaido-hakodate"
         self.hakodate.save()
+
+    def test_detail_links_to_aura(self):
+        self._link_hakodate()
         with self.settings(AURA_BASE_URL="https://aura.example.com/"):
             res = self.client.get(self.hakodate.get_absolute_url())
-            self.assertContains(res, 'href="https://aura.example.com/area/muni-hokkaido-hakodate/"')
+        self.assertContains(res, 'href="https://aura.example.com/area/muni-hokkaido-hakodate/?utm_source=ijuproject'
+                                 '&amp;utm_medium=referral&amp;utm_content=detail_side"')
+        self.assertContains(res, aura.lead("01202"))
+        first = aura.nearby("01202", "detail_nearby")[0]
+        self.assertContains(res, first["title"])
+        self.assertContains(res, 'utm_content=detail_nearby"')
         # slug の無い自治体にはリンクを出さない
-        self.assertNotContains(self.client.get(self.sapporo.get_absolute_url()), "AURAで")
+        res = self.client.get(self.sapporo.get_absolute_url())
+        self.assertNotContains(res, "どんな所")
+        self.assertNotContains(res, "detail_nearby")
+
+    def test_search_cards_link_to_town(self):
+        self._link_hakodate()
+        res = self.client.get(reverse("places:program_search"), {"pref": "01"})
+        self.assertContains(res, f'class="owner owner-municipality" href="{self.hakodate.get_absolute_url()}"')
+        self.assertContains(res, "utm_content=program_card", count=1)  # 国・道の制度には出さない
+        self.assertContains(res, "/pref/hokkaido/?")
+        # 県で絞っていないとき、AURA に対応する県が無いときは県の案内を出さない
+        self.assertNotContains(self.client.get(reverse("places:program_search")), "search_pref")
+        self.assertNotContains(self.client.get(reverse("places:program_search"), {"pref": "02"}), "search_pref")
+        self.assertContains(self.client.get(reverse("places:municipality_list"), {"pref": "01"}), "utm_content=list_pref")
+
+    def test_compare_and_home_introduce_town(self):
+        self._link_hakodate()
+        self.client.post(reverse("places:compare_toggle", args=["01202"]))
+        res = self.client.get(reverse("places:compare"))
+        self.assertContains(res, aura.lead("01202"))
+        self.assertContains(res, "utm_content=compare")
+        res = self.client.get(reverse("places:home"))
+        self.assertContains(res, aura.lead("01202"))
+        self.assertContains(res, "utm_content=home_town", count=1)
+
+    def test_referrer_reaches_other_sites(self):
+        res = self.client.get(reverse("places:home"))
+        self.assertEqual(res["Referrer-Policy"], "strict-origin-when-cross-origin")
 
     def test_search_filters(self):
         url = reverse("places:program_search")
@@ -348,6 +385,7 @@ class SiteTests(TestCase):
         self.assertEqual(items["01202"]["local"], 1)
         self.assertEqual(items["01202"]["max"], 500000)
         self.assertEqual(items["02201"]["count"], 0)
+        self.assertIn("utm_content=map_popup", self.client.get(reverse("places:map_points")).json()["aura_link"])
         # 同じ自治体に分類の違う制度が2つあっても1行にまとまる
         SupportProgram.objects.create(scope="municipality", municipality=self.hakodate, category="housing",
                                       title="函館の住宅補助", summary="x", max_amount_yen=800000,
@@ -364,6 +402,34 @@ class SiteTests(TestCase):
         self.assertEqual(self.client.get(url).status_code, 405)
         res = self.client.post(url, {"next": "//evil.example.com/"})
         self.assertEqual(res["Location"], reverse("places:compare"))
+
+
+class AuraTests(SimpleTestCase):
+    def test_parse_area_page(self):
+        card = ('<a class="ev-related-card aura-pillar__card"\n href="{}" data-nav="pillar"><div>'
+                '<div class="ev-related-card-date">{}</div><div class="ev-related-card-title">{}</div></div></a>')
+        page = ('<div class="detail-story-prose" lang="ja">\n<p>港の町です。坂もあります。</p><p>次の段落。</p></div>'
+                + card.format("/aji/ika/", "魚介", "イカ &amp; 丼") + card.format("/aji/ramen/", "2.5 km", "塩ラーメン")
+                + card.format("/aji/third/", "3.0 km", "3つめ") + card.format("/islands/x/", "", "対象外"))
+        self.assertEqual(parse(page), {"lead": "港の町です。", "near": [
+            {"path": "/aji/ika/", "title": "イカ & 丼"}, {"path": "/aji/ramen/", "title": "塩ラーメン", "km": 2.5}]})
+        self.assertEqual(parse("<html></html>"), {"lead": "", "near": []})
+
+    def test_bundled_teasers(self):
+        slugs = json.loads((settings.BASE_DIR / "data" / "aura_slugs_v1.json").read_text(encoding="utf-8"))["slugs"]
+        self.assertEqual(set(aura.teaser_data()), set(slugs))
+        for code, t in aura.teaser_data().items():
+            self.assertLessEqual(len(t["lead"]), 200, code)
+            for item in t["near"]:
+                self.assertRegex(item["path"], r"^/(aji|machi|events|onsen)/[^/]+/$")
+
+    def test_pick_of_day_changes_daily(self):
+        codes = list(aura.teaser_data())[:100]
+        day = dt.date(2026, 12, 22)
+        first = aura.pick_of_day(codes, today=day)
+        self.assertEqual(len(set(first)), 3)
+        self.assertEqual(first, aura.pick_of_day(codes, today=day))
+        self.assertNotEqual(first, aura.pick_of_day(codes, today=day + dt.timedelta(days=1)))
 
 
 class FilterTests(TestCase):

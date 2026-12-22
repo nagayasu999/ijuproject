@@ -1,4 +1,4 @@
-{% load static %}<!doctype html>
+{% load static ijuu %}<!doctype html>
 <html lang="ja">
 <head>
   <meta charset="utf-8">
@@ -38,7 +38,7 @@
   <div class="container footer-grid">
     <div>
       <div class="brand brand-footer"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span></span></div>
-      <p>全国の自治体の移住・多拠点生活の支援を、出典つきでまとめています。姉妹サイトの <a href="https://aurapoetry.com/" target="_blank" rel="noopener">AURA</a> では、各地の物語を紹介しています。</p>
+      <p>全国の自治体の移住・多拠点生活の支援を、出典つきでまとめています。姉妹サイトの <a href="{% aura_link '/' 'footer' %}" target="_blank" rel="noopener">AURA</a> では、各地の物語を紹介しています。</p>
     </div>
     <div>
       <h2>探す</h2>

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static ijuu %}
 {% block content %}
 <section class="hero">
   <div class="container">
@@ -33,7 +33,7 @@
     <div>
       <p class="eyebrow">地図で探す</p>
       <h2>独自の支援が多い地域が、ひと目でわかる。</h2>
-      <p>市区町村ごとの制度の数を地図に色で示しました。気になる場所を押すと、制度の概要と、AURAの物語へのリンクが出ます。</p>
+      <p>市区町村ごとの制度の数を地図に色で示しました。気になる場所を押すと、制度の概要と、どんな所かを紹介するAURAへのリンクが出ます。</p>
       <a class="btn btn-primary" href="{% url 'places:map' %}">地図をひらく</a>
     </div>
     <a class="promo-visual" href="{% url 'places:map' %}" tabindex="-1" aria-hidden="true">
@@ -43,11 +43,29 @@
   </div>
 </section>
 
+{% if towns_of_day %}
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>制度の前に、町を知る</h2><span class="section-note">日替わりで3つの町を紹介</span></div>
+    <ul class="town-grid">
+      {% for m in towns_of_day %}
+      <li class="town">
+        <p class="muni-pref">{{ m.prefecture.name }}</p>
+        <h3>{{ m.short_name }}</h3>
+        <p class="town-lead">{{ m.aura_lead }}</p>
+        <p class="town-links"><a class="town-read" href="{% aura_link m.aura_path 'home_town' %}" target="_blank" rel="noopener">続きをAURAで読む<span aria-hidden="true"> ↗</span></a><a href="{{ m.get_absolute_url }}">独自の制度 {{ m.program_count }}件</a></p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
 {% if recent_programs %}
 <section class="section">
   <div class="container">
     <div class="section-head"><h2>最近更新された制度</h2><a href="{% url 'places:program_search' %}">すべて見る →</a></div>
-    <div class="pgrid">{% for p in recent_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+    <div class="pgrid">{% for p in recent_programs %}{% include "places/_program_card.html" with show_town=True %}{% endfor %}</div>
   </div>
 </section>
 {% endif %}
