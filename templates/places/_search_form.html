@@ -1,0 +1,11 @@
+<form class="searchbar" action="{% url 'places:program_search' %}" method="get" role="search">
+  <label class="field"><span>都道府県</span>
+    <select name="pref"><option value="">すべて</option>{% for p in prefectures %}<option value="{{ p.code }}"{% if p.code == f.pref %} selected{% endif %}>{{ p.name }}</option>{% endfor %}</select></label>
+  <label class="field"><span>分類</span>
+    <select name="category"><option value="">すべて</option>{% for v, l in categories %}<option value="{{ v }}"{% if v == f.category %} selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+  <label class="field"><span>対象</span>
+    <select name="target"><option value="">すべて</option>{% for t in targets %}<option value="{{ t.slug }}"{% if t.slug == f.target %} selected{% endif %}>{{ t.label }}</option>{% endfor %}</select></label>
+  <label class="field field-grow"><span>キーワード</span>
+    <input type="search" name="q" value="{{ f.q }}" placeholder="例: 空き家、子育て、松本市"></label>
+  <button type="submit" class="btn btn-primary">検索する</button>
+</form>

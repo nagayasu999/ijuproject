@@ -1,0 +1,61 @@
+{% load static %}<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}AURA移住・多拠点まとめ情報｜全国の移住支援を探して比べる{% endblock %}</title>
+  <meta name="description" content="{% block description %}全国の自治体の移住支援金・住まい・子育て支援・お試し暮らしを、条件で探して比べられる移住・多拠点生活の情報まとめサイトです。{% endblock %}">
+  <meta property="og:site_name" content="AURA移住・多拠点まとめ情報">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{% url 'places:home' %}" aria-label="AURA移住・多拠点まとめ情報 トップへ">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text"><span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span></span>
+    </a>
+    <nav class="site-nav" aria-label="メイン">
+      {% with p=request.resolver_match.url_name %}
+      <a href="{% url 'places:program_search' %}"{% if p == 'program_search' %} aria-current="page"{% endif %}>支援制度を探す</a>
+      <a href="{% url 'places:map' %}"{% if p == 'map' %} aria-current="page"{% endif %}>地図で探す</a>
+      <a href="{% url 'places:municipality_list' %}"{% if p == 'municipality_list' or p == 'municipality_detail' %} aria-current="page"{% endif %}>自治体一覧</a>
+      <a class="nav-compare" href="{% url 'places:compare' %}"{% if p == 'compare' %} aria-current="page"{% endif %}>比較{% if compare_count %}<span class="badge">{{ compare_count }}</span>{% endif %}</a>
+      {% endwith %}
+    </nav>
+  </div>
+</header>
+{% if messages %}<div class="container"><ul class="messages">{% for m in messages %}<li class="{{ m.tags }}">{{ m }}</li>{% endfor %}</ul></div>{% endif %}
+<main id="main" class="{% block main_class %}{% endblock %}">
+  {% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-footer"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span></span></div>
+      <p>全国の自治体の移住・多拠点生活の支援を、出典つきでまとめています。姉妹サイトの <a href="https://aurapoetry.com/" target="_blank" rel="noopener">AURA</a> では、各地の物語を紹介しています。</p>
+    </div>
+    <div>
+      <h2>探す</h2>
+      <ul>
+        <li><a href="{% url 'places:program_search' %}">支援制度を探す</a></li>
+        <li><a href="{% url 'places:map' %}">地図で探す</a></li>
+        <li><a href="{% url 'places:municipality_list' %}">自治体一覧</a></li>
+        <li><a href="{% url 'places:compare' %}">自治体を比べる</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>ご利用にあたって</h2>
+      <p>掲載内容は各自治体・省庁の公開情報をもとにしています。制度の内容や受付状況は変わることがあるため、申請前に必ず出典元でご確認ください。</p>
+      <p class="credit">自治体の位置: Wikidata（CC0）、国土数値情報 行政区域データ（国土交通省）を加工</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">© AURA移住・多拠点まとめ情報</div>
+</footer>
+</body>
+</html>

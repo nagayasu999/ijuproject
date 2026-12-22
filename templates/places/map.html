@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}地図で探す｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block description %}全国の市区町村の移住支援制度の数を地図で見比べられます。{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'vendor/maplibre-gl-4.7.1/maplibre-gl.css' %}">{% endblock %}
+{% block content %}
+{% include "places/_page_head.html" with heading="地図で探す" lead="円が大きく濃い色ほど、県と市区町村の独自の支援制度が多い地域です。" %}
+<div class="container">
+<form class="panel searchbar" id="map-filter" onsubmit="return false">
+  <label class="field"><span>分類</span><select name="category"><option value="">すべて</option>{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select></label>
+  <label class="field"><span>対象</span><select name="target"><option value="">すべて</option>{% for t in targets %}<option value="{{ t.slug }}">{{ t.label }}</option>{% endfor %}</select></label>
+  <p class="map-count" id="map-count" aria-live="polite"></p>
+</form>
+<div class="map-wrap">
+  <div id="map" role="region" aria-label="市区町村の地図"></div>
+  <div class="map-legend">
+    <p class="legend-title">独自の支援制度の数</p>
+    <ul>
+      <li><span class="dot d6"></span>6件以上</li>
+      <li><span class="dot d3"></span>3〜5件</li>
+      <li><span class="dot d1"></span>1〜2件</li>
+      <li><span class="dot d0"></span>まだ登録なし</li>
+    </ul>
+  </div>
+</div>
+<p class="note">円の色は、県と市区町村の独自制度の件数です（国の移住支援金はどこでも同じなので数えていません）。円を押すと概要が出ます。</p>
+<section class="section-tight">
+  <h2 class="cat-heading">独自制度が多い自治体</h2>
+  <ol class="rank" id="map-rank"></ol>
+</section>
+</div>
+<script src="{% static 'vendor/maplibre-gl-4.7.1/maplibre-gl.js' %}"></script>
+<script>
+(function () {
+  var API = "{% url 'places:map_points' %}";
+  var DETAIL = "{% url 'places:municipality_detail' '00000' %}";
+  var form = document.getElementById("map-filter");
+  var auraBase = "";
+  var yen = function (n) {
+    if (!n) return "";
+    return "最大 " + (n >= 10000 && n % 1000 === 0 ? (n / 10000).toLocaleString("ja-JP") + "万円" : n.toLocaleString("ja-JP") + "円");
+  };
+  var esc = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+
+  var map = new maplibregl.Map({
+    container: "map",
+    style: {
+      version: 8,
+      sources: { base: { type: "raster", tiles: ["{{ tile_url|escapejs }}"], tileSize: 256,
+                         attribution: "{{ tile_attribution|escapejs }}" } },
+      // 背景は彩度を落として、円の色が埋もれないようにする（地図の緑の道路や黄色い道と混ざらない）
+      layers: [{ id: "base", type: "raster", source: "base",
+                 paint: { "raster-saturation": -0.85, "raster-contrast": -0.15, "raster-brightness-min": 0.08 } }]
+    },
+    bounds: [[128.5, 30.5], [146.0, 45.6]],
+    fitBoundsOptions: { padding: 20 }
+  });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+  window.ijuuMap = map;
+
+  function toGeojson(items) {
+    return { type: "FeatureCollection", features: items.map(function (d) {
+      return { type: "Feature", geometry: { type: "Point", coordinates: [d.lng, d.lat] }, properties: d };
+    }) };
+  }
+
+  function renderRank(items) {
+    var top = items.filter(function (d) { return d.count > 0; })
+      .sort(function (a, b) { return b.count - a.count || (b.max || 0) - (a.max || 0); }).slice(0, 10);
+    var ol = document.getElementById("map-rank");
+    ol.innerHTML = top.length ? top.map(function (d) {
+      return '<li><a href="' + DETAIL.replace("00000", d.code) + '">' + esc(d.name) + "</a> " + d.count + "件 " +
+        '<small class="muted">' + yen(d.max) + "</small></li>";
+    }).join("") : "<li>条件に合う独自制度はまだありません。</li>";
+  }
+
+  function load() {
+    var q = new URLSearchParams(new FormData(form)).toString();
+    return fetch(API + "?" + q).then(function (r) { return r.json(); }).then(function (data) {
+      var items = data.items || [];
+      auraBase = data.aura_base || "";
+      var withAny = items.filter(function (d) { return d.count > 0; }).length;
+      document.getElementById("map-count").textContent = "独自制度がある自治体 " + withAny + " / " + items.length;
+      renderRank(items);
+      var src = map.getSource("munis");
+      if (src) { src.setData(toGeojson(items)); return; }
+      map.addSource("munis", { type: "geojson", data: toGeojson(items) });
+      var Z = ["zoom"];
+      // 独自制度なし: 小さな白抜きの点（「データなし」と読めるように、ピンらしく見せない）
+      map.addLayer({
+        id: "munis-none", type: "circle", source: "munis", filter: ["==", ["get", "count"], 0],
+        paint: {
+          "circle-color": "#ffffff",
+          "circle-radius": ["interpolate", ["linear"], Z, 4, 1.6, 9, 4],
+          "circle-stroke-color": "#8a8478",
+          "circle-stroke-width": ["interpolate", ["linear"], Z, 4, 0.6, 9, 1.2],
+          "circle-opacity": 0.9, "circle-stroke-opacity": 0.7
+        }
+      });
+      // 独自制度あり: 件数で色と大きさの両方を変える。白い縁取りで背景から浮かせる
+      map.addLayer({
+        id: "munis", type: "circle", source: "munis", filter: [">", ["get", "count"], 0],
+        paint: {
+          "circle-color": ["step", ["get", "count"], "#E3A23B", 3, "#C8562D", 6, "#7A1F3D"],
+          "circle-radius": ["interpolate", ["linear"], Z,
+            4, ["step", ["get", "count"], 4.5, 3, 6, 6, 7.5],
+            9, ["step", ["get", "count"], 9, 3, 12, 6, 15]],
+          "circle-stroke-color": "#ffffff",
+          "circle-stroke-width": ["interpolate", ["linear"], Z, 4, 1.2, 9, 2.2],
+          "circle-opacity": 0.95
+        }
+      });
+      map.addLayer({
+        id: "munis-hover", type: "circle", source: "munis", filter: ["==", ["get", "code"], ""],
+        paint: {
+          "circle-color": "rgba(0,0,0,0)",
+          "circle-radius": ["interpolate", ["linear"], Z, 4, 9, 9, 19],
+          "circle-stroke-color": "#1A1814", "circle-stroke-width": 2
+        }
+      });
+      map.on("mousemove", "munis", function (e) {
+        map.getCanvas().style.cursor = "pointer";
+        map.setFilter("munis-hover", ["==", ["get", "code"], e.features[0].properties.code]);
+      });
+      map.on("mouseleave", "munis", function () {
+        map.getCanvas().style.cursor = "";
+        map.setFilter("munis-hover", ["==", ["get", "code"], ""]);
+      });
+      map.on("click", "munis", function (e) {
+        var p = e.features[0].properties;
+        var html = "<strong>" + esc(p.name) + "</strong><br>独自制度 " + p.count + "件" +
+          (p.max && p.max !== "null" ? "（" + yen(Number(p.max)) + "）" : "") +
+          (p.akiya === true || p.akiya === "true" ? "<br>空き家バンクあり" : "") +
+          '<br><a href="' + DETAIL.replace("00000", p.code) + '">制度を見る</a>' +
+          (p.aura ? ' ・ <a href="' + auraBase + "/area/" + encodeURIComponent(p.aura) + '/" target="_blank" rel="noopener">AURAで見る</a>' : "");
+        new maplibregl.Popup({ offset: 8 }).setLngLat(e.lngLat).setHTML(html).addTo(map);
+      });
+    });
+  }
+
+  var ready = false;
+  // 背景タイルの読み込みを待たずに円を出す（style.load はスタイルを読んだ直後に来る）
+  map.once("style.load", function () { ready = true; load(); });
+  form.addEventListener("change", function () { if (ready) load(); });
+})();
+</script>
+{% endblock %}

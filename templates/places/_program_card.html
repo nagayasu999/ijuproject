@@ -1,0 +1,17 @@
+{% load ijuu %}<article class="pcard">
+  <header class="pcard-head">
+    <span class="owner owner-{{ p.scope }}">{{ p.owner_label }}</span>
+    <span class="cat cat-{{ p.category }}">{{ p.get_category_display }}</span>
+  </header>
+  <h3 class="pcard-title">{{ p.title }}</h3>
+  {% if p.max_amount_yen %}<p class="amount"><span class="amount-label">最大</span><span class="amount-value">{{ p.max_amount_yen|man_yen }}</span></p>{% endif %}
+  <p class="pcard-summary">{{ p.summary }}</p>
+  {% if p.targets.all %}<ul class="targets" aria-label="対象">{% for t in p.targets.all %}<li>{{ t.label }}</li>{% endfor %}</ul>{% endif %}
+  <footer class="pcard-foot">
+    <dl>
+      {% if p.valid_until %}<div><dt>受付期限</dt><dd>{{ p.valid_until|date:"Y.n.j" }}</dd></div>{% endif %}
+      <div><dt>最終確認</dt><dd>{% if p.verified_on %}<span class="verified">{{ p.verified_on|date:"Y.n.j" }}</span>{% else %}<span class="unverified">未確認</span>{% endif %}</dd></div>
+    </dl>
+    <a class="source" href="{{ p.source_url }}" target="_blank" rel="noopener">出典<span aria-hidden="true"> ↗</span></a>
+  </footer>
+</article>

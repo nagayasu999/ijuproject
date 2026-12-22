@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load ijuu %}
+{% block title %}自治体を比べる｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block content %}
+{% include "places/_page_head.html" with heading="自治体を比べる" lead="気になる自治体を4つまで並べて、制度の数と上限額を比べられます。" %}
+<div class="container">
+{% if munis %}
+<div class="table-wrap"><table class="compare">
+  <thead><tr><th scope="col"><span class="sr">項目</span></th>{% for m in munis %}<th scope="col"><span class="muni-pref">{{ m.prefecture.name }}</span><a href="{{ m.get_absolute_url }}">{{ m.short_name }}</a>
+    <form method="post" action="{% url 'places:compare_toggle' m.code %}">{% csrf_token %}<button type="submit" class="link-btn">外す</button></form></th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for row in rows %}<tr><th scope="row">{{ row.label }}</th>{% for c in row.cells %}<td>{% if c.count %}<span class="cmp-count">{{ c.count }}件</span>{% if c.max_amount %}<span class="cmp-amount">最大 {{ c.max_amount|man_yen }}</span>{% endif %}{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}
+  <tr><th scope="row">空き家バンク</th>{% for m in munis %}<td>{% if m.akiya_bank_url %}<a href="{{ m.akiya_bank_url }}" target="_blank" rel="noopener">あり ↗</a>{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>
+  <tr><th scope="row">AURA</th>{% for m in munis %}<td>{% if m.aura_url %}<a href="{{ m.aura_url }}" target="_blank" rel="noopener">物語を読む ↗</a>{% else %}<span class="muted">－</span>{% endif %}</td>{% endfor %}</tr>
+  </tbody>
+</table></div>
+{% else %}
+<div class="empty-state"><p>比較リストは空です。</p><p>自治体のページで「＋ 比較に追加」を押すと、ここに並びます（最大4件）。</p><a class="btn btn-primary" href="{% url 'places:municipality_list' %}">自治体一覧へ</a></div>
+{% endif %}
+</div>
+{% endblock %}

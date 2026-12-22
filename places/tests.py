@@ -1,0 +1,376 @@
+import datetime as dt
+import json
+import tempfile
+from pathlib import Path
+
+from django.core.management import call_command
+from django.db import IntegrityError
+from django.test import TestCase
+from django.urls import reverse
+
+from .models import Municipality, Prefecture, SupportProgram, Target
+
+
+class ImportTests(TestCase):
+    def test_import_municipalities_from_bundled_data(self):
+        call_command("import_municipalities", verbosity=0)
+        self.assertEqual(Prefecture.objects.count(), 47)
+        self.assertEqual(Municipality.objects.count(), 1741)
+        sapporo = Municipality.objects.get(code="01100")
+        self.assertEqual(sapporo.prefecture.name, "北海道")
+        self.assertEqual(sapporo.short_name, "札幌市")
+        self.assertEqual(sapporo.aura_slug, "muni-hokkaido-sapporo")
+        self.assertTrue(sapporo.official_site_url.startswith("http"))
+        self.assertEqual(Municipality.objects.filter(aura_slug="").count(), 0)
+        self.assertEqual(Municipality.objects.get(code="20202").aura_url,
+                         "https://aurapoetry.com/area/muni-nagano-matsumoto/")
+        # 2回流しても件数は変わらない
+        call_command("import_municipalities", verbosity=0)
+        self.assertEqual(Municipality.objects.count(), 1741)
+
+    def test_load_programs_from_bundled_data(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        p = SupportProgram.objects.get(key="national-ijuu-shienkin")
+        self.assertEqual(p.scope, "national")
+        self.assertIn("with-children", set(p.targets.values_list("slug", flat=True)))
+
+    def test_bundled_nagano_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        local = SupportProgram.objects.filter(key__startswith="nagano-uij-ijuu-shienkin-")
+        self.assertEqual(local.count(), 69)
+        self.assertFalse(local.exclude(municipality__prefecture__code="20").exists())
+        self.assertFalse(local.filter(verified_on__isnull=True).exists())
+        matsumoto = Municipality.objects.get(code="20202")
+        karuizawa = Municipality.objects.get(short_name="軽井沢町")
+        self.assertTrue(matsumoto.applicable_programs().filter(key__startswith="nagano-uij").exists())
+        # 令和8年度の実施市町村に載っていない町には出さない
+        self.assertFalse(karuizawa.applicable_programs().filter(key__startswith="nagano-uij").exists())
+        # 県の一覧から入れた制度は、詳細を確かめるまで確認日を入れない（画面で「未確認」と出す）
+        listed = SupportProgram.objects.filter(key__startswith="nagano-listed-")
+        self.assertGreater(listed.count(), 50)
+        self.assertFalse(listed.filter(verified_on__isnull=False).exists())
+        self.assertFalse(listed.exclude(municipality__prefecture__code="20").exists())
+        # 県の保育士移住支援金は県内すべての自治体に出る
+        self.assertTrue(karuizawa.applicable_programs().filter(key="nagano-hoikushi-ijuu-shienkin").exists())
+
+    def test_bundled_gunma_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="gunma-ijuu-shienkin-")
+        # 令和8年度の実施は35市町村のうち34（吉岡町は載っていない）
+        self.assertEqual(shienkin.count(), 34)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="10").exists())
+        yoshioka = Municipality.objects.get(short_name="吉岡町")
+        self.assertFalse(yoshioka.applicable_programs().filter(key__startswith="gunma-ijuu-shienkin").exists())
+        listed = SupportProgram.objects.filter(key__startswith="gunma-pref-list-")
+        self.assertGreater(listed.count(), 100)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="10").exists())
+        p = SupportProgram.objects.get(title="移住者支援空き家改修補助事業（伊勢崎市）")
+        self.assertEqual(p.max_amount_yen, 2000000)
+
+    def test_bundled_shizuoka_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="shizuoka-ijuu-shienkin-")
+        # 令和8年度は県内35市町すべてが担当課名簿に載っている
+        self.assertEqual(shienkin.count(), 35)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="22").exists())
+        listed = SupportProgram.objects.filter(key__startswith="shizuoka-pref-list-")
+        self.assertGreater(listed.count(), 60)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="22").exists())
+        p = SupportProgram.objects.get(title="ハマライフ住宅取得費等助成事業費補助金（浜松市）")
+        self.assertEqual(p.max_amount_yen, 1000000)
+
+    def test_bundled_tochigi_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="tochigi-ijuu-shienkin-")
+        # 県のページに申請窓口が載っている25市町すべて
+        self.assertEqual(shienkin.count(), 25)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="09").exists())
+        listed = SupportProgram.objects.filter(key__startswith="tochigi-iju-site-")
+        self.assertGreater(listed.count(), 80)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="09").exists())
+        self.assertEqual(Municipality.objects.get(code="09201").akiya_bank_url, "https://u-akiya.jp/")
+
+    def test_bundled_ibaraki_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="ibaraki-ijuu-shienkin-")
+        # わくわく茨城生活実現事業の実施30市町村（県ページ 2026-08-17 更新）
+        self.assertEqual(shienkin.count(), 30)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="08").exists())
+        listed = SupportProgram.objects.filter(key__startswith="ibaraki-rebaraki-")
+        self.assertGreater(listed.count(), 120)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="08").exists())
+        self.assertEqual(SupportProgram.objects.get(key="ibaraki-rebaraki-08231-00").max_amount_yen, 2000000)
+
+    def test_bundled_saitama_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="saitama-ijuu-shienkin-")
+        # 県の移住支援金は条件不利地域を中心とする15市町村だけが対象
+        self.assertEqual(shienkin.count(), 15)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="11").exists())
+        listed = SupportProgram.objects.filter(key__startswith="saitama-sumunara-")
+        self.assertGreater(listed.count(), 150)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="11").exists())
+        self.assertEqual(Municipality.objects.get(code="11207").akiya_bank_url, "https://chichibuakiyabank.com/")
+
+    def test_bundled_chiba_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="chiba-ijuu-shienkin-")
+        # 県の移住支援事業は条件不利地域を持つ20市町のみ
+        self.assertEqual(shienkin.count(), 20)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="12").exists())
+        self.assertEqual(Municipality.objects.get(code="12347").akiya_bank_url, "https://www.town.tako.chiba.jp/docs/2020042100061/")
+
+    def test_bundled_yamanashi_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        call_command("load_municipality_links", verbosity=0)
+        shienkin = SupportProgram.objects.filter(key__startswith="yamanashi-ijuu-shienkin-")
+        # 令和8年度は昭和町と丹波山村を除く25市町村
+        self.assertEqual(shienkin.count(), 25)
+        self.assertFalse(shienkin.exclude(municipality__prefecture__code="19").exists())
+        self.assertFalse(shienkin.filter(municipality__name="昭和町").exists())
+        self.assertEqual(Municipality.objects.get(code="19201").official_ijuu_url, "http://kofu-iju.com/")
+
+    def test_bundled_niigata_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="niigata-ui-")
+        self.assertGreater(listed.count(), 300)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="15").exists())
+        # 県の一覧では30市町村のうち粟島浦村を除く29市町村が移住支援金を載せている
+        shienkin = listed.filter(category="moving", title__startswith="移住支援金")
+        self.assertGreaterEqual(shienkin.count(), 25)
+        self.assertEqual(shienkin.filter(max_amount_yen=1000000).count(), shienkin.count())
+
+    def test_bundled_fukushima_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="fukushima-jutaku-")
+        self.assertGreater(listed.count(), 120)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="07").exists())
+        # 原発事故の避難指示等の対象となった12市町村だけの県独自の支援金
+        twelve = SupportProgram.objects.filter(key__startswith="fukushima-12-shienkin-")
+        self.assertEqual(twelve.count(), 12)
+        self.assertTrue(twelve.filter(municipality__code="07547", max_amount_yen=2000000).exists())
+
+    def test_bundled_gifu_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="gifu-akiya-")
+        self.assertGreater(listed.count(), 50)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="21").exists())
+        self.assertFalse(listed.exclude(category="housing").exists())
+
+    def test_bundled_national_shienkin(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        national = SupportProgram.objects.filter(key__startswith="chisou-ijuu-shienkin-")
+        # 国の一覧（令和8年4月1日時点）から、県の資料で未登録の都道府県分
+        self.assertGreater(national.count(), 1000)
+        self.assertTrue(national.filter(municipality__code="01100").exists())  # 札幌市
+        self.assertFalse(national.filter(municipality__prefecture__code="13").exists())  # 東京都は対象外
+        self.assertFalse(national.filter(municipality__prefecture__code="20").exists())  # 長野県は県の資料で登録済み
+
+    def test_bundled_hiroshima_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="hiroshima-akiya-")
+        self.assertGreater(listed.count(), 40)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="34").exists())
+        self.assertFalse(listed.filter(title__contains="太陽光").exists())
+
+    def test_bundled_yamanashi_akiya_programs(self):
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="yamanashi-akiya-")
+        self.assertGreater(listed.count(), 25)
+        self.assertFalse(listed.exclude(municipality__prefecture__code="19").exists())
+
+    def test_bundled_municipal_site_programs(self):
+        # 市町村の公式サイトから1つずつ埋めた制度（key は muni-<code>-NN）
+        call_command("import_municipalities", verbosity=0)
+        call_command("load_programs", verbosity=0)
+        listed = SupportProgram.objects.filter(key__startswith="muni-")
+        self.assertGreater(listed.count(), 50)
+        self.assertFalse(listed.filter(source_url="").exists())
+        p = SupportProgram.objects.get(key="muni-38206-00")
+        self.assertEqual(p.municipality.code, "38206")
+        self.assertEqual(p.max_amount_yen, 4000000)
+        self.assertTrue(SupportProgram.objects.filter(key="muni-44206-00", municipality__code="44206").exists())
+        # 岡山県の市町村別一覧（R7）から埋めた分
+        self.assertTrue(SupportProgram.objects.filter(key="muni-33643-01", municipality__code="33643").exists())
+
+    def test_bundled_programs_fit_column_lengths(self):
+        # SQLite は文字数の上限を見ないので、Postgres（本番）で落ちないかをここで確かめる
+        import json
+        from django.conf import settings
+        programs = json.loads((settings.BASE_DIR / "data" / "programs_v1.json").read_text(encoding="utf-8"))["programs"]
+        for f in ("key", "title", "source_url"):
+            limit = SupportProgram._meta.get_field(f).max_length
+            too_long = [p["key"] for p in programs if len(p.get(f) or "") > limit]
+            self.assertEqual(too_long, [], f"{f} が {limit} 文字を超える")
+
+    def test_load_municipality_links(self):
+        call_command("import_municipalities", verbosity=0)
+        Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
+        call_command("load_municipality_links", verbosity=0)
+        m = Municipality.objects.get(code="20202")
+        self.assertEqual(m.akiya_bank_url, "https://matsumoto-akiyabank.jp/")
+        # JSON に書いていない項目は上書きしない
+        self.assertEqual(m.trial_stay_url, "https://example.com/keep")
+
+    def test_load_municipality_links_rejects_bad_url(self):
+        call_command("import_municipalities", verbosity=0)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump({"links": [{"code": "20202", "akiya_bank_url": "not a url"}]}, f)
+        with self.assertRaisesMessage(Exception, "URLでない"):
+            call_command("load_municipality_links", path=f.name, verbosity=0)
+        Path(f.name).unlink()
+
+    def test_load_programs_rejects_unknown_target(self):
+        bad = {"targets": [], "programs": [{
+            "key": "x", "scope": "national", "category": "moving", "title": "t",
+            "summary": "s", "source_url": "https://example.com", "targets": ["nope"]}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(bad, f)
+        with self.assertRaisesMessage(Exception, "未定義の対象"):
+            call_command("load_programs", path=f.name, verbosity=0)
+        Path(f.name).unlink()
+
+
+class SiteTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.hokkaido = Prefecture.objects.create(code="01", name="北海道")
+        cls.aomori = Prefecture.objects.create(code="02", name="青森県")
+        cls.sapporo = Municipality.objects.create(code="01100", prefecture=cls.hokkaido, name="北海道札幌市", short_name="札幌市")
+        cls.hakodate = Municipality.objects.create(code="01202", prefecture=cls.hokkaido, name="北海道函館市", short_name="函館市")
+        cls.aomori_city = Municipality.objects.create(code="02201", prefecture=cls.aomori, name="青森県青森市", short_name="青森市")
+        cls.kids = Target.objects.create(slug="with-children", label="子育て世帯")
+        cls.national = SupportProgram.objects.create(
+            scope="national", category="moving", title="国の移住支援金", summary="国", source_url="https://example.com/n")
+        cls.national.targets.add(cls.kids)
+        cls.pref_prog = SupportProgram.objects.create(
+            scope="prefecture", prefecture=cls.hokkaido, category="housing", title="道の住宅補助", summary="道",
+            max_amount_yen=500000, source_url="https://example.com/p", verified_on=dt.date(2026, 12, 1))
+        cls.muni_prog = SupportProgram.objects.create(
+            scope="municipality", prefecture=cls.hokkaido, municipality=cls.hakodate, category="childcare",
+            title="函館の子育て支援", summary="函館", source_url="https://example.com/m")
+        cls.hidden = SupportProgram.objects.create(
+            scope="municipality", municipality=cls.sapporo, category="other", title="非公開の制度",
+            summary="x", source_url="https://example.com/h", is_published=False)
+
+    def test_applicable_programs_scopes(self):
+        self.assertEqual(set(self.hakodate.applicable_programs()), {self.national, self.pref_prog, self.muni_prog})
+        self.assertEqual(set(self.sapporo.applicable_programs()), {self.national, self.pref_prog})
+        self.assertEqual(set(self.aomori_city.applicable_programs()), {self.national})
+
+    def test_scope_constraint(self):
+        with self.assertRaises(IntegrityError):
+            SupportProgram.objects.create(scope="prefecture", category="other", title="県なし",
+                                          summary="x", source_url="https://example.com")
+
+    def test_pages_render(self):
+        for url in [reverse("places:home"), reverse("places:municipality_list"),
+                    reverse("places:program_search"), reverse("places:compare"),
+                    self.hakodate.get_absolute_url()]:
+            with self.subTest(url=url):
+                self.assertEqual(self.client.get(url).status_code, 200)
+
+    def test_detail_shows_programs_and_unverified_mark(self):
+        res = self.client.get(self.hakodate.get_absolute_url())
+        self.assertContains(res, "函館の子育て支援")
+        self.assertContains(res, "道の住宅補助")
+        self.assertContains(res, "未確認")
+        self.assertNotContains(res, "非公開の制度")
+
+    def test_detail_links_to_aura(self):
+        self.hakodate.aura_slug = "muni-hokkaido-hakodate"
+        self.hakodate.save()
+        with self.settings(AURA_BASE_URL="https://aura.example.com/"):
+            res = self.client.get(self.hakodate.get_absolute_url())
+            self.assertContains(res, 'href="https://aura.example.com/area/muni-hokkaido-hakodate/"')
+        # slug の無い自治体にはリンクを出さない
+        self.assertNotContains(self.client.get(self.sapporo.get_absolute_url()), "AURAで")
+
+    def test_search_filters(self):
+        url = reverse("places:program_search")
+        res = self.client.get(url, {"pref": "02"})
+        self.assertContains(res, "国の移住支援金")
+        self.assertNotContains(res, "道の住宅補助")
+        res = self.client.get(url, {"target": "with-children"})
+        self.assertContains(res, "国の移住支援金")
+        self.assertNotContains(res, "函館の子育て支援")
+        res = self.client.get(url, {"q": "函館"})
+        self.assertContains(res, "函館の子育て支援")
+
+    def test_municipality_list_filter(self):
+        res = self.client.get(reverse("places:municipality_list"), {"pref": "01"})
+        self.assertContains(res, "函館市")
+        self.assertNotContains(res, "青森市")
+
+    def test_compare_toggle_and_limit(self):
+        toggle = lambda m: self.client.post(reverse("places:compare_toggle", args=[m.code]))
+        toggle(self.hakodate)
+        toggle(self.aomori_city)
+        res = self.client.get(reverse("places:compare"))
+        self.assertContains(res, "函館市")
+        self.assertContains(res, "最大 50万円")
+        toggle(self.hakodate)
+        self.assertEqual(self.client.session["compare_codes"], ["02201"])
+        with self.settings(COMPARE_LIMIT=1):
+            res = self.client.post(reverse("places:compare_toggle", args=["01100"]), follow=True)
+            self.assertContains(res, "1件まで")
+        self.assertEqual(self.client.session["compare_codes"], ["02201"])
+
+    def test_map_page_and_points(self):
+        self.hakodate.lat, self.hakodate.lng = 41.77, 140.73
+        self.hakodate.save()
+        self.aomori_city.lat, self.aomori_city.lng = 40.82, 140.74
+        self.aomori_city.save()
+        self.assertEqual(self.client.get(reverse("places:map")).status_code, 200)
+        items = {d["code"]: d for d in self.client.get(reverse("places:map_points")).json()["items"]}
+        # 座標の無い札幌は出さない
+        self.assertEqual(set(items), {"01202", "02201"})
+        # 函館: 市の制度1 + 道の制度1。国の制度は数えない
+        self.assertEqual(items["01202"]["count"], 2)
+        self.assertEqual(items["01202"]["local"], 1)
+        self.assertEqual(items["01202"]["max"], 500000)
+        self.assertEqual(items["02201"]["count"], 0)
+        # 同じ自治体に分類の違う制度が2つあっても1行にまとまる
+        SupportProgram.objects.create(scope="municipality", municipality=self.hakodate, category="housing",
+                                      title="函館の住宅補助", summary="x", max_amount_yen=800000,
+                                      source_url="https://example.com/m2")
+        items = {d["code"]: d for d in self.client.get(reverse("places:map_points")).json()["items"]}
+        self.assertEqual(items["01202"]["count"], 3)
+        self.assertEqual(items["01202"]["max"], 800000)
+        filtered = {d["code"]: d for d in self.client.get(reverse("places:map_points"), {"category": "childcare"}).json()["items"]}
+        self.assertEqual(filtered["01202"]["count"], 1)
+        self.assertIsNone(filtered["01202"]["max"])
+
+    def test_compare_toggle_requires_post_and_safe_next(self):
+        url = reverse("places:compare_toggle", args=["01100"])
+        self.assertEqual(self.client.get(url).status_code, 405)
+        res = self.client.post(url, {"next": "//evil.example.com/"})
+        self.assertEqual(res["Location"], reverse("places:compare"))
+
+
+class FilterTests(TestCase):
+    def test_man_yen(self):
+        from places.templatetags.ijuu import man_yen
+        self.assertEqual(man_yen(1000000), "100万円")
+        self.assertEqual(man_yen(150000), "15万円")
+        self.assertEqual(man_yen(15000), "1.5万円")
+        self.assertEqual(man_yen(9800), "9,800円")
+        self.assertEqual(man_yen(None), "")

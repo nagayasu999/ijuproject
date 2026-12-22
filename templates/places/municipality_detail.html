@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ muni.name }}の移住支援｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block description %}{{ muni.name }}へ移住するときに使える支援制度（移住支援金・住まい・子育てなど）と相談窓口をまとめています。{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div class="container page-head-row">
+    <div>
+      <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:municipality_list' %}">自治体一覧</a><span>›</span><a href="{% url 'places:municipality_list' %}?pref={{ muni.prefecture.code }}">{{ muni.prefecture.name }}</a><span>›</span>{{ muni.short_name }}</nav>
+      <p class="eyebrow">{{ muni.prefecture.name }}</p>
+      <h1>{{ muni.short_name }}の移住支援</h1>
+      <p class="lead">使える可能性のある制度 <strong>{{ program_total }}</strong>件</p>
+    </div>
+    <form method="post" action="{% url 'places:compare_toggle' muni.code %}">{% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}">
+      <button type="submit" class="btn {% if in_compare %}btn-ghost{% else %}btn-outline{% endif %}">{% if in_compare %}比較から外す{% else %}＋ 比較に追加{% endif %}</button>
+    </form>
+  </div>
+</section>
+<div class="container detail">
+  <aside class="detail-side">
+    <div class="side-card">
+      <h2>窓口とリンク</h2>
+      <ul class="linklist">
+        {% if muni.official_site_url %}<li><a href="{{ muni.official_site_url }}" target="_blank" rel="noopener">{{ muni.short_name }}の公式サイト<span aria-hidden="true">↗</span></a></li>{% endif %}
+        {% if muni.official_ijuu_url %}<li><a href="{{ muni.official_ijuu_url }}" target="_blank" rel="noopener">移住ページ（自治体公式）<span aria-hidden="true">↗</span></a></li>{% endif %}
+        {% if muni.consultation_url %}<li><a href="{{ muni.consultation_url }}" target="_blank" rel="noopener">移住相談窓口<span aria-hidden="true">↗</span></a></li>{% endif %}
+        {% if muni.akiya_bank_url %}<li><a href="{{ muni.akiya_bank_url }}" target="_blank" rel="noopener">空き家バンク<span aria-hidden="true">↗</span></a></li>{% endif %}
+        {% if muni.trial_stay_url %}<li><a href="{{ muni.trial_stay_url }}" target="_blank" rel="noopener">お試し移住<span aria-hidden="true">↗</span></a></li>{% endif %}
+        {% if muni.prefecture.ijuu_portal_url %}<li><a href="{{ muni.prefecture.ijuu_portal_url }}" target="_blank" rel="noopener">{{ muni.prefecture.name }}の移住ポータル<span aria-hidden="true">↗</span></a></li>{% endif %}
+        {% if not muni.official_site_url and not muni.official_ijuu_url and not muni.consultation_url and not muni.akiya_bank_url and not muni.trial_stay_url and not muni.prefecture.ijuu_portal_url %}<li class="muted">窓口の情報は準備中です。</li>{% endif %}
+      </ul>
+    </div>
+    {% if muni.aura_url %}
+    <a class="aura-card" href="{{ muni.aura_url }}" target="_blank" rel="noopener">
+      <span class="aura-card-label">AURA</span>
+      <span class="aura-card-title">AURAで{{ muni.short_name }}の物語を読む</span>
+      <span class="aura-card-text">風景や暮らし、季節の催しを紹介する姉妹サイトです。</span>
+    </a>
+    {% endif %}
+    {% if muni.intro %}<div class="side-card"><h2>{{ muni.short_name }}について</h2><p>{{ muni.intro|linebreaksbr }}</p></div>{% endif %}
+  </aside>
+  <div class="detail-main">
+    {% for label, programs in grouped %}
+      <section class="cat-section">
+        <h2 class="cat-heading">{{ label }}<span>{{ programs|length }}件</span></h2>
+        <div class="pgrid pgrid-2">{% for p in programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+      </section>
+    {% empty %}<p class="empty">登録済みの制度はまだありません。</p>{% endfor %}
+  </div>
+</div>
+{% endblock %}

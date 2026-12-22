@@ -1,0 +1,1087 @@
+{
+  "v": 1,
+  "note": "自治体ごとの移住関連リンク。自治体の公式ページか、県の公式一覧（source）に載っているURLだけを書く（推測で埋めない）。空欄のキーは書かない。",
+  "links": [
+    {
+      "code": "20202",
+      "official_ijuu_url": "https://www.city.matsumoto.nagano.jp/site/matsumotogurashi/",
+      "akiya_bank_url": "https://matsumoto-akiyabank.jp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "code": "20217",
+      "official_ijuu_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/index.html",
+      "consultation_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/soudan/index.html",
+      "akiya_bank_url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/akiya/akiyabank.html",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "code": "20220",
+      "consultation_url": "https://www.city.azumino.nagano.jp/soshiki/1008/",
+      "akiya_bank_url": "https://azumino-ijyu.jp/akiyabank/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "code": "20208",
+      "akiya_bank_url": "https://www.city.komoro.lg.jp/cgi-bin/recruit.php/1/list",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20303",
+      "akiya_bank_url": "http://www.iju-koumi.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20309",
+      "akiya_bank_url": "https://www.town.sakuho.nagano.jp/iju/live/akiya/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20306",
+      "akiya_bank_url": "https://minamiaiki-v20306.akiya-athome.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20307",
+      "akiya_bank_url": "http://vill.kitaaiki.nagano.jp/kurashi/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20324",
+      "akiya_bank_url": "https://machikado.tateshina-iju.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20203",
+      "akiya_bank_url": "https://www.city.ueda.nagano.jp/akiyabank/search.php",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20219",
+      "akiya_bank_url": "http://akiya.city.tomi.nagano.jp/about/about.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20350",
+      "akiya_bank_url": "https://www.town.nagawa.nagano.jp/kurashi/iju_teiju/akiyabank/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20349",
+      "akiya_bank_url": "http://www.vill.aoki.nagano.jp/bukken.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20204",
+      "akiya_bank_url": "https://www.city.okaya.lg.jp/soshikikarasagasu/toshikeikakuka/633/1/6771.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20206",
+      "akiya_bank_url": "https://www.city.suwa.lg.jp/akiyabank/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20214",
+      "akiya_bank_url": "https://chino-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20361",
+      "akiya_bank_url": "http://www.town.shimosuwa.lg.jp/www/genre/1000100000031/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20362",
+      "akiya_bank_url": "https://u-town-fujimi.jp/dwelling/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20363",
+      "akiya_bank_url": "https://www.vill.hara.lg.jp/docs/3687.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20209",
+      "akiya_bank_url": "https://www.ina-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20210",
+      "akiya_bank_url": "https://www.city.komagane.nagano.jp/iju_teijusite/sumai/3432.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20382",
+      "akiya_bank_url": "https://www.tatsuno-life.jp/house_bank/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20383",
+      "akiya_bank_url": "https://www.ina-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20384",
+      "akiya_bank_url": "https://iju.go-iijima.nagano.jp/information/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20385",
+      "akiya_bank_url": "https://www.ina-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20386",
+      "akiya_bank_url": "https://www.vill.nakagawa.nagano.jp/life/1/15/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20388",
+      "akiya_bank_url": "https://go2miyada.net/estates",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20205",
+      "akiya_bank_url": "https://www.city.iida.lg.jp/site/akiyabank/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20402",
+      "akiya_bank_url": "https://www.town.matsukawa.lg.jp/soshikikarasagasu/machizukuriseisakuka/machizukurisuishingakari/6/akiyabannku/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20403",
+      "akiya_bank_url": "https://www.town.nagano-takamori.lg.jp/docs/13696.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20404",
+      "akiya_bank_url": "http://www.town.anan.nagano.jp/kankou/whatakiyabank/480/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20407",
+      "akiya_bank_url": "https://www.vill.achi.lg.jp/site/teiju/achikazoku-seido-akiya.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20413",
+      "akiya_bank_url": "http://www.vill-tenryu.jp/notice/administrative/ijyu/ijyu_kurasu/ijyu_akiyabank/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20414",
+      "akiya_bank_url": "https://vill.yasuoka.nagano.jp/docs/2556.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20415",
+      "akiya_bank_url": "https://www.vill.takagi.lg.jp/doc/2023030200446/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20416",
+      "akiya_bank_url": "http://www.vill.nagano-toyooka.lg.jp/21oidenansyo/01akiya/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20417",
+      "akiya_bank_url": "http://www.vill.ooshika.nagano.jp/category/immigration/vacant_bank/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20422",
+      "akiya_bank_url": "https://www.town.agematsu.nagano.jp/kurashi/sumai_seikatsu/tochi/akiya.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20423",
+      "akiya_bank_url": "http://www.town.nagiso.nagano.jp/gennkinamatidukuri/akiyatou_bank/akiya_bank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20425",
+      "akiya_bank_url": "https://www.vill.kiso.nagano.jp/kurashi_joho/iju_teiju/akiyabank_touroku.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20432",
+      "akiya_bank_url": "http://www.town-kiso.com/kurashi/sumai/akiya/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20430",
+      "akiya_bank_url": "https://www.vill.okuwa.lg.jp/kurashi/akiyabank/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20429",
+      "akiya_bank_url": "http://www.vill.otaki.nagano.jp/info/kakuka_osirase/muraokoshi/akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20215",
+      "akiya_bank_url": "https://www.city.shiojiri.lg.jp/soshiki/34/3437.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20446",
+      "akiya_bank_url": "https://www.vill.omi.nagano.jp/iju/housing.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20448",
+      "akiya_bank_url": "http://www.village.ikusaka.nagano.jp/gyousei/muradukuri/akiya_bank.htm",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20450",
+      "akiya_bank_url": "https://www.vill.yamagata.nagano.jp/docs/1794.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20451",
+      "akiya_bank_url": "https://www.vill.asahi.nagano.jp/official/lifescenekarasagasu/hikkoshi_sumai/840.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20452",
+      "akiya_bank_url": "http://chikuhoku-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20212",
+      "akiya_bank_url": "https://www.iju-omachi.jp/akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20481",
+      "akiya_bank_url": "http://www.ikedamachi.net/0000000829.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20482",
+      "akiya_bank_url": "https://iju-matsukawa.jp/vacant-house-bank",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20486",
+      "akiya_bank_url": "http://otarigurashi.com/property/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20485",
+      "akiya_bank_url": "https://www.vill.hakuba.lg.jp/gyosei/furusatonozei_ijuteiju/ijuteiju/2618.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20201",
+      "akiya_bank_url": "http://nagano-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20207",
+      "akiya_bank_url": "https://www.city.suzaka.nagano.jp/soshiki/6010/9/1666.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20218",
+      "akiya_bank_url": "http://akiya.city.chikuma.lg.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20521",
+      "akiya_bank_url": "https://sakaki-akiyabank.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20541",
+      "akiya_bank_url": "https://www.town.obuse.nagano.jp/ijyu/docs/living.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20543",
+      "akiya_bank_url": "http://www.vill.takayama.nagano.jp/akiyabank/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20583",
+      "akiya_bank_url": "https://shinanomachi-iju.jp/housing/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20590",
+      "akiya_bank_url": "https://www.town.iizuna.nagano.jp/ijuportal/live/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20588",
+      "akiya_bank_url": "https://ogawamura.jp/house/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20211",
+      "akiya_bank_url": "http://www.city.nakano.nagano.jp/docs/2015033100328/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20213",
+      "akiya_bank_url": "http://www.furusato-iiyama.net/akiyabank/index.php",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20561",
+      "akiya_bank_url": "https://www.town.yamanouchi.nagano.jp/soshiki/ijukokusaikoryu/gyomu/iju_teiju/882.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20562",
+      "akiya_bank_url": "http://www.vill.kijimadaira.lg.jp/articles/2013052100053/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20563",
+      "akiya_bank_url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000007/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "20602",
+      "akiya_bank_url": "https://sakae-v20602.akiya-athome.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.nagano.lg.jp/iju/sangyo/iju/akiya/katsuyou/akiya250903.html"
+    },
+    {
+      "code": "09201",
+      "akiya_bank_url": "https://u-akiya.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09202",
+      "akiya_bank_url": "https://www.city.ashikaga.tochigi.jp/urban/000068/000376/000763/p002955.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09204",
+      "akiya_bank_url": "https://www.city.sano.lg.jp/cgi-bin/recruit.php/2/list",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09205",
+      "akiya_bank_url": "https://www.city.kanuma.tochigi.jp/0131/info-0000002394-1.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09208",
+      "akiya_bank_url": "https://www.city.oyama.tochigi.jp/shisei/torikumi/akiya/page005366.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09210",
+      "akiya_bank_url": "https://www.city.ohtawara.tochigi.jp/docs/2014062700028/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09211",
+      "akiya_bank_url": "https://www.city.yaita.tochigi.jp/site/akiya-bank/akiya-bank-toha.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09213",
+      "akiya_bank_url": "https://www.city.nasushiobara.tochigi.jp/kurashi_tetsuzuki/sumai_kurashi/akiya/2/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09214",
+      "akiya_bank_url": "https://www.city.tochigi-sakura.lg.jp/akiya/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09215",
+      "akiya_bank_url": "http://www.nasukara-teijyu.jp/housing/index.php",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09216",
+      "akiya_bank_url": "https://www.city.shimotsuke.lg.jp/0139/info-0000005223-3.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09342",
+      "akiya_bank_url": "https://www.town.mashiko.lg.jp/page/page001726.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09343",
+      "akiya_bank_url": "http://www.town.motegi.tochigi.jp/teiju/akiyabank",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09344",
+      "akiya_bank_url": "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=46376",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09345",
+      "akiya_bank_url": "https://www.town.tochigi-haga.lg.jp/kurashi/sumai/akiya_bank/top.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09361",
+      "akiya_bank_url": "https://www.town.mibu.tochigi.jp/docs/2018030800048/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09364",
+      "akiya_bank_url": "https://www.town.nogi.lg.jp/ijyu/ijyu_live/live_bukken/page002135.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09384",
+      "akiya_bank_url": "https://www.town.shioya.tochigi.jp/forms/info/info.aspx?info_id=43250",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09386",
+      "akiya_bank_url": "https://www.town.takanezawa.tochigi.jp/life/sumai/shien/2017-0330-2027-73.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09407",
+      "akiya_bank_url": "https://www.town.nasu.lg.jp/0094/info-0000000022-1.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09411",
+      "akiya_bank_url": "https://shigen.town.tochigi-nakagawa.lg.jp/?bukken=jsearch",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "09206",
+      "akiya_bank_url": "https://www.city.nikko.lg.jp/torikumi/nikkokurashi/5/3/1/8001.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.tochigi-iju.jp/support/support_city/"
+    },
+    {
+      "code": "08227",
+      "akiya_bank_url": "https://www.city.chikusei.lg.jp/page/page007221.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "08229",
+      "akiya_bank_url": "http://www.city.inashiki.lg.jp/page/page004257.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "08216",
+      "akiya_bank_url": "https://www.city.kasama.lg.jp/page/page003290.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "08564",
+      "akiya_bank_url": "http://www.town.tone.ibaraki.jp/page/page004120.html",
+      "verified_on": "2026-12-20",
+      "source": "https://iju-ibaraki.jp/area/support/"
+    },
+    {
+      "code": "11219",
+      "akiya_bank_url": "https://www.city.ageo.lg.jp/page/036118051602.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ageo/"
+    },
+    {
+      "code": "11227",
+      "akiya_bank_url": "https://www.city.asaka.lg.jp/soshiki/27/akiyabanku.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/asaka/"
+    },
+    {
+      "code": "11207",
+      "akiya_bank_url": "https://chichibuakiyabank.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/chichibu/"
+    },
+    {
+      "code": "11245",
+      "akiya_bank_url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kenchikuka/jutakuseisakukakari/akiyabank/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/fujimino/"
+    },
+    {
+      "code": "11206",
+      "akiya_bank_url": "https://www.city.gyoda.lg.jp/kurashi/iju_teiju/akiya_bank/5936.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/gyoda/"
+    },
+    {
+      "code": "11209",
+      "akiya_bank_url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/akiya_reform/akiyabank/3961.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hanno/"
+    },
+    {
+      "code": "11216",
+      "akiya_bank_url": "https://www.city.hanyu.lg.jp/docs/2014051500066/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hanyu/"
+    },
+    {
+      "code": "11238",
+      "akiya_bank_url": "http://www.city.hasuda.saitama.jp/kenchiku/akiyabanku.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hasuda/"
+    },
+    {
+      "code": "11348",
+      "akiya_bank_url": "https://www.town.hatoyama.saitama.jp/akiya_bank",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hatoyama/"
+    },
+    {
+      "code": "11242",
+      "akiya_bank_url": "https://www.city.hidaka.lg.jp/soshiki/toshiseibi/toshikeikaku/keikakusuishinkigyoyuchijyuutakuseisaku/sumai/akiya/10387.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/hidaka/"
+    },
+    {
+      "code": "11369",
+      "akiya_bank_url": "http://www.higashichichibu-akiya.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/higashichichibu/"
+    },
+    {
+      "code": "11301",
+      "akiya_bank_url": "https://www.town.saitama-ina.lg.jp/0000004423.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ina/"
+    },
+    {
+      "code": "11225",
+      "akiya_bank_url": "https://www.city.iruma.saitama.jp/soshiki/toshikekakuka/7/akiya_bank/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/iruma/"
+    },
+    {
+      "code": "11214",
+      "akiya_bank_url": "https://www.city.kasukabe.lg.jp/kurashi/sumai/akiyataisaku/11060.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kasukabe/"
+    },
+    {
+      "code": "11201",
+      "akiya_bank_url": "https://www.city.kawagoe.saitama.jp/kurashi/jyutaku/1003031/1003032/1003033.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kawagoe/"
+    },
+    {
+      "code": "11210",
+      "akiya_bank_url": "https://www.city.kazo.lg.jp/kazokuru/shien/36968.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kazo/"
+    },
+    {
+      "code": "11222",
+      "akiya_bank_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/koshigaya/"
+    },
+    {
+      "code": "11217",
+      "akiya_bank_url": "https://www.city.kounosu.saitama.jp/page/3787.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/kounosu/"
+    },
+    {
+      "code": "11362",
+      "akiya_bank_url": "https://chichibuakiyabank.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/minano/"
+    },
+    {
+      "code": "11237",
+      "akiya_bank_url": "https://www.city.misato.lg.jp/10142.htm",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/misato/"
+    },
+    {
+      "code": "11442",
+      "akiya_bank_url": "https://www.town.miyashiro.lg.jp/0000014061.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/miyashiro/"
+    },
+    {
+      "code": "11363",
+      "akiya_bank_url": "https://chichibuakiyabank.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/nagatoro/"
+    },
+    {
+      "code": "11365",
+      "akiya_bank_url": "https://chichibuakiyabank.com/search-results?trade=sell&area=ogano",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogano/"
+    },
+    {
+      "code": "11343",
+      "akiya_bank_url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/13/4/5191.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogawa/"
+    },
+    {
+      "code": "11327",
+      "akiya_bank_url": "https://www.town.ogose.saitama.jp/ogoseikatsu/kurasu/akiyabanku/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogose/"
+    },
+    {
+      "code": "11231",
+      "akiya_bank_url": "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/anshinanzen/akiyataisaku/akiyabannku/6145.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/okegawa/"
+    },
+    {
+      "code": "11342",
+      "akiya_bank_url": "http://www.town.ranzan.saitama.jp/0000003403.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ranzan/"
+    },
+    {
+      "code": "11240",
+      "akiya_bank_url": "https://www.city.satte.lg.jp/soshiki/shiminkyoudou/2_3/13192.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/satte/"
+    },
+    {
+      "code": "11228",
+      "akiya_bank_url": "https://www.city.shiki.lg.jp/soshiki/16/1193.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/shiki/"
+    },
+    {
+      "code": "11246",
+      "akiya_bank_url": "https://www.city.shiraoka.lg.jp/kurashi_tetsuzuki/iju_teiju/1/2978.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/shiraoka/"
+    },
+    {
+      "code": "11464",
+      "akiya_bank_url": "https://sugito-t11464.akiya-athome.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/sugito/"
+    },
+    {
+      "code": "11349",
+      "akiya_bank_url": "https://www.town.tokigawa.lg.jp/menu/90",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/tokigawa/"
+    },
+    {
+      "code": "11241",
+      "akiya_bank_url": "https://www.city.tsurugashima.lg.jp/page/page004141.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/tsurugashima/"
+    },
+    {
+      "code": "11234",
+      "akiya_bank_url": "https://www.city.yashio.lg.jp/shisei/machizukuri/akiyataisakusuisin/yashio_akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/yashio/"
+    },
+    {
+      "code": "11243",
+      "akiya_bank_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/23,65079,230,1052,html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/yoshikawa/"
+    },
+    {
+      "code": "11347",
+      "akiya_bank_url": "https://www.town.yoshimi.saitama.jp/soshiki/sougou_seisaku/828/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/yoshimi/"
+    },
+    {
+      "code": "12222",
+      "akiya_bank_url": "https://www.city.abiko.chiba.jp/kurashi/sumai/abikoshi_akiyabanku.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12211",
+      "akiya_bank_url": "https://www.city.narita.chiba.jp/kurashi/page0142_00035.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12212",
+      "akiya_bank_url": "https://www.city.sakura.lg.jp/soshiki/jutakuka/akiyabank/19406.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12322",
+      "akiya_bank_url": "https://www.town.shisui.chiba.jp/docs/2021070200020/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12202",
+      "akiya_bank_url": "http://www.city.choshi.chiba.jp/sisei/teiju/akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12235",
+      "akiya_bank_url": "https://www.city.sosa.lg.jp/page/page000264.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12236",
+      "akiya_bank_url": "https://www.city.katori.lg.jp/living/sumai/kaisetsu.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12347",
+      "akiya_bank_url": "https://www.town.tako.chiba.jp/docs/2020042100061/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12213",
+      "akiya_bank_url": "https://www.city.togane.chiba.jp/0000005297.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12403",
+      "akiya_bank_url": "https://www.town.kujukuri.chiba.jp/0000006945.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12239",
+      "akiya_bank_url": "https://www.city.oamishirasato.lg.jp/0000014403.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12424",
+      "akiya_bank_url": "http://www.town.shirako.lg.jp/0000002248.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12426",
+      "akiya_bank_url": "https://www.town.nagara.chiba.jp/soshiki/2/30.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12427",
+      "akiya_bank_url": "https://www.town.chonan.chiba.jp/kurashi/jutaku/akiya/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12423",
+      "akiya_bank_url": "https://www.vill.chosei.chiba.jp/category/1-3-9-0-0.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12421",
+      "akiya_bank_url": "https://www.town.ichinomiya.chiba.jp/machizukuri/207/133.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12422",
+      "akiya_bank_url": "https://www.town.mutsuzawa.chiba.jp/kurashi/sumai/akiya/akiyabank.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12205",
+      "akiya_bank_url": "https://www.city.tateyama.chiba.jp/kenchikushisetsu/page100049.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12218",
+      "akiya_bank_url": "https://www.katsuura-iju.org/akiya-bank-katsuura/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12234",
+      "akiya_bank_url": "https://www.city.minamiboso.chiba.jp/0000017398.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12238",
+      "akiya_bank_url": "https://uji-isumi.com/project",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12441",
+      "akiya_bank_url": "https://www.town.otaki.chiba.jp/kanko_iju_bunka/kanko_iju/ijyu/2/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12443",
+      "akiya_bank_url": "https://www.town.onjuku.chiba.jp/sub5/1/9",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12463",
+      "akiya_bank_url": "https://www.town.kyonan.chiba.jp/soshiki/10/1570.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12225",
+      "akiya_bank_url": "https://www.city.kimitsu.lg.jp/soshiki/32/1086.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "12226",
+      "akiya_bank_url": "https://www.city.futtsu.lg.jp/0000005548.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html"
+    },
+    {
+      "code": "19210",
+      "official_ijuu_url": "https://www.kai-iju.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19201",
+      "official_ijuu_url": "http://kofu-iju.com/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19384",
+      "official_ijuu_url": "https://www.town.showa.yamanashi.jp/life/3/24/127/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19214",
+      "official_ijuu_url": "https://www.city.chuo.yamanashi.jp/kurashi/8098.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19207",
+      "official_ijuu_url": "https://nirasaki-sonosakini.com",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19209",
+      "official_ijuu_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19208",
+      "official_ijuu_url": "https://www.city.minami-alps.yamanashi.jp/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19212",
+      "official_ijuu_url": "https://www.city.uenohara.yamanashi.jp/site/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19206",
+      "official_ijuu_url": "http://www.city.otsuki.yamanashi.jp/gyoumu/03kikakuzaisei/otsuki_ijyuu.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19204",
+      "official_ijuu_url": "http://kurashi.osusowake.life/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19422",
+      "official_ijuu_url": "https://www.doushi-village.net/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19429",
+      "official_ijuu_url": "https://www.vill.narusawa.yamanashi.jp/gyosei/kurashi_zei_tetsuzuki/sumai_iju/1675.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19423",
+      "official_ijuu_url": "http://www.town.nishikatsura.yamanashi.jp/info/663",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19430",
+      "official_ijuu_url": "https://www.town.fujikawaguchiko.lg.jp/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19202",
+      "official_ijuu_url": "http://you-fujiyoshida.jp/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19346",
+      "official_ijuu_url": "http://www.town.ichikawamisato.yamanashi.jp/20life/32ijyuu/ichikawamisato/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19366",
+      "official_ijuu_url": "https://www.town.nanbu.yamanashi.jp/kakuka/kikaku/inakagurashi.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19364",
+      "official_ijuu_url": "https://hayakawa-life.net/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19368",
+      "official_ijuu_url": "https://www.town.fujikawa.yamanashi.jp/category/bunya/kurashi/ijuu/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19365",
+      "official_ijuu_url": "https://www.town.minobu.lg.jp/kurashi/teiju-sokushin/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19213",
+      "official_ijuu_url": "http://www.city.koshu.yamanashi.jp/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19211",
+      "official_ijuu_url": "https://www.city.fuefuki.yamanashi.jp/ijuteiju/index.html",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "19205",
+      "official_ijuu_url": "https://www.city.yamanashi.yamanashi.jp/site/iju/",
+      "verified_on": "2026-12-20",
+      "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    }
+  ]
+}

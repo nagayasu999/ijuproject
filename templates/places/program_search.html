@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}支援制度を探す｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block content %}
+{% include "places/_page_head.html" with heading="支援制度を探す" lead="国・都道府県・市区町村の移住支援を、条件で絞り込めます。" %}
+<div class="container">
+  <div class="panel">{% include "places/_search_form.html" %}</div>
+  <p class="result-count"><strong>{{ page.paginator.count }}</strong>件の制度</p>
+  <div class="pgrid">{% for p in page %}{% include "places/_program_card.html" %}{% empty %}<p class="empty">条件に合う制度は見つかりませんでした。条件を減らしてお試しください。</p>{% endfor %}</div>
+  {% include "places/_pager.html" %}
+</div>
+{% endblock %}
