@@ -44,6 +44,10 @@ class Command(BaseCommand):
                 errors.append(f"#{i} {p.get('key')}: scope が不正 {p.get('scope')}")
             if p.get("category") not in categories:
                 errors.append(f"#{i} {p.get('key')}: category が不正 {p.get('category')}")
+            for f in ("key", "title", "source_url"):
+                limit = SupportProgram._meta.get_field(f).max_length
+                if len(p.get(f) or "") > limit:
+                    errors.append(f"#{i} {p.get('key')}: {f} が {limit} 文字を超える（{len(p[f])}文字）")
             unknown = set(p.get("targets", [])) - target_slugs
             if unknown:
                 errors.append(f"#{i} {p.get('key')}: 未定義の対象 {sorted(unknown)}")

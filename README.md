@@ -58,4 +58,17 @@ heroku run python manage.py load_municipality_links
 heroku run python manage.py createsuperuser
 ```
 
+### ブラウザ（スマホ可）だけで行う場合
+
+1. GitHub で PR を `main` にマージする
+2. Heroku Dashboard で New → Create new app
+3. Resources で `Heroku Postgres`（Essential-0）を追加（DATABASE_URL が自動で入る）
+4. Settings → Config Vars に `SECRET_KEY`（50文字以上のランダムな文字列）と `DEBUG=False` を入れる
+5. Deploy → GitHub を接続し、`nagayasu999/ijuproject` の `main` を Deploy Branch（release で migrate が走る）
+6. 右上の More → Run console で `python manage.py import_municipalities`、`python manage.py load_programs`、
+   `python manage.py load_municipality_links` を順に実行（合わせて1分ほど）。管理画面を使うなら `python manage.py createsuperuser`
+
+取り込みは key で upsert するので、データを更新したら再デプロイ後に `load_programs` をもう一度流せばよい。
+Postgres は文字数の上限を守る（SQLite は守らない）ので、`places.tests` の列長テストを通してからデプロイする。
+
 独自ドメインを使うときは `ALLOWED_HOSTS` と `CSRF_TRUSTED_ORIGINS` にそのドメインを足す。

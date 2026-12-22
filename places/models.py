@@ -115,7 +115,7 @@ class SupportProgram(models.Model):
     max_amount_yen = models.PositiveIntegerField("上限額（円）", null=True, blank=True)
     targets = models.ManyToManyField(Target, blank=True, verbose_name="対象")
 
-    source_url = models.URLField("出典URL")
+    source_url = models.URLField("出典URL", max_length=500)
     verified_on = models.DateField("最終確認日", null=True, blank=True)
     valid_until = models.DateField("受付期限", null=True, blank=True)
     is_published = models.BooleanField("公開", default=True)

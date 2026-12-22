@@ -211,6 +211,16 @@ class ImportTests(TestCase):
         # 岡山県の市町村別一覧（R7）から埋めた分
         self.assertTrue(SupportProgram.objects.filter(key="muni-33643-01", municipality__code="33643").exists())
 
+    def test_bundled_programs_fit_column_lengths(self):
+        # SQLite は文字数の上限を見ないので、Postgres（本番）で落ちないかをここで確かめる
+        import json
+        from django.conf import settings
+        programs = json.loads((settings.BASE_DIR / "data" / "programs_v1.json").read_text(encoding="utf-8"))["programs"]
+        for f in ("key", "title", "source_url"):
+            limit = SupportProgram._meta.get_field(f).max_length
+            too_long = [p["key"] for p in programs if len(p.get(f) or "") > limit]
+            self.assertEqual(too_long, [], f"{f} が {limit} 文字を超える")
+
     def test_load_municipality_links(self):
         call_command("import_municipalities", verbosity=0)
         Municipality.objects.filter(code="20202").update(trial_stay_url="https://example.com/keep")
