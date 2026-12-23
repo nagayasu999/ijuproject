@@ -3,6 +3,7 @@ from django.db.models import Q
 from django.urls import reverse
 
 from . import aura
+from .prefectures import PREF_SLUGS
 
 
 class Prefecture(models.Model):
@@ -16,6 +17,9 @@ class Prefecture(models.Model):
 
     def __str__(self):
         return self.name
+
+    def get_absolute_url(self):
+        return reverse("places:prefecture_detail", args=[PREF_SLUGS[self.code]])
 
 
 class Municipality(models.Model):
@@ -151,3 +155,47 @@ class SupportProgram(models.Model):
         if self.scope == self.Scope.PREFECTURE and self.prefecture:
             return self.prefecture.name
         return "国"
+
+
+class PageHit(models.Model):
+    """1日ごとの閲覧数。個人を見分ける情報（IP アドレスや Cookie の値）は持たない。"""
+
+    class Kind(models.TextChoices):
+        VIEW = "view", "閲覧"
+        AURA = "aura", "AURAへのクリック"
+
+    class Source(models.TextChoices):
+        SEARCH = "search", "検索"
+        AURA = "aura", "AURA"
+        OTHER = "other", "ほかのサイト"
+        DIRECT = "direct", "直接・不明"
+        INTERNAL = "internal", "サイト内の移動"
+
+    date = models.DateField("日付")
+    kind = models.CharField("種類", max_length=5, choices=Kind.choices)
+    path = models.CharField("ページ", max_length=100)
+    source = models.CharField("どこから", max_length=8, choices=Source.choices)
+    count = models.PositiveIntegerField("回数", default=0)
+
+    class Meta:
+        verbose_name = verbose_name_plural = "閲覧数"
+        constraints = [
+            models.UniqueConstraint(fields=["date", "kind", "path", "source"], name="page_hit_unique")
+        ]
+
+    def __str__(self):
+        return f"{self.date} {self.path} {self.count}"
+
+
+class SiteEvent(models.Model):
+    """閲覧数の前後を比べるための「この日に何をしたか」のメモ。"""
+
+    date = models.DateField("日付")
+    label = models.CharField("やったこと", max_length=60)
+
+    class Meta:
+        ordering = ["-date", "-id"]
+        verbose_name = verbose_name_plural = "施策の記録"
+
+    def __str__(self):
+        return f"{self.date} {self.label}"

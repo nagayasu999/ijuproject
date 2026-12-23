@@ -1,12 +1,15 @@
 {% extends "base.html" %}
 {% load ijuu %}
-{% block title %}{{ muni.name }}の移住支援｜AURA移住・多拠点まとめ情報{% endblock %}
-{% block description %}{{ muni.name }}へ移住するときに使える支援制度（移住支援金・住まい・子育てなど）と相談窓口をまとめています。{% endblock %}
+{% block title %}{{ seo_title }}｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block description %}{{ seo_description }}{% endblock %}
+{% block og_title %}{{ seo_title }}{% endblock %}
+{% block og_description %}{{ seo_description }}{% endblock %}
+{% block head %}{{ breadcrumbs }}{% endblock %}
 {% block content %}
 <section class="page-head">
   <div class="container page-head-row">
     <div>
-      <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:municipality_list' %}">自治体一覧</a><span>›</span><a href="{% url 'places:municipality_list' %}?pref={{ muni.prefecture.code }}">{{ muni.prefecture.name }}</a><span>›</span>{{ muni.short_name }}</nav>
+      <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:municipality_list' %}">自治体一覧</a><span>›</span><a href="{{ muni.prefecture.get_absolute_url }}">{{ muni.prefecture.name }}</a><span>›</span>{{ muni.short_name }}</nav>
       <p class="eyebrow">{{ muni.prefecture.name }}</p>
       <h1>{{ muni.short_name }}の移住支援</h1>
       <p class="lead">使える可能性のある制度 <strong>{{ program_total }}</strong>件</p>

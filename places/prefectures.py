@@ -12,3 +12,16 @@ PREFECTURES = [
     ("41", "佐賀県"), ("42", "長崎県"), ("43", "熊本県"), ("44", "大分県"), ("45", "宮崎県"),
     ("46", "鹿児島県"), ("47", "沖縄県"),
 ]
+
+# 都道府県ページ（/pref/<slug>/）の URL
+PREF_SLUGS = {
+    "01": "hokkaido", "02": "aomori", "03": "iwate", "04": "miyagi", "05": "akita", "06": "yamagata",
+    "07": "fukushima", "08": "ibaraki", "09": "tochigi", "10": "gunma", "11": "saitama", "12": "chiba",
+    "13": "tokyo", "14": "kanagawa", "15": "niigata", "16": "toyama", "17": "ishikawa", "18": "fukui",
+    "19": "yamanashi", "20": "nagano", "21": "gifu", "22": "shizuoka", "23": "aichi", "24": "mie",
+    "25": "shiga", "26": "kyoto", "27": "osaka", "28": "hyogo", "29": "nara", "30": "wakayama",
+    "31": "tottori", "32": "shimane", "33": "okayama", "34": "hiroshima", "35": "yamaguchi", "36": "tokushima",
+    "37": "kagawa", "38": "ehime", "39": "kochi", "40": "fukuoka", "41": "saga", "42": "nagasaki",
+    "43": "kumamoto", "44": "oita", "45": "miyazaki", "46": "kagoshima", "47": "okinawa",
+}
+PREF_CODES = {slug: code for code, slug in PREF_SLUGS.items()}

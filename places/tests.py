@@ -6,14 +6,18 @@ import tempfile
 from pathlib import Path
 
 from django.conf import settings
+from django.contrib.auth import get_user_model
 from django.core.management import call_command
 from django.db import IntegrityError
-from django.test import SimpleTestCase, TestCase
+from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
+from django.utils import timezone
 
 from . import aura
 from .management.commands.fetch_aura_teasers import parse
-from .models import Municipality, Prefecture, SupportProgram, Target
+from .models import Municipality, PageHit, Prefecture, SiteEvent, SupportProgram, Target
+from .prefectures import PREF_SLUGS, PREFECTURES
+from .stats import classify_source
 
 
 class ImportTests(TestCase):
@@ -489,3 +493,115 @@ class FilterTests(TestCase):
         self.assertEqual(man_yen(15000), "1.5万円")
         self.assertEqual(man_yen(9800), "9,800円")
         self.assertEqual(man_yen(None), "")
+
+
+class SeoTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.nagano = Prefecture.objects.create(code="20", name="長野県")
+        cls.matsumoto = Municipality.objects.create(
+            code="20202", prefecture=cls.nagano, name="長野県松本市", short_name="松本市")
+        cls.ueda = Municipality.objects.create(code="20203", prefecture=cls.nagano, name="長野県上田市", short_name="上田市")
+        for title, category, amount in (("移住支援金", "moving", 1000000), ("改修補助", "housing", 500000)):
+            SupportProgram.objects.create(
+                scope="municipality", prefecture=cls.nagano, municipality=cls.matsumoto, category=category,
+                title=title, summary="x", max_amount_yen=amount, source_url="https://example.com")
+
+    def test_every_prefecture_has_a_slug(self):
+        self.assertEqual(set(PREF_SLUGS), {code for code, _ in PREFECTURES})
+        self.assertEqual(len(set(PREF_SLUGS.values())), 47)
+
+    def test_prefecture_page(self):
+        res = self.client.get("/pref/nagano/")
+        self.assertContains(res, "<title>長野県の移住支援金・補助金を市区町村別に比較")
+        self.assertContains(res, "独自制度 2件・最大 100万円")
+        self.assertContains(res, self.ueda.get_absolute_url())
+        self.assertEqual(self.client.get("/pref/nowhere/").status_code, 404)
+
+    def test_municipality_title_and_description_follow_data(self):
+        res = self.client.get(self.matsumoto.get_absolute_url())
+        self.assertContains(res, "<title>長野県松本市の移住支援金・補助金｜")
+        self.assertContains(res, "移住支援制度2件（移住支援金1件、住まい1件）を出典つきで掲載。移住支援金は最大100万円。")
+        self.assertContains(res, '"@type": "BreadcrumbList"')
+        # 独自の制度が無い自治体で、移住支援金があるように見せない
+        self.assertContains(self.client.get(self.ueda.get_absolute_url()), "<title>長野県上田市の移住支援｜")
+
+    def test_canonical_drops_tracking_and_filters_are_noindex(self):
+        res = self.client.get(self.matsumoto.get_absolute_url() + "?utm_source=x")
+        self.assertContains(res, '<link rel="canonical" href="http://testserver/municipalities/20202/">')
+        self.assertContains(self.client.get("/programs/?page=2"), 'href="http://testserver/programs/?page=2"')
+        for url in ("/programs/?pref=20", "/municipalities/?q=松本", "/compare/"):
+            with self.subTest(url=url):
+                res = self.client.get(url)
+                self.assertContains(res, 'content="noindex,follow"')
+                self.assertNotContains(res, 'rel="canonical"')
+
+    def test_robots_and_sitemap(self):
+        self.assertContains(self.client.get("/robots.txt"), "Sitemap: http://testserver/sitemap.xml")
+        res = self.client.get("/sitemap.xml")
+        self.assertContains(res, "<loc>http://testserver/pref/nagano/</loc>")
+        self.assertContains(res, "<loc>http://testserver/municipalities/20202/</loc>")
+        self.assertNotContains(res, "/municipalities/20203/")
+
+    @override_settings(SITE_URL="https://iju.aurapoetry.com", ALLOWED_HOSTS=["*"])
+    def test_site_url_redirects_other_hosts(self):
+        old, new = "aura-iju-05acc666c4b3.herokuapp.com", "iju.aurapoetry.com"
+        res = self.client.get("/pref/nagano/?a=1", HTTP_HOST=old)
+        self.assertRedirects(res, f"https://{new}/pref/nagano/?a=1", status_code=301, fetch_redirect_response=False)
+        res = self.client.get("/pref/nagano/", HTTP_HOST=new)
+        self.assertContains(res, f'<link rel="canonical" href="https://{new}/pref/nagano/">')
+        self.assertContains(self.client.get("/robots.txt", HTTP_HOST=new), f"Sitemap: https://{new}/sitemap.xml")
+        self.assertEqual(self.client.post("/api/hit/", HTTP_HOST=old).status_code, 204)
+
+
+class StatsTests(TestCase):
+    UA = "Mozilla/5.0 (Macintosh) Safari/605"
+
+    @classmethod
+    def setUpTestData(cls):
+        pref = Prefecture.objects.create(code="20", name="長野県")
+        Municipality.objects.create(code="20202", prefecture=pref, name="長野県松本市", short_name="松本市")
+        cls.staff = get_user_model().objects.create_superuser("staff", password="x")
+
+    def hit(self, path="/municipalities/20202/", kind="view", ref="", ua=UA):
+        return self.client.post("/api/hit/", {"path": path, "kind": kind, "ref": ref}, HTTP_USER_AGENT=ua)
+
+    def test_hit_counts_by_day_page_and_source(self):
+        self.hit(ref="https://www.google.com")
+        self.hit(ref="https://www.google.com")
+        self.hit(ref="http://testserver")
+        self.hit(kind="aura")
+        rows = set(PageHit.objects.values_list("kind", "path", "source", "count"))
+        path = "/municipalities/20202/"
+        self.assertEqual(rows, {("view", path, "search", 2), ("view", path, "internal", 1), ("aura", path, "direct", 1)})
+
+    def test_hit_ignores_bots_and_unknown_pages(self):
+        self.hit(ua="Mozilla/5.0 (compatible; Googlebot/2.1)")
+        for path in ("/municipalities/99999/", "/pref/nowhere/", "/nope/", "/admin/", "/robots.txt", ""):
+            self.hit(path=path)
+        self.hit(kind="x")
+        self.assertFalse(PageHit.objects.exists())
+        self.assertEqual(self.client.get("/api/hit/").status_code, 405)
+
+    def test_classify_source(self):
+        for ref, expected in (
+            ("", "direct"), ("https://search.yahoo.co.jp", "search"), ("https://www.google.co.jp", "search"),
+            ("https://aurapoetry.com", "aura"), ("https://example.com", "other"), ("https://notgoogle.com", "other"),
+            ("https://iju.aurapoetry.com", "internal"), ("http://[bad", "direct"),
+        ):
+            with self.subTest(ref=ref):
+                self.assertEqual(classify_source(ref, "iju.aurapoetry.com"), expected)
+
+    def test_stats_page_is_staff_only_and_compares(self):
+        self.assertEqual(self.client.get("/admin/stats/").status_code, 302)
+        self.client.force_login(self.staff)
+        self.assertContains(self.client.get("/admin/stats/"), "まだ記録がありません")
+        today = timezone.localdate()
+        for ago in range(1, 21):
+            PageHit.objects.create(date=today - dt.timedelta(days=ago), kind="view", path="/", source="search",
+                                   count=30 if ago < 10 else 10)
+        SiteEvent.objects.create(date=today - dt.timedelta(days=10), label="ドメインを変更")
+        res = self.client.get("/admin/stats/")
+        self.assertEqual(res.context["tiles"][0]["periods"][0], {"days": 7, "now": 210, "before": 110, "change": 91})
+        self.assertIsNone(res.context["tiles"][0]["periods"][1]["before"])  # 計測前にかかるので比べない
+        self.assertEqual(res.context["effects"][0]["views"], {"before": 10, "after": 30, "change": 200})

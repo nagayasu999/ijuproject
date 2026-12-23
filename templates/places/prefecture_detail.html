@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load ijuu %}
+{% block title %}{{ seo_title }}｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block description %}{{ seo_description }}{% endblock %}
+{% block og_title %}{{ seo_title }}{% endblock %}
+{% block og_description %}{{ seo_description }}{% endblock %}
+{% block head %}{{ breadcrumbs }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:home' %}">トップ</a><span>›</span>{{ pref.name }}</nav>
+    <h1>{{ pref.name }}の移住支援・補助金</h1>
+    <p class="lead">{{ munis|length }}市区町村の制度 <strong>{{ program_total }}</strong>件を、出典つきでまとめています。</p>
+  </div>
+</section>
+<div class="container">
+  {% if categories %}
+  <section class="section-tight">
+    <h2 class="cat-heading">分類から探す</h2>
+    <ul class="pref-links">{% for v, label, n in categories %}<li><a href="{% url 'places:program_search' %}?pref={{ pref.code }}&amp;category={{ v }}">{{ label }}<span class="muted"> {{ n }}件</span></a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <section class="section-tight">
+    <h2 class="cat-heading">市区町村ごとの制度<span>{{ munis|length }}市区町村</span></h2>
+    <ul class="muni-grid">
+      {% for m in munis %}<li><a href="{{ m.get_absolute_url }}"><span class="muni-name">{{ m.short_name }}</span>{% if m.program_count %}<span class="muni-pref">独自制度 {{ m.program_count }}件{% if m.max_amount %}・最大 {{ m.max_amount|man_yen }}{% endif %}</span>{% else %}<span class="muni-pref">独自制度は未登録</span>{% endif %}</a></li>{% endfor %}
+    </ul>
+    <p class="note">「最大」は、登録済みの制度のうち上限額がいちばん高いものです。金額を確認できていない制度は含みません。</p>
+  </section>
+  {% if pref.ijuu_portal_url %}<p><a href="{{ pref.ijuu_portal_url }}" target="_blank" rel="noopener">{{ pref.name }}の移住ポータル（公式）<span aria-hidden="true"> ↗</span></a></p>{% endif %}
+  {% include "places/_aura_pref.html" with place="pref_page" %}
+</div>
+{% endblock %}
