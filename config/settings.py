@@ -4,7 +4,9 @@ Heroku では環境変数で設定する（DATABASE_URL / SECRET_KEY / DEBUG / A
 ローカルは .env を読み、DATABASE_URL が無ければ SQLite を使う。
 """
 import os
+import re
 import sys
+from urllib.parse import urlsplit
 from pathlib import Path
 
 import dj_database_url
@@ -25,10 +27,25 @@ SECRET_KEY = os.environ.get("SECRET_KEY") or (
 if not SECRET_KEY:
     raise RuntimeError("SECRET_KEY を環境変数に設定してください（Heroku: heroku config:set SECRET_KEY=...）")
 
-ALLOWED_HOSTS = [h.strip() for h in os.environ.get("ALLOWED_HOSTS", ".herokuapp.com,localhost,127.0.0.1").split(",") if h.strip()]
-CSRF_TRUSTED_ORIGINS = [
-    o.strip() for o in os.environ.get("CSRF_TRUSTED_ORIGINS", "https://*.herokuapp.com").split(",") if o.strip()
+# 正規の URL（例 https://iju.aurapoetry.com）。入れると、検索エンジンに伝える URL がこれに揃い、
+# ほかのホスト（herokuapp.com）への閲覧はここへ 301 で転送される。
+# 独自ドメインが https で開けることを確かめてから入れる
+SITE_URL = os.environ.get("SITE_URL", "").strip().rstrip("/")
+if SITE_URL and not re.fullmatch(r"https?://[A-Za-z0-9.-]+(:\d+)?", SITE_URL):
+    raise RuntimeError("SITE_URL は https://iju.aurapoetry.com の形で設定してください（末尾にパスは付けない）")
+
+ALLOWED_HOSTS = [
+    h.strip()
+    for h in os.environ.get("ALLOWED_HOSTS", ".herokuapp.com,iju.aurapoetry.com,localhost,127.0.0.1").split(",")
+    if h.strip()
 ]
+CSRF_TRUSTED_ORIGINS = [
+    o.strip() for o in os.environ.get("CSRF_TRUSTED_ORIGINS", "https://*.herokuapp.com,https://iju.aurapoetry.com").split(",") if o.strip()
+]
+
+if SITE_URL:
+    ALLOWED_HOSTS.append(urlsplit(SITE_URL).hostname)
+    CSRF_TRUSTED_ORIGINS.append(SITE_URL)
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -37,10 +54,12 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "django.contrib.sitemaps",
     "places",
 ]
 
 MIDDLEWARE = [
+    "places.middleware.CanonicalHostMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
@@ -64,6 +83,7 @@ TEMPLATES = [
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
                 "places.context_processors.compare_count",
+                "places.context_processors.seo",
             ],
         },
     },
@@ -114,6 +134,9 @@ if not DEBUG:
 # Django の既定（same-origin）だとリンク先に参照元が一切届かず、AURA の解析で「直接アクセス」に見えてしまう。
 # 他サイトへはドメイン名だけを渡す（どのページから来たかは渡さない）
 SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
+
+# Google Search Console の「HTML タグ」で所有権を確かめるときの content の値
+GOOGLE_SITE_VERIFICATION = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
 
 # 比較リストに入れられる自治体の上限
 COMPARE_LIMIT = 4

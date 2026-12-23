@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Municipality, Prefecture, SupportProgram, Target
+from .models import Municipality, Prefecture, SiteEvent, SupportProgram, Target
 
 
 @admin.register(Prefecture)
@@ -38,3 +38,8 @@ class SupportProgramAdmin(admin.ModelAdmin):
     autocomplete_fields = ("municipality",)
     filter_horizontal = ("targets",)
     date_hierarchy = "verified_on"
+
+
+@admin.register(SiteEvent)
+class SiteEventAdmin(admin.ModelAdmin):
+    list_display = ("date", "label")

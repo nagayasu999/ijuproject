@@ -1,0 +1,58 @@
+{% extends "admin/base_site.html" %}
+{% block extrastyle %}{{ block.super }}<style>
+#nav-sidebar,#toggle-nav-sidebar{display:none}.st{max-width:980px;font-size:14px}.st h2{margin:28px 0 10px}
+.st-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.st-tile{border:1px solid var(--hairline-color);border-radius:8px;padding:14px 16px}
+.st-tile h3{margin:0 0 8px;font-size:13px}.st-tile p{margin:4px 0}.st-tile b{font-size:24px;font-weight:600;margin-right:8px}
+.st-sub{color:var(--body-quiet-color);font-size:12px}
+.st-chart{position:relative;border:1px solid var(--hairline-color);border-radius:8px;padding:14px 16px}
+.st-chart svg{display:block;width:100%;height:220px}.st-bar{fill:#2F7D5D}.st-hit{fill:transparent}.st-hit:hover{fill:rgba(128,128,128,.18)}
+.st-ev{stroke:var(--body-fg);stroke-width:1.5;stroke-dasharray:4 3;vector-effect:non-scaling-stroke}
+.st-axis{display:flex;justify-content:space-between}.st-tip{min-height:1.6em;margin:0 0 6px}
+.st table{width:100%}.st td.n,.st th.n{text-align:right;font-variant-numeric:tabular-nums}.st-scroll{overflow-x:auto}
+</style>{% endblock %}
+{% block breadcrumbs %}<div class="breadcrumbs"><a href="{% url 'admin:index' %}">ホーム</a> &rsaquo; 閲覧数の変化</div>{% endblock %}
+{% block content %}
+<div class="st">
+{% if first %}<p class="st-sub">{{ first|date:"Y年n月j日" }}から計測しています。比較には昨日までの数字を使います。このブラウザでの閲覧は、これ以降数えません。</p>
+{% else %}<p>まだ記録がありません。サイトが見られると、ここに数字が出ます。このブラウザでの閲覧は数えません。</p>{% endif %}
+
+<div class="st-tiles">{% for t in tiles %}<div class="st-tile"><h3>{{ t.label }}</h3>
+  {% for p in t.periods %}<p><b>{{ p.now }}</b><span class="st-sub">直近{{ p.days }}日{% if p.before is not None %}（その前の{{ p.days }}日は {{ p.before }}{% if p.change is not None %}、{{ p.change|stringformat:"+d" }}%{% endif %}）{% else %}（比較はデータがたまってから）{% endif %}</span></p>{% endfor %}
+</div>{% endfor %}</div>
+
+<h2>1日ごとの閲覧数</h2>
+<div class="st-chart">
+  <p class="st-tip" id="st-tip">棒に触れると、その日の数字が出ます。点線は施策をした日です。</p>
+  <div class="st-sub">最大 {{ top }}</div>
+  <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="img" aria-label="1日ごとの閲覧数の棒グラフ">
+    <line x1="0" x2="900" y1="200" y2="200" stroke="currentColor" stroke-opacity=".3"/>
+    {% for b in bars %}<rect class="st-bar" x="{{ b.x|stringformat:'s' }}" y="{{ b.y|stringformat:'s' }}" width="{{ b.w|stringformat:'s' }}" height="{{ b.h|stringformat:'s' }}"/>{% if b.events %}<line class="st-ev" x1="{{ b.mid|stringformat:'s' }}" x2="{{ b.mid|stringformat:'s' }}" y1="0" y2="200"/>{% endif %}<rect class="st-hit" x="{{ b.x|stringformat:'s' }}" y="0" width="{{ b.slot|stringformat:'s' }}" height="200" data-tip="{{ b.date|date:'n月j日(D)' }} {{ b.n }}回{% if b.events %} ／ {{ b.events }}{% endif %}"/>{% endfor %}
+  </svg>
+  <div class="st-axis st-sub"><span>{% with b=bars|first %}{{ b.date|date:"n月j日" }}{% endwith %}</span><span>今日</span></div>
+</div>
+
+<h2>施策の前後</h2>
+<p><a href="{% url 'admin:places_siteevent_add' %}">＋ やったことを記録する</a>（例: ドメインを変更した、Search Console に登録した）</p>
+{% if effects %}<div class="st-scroll"><table><thead><tr><th>日付</th><th>やったこと</th><th class="n">閲覧数の1日平均</th><th class="n">検索から来た数の1日平均</th><th class="n">比べた日数</th></tr></thead><tbody>
+{% for r in effects %}<tr><td>{{ r.event.date|date:"Y.n.j" }}</td><td>{{ r.event.label }}</td>
+{% if r.views %}<td class="n">{{ r.views.before|floatformat:1 }} → {{ r.views.after|floatformat:1 }}{% if r.views.change is not None %}（{{ r.views.change|stringformat:"+d" }}%）{% endif %}</td><td class="n">{{ r.search.before|floatformat:1 }} → {{ r.search.after|floatformat:1 }}{% if r.search.change is not None %}（{{ r.search.change|stringformat:"+d" }}%）{% endif %}</td><td class="n">前後{{ r.days }}日ずつ</td>
+{% else %}<td colspan="3">前後3日分の数字がたまると比較が出ます</td>{% endif %}</tr>{% endfor %}
+</tbody></table></div>{% endif %}
+
+<h2>どこから来たか（直近28日）</h2>
+<table><thead><tr><th>来た元</th><th class="n">閲覧数</th></tr></thead><tbody>{% for s in sources %}<tr><td>{{ s.label }}</td><td class="n">{{ s.n }}</td></tr>{% empty %}<tr><td colspan="2">まだありません</td></tr>{% endfor %}</tbody></table>
+
+<h2>よく見られているページ（直近28日）</h2>
+<table><thead><tr><th>ページ</th><th class="n">閲覧数</th><th class="n">うち検索から</th></tr></thead><tbody>{% for p in pages %}<tr><td><a href="{{ p.path }}">{{ p.name }}</a></td><td class="n">{{ p.n }}</td><td class="n">{{ p.search }}</td></tr>{% empty %}<tr><td colspan="3">まだありません</td></tr>{% endfor %}</tbody></table>
+</div>
+<script>
+try { localStorage.setItem("iju-nocount", "1"); } catch (e) {}
+(function () {
+  var tip = document.getElementById("st-tip");
+  document.querySelector(".st-chart svg").addEventListener("pointerover", function (e) {
+    if (e.target.dataset.tip) tip.textContent = e.target.dataset.tip;
+  });
+})();
+</script>
+{% endblock %}

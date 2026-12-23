@@ -4,13 +4,15 @@ from django.conf import settings
 from django.contrib import messages
 from django.core.paginator import Paginator
 from django.db.models import Count, Max, Q
-from django.http import JsonResponse
+from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 
-from . import aura
+from . import aura, seo
 from .models import Municipality, Prefecture, SupportProgram, Target
+from .prefectures import PREF_CODES
 
 COMPARE_KEY = "compare_codes"
 
@@ -54,6 +56,7 @@ def home(request):
             .select_related("prefecture", "municipality")
             .order_by("-updated_at")[:6],
             "towns_of_day": _towns_of_day(),
+            "website_ld": seo.website(request),
         },
     )
 
@@ -86,7 +89,8 @@ def municipality_list(request):
 def municipality_detail(request, code):
     muni = get_object_or_404(Municipality.objects.select_related("prefecture"), code=code)
     grouped = OrderedDict((label, []) for _, label in SupportProgram.Category.choices)
-    for p in muni.applicable_programs().select_related("prefecture", "municipality"):
+    programs = list(muni.applicable_programs().select_related("prefecture", "municipality"))
+    for p in programs:
         grouped[p.get_category_display()].append(p)
     return render(
         request,
@@ -96,9 +100,54 @@ def municipality_detail(request, code):
             "grouped": [(k, v) for k, v in grouped.items() if v],
             "program_total": sum(len(v) for v in grouped.values()),
             "in_compare": muni.code in _compare_codes(request),
+            "seo_title": seo.municipality_title(muni, programs),
+            "seo_description": seo.municipality_description(muni, programs),
+            "breadcrumbs": seo.breadcrumbs(request, [
+                (muni.prefecture.name, muni.prefecture.get_absolute_url()),
+                (muni.short_name, muni.get_absolute_url()),
+            ]),
             "aura_nearby": aura.nearby(muni.code, "detail_nearby") if muni.aura_slug else [],
         },
     )
+
+
+def prefecture_detail(request, slug):
+    """都道府県ページ。県内の市区町村の制度を、件数と上限額で一覧する。"""
+    if slug not in PREF_CODES:
+        raise Http404
+    pref = get_object_or_404(Prefecture, code=PREF_CODES[slug])
+    local = Q(programs__is_published=True)
+    munis = list(
+        Municipality.objects.filter(prefecture=pref)
+        .annotate(program_count=Count("programs", filter=local), max_amount=Max("programs__max_amount_yen", filter=local))
+        .order_by("code")
+    )
+    counts = dict(
+        SupportProgram.objects.published()
+        .filter(Q(prefecture=pref) | Q(municipality__prefecture=pref))
+        .order_by().values_list("category").annotate(n=Count("id"))
+    )
+    categories = [(v, label, counts[v]) for v, label in SupportProgram.Category.choices if counts.get(v)]
+    return render(
+        request,
+        "places/prefecture_detail.html",
+        {
+            "pref": pref,
+            "munis": munis,
+            "categories": categories,
+            "program_total": sum(counts.values()),
+            "seo_title": seo.prefecture_title(pref, counts),
+            "seo_description": seo.prefecture_description(pref, munis, categories),
+            "breadcrumbs": seo.breadcrumbs(request, [(pref.name, pref.get_absolute_url())]),
+            "aura_pref": pref,
+            "aura_pref_path": _pref_aura_path(pref.code),
+        },
+    )
+
+
+def robots_txt(request):
+    lines = ["User-agent: *", "Disallow: /admin/", "", f"Sitemap: {seo.origin(request)}{reverse('sitemap')}", ""]
+    return HttpResponse("\n".join(lines), content_type="text/plain; charset=utf-8")
 
 
 def program_search(request):

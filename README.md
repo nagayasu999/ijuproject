@@ -11,6 +11,8 @@ AURA の姉妹サイトとして独立して運用する（コード・Heroku �
 | `/programs/` | 支援制度の検索結果 |
 | `/municipalities/` | 自治体一覧（都道府県・名前で絞り込み） |
 | `/municipalities/<5桁コード>/` | 自治体ページ。国・県・市町村の制度と、移住相談窓口・空き家バンク・お試し移住へのリンク |
+| `/pref/<県のローマ字>/` | 都道府県ページ。県内の市区町村の制度を件数と上限額で一覧（検索からの入口） |
+| `/admin/stats/` | 閲覧数の変化（管理者だけ） |
 | `/compare/` | 最大4自治体の比較（セッションに保存。ログイン不要） |
 | `/admin/` | 制度とリンクの入力 |
 
@@ -90,4 +92,21 @@ heroku run python manage.py createsuperuser
 JSON にある制度は管理画面で直した内容も JSON の値に戻るため、先に `load_programs --dry-run` で変わる項目を見る。
 Postgres は文字数の上限を守る（SQLite は守らない）ので、`places.tests` の列長テストを通してからデプロイする。
 
-独自ドメインを使うときは `ALLOWED_HOSTS` と `CSRF_TRUSTED_ORIGINS` にそのドメインを足す。
+## 独自ドメインと検索向けの設定
+
+環境変数（Heroku の Config Vars）で切り替える。
+
+| 名前 | 値 | 働き |
+|---|---|---|
+| `SITE_URL` | `https://iju.aurapoetry.com` | 正規 URL とサイトマップがこのドメインに揃い、herokuapp.com への閲覧は 301 で転送される。**独自ドメインが https で開けることを確かめてから入れる**。戻すときは消す |
+| `GOOGLE_SITE_VERIFICATION` | Search Console の HTML タグの content の値 | 所有権の確認用（DNS で確認済みなら不要） |
+
+- `iju.aurapoetry.com` は `ALLOWED_HOSTS` の既定に入っている。別のドメインにするときも `SITE_URL` を入れれば自動で足される
+- 検索結果に出すのはトップ・都道府県・自治体ページなど。絞り込みの結果と比較は `noindex`（`places/seo.py`）
+- `/sitemap.xml` に載せる自治体は、独自の制度を登録済みのものだけ。登録すると自動で入る
+
+## 閲覧数の計測
+
+`static/js/hit.js` がページの表示と AURA へのクリックを `/api/hit/` に知らせ、日付・ページ・来た元ごとの回数だけを `PageHit` に足す。
+IP アドレスや Cookie は保存しない。`/admin/stats/` を開いたブラウザは運営者とみなして数えない（ドメインごとに1回開く）。
+施策の日を「施策の記録」に入れると、前後の1日平均を比べられる。
