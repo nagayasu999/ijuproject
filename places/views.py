@@ -266,15 +266,13 @@ def map_view(request):
     )
 
 
-def map_points(request):
+def map_items(category="", target=""):
     """地図用: 全市区町村の代表点と、県・市区町村の独自制度の件数・上限額。
 
     国の制度はどこでも同じなので件数に入れない（地図の色が全国一律になってしまう）。
     受付が終わった制度も入れない。
     """
     qs = SupportProgram.objects.not_closed().exclude(scope=SupportProgram.Scope.NATIONAL)
-    category = request.GET.get("category", "")
-    target = request.GET.get("target", "")
     if category:
         qs = qs.filter(category=category)
     if target:
@@ -312,4 +310,9 @@ def map_points(request):
             "akiya": bool(m["akiya_bank_url"]),
             "aura": m["aura_slug"],
         })
+    return items
+
+
+def map_points(request):
+    items = map_items(request.GET.get("category", ""), request.GET.get("target", ""))
     return JsonResponse({"items": items, "aura_link": aura.link("/area/SLUG/", "map_popup")}, json_dumps_params={"ensure_ascii": False})

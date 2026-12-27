@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static humanize ijuu %}
+{% load humanize ijuu %}
 {% block head %}{{ website_ld }}{% endblock %}
 {% block content %}
 <section class="scene scene-day hero">
@@ -57,7 +57,7 @@
       </ul>
       <a class="btn btn-primary" href="{% url 'places:map' %}">地図をひらく</a>
     </div>
-    <a class="promo-visual" href="{% url 'places:map' %}" tabindex="-1" aria-hidden="true"><img src="{% static 'img/map-dots.svg' %}" alt="" width="520" height="580" loading="lazy"></a>
+    <a class="promo-visual" href="{% url 'places:map' %}" tabindex="-1" aria-hidden="true"><img src="{% url 'places:map_dots' %}" alt="" width="520" height="580" loading="lazy"></a>
   </div>
 </section>
 
