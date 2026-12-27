@@ -107088,6 +107088,202 @@
       ],
       "source_url": "https://www.city.shibukawa.lg.jp/kosodate-site/kosodate/000454/000457/p015014.html",
       "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-33681-funin",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "childcare",
+      "title": "不妊症対策支援事業補助金（岡山県吉備中央町）",
+      "summary": "保険がきく生殖補助医療の自己負担額の2分の1を、20万円まで、6回まで補助する。町に住む夫婦が対象で、事実婚も含む。治療が終わった後に、随時申請できる。申請前に、吉備中央町保健課（電話 0866-54-1326）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kibichuo.lg.jp/soshiki/9/210.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-33681-shussan-yohin",
+      "scope": "municipality",
+      "municipality": "33681",
+      "category": "childcare",
+      "title": "新生児誕生家庭育児用品購入費助成金（岡山県吉備中央町）",
+      "summary": "町に住む乳児の保護者に、育児用品を買う費用を、乳児1人につき1回、2万円まで助成する。申請は、満1歳になる月の翌月末日か、その年度の3月31日の早い日まで。申請前に、吉備中央町保健課（電話 0866-54-1326）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kibichuo.lg.jp/soshiki/9/9576.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46223-kyushoku",
+      "scope": "municipality",
+      "municipality": "46223",
+      "category": "childcare",
+      "title": "学校給食費補助金（鹿児島県南九州市）",
+      "summary": "市に住み、小中学校などに通う子の給食費を負担する保護者に、全額を補助する。月の額は小学校5,400円、中学校6,200円。市の外の学校に通う場合は、市内の学校の負担額まで。ほかの制度で給食費の支援を受けていないことが条件。申請前に、南九州市教育総務課（電話 0993-78-3064）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.minamikyushu.lg.jp/kosodatesite/teate_joseiseido/10027.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-07210-ippan-funin",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "childcare",
+      "title": "一般不妊治療費助成事業（福島県二本松市）",
+      "summary": "一般不妊治療の費用を1年度に15万円まで、最初の治療から続けて5年まで助成する。2人とも市に住み、治療を始めたときの妻が43歳未満で、市税などの滞納がない夫婦が対象で、事実婚も含む。体外受精と顕微授精は対象外。今の年度の申請の期限は、担当課へご確認ください。申請前に、二本松市こども家庭課（電話 0243-55-5110）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/mama/ninshin/page005383.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-07210-iryo",
+      "scope": "municipality",
+      "municipality": "07210",
+      "category": "childcare",
+      "title": "子ども医療費の助成（福島県二本松市）",
+      "summary": "市に住む、18歳になる年度の末までの子の、保険がきく医療費の窓口での自己負担分を助成する。申請できる期間は5年間。申請前に、二本松市国保年金課（電話 0243-55-5107）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.nihonmatsu.lg.jp/mama/shien_jyosei/page001370.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28223-funin",
+      "scope": "municipality",
+      "municipality": "28223",
+      "category": "childcare",
+      "title": "不妊ペア検査助成事業（兵庫県丹波市）",
+      "summary": "夫婦で受けた、保険がきかない不妊検査の費用の10分の7を、1組1回、5万円まで助成する。どちらかが市に住み、検査を始めたときの妻が43歳未満で、市税の滞納がないことが条件。事実婚も対象。申請は、検査の期間の末日から3か月以内。申請前に、丹波市こども福祉課（電話 0795-88-5750）で最新の情報をご確認ください。",
+      "max_amount_yen": 50000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.tamba.lg.jp/soshiki/kodomofukushi/ninshin-syussan-kenkou/1/7760.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28223-kigyo",
+      "scope": "municipality",
+      "municipality": "28223",
+      "category": "work",
+      "title": "新規起業者への補助制度（兵庫県丹波市）",
+      "summary": "市内で新しく起業する人に、最初の投資の費用の4分の1以内を25万円まで、宣伝の費用の4分の1以内を10万円まで、それぞれ1回補助する。市税の滞納がないことが条件。店の家賃の補助は、2026年度の受付が終わった。申請前に、丹波市商工観光課（電話 0795-74-1464）で最新の情報をご確認ください。",
+      "max_amount_yen": 350000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.tamba.lg.jp/soshiki/shokokanko/shokojyoho/2_1/12732.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31329-shussan",
+      "scope": "municipality",
+      "municipality": "31329",
+      "category": "childcare",
+      "title": "出産お祝い金（鳥取県八頭町）",
+      "summary": "子が生まれた日に町に住民登録があり、引き続き町に住む意思がある保護者に、子1人につき5万円を贈る。申請は、子の誕生日から2年以内。申請前に、八頭町町民課（電話 0858-76-0205）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.yazu.tottori.jp/site/sukusuku-yazukko/15249.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45207-funin",
+      "scope": "municipality",
+      "municipality": "45207",
+      "category": "childcare",
+      "title": "不妊症・不育症治療費助成事業（宮崎県串間市）",
+      "summary": "一般不妊治療は、保険がきくものを年5万円、きかないものを年10万円まで助成する。特定不妊治療は1回75,000円、男性の治療は1回25,000円、不育症の治療は妊娠の期間ごとに4万円まで。市に住み、市税などの滞納がない夫婦が対象。申請は、治療が終わってから2か月以内（特定不妊治療などは県の通知から2か月以内）。申請前に、串間市福祉事務所（電話 0987-72-1123）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kushima.lg.jp/main/health/child/baby/cat2/post-332.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45207-hoiku",
+      "scope": "municipality",
+      "municipality": "45207",
+      "category": "childcare",
+      "title": "保育料無償化スマイル事業（宮崎県串間市）",
+      "summary": "市に住み、認可の保育園か認定こども園に通う小学校に入る前の子の保育料を、2025年4月から完全に無料にしている。市の外の園も対象。認可外の施設は上限がある。申請前に、串間市福祉事務所（電話 0987-72-1123）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kushima.lg.jp/main/health/child/cat4/cat1/post-734.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-07502-shussan",
+      "scope": "municipality",
+      "municipality": "07502",
+      "category": "childcare",
+      "title": "たまかわっ子誕生祝金（福島県玉川村）",
+      "summary": "子が生まれた父か母に、第1子は10万円、第2子は20万円、第3子からは50万円を贈る。生まれる前に1年以上、生まれた後に3か月以上村に住所があり、村税などの未納がないことが条件。申請は、誕生日から3か月たった後の1年以内。申請前に、玉川村健康福祉課（電話 0247-57-4623）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.tamakawa.fukushima.jp/guide/welfare/000164.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-18481-tsugaku",
+      "scope": "municipality",
+      "municipality": "18481",
+      "category": "childcare",
+      "title": "高校生通学費助成（福井県高浜町）",
+      "summary": "町に住み、高校などに通う生徒の保護者に、電車やバス、スクールバスの費用を月2万円まで全額助成する。バイクは月4,000円。1回の申請は6か月分まで。申請は年度の終わりまでで、JRの定期券は有効期限のうちに行う。申請前に、高浜町教育委員会（電話 0770-72-7724）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.takahama.fukui.jp/page/kyouiku/iinkai/koukouseitugakuhojo.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46206-funin-kotsu",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "childcare",
+      "title": "不妊治療等交通費助成金（鹿児島県阿久根市）",
+      "summary": "保険がきく不妊治療や不育症の治療で通院する人に、交通費の10分の8を、通院10回まで助成する。2026年4月以降に、市の不妊治療等費助成金の支給の決定を受けていることが条件。申請は、治療が終わってから1年以内。申請前に、阿久根市こども保健課（電話 0996-79-3039）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/kosodate_kyoiku/teate_josei/6797.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46206-kigyo",
+      "scope": "municipality",
+      "municipality": "46206",
+      "category": "work",
+      "title": "起業支援事業補助金（鹿児島県阿久根市）",
+      "summary": "市内で新しく起業する市民に、費用の2分の1以内を、個人の開業は100万円、会社の設立は150万円まで補助する。商工会議所の創業セミナーを受け、市税の滞納がないことなどが条件。予算がなくなると終わることがある。申請前に、阿久根市商工観光課（電話 0996-73-1278）で最新の情報をご確認ください。",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.akune.lg.jp/shigoto_sangyo/12/shokogyo/shien_josei/6902.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }
