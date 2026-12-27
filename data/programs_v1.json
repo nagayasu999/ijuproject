@@ -97176,6 +97176,1971 @@
       ],
       "source_url": "https://www.town.inagawa.lg.jp/soshiki/1019/gyomu/10/1/2641.html",
       "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-21221-tsugaku",
+      "scope": "municipality",
+      "municipality": "21221",
+      "category": "childcare",
+      "title": "高校生等通学費補助金（岐阜県海津市）",
+      "summary": "公共交通機関やスクールバスで高校などに通う市内の生徒の保護者に、通学費を年1万円まで補助する。ほかに通学費の支給を受けていないことなどが条件。申請前に、海津市こども未来課（電話 0584-53-1526）で最新の情報をご確認ください。",
+      "max_amount_yen": 10000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kaizu.lg.jp/kosodate/0000002666.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-23214-sogyo",
+      "scope": "municipality",
+      "municipality": "23214",
+      "category": "work",
+      "title": "創業支援事業費補助金（愛知県蒲郡市）",
+      "summary": "市内に主な事業所か本店を置く創業者や創業を考える人に、費用の2分の1以内を20万円まで補助する。市などの創業支援を受けて証明書を出した場合は50万円まで。申請は2027年1月29日までで、予算に達すると早く終わる。申請前に、蒲郡市産業政策課（電話 0533-66-1119）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.gamagori.lg.jp/unit/sangyo/sougyou-shien-hojokin.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-23447-kekkon",
+      "scope": "municipality",
+      "municipality": "23447",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（愛知県武豊町）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦に、住まいと引っ越しの費用を補助する。上限は、所得の合計が500万円未満なら30万円（2人とも29歳以下なら60万円）、500万円以上622万円未満ならその半分。町の指定する講座への参加などが条件。申請は2027年3月31日までで、早く終わることがある。申請前に、武豊町経営戦略課（電話 0569-72-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.taketoyo.lg.jp/kurashi/1001501/1003185/1004108.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-24212-kekkon",
+      "scope": "municipality",
+      "municipality": "24212",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（三重県熊野市）",
+      "summary": "2026年1月1日以降に結婚した39歳以下の夫婦に、30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、結婚後1年以上市に住むつもりであることが条件。申請は3月31日まで。申請前に、熊野市福祉事務所（電話 0597-89-4111）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.kumano.lg.jp/life/?content=801",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-24562-shussan",
+      "scope": "municipality",
+      "municipality": "24562",
+      "category": "childcare",
+      "title": "出産祝い金事業（三重県紀宝町）",
+      "summary": "第2子以降を出産して育てる人に、子1人につき第2子は10万円、第3子は20万円、第4子以降は30万円を支給する。出産のときに町に1年以上住んでいて、これからも住むことが条件。申請は出生から30日以内。申請前に、紀宝町福祉課（電話 0735-33-0339）で最新の情報をご確認ください。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kiho.lg.jp/life/procedure/register/birth/syussyouiwaikin/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-26212-funin",
+      "scope": "municipality",
+      "municipality": "26212",
+      "category": "childcare",
+      "title": "不妊治療等助成金制度（京都府京丹後市）",
+      "summary": "保険がきく不妊治療の自己負担の2分の1を、1年度に6万円まで助成する。先進医療は1年度に10万円まで、不育症の治療は1回の妊娠につき10万円まで。京都府内に1年以上住んでいる夫婦で、市に住んでいることが条件。申請は治療を受けた翌日から1年以内。申請前に、京丹後市子育て支援課（電話 0772-69-0370）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kyotango.lg.jp/top/kosodate_kyoiku/hunin/14114.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-26365-kekkon",
+      "scope": "municipality",
+      "municipality": "26365",
+      "category": "housing",
+      "title": "結婚新生活支援事業補助金（京都府和束町）",
+      "summary": "2026年3月1日から2027年3月31日までに結婚した39歳以下の夫婦に、30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、補助の申請後に町に5年以上住むことなどが条件。申請は2027年3月10日まで。申請前に、和束町まちづくり応援課（電話 0774-78-3002）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.wazuka.lg.jp/mokuteki/hojokin/3989.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28220-yachin",
+      "scope": "municipality",
+      "municipality": "28220",
+      "category": "housing",
+      "title": "新婚世帯向け家賃補助制度（兵庫県加西市）",
+      "summary": "市内の民間の賃貸住宅に住む新婚の夫婦に、家賃を月12,000円まで、最長36か月補助する。結婚の届け出から3年以内の申請で、夫婦の年齢の合計が80歳以下であることが条件。所得の制限はない。申請前に、加西市ふるさと振興課（電話 0790-42-8764）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.kasai.hyogo.jp/site/iju/1534.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28226-iryo",
+      "scope": "municipality",
+      "municipality": "28226",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成制度（兵庫県淡路市）",
+      "summary": "市に住む0歳から小学3年生までの子の、医療保険がきく医療費の自己負担額を助成する。外来も入院も負担はない。所得の制限は2025年7月になくなった。申請前に、淡路市福祉総務課（電話 0799-64-2509）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.awaji.lg.jp/soshiki/fsoumu/20140701-3.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28301-iryo",
+      "scope": "municipality",
+      "municipality": "28301",
+      "category": "childcare",
+      "title": "乳幼児等・こども医療費助成制度（兵庫県猪名川町）",
+      "summary": "町に住む0歳から中学3年生までの子の、医療保険がきく医療費の自己負担分を助成する。年齢などによって一部の負担が残ることがあるため、くわしくは公式ページでご確認ください。申請前に、猪名川町こども課（電話 072-767-7477）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.inagawa.lg.jp/soshiki/1019/gyomu/11/2/1862.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28381-kekkon",
+      "scope": "municipality",
+      "municipality": "28381",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（兵庫県稲美町）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦に、住まいと引っ越しの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、指定の講座や相談のどれかを受けていることなどが条件。申請は2027年3月31日までで、予算がなくなると早く終わる。申請前に、稲美町こども課（電話 079-492-9155）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.hyogo-inami.lg.jp/0000003217.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28446-wakamono-jutaku",
+      "scope": "municipality",
+      "municipality": "28446",
+      "category": "housing",
+      "title": "若者世帯住宅取得支援事業（兵庫県神河町）",
+      "summary": "町内に住宅を取得する新婚の世帯と、18歳までの子を育てる世帯に、土地代を除く費用の10分の1を100万円まで補助する。町内の業者や地域の木材を使う場合、空き家を取り壊す場合は上乗せがあり、合わせて最大290万円。2026年度の申請は9月30日までで、10月以降は町への相談が必要。申請前に、神河町ひと・まち・みらい課（電話 0790-34-0002）で最新の情報をご確認ください。",
+      "max_amount_yen": 2900000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kamikawa.hyogo.jp/0000000394.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28501-hoiku",
+      "scope": "municipality",
+      "municipality": "28501",
+      "category": "childcare",
+      "title": "保育料の完全無償化（兵庫県佐用町）",
+      "summary": "町に住み、町から入所の決定を受けて保育所や認定こども園に通う5歳児までの保育料が無料になる。0歳から2歳児も、2026年度から町の独自の施策で無料になった。原則として申請はいらない。申請前に、佐用町健康福祉課（電話 0790-82-0661）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11340",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-29209-funin",
+      "scope": "municipality",
+      "municipality": "29209",
+      "category": "childcare",
+      "title": "一般不妊治療費助成事業（奈良県生駒市）",
+      "summary": "一般の不妊治療の夫婦の負担額の2分の1を、1年度に5万円まで、1子につき通算5年度まで助成する。治療を始めた日に妻が43歳未満で、夫婦のどちらかが市に住んでいることが条件。体外受精と顕微授精は対象外。2026年中の治療分の申請は2027年1月31日まで。申請前に、生駒市健康課（電話 0743-75-2255）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ikoma.lg.jp/0000016682.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-29386-sogyo",
+      "scope": "municipality",
+      "municipality": "29386",
+      "category": "work",
+      "title": "地域活性化創業支援事業補助金（奈良県御杖村）",
+      "summary": "村内で創業する村民に、費用の3分の2以内を100万円まで、1回だけ補助する。村と連携して地域の活性化に役立つ事業で、5年以上続ける見込みがあることなどが条件。申請前に、御杖村むらづくり振興課（電話 0745-95-2001）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/kurashi_tetsuzuki/sangyo_koyo/1367.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-29427-iryo",
+      "scope": "municipality",
+      "municipality": "29427",
+      "category": "childcare",
+      "title": "子ども医療費助成（奈良県河合町）",
+      "summary": "町に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費を助成する。自己負担は、通院が1つの医療機関につき月500円、入院が月1,000円（2週間未満は500円）で、薬局は負担なし。所得の制限はない。申請前に、河合町住民福祉課（電話 0745-57-0200）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kawai.nara.jp/kurashi/shussan_kosodate/5/5129.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30202-kyushoku",
+      "scope": "municipality",
+      "municipality": "30202",
+      "category": "childcare",
+      "title": "未就学児の給食費の無償化（和歌山県海南市）",
+      "summary": "市に住み、4月1日の時点で満3歳になっている就学前の子の給食費を、市が独自に無料にする。施設によって月6,100円または8,600円までの限度がある。申請前に、海南市子育て推進課（電話 073-483-8582）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kainan.lg.jp/kosodate/kosodate_shien_joho/1574213698070.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30304-teiju-jutaku",
+      "scope": "municipality",
+      "municipality": "30304",
+      "category": "housing",
+      "title": "定住促進補助金制度（和歌山県紀美野町）",
+      "summary": "町内に住宅を持って5年以上住む50歳未満の人に、新築は40万円、購入と増改築は費用に応じて5万円から40万円を補助する。住宅を建てるための土地の購入は50万円まで。移住者と、新婚や子育て中の世帯には、それぞれ10万円を加える。先着順で、予算に達すると終わる。申請前に、紀美野町企画管財課（電話 073-489-5913）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kimino.wakayama.jp/sagasu/kikakukanzaika/jyuutakuhojo/195.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30361-funin",
+      "scope": "municipality",
+      "municipality": "30361",
+      "category": "childcare",
+      "title": "一般不妊治療費助成事業（和歌山県湯浅町）",
+      "summary": "一般の不妊治療の費用を、1年度に3万円まで、続けて2年度助成する。夫婦のどちらかが和歌山県内に1年以上住み、申請の日に町に住んでいることが条件。ほかの条件は町へお問い合わせください。申請前に、湯浅町健康福祉課（電話 0737-65-3008）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yuasa.wakayama.jp/soshiki/7/3646.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30390-ninpu-iryo",
+      "scope": "municipality",
+      "municipality": "30390",
+      "category": "childcare",
+      "title": "妊婦医療費助成（和歌山県印南町）",
+      "summary": "町に住み、健康保険に入っている妊婦の医療費を助成する。ほかの医療費の助成を受けている人は対象外。請求は出産後なるべく早く行う。領収書が使えるのは1年間。申請前に、印南町住民福祉課（電話 0738-42-1738）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.wakayama-inami.lg.jp/0000000332.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30404-iryo",
+      "scope": "municipality",
+      "municipality": "30404",
+      "category": "childcare",
+      "title": "乳幼児・子ども医療費助成制度（和歌山県上富田町）",
+      "summary": "町に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費の自己負担分を全額助成する。入院中の食事代や差額ベッド代は対象外。申請前に、上富田町福祉課（電話 0739-34-2373）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "http://www.town.kamitonda.lg.jp/soshiki/fukushi/kosodate/kosodate_akatyangaumaretara/4490.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30406-iryo",
+      "scope": "municipality",
+      "municipality": "30406",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（和歌山県すさみ町）",
+      "summary": "町に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費の自己負担分を助成する。申請前に、すさみ町住民生活課（電話 0739-55-4804）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.susami.lg.jp/kenkofukushi/03/2015102900231.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31302-akiya-kazai",
+      "scope": "municipality",
+      "municipality": "31302",
+      "category": "housing",
+      "title": "空き家活用奨励金・家財道具等整理補助金（鳥取県岩美町）",
+      "summary": "町の空き家バンクに家を登録した人に、固定資産税に当たる額の一部を支給する。登録した家に入居者が決まった場合は、家財道具などの処分費の一部も補助する。金額と条件は町へお問い合わせください。申請前に、岩美町企画財政課（電話 0857-73-1412）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.iwami.gr.jp/3189.htm",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31371-funin",
+      "scope": "municipality",
+      "municipality": "31371",
+      "category": "childcare",
+      "title": "不妊治療費助成金交付事業（鳥取県琴浦町）",
+      "summary": "保険がきかない体外受精などの費用を、1回につき5万円または10万円まで助成する。保険診療と一緒に受ける先進医療は1回5万円まで。夫婦のどちらかが町に1年以上住み、鳥取県の助成の決定を受けていることが条件。申請は、原則として県の決定を受けた年度のうち。申請前に、琴浦町子育て応援課（電話 0858-52-1709）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kotoura.tottori.jp/docs/2016051900068/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31384-funin",
+      "scope": "municipality",
+      "municipality": "31384",
+      "category": "childcare",
+      "title": "不妊治療費助成（鳥取県日吉津村）",
+      "summary": "体外受精などの特定不妊治療の費用から県の助成金を除いた額を、1回につき、治療の内容によって5万円または10万円まで助成する。夫婦のどちらかが村に住み、鳥取県の助成の決定を受けていることが条件。申請は、原則として県の決定の通知を受けた年度のうち。申請前に、日吉津村福祉保健課（電話 0859-27-5952）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.hiezu.jp/%e4%b8%8d%e5%a6%8a%e7%9b%b8%e8%ab%87%e3%83%bb%e4%b8%8d%e5%a6%8a%e6%b2%bb%e7%99%82%e8%b2%bb%e5%8a%a9%e6%88%90%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32202-iryo",
+      "scope": "municipality",
+      "municipality": "32202",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（島根県浜田市）",
+      "summary": "市に住む子の医療保険がきく医療費を助成する。生まれてから高校生の年代までは、入院、通院、薬局のどれも自己負担がない。18歳から20歳未満の決まった病気の入院は、月15,000円までの負担になる。所得の制限はない。申請前に、浜田市健康医療保険課（電話 0855-25-9411）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.hamada.shimane.jp/www/contents/1001000002319/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32343-kekkon",
+      "scope": "municipality",
+      "municipality": "32343",
+      "category": "housing",
+      "title": "結婚新生活支援事業補助金（島根県奥出雲町）",
+      "summary": "新しく結婚した39歳以下の夫婦に、住宅の取得、リフォーム、家賃、引っ越しの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。世帯の所得が500万円未満であることが条件。申請前に、奥出雲町奥出雲創生課（電話 0854-54-2514）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.okuizumo.shimane.jp/kurashi/kekkon/page_36.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32448-iryo",
+      "scope": "municipality",
+      "municipality": "32448",
+      "category": "childcare",
+      "title": "乳幼児・子どもの医療費助成制度（島根県美郷町）",
+      "summary": "町に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費の自己負担分が無料になる。20歳未満で決まった病気がある人の入院費の助成もある。申請前に、美郷町住民課（電話 0855-75-1213）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://gov.town.shimane-misato.lg.jp/jinsei/kosodate/7844",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32449-funin",
+      "scope": "municipality",
+      "municipality": "32449",
+      "category": "childcare",
+      "title": "不妊・不育症治療費等助成制度（島根県邑南町）",
+      "summary": "一般の不妊治療、体外受精などの生殖補助医療、不育症の治療の費用を助成する。町の外の医療機関に通う交通費も、年15日まで助成する（例: 広島市は8,000円、浜田市は3,400円）。申請前に、邑南町保健課（電話 0855-83-1123）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ohnan.lg.jp/site/kosodate/1137.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-33445-iryo",
+      "scope": "municipality",
+      "municipality": "33445",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（岡山県里庄町）",
+      "summary": "町に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費の自己負担額の一部または全部を助成する。申請は、診療を受けた月の翌月1日から5年以内。申請前に、里庄町健康福祉課（電話 0865-64-7211）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.satosho.okayama.jp/soshiki/7/9292.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-33666-kekkon",
+      "scope": "municipality",
+      "municipality": "33666",
+      "category": "housing",
+      "title": "結婚新生活支援事業（岡山県美咲町）",
+      "summary": "2026年1月1日以降に結婚した39歳以下の夫婦に、新居の購入、家賃、引っ越しなどの費用を補助する。上限は、所得の合計が500万円未満なら40万円（2人とも29歳以下なら80万円）、500万円以上700万円未満ならその半分。町に定住するつもりであることが条件。2027年3月31日までに払った費用が対象。申請前に、美咲町こども笑顔課（電話 0868-66-1618）で最新の情報をご確認ください。",
+      "max_amount_yen": 800000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.okayama-misaki.lg.jp/kosodate-kyoiku/kosodate/6/kekkonzyutakusyutoku/3215.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-34208-funin",
+      "scope": "municipality",
+      "municipality": "34208",
+      "category": "childcare",
+      "title": "不妊検査費等助成事業（広島県府中市）",
+      "summary": "不妊の検査や治療の費用の2分の1を、夫婦1組につき1回、5万円まで助成する。2026年4月以降に始めた人は、県の助成額を引いた後の自己負担額の2分の1。夫婦のどちらかが市に住み、広島県の助成の決定を受けていることが条件。申請は、県の決定を受けた翌日から1か月以内。申請前に、府中市子育て応援課ネウボラ推進室（電話 0847-44-6688）で最新の情報をご確認ください。",
+      "max_amount_yen": 50000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.fuchu.hiroshima.jp/kosodate_kyoiku/ninshin/ninsin/6096.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-34302-iryo",
+      "scope": "municipality",
+      "municipality": "34302",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（広島県府中町）",
+      "summary": "町に住む子の、医療保険がきく医療費を助成する。対象は2027年1月1日から、15歳までが18歳になる年度の末までに広がる。自己負担は医療機関ごとに1日500円で、通院と入院それぞれ月4日まで。住民税がかからない世帯は負担なし。申請は出生か転入から14日以内。申請前に、府中町子育て支援課（電話 082-286-3163）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.fuchu.hiroshima.jp/site/kosodate/10985.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-34309-iryo",
+      "scope": "municipality",
+      "municipality": "34309",
+      "category": "childcare",
+      "title": "こども医療費助成制度（広島県坂町）",
+      "summary": "町に住む0歳から高校3年生に当たる年齢までの子の、医療保険がきく医療費を助成する。自己負担は1日500円で、通院は月4日、入院は月14日まで。住民税がかからない世帯は無料。申請前に、坂町民生課（電話 082-820-1505）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.saka.lg.jp/2024/12/24/%e3%81%93%e3%81%a9%e3%82%82%e5%8c%bb%e7%99%82%e8%b2%bb%e3%81%ae%e5%8a%a9%e6%88%90/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-35211-sogyo",
+      "scope": "municipality",
+      "municipality": "35211",
+      "category": "work",
+      "title": "創業支援事業費補助金（山口県長門市）",
+      "summary": "市内で創業する人に、開業の費用の3分の1以内を100万円まで補助する。移住者は2分の1以内を150万円まで。指定の区域で創業する場合は300万円まで、移住者なら350万円まで。市の起業カレッジの修了や、金融機関から事業の融資を受けることが条件。予算に達すると終わり、2026年11月30日の時点の残りは約202万円。申請前に、長門市産業立地・戦略推進課（電話 0837-23-1136）で最新の情報をご確認ください。",
+      "max_amount_yen": 3500000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.nagato.yamaguchi.jp/soshiki/13/59301.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-36368-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "36368",
+      "category": "housing",
+      "title": "空き家改修費等補助金（徳島県那賀町）",
+      "summary": "町の空き家バンクに登録された家の改修工事に、費用の2分の1を100万円まで補助する。家財道具の処分や掃除の費用も、2分の1を14万円まで補助する。改修は、対象になる費用が10万円以上の工事が対象。申請前に、那賀町みらいデジタル課（電話 0884-62-1184）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.tokushima-naka.lg.jp/iju/iinaka-kurashi/sumai/akiya/hojokin/1529537.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-36387-teiju-kaishu",
+      "scope": "municipality",
+      "municipality": "36387",
+      "category": "housing",
+      "title": "定住促進補助金・住宅建築資金の利子補給金（徳島県美波町）",
+      "summary": "転入したい人や町民が、町内の今ある家を借りるか買うかして増改築するとき、費用の3分の2以下を200万円まで補助する。主な対象は20歳以上45歳未満で、5年以上住むことが条件。申請は契約の日から1年以内。家を建てるために融資を受けた20歳以上45歳未満の町民には、利子の2分の1を年10万円まで、10年間補助する。申請前に、美波町政策推進課（電話 0884-77-3616）で最新の情報をご確認ください。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.minami.lg.jp/docs/187.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-37204-kekkon",
+      "scope": "municipality",
+      "municipality": "37204",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（香川県善通寺市）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦に、賃貸住宅の初めの費用と引っ越しの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。世帯の所得が500万円未満で、夫婦の1人以上が市に住んでいることなどが条件。申請前に、善通寺市政策課（電話 0877-63-6303）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.zentsuji.kagawa.jp/site/ijyu/kekkonsien.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-37208-kekkon",
+      "scope": "municipality",
+      "municipality": "37208",
+      "category": "housing",
+      "title": "結婚新生活支援事業補助金（香川県三豊市）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦で、どちらかが2023年4月以降に市の外から転入した世帯に、30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、市の指定する講座などの受講が条件。申請は2027年2月26日まで。申請前に、三豊市地域戦略課（電話 0875-73-3011）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.mitoyo.lg.jp/mitoyo_kurashitecho/shien/11209.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38207-shogakukin",
+      "scope": "municipality",
+      "municipality": "38207",
+      "category": "work",
+      "title": "出産世帯奨学金返還支援事業（愛媛県大洲市）",
+      "summary": "2023年4月以降に生まれた子を育てる父母に、返した奨学金を1人20万円まで補助する。子と一緒に市に住んでいることが条件。申請は、子が生まれた日から1歳になる日まで。申請前に、大洲市子育て支援課（電話 0893-24-5718）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.ozu.ehime.jp/site/kosodate/56243.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38210-iryo",
+      "scope": "municipality",
+      "municipality": "38210",
+      "category": "childcare",
+      "title": "子ども医療費助成（愛媛県伊予市）",
+      "summary": "市に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費の自己負担分を助成する。申請前に、伊予市市民課（電話 089-982-1113）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.iyo.lg.jp/hokennenkin/kyoiku/kosodate/nyuyoji/iryo.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39201-kekkon",
+      "scope": "municipality",
+      "municipality": "39201",
+      "category": "housing",
+      "title": "結婚新生活支援事業補助金（高知市）",
+      "summary": "2026年1月1日から2027年2月26日までに結婚かパートナーシップの登録をした39歳以下の2人に、家賃などの住まいの費用と引っ越しの費用を30万円まで補助する。親の世帯と同居か近くに住む場合は45万円まで。所得の合計が500万円未満で、市に2年以上住むつもりであること、指定の講座の受講が条件。申請は2027年2月26日まで。申請前に、高知市こども政策課（電話 088-803-5067）で最新の情報をご確認ください。",
+      "max_amount_yen": 450000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.kochi.kochi.jp/soshiki/150/shinseikatsu.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39209-kekkon",
+      "scope": "municipality",
+      "municipality": "39209",
+      "category": "housing",
+      "title": "結婚新生活支援事業費補助金（高知県土佐清水市）",
+      "summary": "2026年1月1日から2027年2月28日までに結婚した39歳以下の夫婦に、市内の住まいの購入、家賃、リフォームなどの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、市に5年以上住むつもりであることが条件。申請は2027年3月5日まで。申請前に、土佐清水市企画財政課（電話 0880-82-1217）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.tosashimizu.kochi.jp/kurashi/section/kikaku/11568.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39212-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "39212",
+      "category": "housing",
+      "title": "空き家改修補助金（高知県香美市）",
+      "summary": "市の空き家バンクに登録した空き家の耐震工事や改修に、費用の3分の2以内を180万円まで補助する。家財道具の処分などは2分の1以内を50万円まで。空き家の所有者と、市の外に5年以上住み、改修後10年以上住む見込みの移住者などが対象。工事の前に相談と申請が必要。申請前に、香美市住宅政策課（電話 0887-53-3114）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kami.lg.jp/soshiki/9/akiyahojo.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39301-iryo",
+      "scope": "municipality",
+      "municipality": "39301",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成制度（高知県東洋町）",
+      "summary": "0歳から18歳になる年度の末までの子を育てる世帯に、医療保険がきく医療費を助成する。町税などの滞納がないことが条件。申請前に、東洋町住民課（電話 0887-29-3394）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.toyo.kochi.jp/contents/info0400.php",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39386-shogakukin",
+      "scope": "municipality",
+      "municipality": "39386",
+      "category": "work",
+      "title": "奨学金返還支援補助金（高知県いの町）",
+      "summary": "町に住む34歳以下の働く人に、前の年度に返した奨学金を年12万円まで補助する。吾北と本川の地区に住む人は年24万円まで、医療や福祉の仕事の人は年24万円まで（吾北と本川なら年36万円まで）。10年以上定住するつもりであることが条件で、公務員は対象外。2026年度は2027年1月4日から3月15日まで追加で募集する。申請前に、いの町総合政策課（電話 088-893-1112）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.ino.kochi.jp/chosei/chouseijoho/12522/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39424-shussan",
+      "scope": "municipality",
+      "municipality": "39424",
+      "category": "childcare",
+      "title": "出生祝金（高知県大月町）",
+      "summary": "子どもが生まれたとき、第1子に10万円、第2子に15万円、第3子以降に20万円を支給する。町に1年以上住んでいて、定住するつもりであることが条件。届け出は出生届の後30日以内。申請前に、大月町健康福祉課（電話 0880-73-1113）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=2029",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40207-shogakukin",
+      "scope": "municipality",
+      "municipality": "40207",
+      "category": "work",
+      "title": "雇用・定住促進奨学金返済支援事業補助金（福岡県柳川市）",
+      "summary": "2023年4月以降に就職や起業をした36歳以下の人に、返した奨学金を年20万円まで、3年間補助する（最大60万円）。市内で働く場合は4分の3、市の外で働く場合は2分の1。市に1年以上住み、5年以上住むつもりであることが条件で、公務員は対象外。予算により早く終わることがある。申請前に、柳川市商工・ブランド振興課（電話 0944-77-8763）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.yanagawa.fukuoka.jp/kurashi/ijuteiju/shien/4224.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40212-kekkon",
+      "scope": "municipality",
+      "municipality": "40212",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（福岡県大川市）",
+      "summary": "2026年1月1日から2027年2月28日までに結婚した39歳以下の夫婦に、30万円まで補助する。2人とも29歳以下なら60万円まで。市の外から転入した場合は10万円を加える。世帯の所得が500万円未満で、夫婦とも指定の講座を受けることが条件。申請は2027年2月28日まで。申請前に、大川市企画課（電話 0944-85-5553）で最新の情報をご確認ください。",
+      "max_amount_yen": 700000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.okawa.lg.jp/s006/100/20240405103731.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40382-iryo",
+      "scope": "municipality",
+      "municipality": "40382",
+      "category": "childcare",
+      "title": "子ども医療費の助成（福岡県水巻町）",
+      "summary": "町に住む18歳になる年度の末までの子の、医療保険がきく医療費の自己負担分が無料になる。所得の制限はない。入院中の食事代や差額ベッド代は対象外。出生の場合は、30日以内に申請すると生まれた日から対象になる。申請前に、水巻町住民課（町役場の電話 093-201-4321）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.mizumaki.lg.jp/s010/kosodate/010/010/20200109001000.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40384-reform",
+      "scope": "municipality",
+      "municipality": "40384",
+      "category": "housing",
+      "title": "木造戸建て住宅性能向上改修工事費補助金（福岡県遠賀町）",
+      "summary": "1981年以前に建てられた木造の戸建住宅の耐震改修に、費用の2分の1を80万円まで補助する。省エネの改修は4分の1を25万円まで、建て替えなどのための取り壊しは2分の1を50万円まで。先に耐震診断を受けることが条件。移住者が空き家を買う場合の取り壊しも対象になる。申請前に、遠賀町都市計画課（電話 093-293-1317）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.onga.lg.jp/soshiki/12/1355.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40401-shussan",
+      "scope": "municipality",
+      "municipality": "40401",
+      "category": "childcare",
+      "title": "出産奨励金（福岡県小竹町）",
+      "summary": "子どもが生まれたとき、1人につき5万円を支給する。出産の日までに3か月以上町に住み、これからも住んで子を育てる親が対象。申請は、出産した月の末日から3か月以内。申請前に、小竹町健康こども課（電話 0949-62-1864）で最新の情報をご確認ください。",
+      "max_amount_yen": 50000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=2975&class_set_id=3&class_id=300",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40402-shogakukin",
+      "scope": "municipality",
+      "municipality": "40402",
+      "category": "work",
+      "title": "町の奨学金（福岡県鞍手町）",
+      "summary": "高校や大学に通う町民に、奨学金を貸し付ける。月額は公立高校11,000円、私立高校15,000円、公立大学20,000円、私立大学25,000円で、入学支度金もある。原則として利子はつかない。町に2年以上住んでいること、所得が一定より低いこと、町内の連帯保証人が2人いることなどが条件。受付は毎年2月から3月末ごろまで。申請前に、鞍手町教育課（電話 0949-42-7202）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.kurate.lg.jp/kyoiku/shougakukin.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40544-gakudo",
+      "scope": "municipality",
+      "municipality": "40544",
+      "category": "childcare",
+      "title": "学童保育所保育料助成事業（福岡県広川町）",
+      "summary": "町の学童保育所を使う世帯のうち、生活保護を受ける世帯に保育料の全額、住民税がかからない世帯に半額を助成する。申請は年度に2回必要で、期限は5月末と9月末。申請前に、広川町子ども課（電話 0943-32-1194）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.hirokawa.fukuoka.jp/teate_josei_01/2580.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40610-akiya-reform",
+      "scope": "municipality",
+      "municipality": "40610",
+      "category": "housing",
+      "title": "移住者空き家リフォーム工事補助金（福岡県福智町）",
+      "summary": "町の空き家バンクの家を買った移住者に、リフォーム費用の2分の1を30万円まで補助する。中学生以下の子1人につき10万円を2人まで加え、最大50万円。夫婦の年齢の合計が80歳以下か、ひとり親で中学生以下の子を育てていること、移住の前に3年以上町に住んでいなかったことが条件。購入から1年以内に工事を始める必要がある。申請前に、福智町住宅課（電話 0947-22-7768）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.fukuchi.lg.jp/soshiki/juutaku/aaaaa123/akiyainformation/4085.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41202-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "41202",
+      "category": "housing",
+      "title": "空き家改修事業補助金（佐賀県唐津市）",
+      "summary": "市の空き家バンクで契約した家の改修に、費用の2分の1を50万円まで補助する。いらない物を片付ける費用は、2分の1を5万円まで。入居する人や買った人が市の外から転入する場合に限る。予算に達すると終わる。改修の前に相談が必要。申請前に、唐津市空き家対策室（電話 0955-53-8036）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.karatsu.lg.jp/page/2381.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41208-jutaku",
+      "scope": "municipality",
+      "municipality": "41208",
+      "category": "housing",
+      "title": "定住促進住宅取得奨励金（佐賀県小城市）",
+      "summary": "市の過疎地域に住宅を取得した人に、新築と建売は30万円から120万円、中古は30万円から80万円を支給する。申請のときの年齢は新築が50歳未満、中古が65歳未満。10年間その家に住み続けることが条件。申請は契約から12か月以内で、登記の前まで。予算に達すると終わる。申請前に、小城市定住推進課（電話 0952-37-6150）で最新の情報をご確認ください。",
+      "max_amount_yen": 1200000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ogi.lg.jp/main/25364.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-24212-funin",
+      "scope": "municipality",
+      "municipality": "24212",
+      "category": "childcare",
+      "title": "着床前の検査を含む特定不妊治療費補助事業（三重県熊野市）",
+      "summary": "着床前胚染色体異数性検査（PGT-A）を含む体外受精などの費用を、1回につき、治療の内容によって30万円または17万5千円まで補助する。1子につき6回まで。妻が35歳以上43歳未満で、夫婦のどちらかが市に住み、体外受精の不成功や流死産が2回以上あることなどが条件。申請は、治療が終わった年度の末日まで。申請前に、熊野市健康・長寿課（電話 0597-89-3113）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kumano.lg.jp/welfare/?content=2658",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-24472-kekkon",
+      "scope": "municipality",
+      "municipality": "24472",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（三重県南伊勢町）",
+      "summary": "2026年4月1日から2027年3月31日までに結婚した39歳以下の夫婦に、30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、夫婦とも指定の講座を受けることが条件。申請は2027年3月31日までで、予算に達すると早く終わる。申請前に、南伊勢町まちづくり推進課（電話 0599-66-1366）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.minamiise.lg.jp/admin/shoshiki/machizukuri/ijuuteijuu/7915.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28220-funin",
+      "scope": "municipality",
+      "municipality": "28220",
+      "category": "childcare",
+      "title": "不妊治療ペア検査費用の助成（兵庫県加西市）",
+      "summary": "夫婦そろって受けた不妊の検査のうち、保険がきかない費用の10分の7を、夫婦1組につき1回、5万円まで助成する。市に住み、検査を始めたときに妻が43歳未満であることが条件。申請は、最後に検査を受けた年度の3月31日まで。申請前に、加西市健康課（電話 0790-42-8723）で最新の情報をご確認ください。",
+      "max_amount_yen": 50000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.kasai.hyogo.jp/site/sukusuku/51383.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28446-tsukin",
+      "scope": "municipality",
+      "municipality": "28446",
+      "category": "moving",
+      "title": "遠距離通勤・通学等補助金（兵庫県神河町）",
+      "summary": "町内のJR播但線の駅から片道50km以上の勤め先や大学などに通う人と、寺前駅と和田山駅の間を使って通う人に、定期券の費用を月5,000円まで補助する。申請は、4月から9月分がおおむね9月末まで、10月から3月分が3月末まで。申請前に、神河町ひと・まち・みらい課（電話 0790-34-0002）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.kamikawa.hyogo.jp/0000002367.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-30205-iryo",
+      "scope": "municipality",
+      "municipality": "30205",
+      "category": "childcare",
+      "title": "乳幼児医療費助成制度（和歌山県御坊市）",
+      "summary": "市に住む小学校に入る前までの子の、医療保険がきく医療費の自己負担分を助成する。所得の制限はない。申請前に、御坊市こども支援課（電話 0738-52-5033）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.gobo.lg.jp/lifeevent/kosodate/teate/1383033169574.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31203-shogakukin",
+      "scope": "municipality",
+      "municipality": "31203",
+      "category": "work",
+      "title": "移住就職者奨学金返還支援事業費助成金（鳥取県倉吉市）",
+      "summary": "市内の事業所に正社員として就職した35歳未満の移住者に、返した奨学金を就職の日から8年間助成する。無利子の奨学金は2分の1、有利子の奨学金は4分の3で、上限はない。市に8年以上住むつもりであることが条件で、公務員は対象外。申請は、就職か転入の遅いほうの日から90日以内。申請前に、倉吉市しごと定住促進課（電話 0858-22-8129）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.kurayoshi.lg.jp/1454.htm",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31371-tsugaku",
+      "scope": "municipality",
+      "municipality": "31371",
+      "category": "childcare",
+      "title": "高校生通学費助成事業（鳥取県琴浦町）",
+      "summary": "高校などに通う町内の生徒の保護者に、JRやバスの通学定期券の費用のうち、月7,000円を超えた額を助成する。申請は、定期券を使った年度の3月中。申請前に、琴浦町教育総務課（電話 0858-52-1160）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kotoura.tottori.jp/docs/2020032300037/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31372-kekkon",
+      "scope": "municipality",
+      "municipality": "31372",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（鳥取県北栄町）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦に、住まいと引っ越しの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。世帯の所得が500万円未満で、町に5年以上住むつもりであること、指定の講座の受講などが条件。予算により早く終わることがあるため、先に相談が必要。申請前に、北栄町企画財政課（電話 0858-37-5864）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.e-hokuei.net/soshiki/3/6223.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-33213-iryo",
+      "scope": "municipality",
+      "municipality": "33213",
+      "category": "childcare",
+      "title": "子ども医療費の助成（岡山県赤磐市）",
+      "summary": "市に住む0歳から18歳になる年度の末までの子の、医療保険がきく医療費の自己負担分が無料になる。所得の制限はない。申請前に、赤磐市健康増進課（電話 086-955-1117）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.akaiwa.lg.jp/lifescene/mokuteki12/3715.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-35211-akiya-reform",
+      "scope": "municipality",
+      "municipality": "35211",
+      "category": "housing",
+      "title": "空き家リフォーム等助成事業補助金（山口県長門市）",
+      "summary": "市の空き家活用の事業で契約した家のリフォームに、費用の2分の1を50万円まで補助する。中学生以下の子と住む場合は3分の2になり、子1人につき上限が50万円増える（最大200万円）。家財の処分は10万円まで全額。市に定住するつもりであることなどが条件で、契約から1年以内の家が対象。申請前に、長門市市民活動推進課（電話 0837-27-0091）で最新の情報をご確認ください。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nagato.yamaguchi.jp/soshiki/61/39660.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-37204-shogakukin",
+      "scope": "municipality",
+      "municipality": "37204",
+      "category": "work",
+      "title": "大学等奨学金返還支援補助金（香川県善通寺市）",
+      "summary": "大学や専門学校などを卒業して3年以内の40歳未満の市民に、返した奨学金を年5万円まで、最初の申請から3年間補助する。公務員は対象外。2026年度の申請は2026年10月1日から2027年3月31日まで。毎年の申請が必要。申請前に、善通寺市政策課（電話 0877-63-6303）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.zentsuji.kagawa.jp/site/ijyu/syougakukinhenkansien.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-37364-iryo",
+      "scope": "municipality",
+      "municipality": "37364",
+      "category": "childcare",
+      "title": "子ども医療費の助成（香川県直島町）",
+      "summary": "町に住む小学生から18歳になる年度の末までの子の医療費を助成する。くわしい内容は町へお問い合わせください。申請前に、直島町住民福祉課（電話 087-892-2223）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.naoshima.lg.jp/tetsuduki/kosodate/iryouhi_kodomo.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38386-funin",
+      "scope": "municipality",
+      "municipality": "38386",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（愛媛県久万高原町）",
+      "summary": "不妊治療の自己負担分を、特定不妊治療は1年度に15万円まで、一般の不妊治療は1年度に5万円まで助成する。夫婦とも、申請の日の1年以上前から町に住んでいることが条件。申請は、治療が終わった年度のうち。申請前に、久万高原町保健福祉課（電話 0892-58-9990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.kumakogen.jp/soshiki/3/10976.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38488-choson-zai",
+      "scope": "municipality",
+      "municipality": "38488",
+      "category": "housing",
+      "title": "町産材木造住宅建築促進事業費補助金（愛媛県鬼北町）",
+      "summary": "町の木材を主な部材の50％以上に使って自分の住む家を新築する人に、使った木材1立方メートルあたり25,000円を、150万円まで補助する。町に住んでいるか、新しく住む人が対象。工事を始める前に申請が必要。申請前に、鬼北町農林課（町役場の電話 0895-45-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": 1500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kihoku.ehime.jp/soshiki/nourin/882.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-24562-shogakukin",
+      "scope": "municipality",
+      "municipality": "24562",
+      "category": "work",
+      "title": "若者定住促進奨学金返還支援事業（三重県紀宝町）",
+      "summary": "2022年3月以降に大学などを卒業した40歳未満の町民に、その年度に返す奨学金を年10万円まで、最長5年間支援する（最大50万円）。毎年10月1日に町に住んでいて、5年以上定住する予定であることが条件。申請は毎年11月1日から翌年3月31日まで。申請前に、紀宝町企画調整課（電話 0735-33-0334）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.kiho.lg.jp/tourism/migration/ijuuteijuu/syougakukinnhennkannsienn/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31372-sogyo",
+      "scope": "municipality",
+      "municipality": "31372",
+      "category": "work",
+      "title": "創業支援事業補助金（鳥取県北栄町）",
+      "summary": "町内で新しく創業する人に、事業所を開く費用の2分の1を100万円まで補助する（町内での加算は50万円まで）。経営の費用も2分の1を50万円まで補助し、町民を雇うと1人30万円を3人まで支給する。事業を始める前に認定の申請が必要。申請前に、北栄町産業振興課（電話 0858-37-3153）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.e-hokuei.net/soshiki/8/1642.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32449-iryo",
+      "scope": "municipality",
+      "municipality": "32449",
+      "category": "childcare",
+      "title": "乳幼児・子どもの医療費助成制度（島根県邑南町）",
+      "summary": "町に住む0歳から高校3年生に当たる年齢までの子の、医療保険がきく医療費の自己負担が無料になる。19歳になる年度から20歳未満で、ぜんそくなど決まった病気がある人は、入院の自己負担が無料になる。申請前に、邑南町保健課（電話 0855-83-1123）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.ohnan.lg.jp/site/kosodate/1188.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38207-hoiku",
+      "scope": "municipality",
+      "municipality": "38207",
+      "category": "childcare",
+      "title": "第2子以降の保育料・給食費の無料化（愛媛県大洲市）",
+      "summary": "第2子以降の子の、0歳から2歳児クラスの保育料と、3歳以上の給食費が無料になる。給食費は、施設が決めた額が市の上限を超えると負担が残ることがある。子と保護者が市に住み、市税などの滞納がないことが条件。申請は毎年必要。申請前に、大洲市子育て支援課（電話 0893-24-5718）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.ozu.ehime.jp/site/kosodate/59220.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38210-shussan",
+      "scope": "municipality",
+      "municipality": "38210",
+      "category": "childcare",
+      "title": "出産世帯応援補助金（愛媛県伊予市）",
+      "summary": "2025年4月以降に子どもが生まれた世帯に、1歳の誕生日の前日までに買った育児用品や時短家電、省エネ家電の費用を補助する。上限は、父母とも35歳以下なら30万円、どちらかが36歳以上なら20万円。申請は2027年3月31日か、1歳の誕生日の前日の早いほうまで。領収書が必要。申請前に、伊予市地域創生課（電話 089-909-6382）で最新の情報をご確認ください。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.iyo.lg.jp/kosodateshien/jakunen_shussan.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38442-teiju-akiya",
+      "scope": "municipality",
+      "municipality": "38442",
+      "category": "housing",
+      "title": "定住促進奨励金（愛媛県伊方町）",
+      "summary": "町内の空き家を生かすため、住宅の新築や改修の費用の一部を支給する。空き家を取り壊して新築する場合は、取り壊しの費用も対象になる。金額と条件は町へお問い合わせください。申請前に、伊方町総合政策課（電話 0894-38-2659）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ikata.ehime.jp/soshiki/23/19927.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39301-shussan",
+      "scope": "municipality",
+      "municipality": "39301",
+      "category": "childcare",
+      "title": "出産子育て支援金（高知県東洋町）",
+      "summary": "子どもが生まれた町民に、第1子は20万円、第2子は30万円、第3子は50万円を支給する。父母のどちらかが、申請の期限までに続けて1年以上町に住んでいることなどが条件。申請は、子が満1歳になる前まで。申請前に、東洋町住民課（電話 0887-29-3394）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.toyo.kochi.jp/contents/info0402.php",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39302-akiya-kazai",
+      "scope": "municipality",
+      "municipality": "39302",
+      "category": "housing",
+      "title": "空き家の荷物処分費補助金（高知県奈半利町）",
+      "summary": "空き家の荷物を処分する費用の2分の1以内を、25万円まで補助する。空き家の所有者や相続人と、町の外に5年以上住んでいた移住者で町の空き家バンクに利用登録した人などが対象。申請前に、奈半利町地方創生課（電話 0887-38-7775）で最新の情報をご確認ください。",
+      "max_amount_yen": 250000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.nahari.kochi.jp/iju/dtl.php?hdnKey=1327",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39386-funin",
+      "scope": "municipality",
+      "municipality": "39386",
+      "category": "childcare",
+      "title": "不育症及び不妊治療費助成（高知県いの町）",
+      "summary": "人工授精の費用を、1年度に3万円まで、続けて2年間助成する。体外受精などの特定不妊治療は、高知県の助成額を引いた額を1回5万円まで。夫婦のどちらかが町に住んでいることが条件で、特定不妊治療は県の助成の決定も必要。申請は、人工授精が治療の終わった年度の末日まで、特定不妊治療が県の通知から60日以内。申請前に、いの町ほけん福祉課（電話 088-893-3810）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.ino.kochi.jp/hoken/iryo/1894/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40212-sogyo",
+      "scope": "municipality",
+      "municipality": "40212",
+      "category": "work",
+      "title": "新規創業出店支援補助金（福岡県大川市）",
+      "summary": "市内で新しく創業して店や事務所を開く人に、出店の費用の2分の1を50万円まで補助する。家賃も2分の1を月10万円まで、12か月分補助する。市の指定する創業セミナーを受けること、商工会議所に入って3年続けることなどが条件。予算により締め切ることがある。申請前に、大川市インテリア課（電話 0944-85-5582）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.okawa.lg.jp/s033/030/020/050/20160330115229.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40384-kyushoku",
+      "scope": "municipality",
+      "municipality": "40384",
+      "category": "childcare",
+      "title": "学校給食費相当額の補助制度（福岡県遠賀町）",
+      "summary": "アレルギーなどで給食を食べずに毎食弁当を持っていく町内の小中学生や、町の外の学校に通う小中学生に、給食費に当たる額を補助する。2026年度は小学校が月5,200円、中学校が月6,000円。申請は2027年3月31日まで。申請前に、遠賀町教育委員会学校教育課（電話 093-293-1372）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.onga.lg.jp/soshiki/16/96121.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40605-iryo",
+      "scope": "municipality",
+      "municipality": "40605",
+      "category": "childcare",
+      "title": "子どもの医療費の助成（福岡県川崎町）",
+      "summary": "高校3年生に当たる年齢までの子の、健康保険がきく医療費の自己負担額を助成する。生活保護を受けている人は対象外。申請前に、川崎町福祉課（電話 0947-72-3000）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town-kawasaki.com/kosodatekyoiku/kodomoiryo/526",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40610-tsugaku",
+      "scope": "municipality",
+      "municipality": "40610",
+      "category": "childcare",
+      "title": "高校生通学定期券購入助成事業（福岡県福智町）",
+      "summary": "町に住む高校生の保護者に、通学定期券の費用の2分の1を、高校生1人につき30,900円まで助成する。10月から3月分の申請は2027年3月16日まで。申請前に、福智町企画振興課（電話 0947-22-7766）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.fukuchi.lg.jp/soshiki/machi/seisakusuishin/ijyu/4151.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41209-shinkansen",
+      "scope": "municipality",
+      "municipality": "41209",
+      "category": "moving",
+      "title": "新幹線通勤通学定期券購入補助金（佐賀県嬉野市）",
+      "summary": "嬉野温泉駅か武雄温泉駅から新幹線で通勤や通学をする市民に、定期代から通勤手当を引いた額の2分の1を、月2万円まで補助する。嬉野温泉駅から20km以上の区間が対象。申請は定期券を買ってから2か月以内。2028年3月31日までの利用分で終わる予定。申請前に、嬉野市秘書広報課（電話 0954-27-7341）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.ureshino.lg.jp/kurashi/teiju/shinkansenhojo.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41387-iryo",
+      "scope": "municipality",
+      "municipality": "41387",
+      "category": "childcare",
+      "title": "子どもの医療費助成制度（佐賀県玄海町）",
+      "summary": "町に住む18歳になる年度の末までの子の、医療保険がきく医療費を助成する。小学生から上は、入院も通院も薬局も無料。小学校に入る前は、医療機関ごとに入院が月1,000円、外来が1回500円（月2回まで）の負担で、薬局は負担なし。所得の制限はない。申請前に、玄海町こども・ほけん課（電話 0955-52-2159）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.genkai.lg.jp/soshiki/24/1200.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41424-kyushoku",
+      "scope": "municipality",
+      "municipality": "41424",
+      "category": "childcare",
+      "title": "学校給食費の助成（佐賀県江北町）",
+      "summary": "町に住み、町立の小中学校か特別支援学校に通う児童と生徒の給食費を、全額助成する。国などからの助成がある場合は、その額を引く。申請前に、江北町こども教育課（町役場の電話 0952-86-2111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kouhoku.saga.jp/kiji003580/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41425-jutaku",
+      "scope": "municipality",
+      "municipality": "41425",
+      "category": "housing",
+      "title": "ずっと住まいる応援事業補助金（佐賀県白石町）",
+      "summary": "町内に住宅を取得した39歳以下の夫婦の世帯と、中学生以下の子がいる世帯に補助する。土地を買って新築すると100万円、土地を買わずに新築すると50万円、建売や中古の住宅は費用の5％を100万円まで。2025年4月以降の契約が対象で、受付は2028年2月28日まで。住民票を移してから60日以内などの提出の期限がある。申請前に、白石町総合戦略課（電話 0952-84-7132）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shiroishi.lg.jp/chousei_machi/iju_teiju/_5127.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-42210-tsukin",
+      "scope": "municipality",
+      "municipality": "42210",
+      "category": "moving",
+      "title": "島外通勤・通学者交通費助成（長崎県壱岐市）",
+      "summary": "市に住み、船などで島の外へ週5日以上通勤する人や、島の外の学校に通い月2回以上帰る人に、定期券などの費用を年50万円まで助成する。平日は島の外に泊まって働き、月2回以上帰る人は年20万円まで。1年以上続ける見込みがあることが条件で、公務員は対象外。申請前に、壱岐市地域共創課（電話 0920-48-1134）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.iki.nagasaki.jp/kankou/teiju/2784.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43205-jakunen-jutaku",
+      "scope": "municipality",
+      "municipality": "43205",
+      "category": "housing",
+      "title": "若年層住宅取得応援奨励金（熊本県水俣市）",
+      "summary": "本人か配偶者が39歳以下で、市に5年以上定住するために住宅を取得した人に、新築と建売は50万円、中古は20万円を支給する。市内に本店のある業者が新築した場合は50万円を加える。2025年4月以降に引き渡しと登記をして住所を移した人が対象。予算により早く終わることがある。申請前に、水俣市役所（電話 0966-63-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.minamata.lg.jp/ijyu/kiji0032687/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43208-iryo",
+      "scope": "municipality",
+      "municipality": "43208",
+      "category": "childcare",
+      "title": "子ども医療費助成（熊本県山鹿市）",
+      "summary": "市に住む0歳から高校3年生に当たる年齢（18歳になる年度の末）までの子の、医療保険がきく医療費を助成する。学校に通っていない人や働いている人も対象。申請前に、山鹿市子ども課（電話 0968-43-1514）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.yamaga.kumamoto.jp/kosodate/kiji003104/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43364-funin",
+      "scope": "municipality",
+      "municipality": "43364",
+      "category": "childcare",
+      "title": "不妊治療費用助成（熊本県玉東町）",
+      "summary": "不妊治療を受けた夫婦に、一般の不妊治療は1年度に5万円まで、体外受精などの生殖補助医療は10万円まで、先進医療は10万円まで助成する。申請の日から1年以内の治療が対象。転入した人は、1年たつと申請できる。申請の前に相談が必要。申請前に、玉東町保健こども課（電話 0968-85-3135）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.gyokuto.kumamoto.jp/kiji0031237/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43423-iryo",
+      "scope": "municipality",
+      "municipality": "43423",
+      "category": "childcare",
+      "title": "子育て支援医療費助成制度（熊本県南小国町）",
+      "summary": "町に住む0歳から中学3年生までの子の、医療保険がきく医療費の自己負担を全額助成する。受診した月の翌月から1年を過ぎると助成を受けられない。申請前に、南小国町福祉課（電話 0967-42-1117）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.minamioguni.lg.jp/kosodate/josei/shien-iryou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43428-iryo",
+      "scope": "municipality",
+      "municipality": "43428",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（熊本県高森町）",
+      "summary": "18歳になる年度の末までの子の医療費を助成する。結婚している人と、学生でなく働いている人は対象外。申請は、診療を受けた月の末日から1年以内。申請前に、高森町住民福祉課（電話 0967-62-2911）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kumamoto-takamori.lg.jp/site/kosodate/2106.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43447-iryo",
+      "scope": "municipality",
+      "municipality": "43447",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（熊本県山都町）",
+      "summary": "18歳になる年度の末までの子の、医療保険がきく医療費を助成する。指定の医療機関で受給者証を見せると、21,000円未満なら窓口の負担がない。申請は、診療を受けた月の翌月から6か月以内。申請前に、山都町福祉課（電話 0967-72-1229）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kumamoto-yamato.lg.jp/kosodate/kiji0032536/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43484-iryo",
+      "scope": "municipality",
+      "municipality": "43484",
+      "category": "childcare",
+      "title": "子ども医療費助成（熊本県津奈木町）",
+      "summary": "町に住む18歳になる年度の末までの子の、医療保険がきく医療費の自己負担を全額助成する。義務教育を終えて高校などに通っていない人と、結婚している人は対象外。申請前に、津奈木町ほけん福祉課（電話 0966-78-5555）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.tsunagi.lg.jp/page2426.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43531-funin",
+      "scope": "municipality",
+      "municipality": "43531",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（熊本県苓北町）",
+      "summary": "不妊治療の自己負担額を、体外受精などの生殖補助医療は1回10万円まで、一般の不妊治療は1年度に5万円まで助成する。生殖補助医療は女性が43歳未満の場合で、始めた年齢により1子につき6回または3回まで。町に1年以上続けて住んでいる夫婦が対象。申請は1年以内。申請前に、苓北町福祉保健課（電話 0969-35-3330）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://reihoku-kumamoto.jp/kiji0031572/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32202-tsugaku",
+      "scope": "municipality",
+      "municipality": "32202",
+      "category": "childcare",
+      "title": "高校生の通学定期券の補助（島根県浜田市）",
+      "summary": "市に住む高校生の保護者に、通学定期券の費用から自己負担額を引いた額を補助する。自己負担は、バスなどの往復の定期券が1か月1万円、JRの定期券が1か月5,000円など、種類と期間で決まる。申請は使った年度のうち。申請前に、浜田市交通対策室（電話 0855-25-9201）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.hamada.shimane.jp/www/contents/1459319116280/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43204-shogakukin",
+      "scope": "municipality",
+      "municipality": "43204",
+      "category": "work",
+      "title": "奨学金返済わか者就労支援事業補助金（熊本県荒尾市）",
+      "summary": "市内の中小企業に就職や転職をした人と、市内で起業した30歳以下の市民に、1年間に返した奨学金の3分の2を、年20万円まで、3年間補助する（最大60万円）。2017年4月以降の就職や起業が対象で、公務員は対象外。申請前に、荒尾市産業文化振興課（電話 0968-63-1432）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.arao.lg.jp/oshirase/shigoto/page9288.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43348-kekkon",
+      "scope": "municipality",
+      "municipality": "43348",
+      "category": "housing",
+      "title": "結婚新生活支援事業補助金（熊本県美里町）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦に、住宅の取得、家賃、リフォーム、引っ越しの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、指定の講座の受講か相談が条件。申請は2027年3月31日まで。申請前に、美里町美しい里創生課（電話 0964-47-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/sumai/2/1295.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43468-iryo",
+      "scope": "municipality",
+      "municipality": "43468",
+      "category": "childcare",
+      "title": "こども医療費助成事業（熊本県氷川町）",
+      "summary": "町に住む18歳（高校卒業のころ）までの子の医療費を、全額助成する。申請前に、氷川町地域振興課（移住定住の窓口、電話 0965-62-2311）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.hikawa.kumamoto.jp/ijuu/kiji0034061/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-44205-funin",
+      "scope": "municipality",
+      "municipality": "44205",
+      "category": "childcare",
+      "title": "子宝支援事業（不妊治療費の助成、大分県佐伯市）",
+      "summary": "不妊治療の費用を、夫婦1組につき1年度に30万円まで助成する。回数、年齢、所得の制限はない。治療を始める1年以上前から市に住み、申請の日から1年以上住む予定の夫婦が対象。申請は、1回の治療が終わった翌日から1年以内。申請前に、佐伯市こども家庭センター（市役所の電話 0972-22-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.saiki.oita.jp/kiji0032281/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-44341-akiya",
+      "scope": "municipality",
+      "municipality": "44341",
+      "category": "housing",
+      "title": "空き家利活用事業補助金（大分県日出町）",
+      "summary": "町の空き家バンクに登録した家が県外からの移住者との契約に至った所有者に、10万円を支給する。申請は契約から2か月以内。家財を片付ける費用の2分の1を10万円まで補助する制度もあり、移住する人も使える。片付けの前に申請が必要。申請前に、日出町ひと・まち・未来創生課（電話 0977-73-3158）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.hiji.lg.jp/kurashi_tetsuzuki/iju_teijujoho/hojokin_shienseido/akiya_rikatsuyou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45203-akiya-ryutsu",
+      "scope": "municipality",
+      "municipality": "45203",
+      "category": "housing",
+      "title": "空き家等流通促進補助金（宮崎県延岡市）",
+      "summary": "市の空き家バンクの物件を売買する人に、仲介手数料の10分の8を20万円まで、売買価格が0円の物件の調査費の10分の8を10万円まで補助する。売る人と買う人のどちらも対象。仲介手数料の補助は、800万円以下の物件に限る。申請の前に相談が必要。申請前に、延岡市空家施策推進室（電話 0982-20-7170）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.nobeoka.miyazaki.jp/soshiki/98/46788.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45341-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "45341",
+      "category": "housing",
+      "title": "空き家等情報バンク活用促進事業補助金（宮崎県三股町）",
+      "summary": "町の空き家バンクに登録された家を買って移住する人に、費用の2分の1以内を40万円まで補助する。3年以上定住する見込みがあることが条件。申請は売買契約から6か月以内。県内からの移住者も対象とされているため、くわしい条件は町へお問い合わせください。申請前に、三股町企画商工課（電話 0986-52-1114）で最新の情報をご確認ください。",
+      "max_amount_yen": 400000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.mimata.lg.jp/contents/125.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45382-konkatsu",
+      "scope": "municipality",
+      "municipality": "45382",
+      "category": "other",
+      "title": "結婚活動支援事業費補助金（宮崎県国富町）",
+      "summary": "宮崎県の「みやざき結婚サポートセンター」に登録して結婚に向けて活動する独身の人に、費用を補助する。金額と条件は町へお問い合わせください。申請前に、国富町総合戦略課（電話 0985-75-3126）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "http://www.town.kunitomi.miyazaki.jp/main/administration/page001421.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45401-iryo",
+      "scope": "municipality",
+      "municipality": "45401",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（宮崎県高鍋町）",
+      "summary": "町に住む高校を卒業するまでの子の、医療保険がきく医療費の自己負担がなくなる。薬局も対象。申請前に、高鍋町福祉課（電話 0983-26-2010）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.takanabe.lg.jp/lifeevent/teate_josei_shomei/1584.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45402-iryo",
+      "scope": "municipality",
+      "municipality": "45402",
+      "category": "childcare",
+      "title": "乳幼児・子ども・高校生等の医療費助成（宮崎県新富町）",
+      "summary": "町に住む18歳になる年度の末までの子の、入院、外来、薬局の自己負担がなくなる。通学のため町の外の寮などに住む子も、保護者が町に住んでいれば対象。結婚した人や、自分で健康保険に入った人は対象外。申請前に、新富町福祉課（電話 0983-33-1293）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shintomi.lg.jp/kosodate_kyoiku/teate/3751.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-45429-funin",
+      "scope": "municipality",
+      "municipality": "45429",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（宮崎県諸塚村）",
+      "summary": "一般の不妊治療の自己負担額の9割と、不妊検査の自己負担の全額を助成する。体外受精などの特定不妊治療と不育症の治療は、県の助成額を引いた額の9割。通院の費用の助成もある。夫婦とも村に住んでいることが条件で、特定不妊治療と不育症は妻が43歳未満の場合。申請は1年以内。申請前に、諸塚村住民生活課（電話 0982-65-1119）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.morotsuka.miyazaki.jp/kosodate-kyoiku/ninshin-shussan/553.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46203-shuno",
+      "scope": "municipality",
+      "municipality": "46203",
+      "category": "work",
+      "title": "新規就農者就農支援事業（鹿児島県鹿屋市）",
+      "summary": "農業を始めるために市の研修を受ける18歳以上50歳未満の人に、研修の間の生活費として単身は月15万円以内、夫婦は月20万円以内を支給する。研修の後に農業を始めるときは50万円を支給する。研修は原則1年間で、受け入れ先のある品目に限る。これから市に住む人も対象。申請前に、鹿屋市農政課（電話 0994-31-1183）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.kanoya.lg.jp/aguri/shinkisyunou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46468-akiya-kaishu",
+      "scope": "municipality",
+      "municipality": "46468",
+      "category": "housing",
+      "title": "空き家等リフォーム促進補助金（鹿児島県大崎町）",
+      "summary": "築10年以上で2か月以上人が住んでいない家を、貸すか売るために改修する所有者と、借りて住むために改修する人に、費用の2分の1以内を200万円まで補助する。家財の処分や掃除だけの場合は30万円まで全額。30万円以上の工事を町内の業者に頼むことが条件。工事の前に申請が必要。申請前に、大崎町企画調整課（電話 099-476-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": 2000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kagoshima-osaki.lg.jp/ke_kikaku/kurashi/ijuteju/akiyabank/akiyrifo-muhojokinn.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46482-kekkon",
+      "scope": "municipality",
+      "municipality": "46482",
+      "category": "housing",
+      "title": "結婚新生活支援事業補助金（鹿児島県東串良町）",
+      "summary": "2026年1月1日から2027年3月31日までに結婚した39歳以下の夫婦に、新居の購入やリフォーム、敷金と礼金、引っ越しなどの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、指定の講座の受講か相談が条件。申請前に、東串良町企画課（電話 0994-63-3122）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.higashikushira.com/docs/2018010400206/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46492-shussan",
+      "scope": "municipality",
+      "municipality": "46492",
+      "category": "childcare",
+      "title": "すこやか赤ちゃん誕生祝金（鹿児島県肝付町）",
+      "summary": "町で生まれて初めての住民登録をした子を育てる父か母に、現金5万円と町の商品券5万円分を支給する。申請は出生から1年以内。申請前に、肝付町健康増進課（電話 0994-35-1300）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://kimotsuki-town.jp/soshiki/kenkozoshin/2_1/4695.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46533-funin",
+      "scope": "municipality",
+      "municipality": "46533",
+      "category": "childcare",
+      "title": "不妊治療旅費助成（鹿児島県和泊町）",
+      "summary": "不妊治療のために島の外へ行く交通費と宿泊費の3分の2を助成する。交通費は1回の治療につき夫婦で9往復まで、宿泊費は1泊5,000円を基準に15泊まで。初めの治療のときの妻の年齢により、6回または3回まで。夫婦のどちらかが町に住み、妻が43歳未満であることが条件。申請前に、和泊町こども未来課（電話 0997-84-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.wadomari.lg.jp/hukusi/kurashi/kenko/boshihoken/funin_ryohi.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-24562-yachin",
+      "scope": "municipality",
+      "municipality": "24562",
+      "category": "housing",
+      "title": "若者応援民間賃貸住宅家賃助成金（三重県紀宝町）",
+      "summary": "町内の民間の賃貸住宅を2024年4月以降に契約した40歳未満の世帯に、家賃の2分の1を月2万円まで、24か月助成する。町に3年以上定住する予定であることが条件。認定の申請は契約の日から6か月以内。申請前に、紀宝町企画調整課（電話 0735-33-0334）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.kiho.lg.jp/tourism/migration/wakamonoouenminnkanntinntaijuutakujoseikin/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28204-funin",
+      "scope": "municipality",
+      "municipality": "28204",
+      "category": "childcare",
+      "title": "不妊ペア検査助成事業（兵庫県西宮市）",
+      "summary": "夫婦そろって受けた不妊の検査のうち、保険がきかない費用の10分の7を、夫婦1組につき1回、5万円まで助成する。市に住み、検査の初日に妻が43歳未満であることが条件。2026年度に受けた検査の申請は2027年3月31日まで。申請前に、西宮市健康増進課（電話 0798-26-3667）で最新の情報をご確認ください。",
+      "max_amount_yen": 50000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.nishi.or.jp/kosodate/ninshin/ninshinkibo/funinn-pea.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28446-kyushoku",
+      "scope": "municipality",
+      "municipality": "28446",
+      "category": "childcare",
+      "title": "給食費の無償化（兵庫県神河町）",
+      "summary": "町の幼稚園、小学校、中学校の給食費が、2026年度は無料になる。申請前に、神河町学校給食センター（電話 0790-32-0257）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kamikawa.hyogo.jp/0000003024.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31371-shogakukin",
+      "scope": "municipality",
+      "municipality": "31371",
+      "category": "work",
+      "title": "未来人材奨学金返還支援事業（鳥取県琴浦町）",
+      "summary": "町内の対象の業種に正規雇用で就職して町に定住する人に、奨学金の返済額の一部を鳥取県と合わせて助成する。県と町を合わせた割合は、特定の業種なら無利子の奨学金が全額、有利子が2分の1。一般の業種はその半分で、2026年4月以降の就職が対象。上限は「借りた月数×6万円」。就職の前に県の認定が必要。申請前に、琴浦町商工観光課（電話 0858-52-1713）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.kotoura.tottori.jp/docs/2021032400031/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-31372-jutaku",
+      "scope": "municipality",
+      "municipality": "31372",
+      "category": "housing",
+      "title": "住宅取得支援補助金（鳥取県北栄町）",
+      "summary": "町の外から転入して住宅を取得した人に、県外からは50万円、県内からは25万円を補助する。45歳までの人には取得費の5％を加え、上限は県外から転入して新築した場合で200万円。中学生までの子がいるとポイントも付く。45歳以下の町民が取得する場合は5％を、新築50万円、中古15万円まで。申請は転入か入居の後1年以内。申請前に、北栄町観光交流課（電話 0858-37-3158）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.e-hokuei.net/soshiki/9/1737.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-32202-akiya-kazai",
+      "scope": "municipality",
+      "municipality": "32202",
+      "category": "housing",
+      "title": "空き家バンク活用促進事業補助金（島根県浜田市）",
+      "summary": "市の空き家バンクに登録した戸建ての所有者に、家財道具の処分などの費用の3分の2以内を、1回だけ5万円まで補助する。2年以上続けて登録するつもりであることが条件。申請は、処分する日の10日前まで。申請前に、浜田市定住関係人口推進課（電話 0855-25-9511）で最新の情報をご確認ください。",
+      "max_amount_yen": 50000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.city.hamada.shimane.jp/www/contents/1462928457251/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-38210-shogakukin",
+      "scope": "municipality",
+      "municipality": "38210",
+      "category": "work",
+      "title": "出産世帯奨学金返還支援補助金（愛媛県伊予市）",
+      "summary": "2025年4月以降に子どもが生まれた世帯に、母子健康手帳をもらった日の後に返した奨学金を、1人20万円まで補助する（夫婦とも返している場合は40万円）。申請は、2027年3月31日か、1歳の誕生日の前日の早いほうまで。申請前に、伊予市地域創生課（電話 089-909-6382）で最新の情報をご確認ください。",
+      "max_amount_yen": 400000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.iyo.lg.jp/kosodateshien/shogakukin_henkan.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-39301-funin",
+      "scope": "municipality",
+      "municipality": "39301",
+      "category": "childcare",
+      "title": "不妊治療費等助成事業（高知県東洋町）",
+      "summary": "県などの助成額を引いた自己負担額を、体外受精などの特定不妊治療は1回5万円まで、一般の不妊治療は1年度に5万円まで助成する。通院の旅費と、治療の前後の宿泊費（1日7,000円まで）の助成もある。夫婦のどちらかが町に住んでいることが条件。申請前に、東洋町住民課（電話 0887-29-3394）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.toyo.kochi.jp/contents/info0406.php",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40447-sogyo",
+      "scope": "municipality",
+      "municipality": "40447",
+      "category": "work",
+      "title": "新規創業資金等借入者支援金（福岡県筑前町）",
+      "summary": "創業のための融資を受けて町内に事業所を置く人に、信用保証料の2分の1以内を15万円まで、初めの1年の利子の2分の1以内を10万円まで補助する。対象は県の新規創業資金などの決まった融資。申請は、保証料や12か月目の利子を払った日から60日以内など。申請前に、筑前町農林商工課（電話 0946-42-6614）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.town.chikuzen.fukuoka.jp/S029/010/040/20190610103206.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41387-funin",
+      "scope": "municipality",
+      "municipality": "41387",
+      "category": "childcare",
+      "title": "不妊治療費支援事業（佐賀県玄海町）",
+      "summary": "保険がきかない人工授精、体外受精、顕微授精の費用を、1回10万円まで、1年度に2回まで、5年間助成する。男性の不妊治療は1年度に10万円まで。夫婦とも町に1年以上続けて住んでいることが条件で、所得の制限はない。申請は、治療が終わった年度のうち。申請前に、玄海町こども・ほけん課（電話 0955-52-2159）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.genkai.lg.jp/soshiki/24/1209.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-41425-iryo",
+      "scope": "municipality",
+      "municipality": "41425",
+      "category": "childcare",
+      "title": "子どもの医療費助成制度（佐賀県白石町）",
+      "summary": "0歳から18歳になる年度の末までの子の医療費を助成する。自己負担は、通院が1つの医療機関につき1回500円までを月2回まで、入院が月1,000円までで、薬局は負担なし。申請が必要な場合は、受診した日から2年以内。申請前に、白石町こども課（電話 0952-60-4614）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shiroishi.lg.jp/jyuumin/fukushi/kodomo/_8828.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-42205-funin",
+      "scope": "municipality",
+      "municipality": "42205",
+      "category": "childcare",
+      "title": "不妊症・不育症治療費助成制度（長崎県大村市）",
+      "summary": "不妊治療の費用を、一般の治療と検査は1年度に5万円まで、体外受精などの生殖補助医療は15万円まで、先進医療は1回5万円まで助成する。不育症の治療は2分の1を1年度に30万円まで。市に住み、不妊治療は妻が43歳未満であることが条件で、不育症には所得の条件もある。不妊治療の申請は、治療が終わった年度の3月31日まで。申請前に、大村市こども家庭課（電話 0957-54-9100）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.omura.nagasaki.jp/oyako/kenko/ninshin/jose/fuikusyou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-42210-kekkon",
+      "scope": "municipality",
+      "municipality": "42210",
+      "category": "housing",
+      "title": "結婚新生活支援補助金（長崎県壱岐市）",
+      "summary": "2026年1月1日から2027年3月10日までに結婚した39歳以下の夫婦に、住まいと引っ越しの費用を30万円まで補助する。2人とも29歳以下なら60万円まで。夫婦の所得の合計が500万円未満で、夫婦のどちらかが結婚の日までに1年以上市に住んでいることが条件。申請は2027年3月10日までで、予算により早く終わることがある。申請前に、壱岐市地域共創課（電話 0920-48-1134）で最新の情報をご確認ください。",
+      "max_amount_yen": 600000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.city.iki.nagasaki.jp/kankou/teiju/5861.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43205-tennyu",
+      "scope": "municipality",
+      "municipality": "43205",
+      "category": "moving",
+      "title": "就業・創業者等転入支援奨励金（熊本県水俣市）",
+      "summary": "就職、創業、事業の引き継ぎ、新しい就農のために市に転入した人に、単身は5万円、2人以上の世帯は10万円を支給する。転入の前の1年間は市に住んでいなかったこと、5年以上住むつもりであることが条件で、公務員は対象外。申請は転入から1年以内で、2026年度は2027年3月31日まで。申請前に、水俣市地域振興課（電話 0966-61-1607）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.city.minamata.lg.jp/ijyu/kiji0033266/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43208-funin",
+      "scope": "municipality",
+      "municipality": "43208",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（熊本県山鹿市）",
+      "summary": "保険がきく不妊治療と先進医療の費用を、夫婦1組につきそれぞれ1年度に5万円まで助成する。夫婦のどちらかが市に住み、治療を始めたときに妻が43歳未満であることが条件。申請は、治療を受けた月の初日から1年以内。申請前に、山鹿市健康増進課（山鹿健康福祉センター内）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.yamaga.kumamoto.jp/kosodate/kiji0031214/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43367-hoiku",
+      "scope": "municipality",
+      "municipality": "43367",
+      "category": "childcare",
+      "title": "保育料助成金（熊本県南関町）",
+      "summary": "町に住み、保育所などに通う子の保護者に、1年間に払った保育料（副食費を含む）の半額を助成する。保育料や町税などの滞納がないことが条件。申請は原則として3月で、保育所などを通して案内がある。申請前に、南関町福祉課（電話 0968-57-8503）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.nankan.lg.jp/kosodate/kosodateshien/page1288.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43447-shussan",
+      "scope": "municipality",
+      "municipality": "43447",
+      "category": "childcare",
+      "title": "出産祝い金制度（熊本県山都町）",
+      "summary": "子どもが生まれたとき、第1子に3万円、第2子に5万円、第3子に10万円、第4子以降に20万円を支給する。町に1年以上住む父か母が対象で、町税などの滞納がないことが条件。申請前に、山都町福祉課（電話 0967-72-1229）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kumamoto-yamato.lg.jp/kosodate/kiji0032577/index.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46203-iryo",
+      "scope": "municipality",
+      "municipality": "46203",
+      "category": "childcare",
+      "title": "子ども医療費助成（鹿児島県鹿屋市）",
+      "summary": "0歳から18歳になる年度の末までの子の、医療保険がきく入院と外来の自己負担を全額助成する。先に受給者の登録が必要。申請前に、鹿屋市こども政策課（電話 0994-31-1134）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kanoya.lg.jp/jidou/kyoiku/kosodate/shien/hokenfukushi.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46492-akiya-kazai",
+      "scope": "municipality",
+      "municipality": "46492",
+      "category": "housing",
+      "title": "空き家家財道具等処分補助金（鹿児島県肝付町）",
+      "summary": "町の空き家バンクの家で賃貸か売買の契約をした所有者や入居者に、家財道具の処分の費用の2分の1を10万円まで補助する。申請は契約から6か月以内。2029年3月31日までの制度。申請前に、肝付町移住サポートセンター（電話 0994-65-8426）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://kimotsuki-town.jp/soshiki/kikakuchoseika/1/10/1516.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46533-iryo",
+      "scope": "municipality",
+      "municipality": "46533",
+      "category": "childcare",
+      "title": "子ども医療費助成（鹿児島県和泊町）",
+      "summary": "町に住む保護者が育てる、18歳になる年度の末までの子の、医療保険がきく医療費の自己負担を助成する。所得の制限はない。県外で受診した場合などの申請は、診療の翌月から6か月以内。申請前に、和泊町こども未来課（電話 0997-84-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.wadomari.lg.jp/kodomo/kodomoiryou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-47348-kyushoku",
+      "scope": "municipality",
+      "municipality": "47348",
+      "category": "childcare",
+      "title": "学校給食費の半額補助（沖縄県与那原町）",
+      "summary": "町立の小中学校に通う児童と生徒の給食費の半額を、2025年4月から補助している。補助の額は、小学生が年28,600円、中学生が年31,900円。申請前に、与那原町役場（電話 098-945-2201）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.yonabaru.okinawa.jp/soshiki/16/6716.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-43348-kensan-zai",
+      "scope": "municipality",
+      "municipality": "43348",
+      "category": "housing",
+      "title": "木造住宅建築支援事業補助金（熊本県美里町）",
+      "summary": "熊本県産の木材を柱などの構造材の80％以上に使って自分の住む家を新築する人に、3.3平方メートルあたり1万円を、50万円まで補助する。県内の工務店が建てる、床面積66平方メートル以上の住宅が対象。申請前に、美里町森づくり推進課（電話 0964-47-1112）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/sumai/2/1296.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46225-iju-teiju",
+      "scope": "municipality",
+      "municipality": "46225",
+      "category": "housing",
+      "title": "ふるさと移住定住促進事業（鹿児島県姶良市）",
+      "summary": "市の決めた地区（加治木、姶良と蒲生の一部など）に転入や転居をする65歳未満の人に補助する。50歳以下なら、住宅の取得は費用の2分の1を100万円まで、増改築は最大150万円。家賃は2分の1を月1万円まで24か月、小学生以下の子は1人30万円を100万円まで、引っ越しは2分の1を10万円まで。2026年4月から2029年3月までの転入などが対象。申請は、住宅の取得から1年以内、家賃は契約の初日から60日以内。申請前に、姶良市地域政策課（電話 0995-66-3121）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.aira.lg.jp/seisaku/gyosei/seisaku/sokushin/hurusatoijyuuteijyu.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-46482-kyushoku",
+      "scope": "municipality",
+      "municipality": "46482",
+      "category": "childcare",
+      "title": "学校給食費補助金（鹿児島県東串良町）",
+      "summary": "町立の中学校に通う生徒の給食費を月5,000円補助する。小学校の給食費は、国と県と町の補助により2026年4月から無料になっている。申請書は学校で配られる。申請前に、東串良町学校給食センター（電話 0994-63-1051）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.higashikushira.com/docs/2018100900012/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-47207-kyushoku",
+      "scope": "municipality",
+      "municipality": "47207",
+      "category": "childcare",
+      "title": "学校給食助成金（第3子以降の給食費の無償化、沖縄県石垣市）",
+      "summary": "市立の小中学校に通う子が同じ世帯に3人以上いるとき、3人目からの給食費を市が全額助成する。申請は毎年必要。2026年度の途中の申請は2027年2月10日までで、認められた翌月から対象になる。申請前に、石垣市教育委員会学務課（電話 0980-83-0355）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.ishigaki.okinawa.jp/soshiki/gakumu/gakumu03/3141.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-47214-funin-toko",
+      "scope": "municipality",
+      "municipality": "47214",
+      "category": "childcare",
+      "title": "不妊治療等に係る渡航費等の助成（沖縄県宮古島市）",
+      "summary": "不妊治療や不育症の治療を島の外で受ける市民と、市の外での健診や出産が必要と医師に認められた妊産婦に、航空運賃を往復13,000円まで助成する。宿泊は1泊8,000円を2泊まで。回数の制限はない。申請は、不妊治療が始めた日から1年以内で終わった日から6か月以内、妊産婦が健診や出産の日から6か月以内。申請前に、宮古島市健康増進課（電話 0980-73-1978）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.miyakojima.lg.jp/soshiki/shityo/seikatukankyou/kenkou/oshirase/2015-0403-1359-77.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }
