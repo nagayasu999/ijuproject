@@ -94,6 +94,760 @@
       "checked_on": "2026-12-27",
       "result": "found",
       "note": "奨学金の貸付、給食費補助などは入れていない。"
+    },
+    {
+      "code": "10345",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11100",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11203",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11212",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11221",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11227",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11229",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11301",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11324",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11342",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12100",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12216",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12220",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12225",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12229",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12322",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12409",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13101",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13102",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13104",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13105",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13106",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13107",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13108",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13109",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13112",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13113",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13114",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13117",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13118",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13120",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13121",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13122",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13123",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13204",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13209",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13211",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13214",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13220",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13221",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13222",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13223",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13224",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13225",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13227",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13228",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13303",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13362",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13364",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13381",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13382",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13402",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13421",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14130",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14203",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14204",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14206",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14207",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14214",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14216",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14218",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "14366",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "19384",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "20304",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "20321",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "20410",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "20485",
+      "checked_on": "2026-12-27",
+      "result": "none",
+      "note": "村の公式サイトで制度のページを見つけられなかった。県の移住サイトに出産祝い金などの記載があるが、いつの内容か確かめられず入れていない。"
+    },
+    {
+      "code": "23424",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "24341",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "24343",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "24344",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "25211",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "25442",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "26210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "26303",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "26364",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "26366",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "26463",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27140",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27204",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27205",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27207",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27208",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27209",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27211",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27212",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27217",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27218",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27220",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27221",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27222",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27223",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27227",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27228",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27229",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27230",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27231",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27301",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27322",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27341",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27361",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "28206",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "28228",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "29345",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "32525",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "37364",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "38402",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40217",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40224",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40341",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40342",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40343",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40344",
+      "checked_on": "2026-12-27",
+      "result": "unreadable",
+      "note": "子ども医療制度のページがあるが、読み込めなかった。"
+    },
+    {
+      "code": "40345",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40348",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40609",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "41424",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "42308",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "43424",
+      "checked_on": "2026-12-27",
+      "result": "unreadable",
+      "note": "多子世帯出産祝金、住宅リフォーム助成事業のページがあるが、読み込めなかった。"
+    },
+    {
+      "code": "45383",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47201",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47205",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47208",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47212",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47302",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47306",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47313",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47314",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47324",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47326",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47327",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47328",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47329",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47350",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47353",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47354",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47355",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47356",
+      "checked_on": "2026-12-27",
+      "result": "unreadable",
+      "note": "子育てのページが転送を繰り返し、読み込めなかった。"
+    },
+    {
+      "code": "47358",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47359",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47360",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47362",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47375",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "47381",
+      "checked_on": "2026-12-27",
+      "result": "found"
     }
   ]
 }
