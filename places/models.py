@@ -60,7 +60,7 @@ class Municipality(models.Model):
         return aura.lead(self.code) if self.aura_slug else ""
 
     def applicable_programs(self):
-        """この自治体へ移住する人が使える可能性のある制度（国・県・市町村）。"""
+        """この自治体へ移住する人に関わる制度（国・県・市町村）。受付が終わったものは最後に並ぶ。"""
         return (
             SupportProgram.objects.published()
             .filter(
@@ -68,6 +68,7 @@ class Municipality(models.Model):
                 | Q(scope=SupportProgram.Scope.PREFECTURE, prefecture_id=self.prefecture_id)
                 | Q(scope=SupportProgram.Scope.MUNICIPALITY, municipality=self)
             )
+            .closed_last()
             .prefetch_related("targets")
         )
 
@@ -90,6 +91,15 @@ class Target(models.Model):
 class SupportProgramQuerySet(models.QuerySet):
     def published(self):
         return self.filter(is_published=True)
+
+    def not_closed(self):
+        """件数や上限額に数える制度（公開中で、受付終了を確認していないもの）。"""
+        return self.published().filter(closed_on__isnull=True)
+
+    def closed_last(self):
+        """受付が終わった制度を、並びの最後へ回す。"""
+        is_closed = models.ExpressionWrapper(Q(closed_on__isnull=False), output_field=models.BooleanField())
+        return self.annotate(is_closed=is_closed).order_by("is_closed", *self.model._meta.ordering)
 
 
 class SupportProgram(models.Model):
@@ -126,6 +136,10 @@ class SupportProgram(models.Model):
     source_url = models.URLField("出典URL", max_length=500)
     verified_on = models.DateField("最終確認日", null=True, blank=True)
     valid_until = models.DateField("受付期限", null=True, blank=True)
+    closed_on = models.DateField(
+        "受付終了を確認した日", null=True, blank=True,
+        help_text="入れると「受付終了」の印が付き、件数から外れる。受付が再開したら空に戻す",
+    )
     is_published = models.BooleanField("公開", default=True)
     updated_at = models.DateTimeField(auto_now=True)
 

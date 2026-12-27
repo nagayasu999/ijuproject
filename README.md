@@ -18,13 +18,15 @@ AURA の姉妹サイトとして独立して運用する（コード・Heroku �
 
 制度は「国」「都道府県」「市区町村」の3段で持ち、自治体ページには3段すべてを合わせて出す。
 制度には出典URLと最終確認日を必ず持たせ、確認日が無いものは画面に「未確認」と出す。
+受付が終わった制度は `closed_on`（受付終了を確認した日）を入れる。「受付終了」の印が付いて一覧の最後に並び、件数・上限額・地図・比較から外れる。
+一部の区分だけ終わった制度には入れず、説明文にどれが終わったかを書く。年度が替わると受付が再開する制度が多いので、4月に見直して空に戻す。
 
 ## データ
 
 - `data/municipalities_v1.json` … 1,741 市区町村のコードと代表点。AURA の `data/culture/muni_point_v2.json` を複製
   （Wikidata P625、境界外は国土数値情報 N03 の重心）
 - `data/aura_slugs_v1.json` … 市区町村コード → AURA の自治体ページ（`/area/<slug>/`）。AURA の `search_index_v1.json` から作成。`import_municipalities` が一緒に取り込む（リンク先は環境変数 `AURA_BASE_URL`、既定は https://aurapoetry.com）
-- `data/programs_v1.json` … 制度と対象タグの初期データ。`key` で upsert する。
+- `data/programs_v1.json` … 制度と対象タグの初期データ。`key` で upsert する。受付が終わった制度は `"closed_on": "2026-12-27"` のように書く。
   説明文（`summary`）で読む人へ案内するときは「〜でご確認ください」「〜へご相談ください」と書き、「〜で確認すること」とは書かない（テストで検査する）
 - `data/municipality_links_v1.json` … 自治体ごとの移住ページ・相談窓口・空き家バンク・お試し移住のURL。開いて確認できたものだけ書く
 

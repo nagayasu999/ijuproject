@@ -16,6 +16,10 @@ from .prefectures import PREF_CODES
 
 COMPARE_KEY = "compare_codes"
 
+# 市区町村に付く制度のうち、件数に数えるもの（SupportProgram.objects.not_closed() と同じ条件）
+COUNTED = Q(programs__is_published=True, programs__closed_on__isnull=True)
+CLOSED = Q(programs__is_published=True, programs__closed_on__isnull=False)
+
 
 def _compare_codes(request):
     return list(request.session.get(COMPARE_KEY, []))
@@ -31,14 +35,14 @@ def _pref_aura_path(pref_code):
 def _towns_of_day():
     """トップで紹介する町。独自の制度があり、AURA に物語がある自治体から日替わりで選ぶ。"""
     codes = (
-        SupportProgram.objects.published()
+        SupportProgram.objects.not_closed()
         .filter(scope=SupportProgram.Scope.MUNICIPALITY)
         .exclude(municipality__aura_slug="")
         .order_by().values_list("municipality__code", flat=True).distinct()
     )
     picked = aura.pick_of_day(codes, today=timezone.localdate())
     return Municipality.objects.filter(code__in=picked).select_related("prefecture").annotate(
-        program_count=Count("programs", filter=Q(programs__is_published=True))
+        program_count=Count("programs", filter=COUNTED)
     ).order_by("code")
 
 
@@ -51,8 +55,8 @@ def home(request):
             "categories": SupportProgram.Category.choices,
             "targets": Target.objects.all(),
             "municipality_count": Municipality.objects.count(),
-            "program_count": SupportProgram.objects.published().count(),
-            "recent_programs": SupportProgram.objects.published()
+            "program_count": SupportProgram.objects.not_closed().count(),
+            "recent_programs": SupportProgram.objects.not_closed()
             .select_related("prefecture", "municipality")
             .order_by("-updated_at")[:6],
             "towns_of_day": _towns_of_day(),
@@ -63,7 +67,7 @@ def home(request):
 
 def municipality_list(request):
     qs = Municipality.objects.select_related("prefecture").annotate(
-        program_count=Count("programs", filter=Q(programs__is_published=True))
+        program_count=Count("programs", filter=COUNTED)
     ).order_by("code")
     pref = request.GET.get("pref", "")
     q = request.GET.get("q", "").strip()
@@ -90,7 +94,8 @@ def municipality_detail(request, code):
     muni = get_object_or_404(Municipality.objects.select_related("prefecture"), code=code)
     grouped = OrderedDict((label, []) for _, label in SupportProgram.Category.choices)
     programs = list(muni.applicable_programs().select_related("prefecture", "municipality"))
-    for p in programs:
+    active = [p for p in programs if not p.closed_on]
+    for p in active:
         grouped[p.get_category_display()].append(p)
     return render(
         request,
@@ -98,10 +103,11 @@ def municipality_detail(request, code):
         {
             "muni": muni,
             "grouped": [(k, v) for k, v in grouped.items() if v],
-            "program_total": sum(len(v) for v in grouped.values()),
+            "program_total": len(active),
+            "closed_programs": [p for p in programs if p.closed_on],
             "in_compare": muni.code in _compare_codes(request),
-            "seo_title": seo.municipality_title(muni, programs),
-            "seo_description": seo.municipality_description(muni, programs),
+            "seo_title": seo.municipality_title(muni, active),
+            "seo_description": seo.municipality_description(muni, active),
             "breadcrumbs": seo.breadcrumbs(request, [
                 (muni.prefecture.name, muni.prefecture.get_absolute_url()),
                 (muni.short_name, muni.get_absolute_url()),
@@ -116,14 +122,17 @@ def prefecture_detail(request, slug):
     if slug not in PREF_CODES:
         raise Http404
     pref = get_object_or_404(Prefecture, code=PREF_CODES[slug])
-    local = Q(programs__is_published=True)
     munis = list(
         Municipality.objects.filter(prefecture=pref)
-        .annotate(program_count=Count("programs", filter=local), max_amount=Max("programs__max_amount_yen", filter=local))
+        .annotate(
+            program_count=Count("programs", filter=COUNTED),
+            closed_count=Count("programs", filter=CLOSED),
+            max_amount=Max("programs__max_amount_yen", filter=COUNTED),
+        )
         .order_by("code")
     )
     counts = dict(
-        SupportProgram.objects.published()
+        SupportProgram.objects.not_closed()
         .filter(Q(prefecture=pref) | Q(municipality__prefecture=pref))
         .order_by().values_list("category").annotate(n=Count("id"))
     )
@@ -167,15 +176,30 @@ def program_search(request):
         qs = qs.filter(
             Q(title__icontains=q) | Q(summary__icontains=q) | Q(municipality__name__icontains=q)
         )
-    page = Paginator(qs.distinct(), 30).get_page(request.GET.get("page"))
+    qs = qs.distinct()
+    page = Paginator(qs.closed_last(), 30).get_page(request.GET.get("page"))
+    closed_count = qs.filter(closed_on__isnull=False).count()
+    prefectures = list(Prefecture.objects.all())
+    targets = list(Target.objects.all())
+    conditions = [
+        {p.code: p.name for p in prefectures}.get(pref),
+        seo.SHORT_LABELS.get(category),
+        {t.slug: t.label for t in targets}.get(target),
+        f"「{q}」" if q else None,
+    ]
     return render(
         request,
         "places/program_search.html",
         {
             "page": page,
-            "prefectures": Prefecture.objects.all(),
+            "active_count": page.paginator.count - closed_count,
+            "closed_count": closed_count,
+            # 検索したあとは、携帯で条件の欄をたたんで結果を先に見せる
+            "searched": any(k in request.GET for k in (*seo.FILTER_PARAMS, "page")),
+            "conditions": "・".join(c for c in conditions if c),
+            "prefectures": prefectures,
             "categories": SupportProgram.Category.choices,
-            "targets": Target.objects.all(),
+            "targets": targets,
             "aura_pref": Prefecture.objects.filter(code=pref).first() if pref else None,
             "aura_pref_path": _pref_aura_path(pref) if pref else "",
             "f": {"pref": pref, "category": category, "target": target, "q": q},
@@ -212,8 +236,13 @@ def compare(request):
         cells = []
         for m in ordered:
             progs = [p for p in m.applicable_programs() if p.category == value]
-            amounts = [p.max_amount_yen for p in progs if p.max_amount_yen]
-            cells.append({"count": len(progs), "max_amount": max(amounts) if amounts else None})
+            active = [p for p in progs if not p.closed_on]
+            amounts = [p.max_amount_yen for p in active if p.max_amount_yen]
+            cells.append({
+                "count": len(active),
+                "closed": len(progs) - len(active),
+                "max_amount": max(amounts) if amounts else None,
+            })
         rows.append({"label": label, "cells": cells})
     return render(request, "places/compare.html", {"munis": ordered, "rows": rows})
 
@@ -235,8 +264,9 @@ def map_points(request):
     """地図用: 全市区町村の代表点と、県・市区町村の独自制度の件数・上限額。
 
     国の制度はどこでも同じなので件数に入れない（地図の色が全国一律になってしまう）。
+    受付が終わった制度も入れない。
     """
-    qs = SupportProgram.objects.published().exclude(scope=SupportProgram.Scope.NATIONAL)
+    qs = SupportProgram.objects.not_closed().exclude(scope=SupportProgram.Scope.NATIONAL)
     category = request.GET.get("category", "")
     target = request.GET.get("target", "")
     if category:

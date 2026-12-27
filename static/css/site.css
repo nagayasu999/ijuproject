@@ -47,6 +47,10 @@ h1,h2,h3{line-height:1.4;margin:0}
 .field select:focus,.field input:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
 .panel{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:24px}
 
+/* 制度の検索のあと、携帯では条件の欄を1行にたたむ（広い画面では欄のまま） */
+.search-summary{display:none}
+.search-edit{flex:none;min-height:44px;padding:0;background:none;border:0;color:var(--green);font:inherit;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
 /* hero */
 .hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#21573f 0%,var(--green) 45%,var(--green-2) 100%);padding:72px 0 56px}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 10%,rgba(255,255,255,.10),transparent 70%),radial-gradient(500px 260px at 0% 100%,rgba(167,131,74,.22),transparent 70%);pointer-events:none}
@@ -131,6 +135,12 @@ h1,h2,h3{line-height:1.4;margin:0}
 .pcard-more:hover{text-decoration:underline;text-underline-offset:3px}
 .pcard-more[hidden]{display:none}
 @media (scripting:none){.pcard-summary{display:block}}
+.closed-mark{font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 9px;border-radius:999px;background:var(--warn);color:#fff}
+.pcard.is-closed{background:var(--paper-2);box-shadow:none}
+.is-closed .pcard-title,.is-closed .amount-value{color:var(--muted)}
+.is-closed .amount-value{font-size:16px}
+.closed-count{margin-left:10px;font-size:13px;color:var(--muted)}
+.closed-note{margin:-4px 0 16px}
 .targets{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px}
 .targets li{font-size:11px;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
 .pcard-foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;border-top:1px dashed var(--line);padding-top:12px;gap:8px}
@@ -198,6 +208,7 @@ table.compare tbody th{font-size:13px;color:var(--ink-2);width:180px;font-weight
 table.compare tbody tr:last-child th,table.compare tbody tr:last-child td{border-bottom:0}
 .cmp-count{display:block;font-weight:700;font-size:16px}
 .cmp-amount{display:block;font-size:12px;color:var(--green);font-weight:600}
+.cmp-closed{display:block;font-size:12px;color:var(--muted)}
 .cmp-town p{font-family:var(--serif);font-size:13px;line-height:1.9;color:var(--ink-2);margin:0 0 8px}
 .cmp-town a{font-size:13px;font-weight:600}
 .empty-state{text-align:center;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:48px 24px}
@@ -272,6 +283,14 @@ table.compare tbody tr:last-child th,table.compare tbody tr:last-child td{border
   .muni-grid{grid-template-columns:repeat(2,1fr)}
   .field,.field-grow{min-width:100%}
   .searchbar .btn{width:100%}
+  .search-panel.is-folded{padding:10px 16px;margin-bottom:16px}
+  .is-folded .search-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;font-weight:600;font-size:14px}
+  .is-folded .searchbar{display:none}
   .footer-grid{grid-template-columns:1fr;gap:24px}
   .rank{columns:1}
+}
+@media (max-width:720px) and (scripting:none){
+  .search-panel.is-folded{padding:20px}
+  .is-folded .search-summary{display:none}
+  .is-folded .searchbar{display:flex}
 }

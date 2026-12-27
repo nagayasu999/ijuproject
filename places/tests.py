@@ -287,6 +287,15 @@ class ProgramWordingTests(SimpleTestCase):
         self.assertEqual([p["key"] for p in programs if blunt.search(p["summary"])], [])
 
 
+class ClosedDataTests(SimpleTestCase):
+    def test_closed_wording_matches_flag(self):
+        # 説明文に「受付終了の記載がある」と書いた制度が、使える制度の件数に入らないようにする
+        path = Path(settings.BASE_DIR) / "data" / "programs_v1.json"
+        programs = json.loads(path.read_text(encoding="utf-8"))["programs"]
+        said = re.compile(r"受付終了や事業終了の記載がある|募集は終了している")
+        self.assertEqual([p["key"] for p in programs if said.search(p["summary"]) and not p.get("closed_on")], [])
+
+
 class SiteTests(TestCase):
     @classmethod
     def setUpTestData(cls):
@@ -432,6 +441,62 @@ class SiteTests(TestCase):
             res = self.client.post(reverse("places:compare_toggle", args=["01100"]), follow=True)
             self.assertContains(res, "1件まで")
         self.assertEqual(self.client.session["compare_codes"], ["02201"])
+
+    def _close_hakodate_program(self):
+        self.muni_prog.closed_on = dt.date(2026, 12, 27)
+        self.muni_prog.max_amount_yen = 900000
+        self.muni_prog.save()
+
+    def test_closed_program_is_marked_and_not_counted(self):
+        self._close_hakodate_program()
+        res = self.client.get(self.hakodate.get_absolute_url())
+        self.assertContains(res, "使える可能性のある制度 <strong>2</strong>件")
+        self.assertContains(res, "ほかに受付終了 1件")
+        self.assertContains(res, '<span class="closed-mark">受付終了</span>', count=1)
+        body = res.content.decode()
+        self.assertLess(body.index("道の住宅補助"), body.index("受付が終わった制度"))
+        self.assertLess(body.index("受付が終わった制度"), body.index("函館の子育て支援"))
+        # 受付終了が無い自治体には何も出さない
+        self.assertNotContains(self.client.get(self.sapporo.get_absolute_url()), "受付終了")
+
+        res = self.client.get(reverse("places:program_search"))
+        self.assertContains(res, "<strong>2</strong>件の制度")
+        self.assertContains(res, "ほかに受付終了 1件")
+        self.assertEqual([p.closed_on is not None for p in res.context["page"]], [False, False, True])
+        # 対象で絞っても重複せず、受付終了だけのときは 0 件になる
+        self.muni_prog.targets.add(self.kids)
+        res = self.client.get(reverse("places:program_search"), {"target": "with-children"})
+        self.assertEqual([p.title for p in res.context["page"]], ["国の移住支援金", "函館の子育て支援"])
+        res = self.client.get(reverse("places:program_search"), {"q": "函館"})
+        self.assertContains(res, "<strong>0</strong>件の制度")
+        self.assertContains(res, "函館の子育て支援")
+
+        self.assertContains(self.client.get("/pref/hokkaido/"), "独自制度は受付終了", count=1)
+        self.assertNotContains(self.client.get(reverse("places:municipality_list")), "独自制度 1")
+        home = self.client.get(reverse("places:home"))
+        self.assertEqual(home.context["program_count"], 2)
+        self.assertNotContains(home, "函館の子育て支援")
+
+    def test_closed_program_in_map_and_compare(self):
+        self._close_hakodate_program()
+        self.hakodate.lat, self.hakodate.lng = 41.77, 140.73
+        self.hakodate.save()
+        item = self.client.get(reverse("places:map_points")).json()["items"][0]
+        self.assertEqual((item["count"], item["local"], item["max"]), (1, 0, 500000))
+        self.client.post(reverse("places:compare_toggle", args=["01202"]))
+        res = self.client.get(reverse("places:compare"))
+        self.assertContains(res, "受付終了 1件", count=1)
+        self.assertNotContains(res, "90万円")
+
+    def test_search_form_folds_after_search(self):
+        url = reverse("places:program_search")
+        for query in ({}, {"utm_source": "x"}):
+            self.assertNotContains(self.client.get(url, query), "is-folded")
+        res = self.client.get(url, {"pref": "01", "category": "housing", "target": "", "q": "空き家"})
+        self.assertContains(res, "is-folded")
+        self.assertContains(res, "<span>北海道・住まい・「空き家」</span>")
+        res = self.client.get(url, {"pref": "", "category": "", "target": "", "q": ""})
+        self.assertContains(res, "条件なし（すべての制度）")
 
     def test_map_page_and_points(self):
         self.hakodate.lat, self.hakodate.lng = 41.77, 140.73

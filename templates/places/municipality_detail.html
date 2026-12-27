@@ -12,7 +12,7 @@
       <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:municipality_list' %}">自治体一覧</a><span>›</span><a href="{{ muni.prefecture.get_absolute_url }}">{{ muni.prefecture.name }}</a><span>›</span>{{ muni.short_name }}</nav>
       <p class="eyebrow">{{ muni.prefecture.name }}</p>
       <h1>{{ muni.short_name }}の移住支援</h1>
-      <p class="lead">使える可能性のある制度 <strong>{{ program_total }}</strong>件</p>
+      <p class="lead">使える可能性のある制度 <strong>{{ program_total }}</strong>件{% if closed_programs %}<span class="closed-count">ほかに受付終了 {{ closed_programs|length }}件</span>{% endif %}</p>
     </div>
     <form method="post" action="{% url 'places:compare_toggle' muni.code %}">{% csrf_token %}
       <input type="hidden" name="next" value="{{ request.path }}">
@@ -50,7 +50,14 @@
         <h2 class="cat-heading">{{ label }}<span>{{ programs|length }}件</span></h2>
         <div class="pgrid pgrid-2">{% for p in programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
       </section>
-    {% empty %}<p class="empty">登録済みの制度はまだありません。</p>{% endfor %}
+    {% empty %}<p class="empty">{% if closed_programs %}いま使える可能性のある制度は登録されていません。{% else %}登録済みの制度はまだありません。{% endif %}</p>{% endfor %}
+    {% if closed_programs %}
+      <section class="cat-section">
+        <h2 class="cat-heading">受付が終わった制度<span>{{ closed_programs|length }}件</span></h2>
+        <p class="note closed-note">今年度の受付や制度そのものが終わったものです。次の年度に再開する制度もあるため、最新の状況は出典の公式ページでご確認ください。</p>
+        <div class="pgrid pgrid-2">{% for p in closed_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+      </section>
+    {% endif %}
     {% if aura_nearby %}
     <section class="cat-section">
       <h2 class="cat-heading">{{ muni.short_name }}で暮らすと、近くにあるもの</h2>

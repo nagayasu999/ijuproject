@@ -32,8 +32,8 @@ class TargetAdmin(admin.ModelAdmin):
 
 @admin.register(SupportProgram)
 class SupportProgramAdmin(admin.ModelAdmin):
-    list_display = ("title", "scope", "category", "owner_label", "max_amount_yen", "verified_on", "is_published")
-    list_filter = ("scope", "category", "is_published", "prefecture")
+    list_display = ("title", "scope", "category", "owner_label", "max_amount_yen", "verified_on", "closed_on", "is_published")
+    list_filter = ("scope", "category", "is_published", ("closed_on", admin.EmptyFieldListFilter), "prefecture")
     search_fields = ("title", "summary", "municipality__name")
     autocomplete_fields = ("municipality",)
     filter_horizontal = ("targets",)
