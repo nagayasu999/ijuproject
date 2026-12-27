@@ -816,6 +816,16 @@
       "result": "found"
     },
     {
+      "code": "03402",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "03482",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "03503",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -872,6 +882,11 @@
     },
     {
       "code": "04323",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "04324",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -937,6 +952,11 @@
     },
     {
       "code": "05212",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "05303",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1086,6 +1106,11 @@
       "result": "found"
     },
     {
+      "code": "07464",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "07481",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -1111,12 +1136,22 @@
       "result": "found"
     },
     {
+      "code": "07547",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "08203",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
       "code": "08204",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "08205",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1157,6 +1192,11 @@
     },
     {
       "code": "08224",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "08225",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1211,7 +1251,17 @@
       "result": "found"
     },
     {
+      "code": "08521",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "08542",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "08546",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1226,12 +1276,27 @@
       "result": "found"
     },
     {
+      "code": "09205",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "09209",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "09211",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
       "code": "09214",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "09215",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1276,6 +1341,11 @@
       "result": "found"
     },
     {
+      "code": "10210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "10345",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -1297,6 +1367,11 @@
     },
     {
       "code": "10522",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "10523",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1436,12 +1511,22 @@
       "result": "found"
     },
     {
+      "code": "11362",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "11363",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
       "code": "11381",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "11383",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -2096,6 +2181,16 @@
       "result": "found"
     },
     {
+      "code": "15461",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "16204",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "16205",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -2196,12 +2291,27 @@
       "result": "found"
     },
     {
+      "code": "18208",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "18210",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
       "code": "18382",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "18423",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "18481",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -3067,6 +3177,11 @@
       "result": "found"
     },
     {
+      "code": "25213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "25384",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -3358,6 +3473,11 @@
     },
     {
       "code": "27362",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27366",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -3687,6 +3807,11 @@
       "result": "found"
     },
     {
+      "code": "30392",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "30404",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -3713,6 +3838,11 @@
     },
     {
       "code": "31328",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "31364",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -3762,6 +3892,11 @@
       "result": "found"
     },
     {
+      "code": "32386",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "32448",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -3792,7 +3927,22 @@
       "result": "found"
     },
     {
+      "code": "33207",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "33212",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "33213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "33346",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -3808,6 +3958,11 @@
     },
     {
       "code": "33622",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "33623",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -3857,12 +4012,22 @@
       "result": "found"
     },
     {
+      "code": "34368",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "34431",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
       "code": "35202",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "35204",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -3952,6 +4117,11 @@
       "result": "found"
     },
     {
+      "code": "37403",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "37406",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -4012,6 +4182,11 @@
       "result": "found"
     },
     {
+      "code": "39206",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "39208",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -4053,6 +4228,11 @@
     },
     {
       "code": "39386",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "39402",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -4137,6 +4317,11 @@
       "result": "found"
     },
     {
+      "code": "40228",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "40341",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -4169,6 +4354,11 @@
     },
     {
       "code": "40349",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40381",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -4248,6 +4438,11 @@
       "result": "found"
     },
     {
+      "code": "40646",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "40647",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -4323,6 +4518,11 @@
       "result": "found"
     },
     {
+      "code": "42214",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "42307",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -4378,6 +4578,11 @@
       "result": "found"
     },
     {
+      "code": "43210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "43211",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -4424,12 +4629,22 @@
       "note": "多子世帯出産祝金、住宅リフォーム助成事業のページがあるが、読み込めなかった。"
     },
     {
+      "code": "43425",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "43428",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
       "code": "43441",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "43443",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -4499,7 +4714,17 @@
       "result": "found"
     },
     {
+      "code": "44210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "44213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "44214",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -4594,7 +4819,17 @@
       "result": "found"
     },
     {
+      "code": "46215",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "46217",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "46219",
       "checked_on": "2026-12-27",
       "result": "found"
     },
