@@ -6,10 +6,10 @@
 {% block og_description %}{{ seo_description }}{% endblock %}
 {% block head %}{{ breadcrumbs }}{% endblock %}
 {% block content %}
-<section class="page-head">
+<section class="page-head page-head-open scene scene-day-low">
   <div class="container">
     <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:home' %}">トップ</a><span>›</span>{{ pref.name }}</nav>
-    <h1>{{ pref.name }}の移住支援・補助金</h1>
+    <h1>{{ pref.name }}の<br class="br-sp">移住支援・補助金</h1>
     <p class="lead">{{ munis|length }}市区町村の制度 <strong>{{ program_total }}</strong>件を、出典つきでまとめています。</p>
   </div>
 </section>

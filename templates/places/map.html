@@ -6,7 +6,7 @@
 {% block content %}
 {% include "places/_page_head.html" with heading="地図で探す" lead="円が大きく濃い色ほど、県と市区町村の独自の支援制度が多い地域です。" %}
 <div class="container">
-<form class="panel searchbar" id="map-filter" onsubmit="return false">
+<form class="panel panel-up searchbar" id="map-filter" onsubmit="return false">
   <label class="field"><span>分類</span><select name="category"><option value="">すべて</option>{% for v, l in categories %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select></label>
   <label class="field"><span>対象</span><select name="target"><option value="">すべて</option>{% for t in targets %}<option value="{{ t.slug }}">{{ t.label }}</option>{% endfor %}</select></label>
   <p class="map-count" id="map-count" aria-live="polite"></p>
