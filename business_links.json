@@ -564,6 +564,12 @@
   "url": "https://www.town.nakadomari.lg.jp/shigoto_sangyo/sangyoshinko/kigyoyuchi_kigyoritchi/index.html"
  },
  {
+  "code": "02445",
+  "name": "青森県南部町",
+  "title": "お試し暮らし住宅(お試しサテライトオフィス)",
+  "url": "https://www.ondenya.jp/trials"
+ },
+ {
   "code": "02446",
   "name": "青森県階上町",
   "title": "商工業・企業誘致",
@@ -802,6 +808,12 @@
   "name": "秋田県横手市",
   "title": "横手の企業立地・支援",
   "url": "https://www.city.yokote.lg.jp/shigoto/1005717/index.html"
+ },
+ {
+  "code": "05203",
+  "name": "秋田県横手市",
+  "title": "おためしサテライトオフィス",
+  "url": "https://www.soumu.go.jp/satellite-office/"
  },
  {
   "code": "05204",
@@ -1348,6 +1360,12 @@
   "name": "埼玉県狭山市",
   "title": "企業立地",
   "url": "https://www.city.sayama.saitama.jp/kankou/kigyourichi/index.html"
+ },
+ {
+  "code": "11216",
+  "name": "埼玉県羽生市",
+  "title": "企業誘致",
+  "url": "https://www.city.hanyu.lg.jp/docs/2014111000048/"
  },
  {
   "code": "11218",
@@ -2650,6 +2668,18 @@
   "name": "岐阜県白川町",
   "title": "過疎地域における固定資産税の課税免除制度について",
   "url": "https://www.vill.shirakawa.lg.jp/1103.htm"
+ },
+ {
+  "code": "21521",
+  "name": "岐阜県御嵩町",
+  "title": "工業団地情報",
+  "url": "https://www.town.mitake.lg.jp/business/business/industrial_park/"
+ },
+ {
+  "code": "21521",
+  "name": "岐阜県御嵩町",
+  "title": "企業誘致",
+  "url": "https://www.town.mitake.lg.jp/business/business/invite_companies/"
  },
  {
   "code": "22203",
