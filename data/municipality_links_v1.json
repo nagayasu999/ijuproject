@@ -1082,6 +1082,61 @@
       "official_ijuu_url": "https://www.city.yamanashi.yamanashi.jp/site/iju/",
       "verified_on": "2026-12-20",
       "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "01517",
+      "official_ijuu_url": "https://www.town.rebun.hokkaido.jp/iju/",
+      "consultation_url": "https://www.town.rebun.hokkaido.jp/hotnews/detail/00002036.html",
+      "akiya_bank_url": "https://www.town.rebun.hokkaido.jp/hotnews/detail/00001887.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01225",
+      "official_ijuu_url": "https://www.city.takikawa.lg.jp/page/1155.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01367",
+      "consultation_url": "https://www.town.okushiri.lg.jp/hotnews/detail/00001427.html",
+      "akiya_bank_url": "https://www.town.okushiri.lg.jp/hotnews/detail/00005907.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01370",
+      "akiya_bank_url": "https://www.town.imakane.lg.jp/gyousei/kurashi/jyuutaku/post_2816.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01437",
+      "official_ijuu_url": "https://www.town.hokuryu.hokkaido.jp/chosei/ijyu-teijyu/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01463",
+      "official_ijuu_url": "https://www.vill.shimukappu.lg.jp/shimukappu/category/nmudtq0000001ytv.html",
+      "akiya_bank_url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kikaku/banklist.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01482",
+      "official_ijuu_url": "https://www.town.obira.hokkaido.jp/hotnews/detail_sp/00000182.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01512",
+      "official_ijuu_url": "http://www.town.hamatonbetsu.hokkaido.jp/life/detail.php?content=673",
+      "akiya_bank_url": "http://www.town.hamatonbetsu.hokkaido.jp/town/detail.php?content=66",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01513",
+      "official_ijuu_url": "https://nakatombetsu-kurashitoshigoto.jp/migration/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "code": "01561",
+      "akiya_bank_url": "https://www.town.okoppe.lg.jp/cms/section/kikaku/nbm3tm000000119h.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }
