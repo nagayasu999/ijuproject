@@ -59,7 +59,11 @@ PROGRAM_RE = re.compile(r"補助|助成|支援金|支援制度|奨励金|奨学�
 NOT_PROGRAM_RE = re.compile(r"結果|入札|落札|議事録|会議録|パブリックコメント|職員給与|決算|政務活動")
 HUB_WORDS = [(re.compile(p), w) for p, w in (
     (r"支援制度|補助金|助成", 9), (r"移住|定住", 8), (r"空き?家", 6), (r"住宅|住まい", 5), (r"子育て|出産", 4),
-    (r"就農|漁業|起業|創業|しごと|就業", 3), (r"くらし|暮らし|産業", 1))]
+    (r"就農|漁業|起業|創業|しごと|就業", 3), (r"くらし|暮らし|産業", 2),
+    (r"行政情報|町政|村政|市政|メニュー|サイトマップ", 1))]
+# 「見つかりません」の案内を、エラーではなく普通のページとして返すサイトがある
+MISSING_RE = re.compile(r"(ページ|ファイル|記事|URL).{0,25}(見つかりません|見つかりませんでした|存在しません|ありません|削除された)|not found|^404|404 error|エラー404", re.I)
+THIN = 80              # 本文がこの字数より少ないページは、中身を読めていないとみなす
 
 
 def norm(text):
@@ -84,6 +88,7 @@ class Page(HTMLParser):
         self.a = None
         self.title = ""
         self.in_title = False
+        self.refresh = None   # 入口のページにある自動転送の先
 
     @property
     def skip(self):
@@ -106,6 +111,9 @@ class Page(HTMLParser):
             self.base = urllib.parse.urljoin(self.base, a["href"])
         if tag == "title":
             self.in_title = True
+        if tag == "meta" and (a.get("http-equiv") or "").lower() == "refresh":
+            m = re.search(r"url\s*=\s*['\"]?([^'\";]+)", a.get("content") or "", re.I)
+            self.refresh = urllib.parse.urljoin(self.base, m[1].strip()) if m else None
         if tag in BLOCK:
             self.flush()
         if tag == "a":
@@ -281,11 +289,15 @@ def check_source(fetcher, url, old):
     page = Page(final)
     page.feed(decode(body, ctype))
     lines, files = page.result()
+    if is_missing(url, final, page.title, lines):
+        return failed(old, "http-404")
     new = {"lines": {short_hash(x): int(bool(KEY_RE.search(x))) for x in lines}, "files": {}}
     for f in list(files)[:12]:
         mark, _ = file_mark(fetcher, f)
         new["files"][f] = mark or old.get("files", {}).get(f)
-    if final.rstrip("/") != url.rstrip("/"):
+    if sum(map(len, lines)) < THIN and not files:
+        new["thin"] = True
+    if final.rstrip("/") != urllib.parse.urldefrag(url)[0].rstrip("/"):
         new["moved"] = final
     if "lines" not in old:
         return new, None
@@ -301,6 +313,14 @@ def check_source(fetcher, url, old):
     if moved:
         change["moved"] = moved
     return new, change
+
+
+def is_missing(url, final, title, lines):
+    path = lambda u: urllib.parse.urlsplit(u).path.strip("/")
+    if path(url) and not path(final) and not urllib.parse.urlsplit(final).query:
+        return True    # 個別のページがトップへ転送された
+    return bool(MISSING_RE.search(norm(title)) or re.search(r"(^|/)(err(or)?_?)?404(\.html?)?$", path(final))
+                or (sum(map(len, lines)) < 400 and any(MISSING_RE.search(x) for x in lines)))
 
 
 def failed(old, err):
@@ -341,6 +361,12 @@ def check_site(fetcher, top, old):
         page.result()
         if url == top:
             host = urllib.parse.urlsplit(final).netloc
+            links = {u for u, _, _, _ in page.links if urllib.parse.urlsplit(u).netloc}
+            # 入口だけのページは、転送先や唯一のリンク先を公式サイトとしてたどる
+            onward = page.refresh or (links.pop() if len(links) == 1 else None)
+            if onward and onward != top:
+                host = urllib.parse.urlsplit(onward).netloc
+                heapq.heappush(queue, (-99, 0, onward))
         for link, text, _, _ in page.links:
             if not text or len(text) > 120:
                 continue
@@ -399,6 +425,8 @@ def run(prefs, state_dir, sources=True, sites=True, workers=24, delay=DELAY, tod
         "date": today, "prefs": sorted(prefs), "first_run": not path.exists(), "seconds": round(time.monotonic() - started),
         "requests": fetcher.count, "sources": len(jobs), "sites": len(site_jobs),
         "changes": changes, "new_links": new_links,
+        "thin_sources": [u for u in jobs if state["sources"][u].get("thin")],
+        "thin_sites": [c for c in site_jobs if len(state["sites"][c].get("hubs", [])) == 1],
         "unreadable_sources": bad("sources", jobs), "unreadable_sites": bad("sites", site_jobs),
     }
     write(state_dir, state, report)
@@ -422,7 +450,8 @@ def summary(r):
     out = [f"# {r['date']} の確認", "",
            f"出典 {r['sources']} ページ、自治体サイト {r['sites']}。読み込み {r['requests']} 回、{r['seconds']} 秒。",
            f"変化 {len(r['changes'])}、新しいリンク {len(r['new_links'])}、"
-           f"読めない出典 {len(r['unreadable_sources'])}、読めないサイト {len(r['unreadable_sites'])}。"]
+           f"読めない出典 {len(r['unreadable_sources'])}、読めないサイト {len(r['unreadable_sites'])}、"
+           f"本文をほとんど取れない出典 {len(r['thin_sources'])}、一覧をたどれないサイト {len(r['thin_sites'])}。"]
     if r["first_run"]:
         out.append("初回なので、比べる相手がない。次の回から変化が出る。")
     label = {"text": "本文", "file": "ファイルの差し替え", "gone": "ページが無い", "unreadable": "続けて読めない"}

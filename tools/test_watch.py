@@ -110,3 +110,18 @@ class WatchTests(unittest.TestCase):
         self.assertIn(self.site.root + "/1", state["links"])
         self.site.pages["/iju"] = "<body><a href='/2'>出産祝い金</a><a href='/1'>住宅取得補助金</a></body>"
         self.assertEqual([x["text"] for x in watch.check_site(f, self.site.root + "/", state)[1]], ["出産祝い金"])
+
+    def test_not_found_page_with_status_200(self):
+        state, _ = self.check()
+        self.site.pages["/p"] = "<title>お知らせ</title><body><p>お探しのページは見つかりませんでした。</p></body>"
+        self.assertEqual(self.check(state)[1]["kind"], "gone")
+
+    def test_page_with_almost_no_text_is_marked(self):
+        self.site.pages["/p"] = "<body><p>補助制度</p></body>"
+        self.assertTrue(self.check()[0]["thin"])
+
+    def test_entrance_page_is_followed(self):
+        self.site.pages["/"] = "<meta http-equiv='refresh' content='3; url=/home'><body>移動します</body>"
+        self.site.pages["/home"] = "<body><a href='/1'>住宅取得補助金</a><a href='/b'>b</a></body>"
+        state, _ = watch.check_site(watch.Fetcher(delay=0), self.site.root + "/", None)
+        self.assertIn(self.site.root + "/1", state["links"])
