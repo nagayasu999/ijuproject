@@ -8,7 +8,7 @@ from django.test import SimpleTestCase
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 KINDS = {"hq", "factory", "research", "office", "jobs", "tax", "site"}
-FORMS = {"subsidy", "tax", "loan", "facility"}
+FORMS = {"subsidy", "tax", "loan", "facility", "service"}
 FIELDS = {
     "key", "scope", "area", "kinds", "form", "title", "industries", "summary", "min_investment_yen", "min_new_jobs",
     "rate", "max_amount_yen", "apply_timing", "valid_until", "contact", "source_url", "source_updated_on",

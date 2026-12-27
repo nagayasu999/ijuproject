@@ -1,6 +1,6 @@
 {
  "v": 1,
- "note": "都道府県の企業立地の補助金を調べる入口。内閣府の一覧（2026年4月1日時点）にある URL で、北海道のほかはまだ開いて確かめていない。null は一覧に URL が見つからない県。",
+ "note": "都道府県の企業立地の補助金を調べる入口。内閣府の一覧（2026年4月1日時点）の URL を元に、移転していたものと滋賀県を直した。2026-12-27 に開いて確かめ、愛媛県だけは開けなかった。",
  "source_url": "https://www.chisou.go.jp/tiiki/tiikisaisei/pdf/260401_hozyoichiran.pdf",
  "prefectures": [
   {
@@ -53,7 +53,7 @@
   },
   {
    "code": "13",
-   "url": "https://ilsc.tokyo/support_system.html"
+   "url": "https://www.ilsc.metro.tokyo.lg.jp/support_system.html"
   },
   {
    "code": "14",
@@ -101,7 +101,7 @@
   },
   {
    "code": "25",
-   "url": null
+   "url": "https://www.pref.shiga.lg.jp/fa01/7331.html"
   },
   {
    "code": "26",
@@ -117,7 +117,7 @@
   },
   {
    "code": "29",
-   "url": "https://www.pref.nara.jp/63528.htm"
+   "url": "https://www.pref.nara.lg.jp/n100/63528.html"
   },
   {
    "code": "30",
@@ -137,7 +137,7 @@
   },
   {
    "code": "34",
-   "url": "https://kurukuru.hiroshima.jp/system/"
+   "url": "https://invest.pref.hiroshima.lg.jp/system/"
   },
   {
    "code": "35",
