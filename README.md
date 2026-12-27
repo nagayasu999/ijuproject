@@ -42,7 +42,7 @@ python manage.py load_municipality_links # --dry-run で検査だけ
 
 ### 出典ページの変化を見つける
 
-`.github/workflows/watch.yml` が毎週日曜 3:17 に `tools/watch.py` を動かす（AI は使わない）。今は北海道だけを見る。
+`.github/workflows/watch.yml` が毎週日曜 3:17 に `tools/watch.py` を動かす（AI は使わない）。全国の出典ページと、1,741市区町村の公式サイトを見る。
 
 - 出典ページの本文を前回と比べ、変わった行と、金額・条件・受付に関わる行の数、添付ファイルの差し替えを数える。メニュー、日付、リンクだけの行は比べない
 - 自治体の公式サイトの支援制度の一覧をたどり、新しく増えた補助・助成などのリンクを拾う

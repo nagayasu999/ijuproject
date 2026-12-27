@@ -14,7 +14,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -33,7 +33,7 @@ jobs:
             git -C record remote add origin "$url"
           fi
       - name: 変化を調べる
-        run: python3 code/tools/watch.py --prefs 01 --state record
+        run: python3 code/tools/watch.py --prefs all --workers 64 --state record
       - name: 結果を置く
         run: |
           cd record
