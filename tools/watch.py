@@ -10,6 +10,7 @@
   state.json            前回の状態。本文は載せず、行ごとの短い照合値だけを持つ
   reports/<日付>.json   その回に見つかった変化。読んで直す側は、まだ見ていない日付の分を読む
   reports/<日付>.md     同じ内容の要約
+  business_links.json   企業立地など法人向けのリンク（市区町村、題名、URL）。中身は確かめていない
 
 制度データは変えない。直すのは、報告を読んだ人か Claude。
 """
@@ -37,7 +38,7 @@ UA = "Mozilla/5.0 (compatible; program-page-checker/1.0)"
 TIMEOUT = 25
 DELAY = 1.0            # 同じサイトへ続けて読みに行くときの間隔（秒）
 MAX_BYTES = 30_000_000
-MAX_HUBS = 12          # 1自治体でたどる一覧ページの数
+MAX_HUBS = 14          # 1自治体でたどる一覧ページの数
 FAILS_TO_REPORT = 3    # 続けて読めなかったら報告する回数
 
 FILE_RE = re.compile(r"\.(pdf|docx?|xlsx?)$", re.I)
@@ -56,10 +57,12 @@ NOISE_RE = re.compile(
 # 金額、条件、受付に関わる行
 KEY_RE = re.compile(r"[\d,]+(万|千)?円|\d+(%|パーセント)|\d+分の\d+|令和\d+年度|年度|上限|限度|対象|要件|条件|期間|期限|締切|受付|終了|廃止|休止|募集|予算|申請|以上|以下|未満|歳")
 PROGRAM_RE = re.compile(r"補助|助成|支援金|支援制度|奨励金|奨学金?|祝い?金|給付金|報奨金|貸付|無償化|無料化|お試し|体験住宅|体験施設|空き?家バンク|定住促進")
+# 法人向け。移住の制度とは分けて、題名とURLだけを残す
+BUSINESS_RE = re.compile(r"企業立地|企業誘致|立地(支援|奨励|促進|優遇|助成|補助)|サテライトオフィス|本社(機能|移転)|工業団地|産業団地|工場(適地|用地|立地|跡)|空き?工場|事業用地|産業用地|設備投資|雇用(助成|奨励|促進)|オフィス(開設|誘致|進出)|進出(支援|企業)|固定資産税.{0,8}(免除|減免)|地方拠点強化")
 NOT_PROGRAM_RE = re.compile(r"結果|入札|落札|議事録|会議録|パブリックコメント|職員給与|決算|政務活動|様式|申請書|請求書|証明書|報告書|内訳書|変更届|交付要綱|記入例|記載例")
 HUB_WORDS = [(re.compile(p), w) for p, w in (
     (r"支援制度|補助金|助成", 9), (r"移住|定住", 8), (r"空き?家", 6), (r"住宅|住まい", 5), (r"子育て|出産", 4),
-    (r"就農|漁業|起業|創業|しごと|就業", 3), (r"くらし|暮らし|産業", 2),
+    (r"就農|漁業|起業|創業|しごと|就業|企業立地|企業誘致", 3), (r"くらし|暮らし|産業", 2),
     (r"行政情報|町政|村政|市政|メニュー|サイトマップ", 1))]
 # 「見つかりません」の案内を、エラーではなく普通のページとして返すサイトがある
 MISSING_RE = re.compile(r"(ページ|ファイル|記事|URL).{0,25}(見つかりません|見つかりませんでした|存在しません|ありません|削除された)|not found|^404|404 error|エラー404", re.I)
@@ -344,7 +347,7 @@ def check_site(fetcher, top, old):
     # 前回たどったページを先に読み、同じ範囲を比べる
     queue = [(-100, 0, top)] + [(-50, i, u) for i, u in enumerate(old.get("hubs", []), 1) if u != top]
     heapq.heapify(queue)
-    done, hubs, found, n, first_err = set(), [], {}, len(queue), None
+    done, hubs, found, business, n, first_err = set(), [], {}, {}, len(queue), None
     while queue and len(hubs) < MAX_HUBS and len(done) < MAX_HUBS * 2:
         score, _, url = heapq.heappop(queue)
         if url in done:
@@ -374,6 +377,8 @@ def check_site(fetcher, top, old):
             same = urllib.parse.urlsplit(link).netloc == host
             if PROGRAM_RE.search(text) and not NOT_PROGRAM_RE.search(text):
                 found.setdefault(link, text)
+            if BUSINESS_RE.search(text) and not NOT_PROGRAM_RE.search(text):
+                business.setdefault(link, text)
             s = hub_score(text)
             # 別ドメインの移住サイトも見る
             if s and link not in done and not FILE_RE.search(link) and (same or re.search(r"移住|定住", text)):
@@ -382,7 +387,8 @@ def check_site(fetcher, top, old):
     if len(hubs) <= 1 and first_err:
         return {**old, "fails": old.get("fails", 0) + 1, "error": first_err}, []
     fresh = [{"url": u, "text": t} for u, t in found.items() if u not in seen_links] if "links" in old else []
-    return {"hubs": hubs, "links": {**seen_links, **found}}, fresh
+    return {"hubs": hubs, "links": {**seen_links, **found},
+            "business": {**old.get("business", {}), **business}}, fresh
 
 
 def run(prefs, state_dir, sources=True, sites=True, workers=24, delay=DELAY, today=None):
@@ -431,6 +437,9 @@ def run(prefs, state_dir, sources=True, sites=True, workers=24, delay=DELAY, tod
         "unreadable_sources": bad("sources", jobs), "unreadable_sites": bad("sites", site_jobs),
     }
     write(state_dir, state, report)
+    rows = [{"code": c, "name": names[c], "title": t, "url": u}
+            for c, v in sorted(state["sites"].items()) for u, t in sorted(v.get("business", {}).items())]
+    (Path(state_dir) / "business_links.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return report
 
 

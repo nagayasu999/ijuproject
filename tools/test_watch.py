@@ -129,3 +129,9 @@ class WatchTests(unittest.TestCase):
     def test_individual_page_sent_to_top_is_gone_but_new_site_is_not(self):
         for final, gone in (("https://a.jp/", True), ("https://www.a.jp/", True), ("https://akiya.a.jp/", False)):
             self.assertEqual(watch.is_missing("https://a.jp/docs/1", final, "", ["あ" * 500]), gone)
+
+    def test_business_links_are_kept_apart(self):
+        self.site.pages["/"] = "<body><a href='/k'>企業立地促進条例の優遇制度</a><a href='/1'>住宅取得補助金</a><a href='/n'>祭り</a></body>"
+        state, _ = watch.check_site(watch.Fetcher(delay=0), self.site.root + "/", None)
+        self.assertEqual(state["business"], {self.site.root + "/k": "企業立地促進条例の優遇制度"})
+        self.assertEqual(list(state["links"]), [self.site.root + "/1"])
