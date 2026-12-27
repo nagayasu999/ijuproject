@@ -1,6 +1,11 @@
 import http.server
+import json
+import tempfile
 import threading
+import time
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from . import watch
 
@@ -78,11 +83,11 @@ class WatchTests(unittest.TestCase):
 
     def test_replaced_pdf(self):
         state, _ = self.check()
-        self.set(pdf="b")
+        self.set(pdf="bb")
         self.assertEqual(self.check(state)[1]["files"], [self.site.root + "/a.pdf"])
         state, change = self.check(path="/a.pdf")
         self.assertIsNone(change)
-        self.set(pdf="c")
+        self.set(pdf="ccc")
         self.assertEqual(self.check(state, "/a.pdf")[1]["kind"], "file")
 
     def test_gone_is_reported_once_and_keeps_the_record(self):
@@ -129,6 +134,79 @@ class WatchTests(unittest.TestCase):
     def test_individual_page_sent_to_top_is_gone_but_new_site_is_not(self):
         for final, gone in (("https://a.jp/", True), ("https://www.a.jp/", True), ("https://akiya.a.jp/", False)):
             self.assertEqual(watch.is_missing("https://a.jp/docs/1", final, "", ["あ" * 500]), gone)
+
+    def test_page_whose_own_name_is_404_is_not_gone(self):
+        text = ["空き家活用事業補助金"] * 50
+        self.assertFalse(watch.is_missing("https://a.jp/docs/404.html", "https://a.jp/docs/404.html", "", text))
+        self.assertTrue(watch.is_missing("https://a.jp/docs/1.html", "https://a.jp/404.html", "", text))
+
+    def test_same_file_with_another_date_is_not_a_change(self):
+        state, _ = self.check()
+        self.site.pages["/a.pdf"] = ("a", {"Content-Type": "application/pdf", "Last-Modified": "another"})
+        self.assertIsNone(self.check(state)[1])
+
+    def test_marks_made_the_old_way_are_not_compared(self):
+        self.assertFalse(watch.swapped("bbcefda31bcc", "size:10"))
+        self.assertTrue(watch.swapped("size:9", "size:10"))
+
+    def run_with(self, check, sites, state=None):
+        """check(code) がエラー名を返すサイトだけで run を動かす。外のサイトは読まない。"""
+        code = {u: c for c, u in sites.items()}
+        seen, busy, most, lock = [], {}, {}, threading.Lock()
+
+        def fake(_, url, before):
+            lane = watch.lane(code[url])
+            with lock:
+                seen.append(code[url])
+                busy[lane] = busy.get(lane, 0) + 1
+                most[lane] = max(most.get(lane, 0), busy[lane])
+            time.sleep(0.005)
+            with lock:
+                busy[lane] -= 1
+            err = check(code[url])
+            return ({**(before or {}), "error": err} if err else {"hubs": [url], "links": {}}), []
+
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        root = Path(folder.name)
+        (root / "data").mkdir()
+        put = lambda f, x: (root / f).write_text(json.dumps(x), encoding="utf-8")
+        put("data/programs_v1.json", {"programs": []})
+        put("data/municipalities_v1.json", {"points": {c: {"name": c} for c in sites}})
+        put("data/official_sites_v1.json", {"sites": sites})
+        if state:
+            put("state.json", state)
+        with mock.patch.multiple(watch, ROOT=root, check_site=fake):
+            report = watch.run({c[:2] for c in sites}, root, delay=0)
+        return report, seen, most, json.loads((root / "state.json").read_text(encoding="utf-8"))
+
+    def test_sites_of_one_prefecture_are_read_one_by_one(self):
+        sites = {f"{p}{i:03}": f"https://{p}{i}.jp/" for p in ("01", "03", "15", "20") for i in range(8)}
+        report, seen, most, _ = self.run_with(lambda c: None, sites)
+        self.assertEqual(sorted(seen), sorted(sites))
+        self.assertEqual(most, {"01": 1, "03-07,15": 1, "20": 1})
+        self.assertEqual(report["paused"], {})
+
+    def test_prefecture_that_refuses_is_left_until_next_time(self):
+        sites = {f"{p}{i:03}": f"https://{p}{i}.jp/" for p in ("03", "20") for i in range(8)}
+        kept = {"sources": {}, "sites": {c: {"hubs": ["x"], "links": {"y": "z"}} for c in sites}}
+        report, seen, _, state = self.run_with(lambda c: "http-403" if c[:2] == "03" else None, sites, kept)
+        self.assertEqual(len([c for c in seen if c[:2] == "03"]), 3)
+        self.assertEqual(len([c for c in seen if c[:2] == "20"]), 8)
+        self.assertEqual(report["paused"], {"03-07,15": {"left": 5, "why": "断られた"}})
+        self.assertIn("残り 5 件", watch.summary(report))
+        self.assertEqual(state["sites"]["03007"], kept["sites"]["03007"])
+
+    def test_sites_that_always_refuse_do_not_stop_the_rest(self):
+        sites = {f"20{i:03}": f"https://a{i}.jp/" for i in range(8)}
+        kept = {"sources": {}, "sites": {c: {"error": "http-403"} for c in sites}}
+        report, seen, _, _ = self.run_with(lambda c: "http-403", sites, kept)
+        self.assertEqual((len(seen), report["paused"]), (8, {}))
+
+    def test_time_limit_leaves_the_rest(self):
+        with mock.patch.object(watch, "TIME_LIMIT", -1):
+            report, seen, _, _ = self.run_with(lambda c: None, {"20001": "https://a.jp/"})
+        self.assertEqual((seen, report["paused"]), ([], {"20": {"left": 1, "why": "時間切れ"}}))
 
     def test_business_links_are_kept_apart(self):
         self.site.pages["/"] = "<body><a href='/k'>企業立地促進条例の優遇制度</a><a href='/1'>住宅取得補助金</a><a href='/n'>祭り</a></body>"
