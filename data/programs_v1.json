@@ -85968,6 +85968,245 @@
       ],
       "source_url": "https://www.vill.tarama.okinawa.jp/gyousei/kurasou/",
       "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-11212-iryo",
+      "scope": "municipality",
+      "municipality": "11212",
+      "category": "childcare",
+      "title": "こども医療費（埼玉県東松山市）",
+      "summary": "18歳になったあと最初の3月31日までの子どもについて、医療保険がきく医療費の自己負担分を助成する。所得制限はない。生まれた日や転入した日の翌日から15日以内に登録の申請が必要。申請前に、東松山市こども支援課（電話 0493-21-1461）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/57/3140.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-11227-iryo",
+      "scope": "municipality",
+      "municipality": "11227",
+      "category": "childcare",
+      "title": "こども医療費支給制度（埼玉県朝霞市）",
+      "summary": "18歳になったあと最初の3月31日までの、保護者の健康保険に入っている子どもについて、医療保険がきく医療費の自己負担分を助成する。転入などの日の翌日から15日以内に登録の手続きが必要。申請前に、朝霞市こども未来課（電話 048-463-2834）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.asaka.lg.jp/site/kosodate/kodomoiryou2021.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-11227-funin",
+      "scope": "municipality",
+      "municipality": "11227",
+      "category": "childcare",
+      "title": "早期不妊治療費助成（埼玉県朝霞市）",
+      "summary": "治療を始めたときの妻の年齢が35歳未満の夫婦（事実婚を含む）に、保険診療の体外受精、顕微授精などの自己負担を、上限10万円で1回助成する。治療が2026年12月31日までに終わった場合は2027年3月31日、2027年1月から3月に終わった場合は2027年6月30日が締め切り（必着）。申請前に、朝霞市こども家庭課（電話 048-423-4391）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.asaka.lg.jp/soshiki/61/huninntiryouhokennsinnryou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-11342-iryo",
+      "scope": "municipality",
+      "municipality": "11342",
+      "category": "childcare",
+      "title": "こども医療費支給（埼玉県嵐山町）",
+      "summary": "18歳になったあと最初の3月31日までの、保護者の健康保険に入っている子どもについて、入院中の食事代を含む自己負担分を助成する。後から申請する場合の期限は、診療月の翌月1日から5年以内。申請前に、嵐山町福祉課（電話 0493-62-0716）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.ranzan.saitama.jp/0000000294.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-12213-iryo",
+      "scope": "municipality",
+      "municipality": "12213",
+      "category": "childcare",
+      "title": "子ども医療費助成（千葉県東金市）",
+      "summary": "18歳になったあと最初の3月31日までの子どもの医療費を助成する。自己負担は通院1回300円（同じ月と医療機関で6回目から無料）、入院1日300円（11日目から無料）。保護者の市民税所得割が課税されていない世帯は無料。申請前に、東金市子育て支援課（電話 0475-50-1202）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.togane.chiba.jp/0000000317.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-12216-iryo",
+      "scope": "municipality",
+      "municipality": "12216",
+      "category": "childcare",
+      "title": "子どもの医療費等助成（千葉県習志野市）",
+      "summary": "18歳になったあと最初の3月31日までの子どもの医療費を助成する。所得制限はない。自己負担は通院1回300円（同じ月と医療機関で6回目から無料）、入院1日300円（11日目から無料）、薬は無料。市民税所得割が非課税の世帯は無料。申請前に、習志野市子育てサービス課（電話 047-453-9203）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.narashino.lg.jp/soshiki/kosodate_shien/gyomu/teatejosei/4703_20100930113504175.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-13117-tenkyo",
+      "scope": "municipality",
+      "municipality": "13117",
+      "category": "housing",
+      "title": "ファミリー世帯転居費用助成（東京都北区）",
+      "summary": "区内に1年以上住み、18歳未満の子を2人以上扶養して同居する世帯が、区内のより広い民間の賃貸住宅へ移ったとき、礼金と仲介手数料を合わせて上限30万円まで助成する。所得の基準がある。申請は転居から1年以内。申請前に、北区住宅課（電話 03-3908-9203）で最新の情報をご確認ください。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kita.lg.jp/living/housing/1009223/1009228.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-13117-oyako",
+      "scope": "municipality",
+      "municipality": "13117",
+      "category": "housing",
+      "title": "親子住まいる応援事業（東京都北区）",
+      "summary": "子育て世帯か、どちらかが40歳未満の夫婦が、親と近くに住むか同居するために区内で55㎡以上の住宅を新築または購入したとき、登記費用の一部を上限20万円まで助成する。登記の手続きの前に、対象となるかの申請が必要。申請前に、北区住宅課（電話 03-3908-9201）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.kita.lg.jp/living/housing/1009223/1009225.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-14210-iryo",
+      "scope": "municipality",
+      "municipality": "14210",
+      "category": "childcare",
+      "title": "小児医療費助成（神奈川県三浦市）",
+      "summary": "市内に住む0歳から高校3年生にあたる年齢までの子どもについて、入院と通院の保険診療の自己負担を無料にする。入院中の食事代などは対象外。申請前に、三浦市子ども課（電話 046-882-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.miura.kanagawa.jp/soshiki/kodomoka/kodomoka_kodomoshien/iryo-teate/1212.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-14210-byoji",
+      "scope": "municipality",
+      "municipality": "14210",
+      "category": "childcare",
+      "title": "病児・病後児保育の利用助成（神奈川県三浦市）",
+      "summary": "病気中や回復期の子どもを、仕事などのため病児・病後児保育や認定を受けたベビーシッターに預けたとき、1回3,000円まで、続けて5日まで助成する。申請は利用した月の末日から1年以内。申請前に、三浦市子ども課（電話 046-882-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.miura.kanagawa.jp/kodomo_kyoiku/kosodateshien/kosodateiroiro/11745.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-14216-iryo",
+      "scope": "municipality",
+      "municipality": "14216",
+      "category": "childcare",
+      "title": "小児医療費助成（神奈川県座間市）",
+      "summary": "0歳から18歳になる年度の末までの子どもについて、通院、入院、治療用の眼鏡などの保険診療の自己負担分を助成する。所得制限はない。申請前に、座間市子育て支援課（電話 046-252-7201）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.zama.kanagawa.jp/kosodate/ninshin/josei/1003085.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28206-iryo",
+      "scope": "municipality",
+      "municipality": "28206",
+      "category": "childcare",
+      "title": "乳幼児等・こども医療費助成（兵庫県芦屋市）",
+      "summary": "高校生にあたる年齢までの子どもの医療費を助成する。入院は無料。通院は、0歳と、所得が基準未満の世帯の1歳から中学3年生が無料。それ以外は1つの医療機関や薬局ごとに1日800円までで、3回目から無料。申請前に、芦屋市地域福祉課（電話 0797-38-2076）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.ashiya.lg.jp/fukushi/iryou/nyuuyoujikodomo_kakudai0607.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-28228-iryo",
+      "scope": "municipality",
+      "municipality": "28228",
+      "category": "childcare",
+      "title": "乳幼児等・こども医療費助成（兵庫県加東市）",
+      "summary": "0歳から高校生にあたる年齢（18歳になったあと最初の年度末）までの子どもについて、入院と通院の保険診療の自己負担を全額助成する。所得制限はない。申請前に、加東市保険医療課（電話 0795-43-0501）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kato.lg.jp/kurashi_tetsuzuki/kenkohoken_kokuminnenkin/12208.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-40224-iryo",
+      "scope": "municipality",
+      "municipality": "40224",
+      "category": "childcare",
+      "title": "子ども医療（福岡県福津市）",
+      "summary": "0歳から中学3年生までの医療費を助成する。3歳未満は無料。1つの医療機関ごとの通院の自己負担は、3歳から小学6年生が月600円まで、中学生が月1,600円まで。入院は3歳以上が1日500円、月3,500円まで。申請前に、福津市保険年金医療課（電話 0940-43-8128）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.fukutsu.lg.jp/soshiki/hoken_nenkin/iryo/1/1/1159.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-47208-iryo",
+      "scope": "municipality",
+      "municipality": "47208",
+      "category": "childcare",
+      "title": "こども医療費助成（沖縄県浦添市）",
+      "summary": "0歳から中学校を卒業するまで（15歳になったあと最初の3月31日まで）の子どもについて、医療保険がきく医療費の自己負担分を助成する。受給資格者証の申請が必要。申請前に、浦添市こどもえがお課（電話 098-876-1280）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.urasoe.lg.jp/doc/6248f14273fe266fe59a99e2",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-47212-iryo",
+      "scope": "municipality",
+      "municipality": "47212",
+      "category": "childcare",
+      "title": "こども医療費助成（沖縄県豊見城市）",
+      "summary": "0歳から中学校を卒業するまで（15歳になったあと最初の3月31日まで）の子どもについて、医療保険がきく医療費の自己負担分を助成する。申請前に、豊見城市こども応援課（電話 098-850-6775）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.tomigusuku.lg.jp/soshiki/4/1019/gyomuannai/9/132.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-47212-funin",
+      "scope": "municipality",
+      "municipality": "47212",
+      "category": "childcare",
+      "title": "先進医療の不妊治療費助成（沖縄県豊見城市）",
+      "summary": "不妊治療の先進医療を受けた夫婦（事実婚を含む）に、県などの助成を引いた額を、1回の治療につき上限7万円で助成する。初めて助成を受ける治療の開始時に40歳未満なら通算6回、40歳から42歳なら3回まで。申請は治療が終わった日から1年以内。申請前に、豊見城市子育て支援課（電話 098-850-0143）で最新の情報をご確認ください。",
+      "max_amount_yen": 70000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.tomigusuku.lg.jp/kurashi_tetsuzuki/service_madoguchi/4/7/9401.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }
