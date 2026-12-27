@@ -378,6 +378,17 @@ class SiteTests(TestCase):
             self.assertContains(res, text)
             self.assertContains(res, "js/pcard.js")
 
+    def test_shindan_links(self):
+        # 町診断の入り口は # で選ぶ。# は URL の最後に置かないと計測も入り口も効かない
+        base = 'href="https://aura.example.com/shindan/?lang=ja&amp;utm_source=ijuproject&amp;utm_medium=referral&amp;utm_content='
+        with self.settings(AURA_BASE_URL="https://aura.example.com"):
+            home = self.client.get(reverse("places:home"))
+            self.assertContains(home, base + 'shindan_home#sumu"', count=1)
+            self.assertContains(home, base + 'shindan_home_shima#shima"', count=1)
+            self.assertContains(home, base + 'shindan_footer#sumu"', count=1)
+            self.assertContains(self.client.get(reverse("places:municipality_list")), base + 'shindan_list#sumu"', count=1)
+            self.assertContains(self.client.get(reverse("places:map")), base + 'shindan_map#sumu"', count=1)
+
     def test_compare_and_home_introduce_town(self):
         self._link_hakodate()
         self.client.post(reverse("places:compare_toggle", args=["01202"]))
