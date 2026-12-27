@@ -384,8 +384,8 @@ def check_site(fetcher, top, old):
             if s and link not in done and not FILE_RE.search(link) and (same or re.search(r"移住|定住", text)):
                 n += 1
                 heapq.heappush(queue, (-s, n, link))
-    if len(hubs) <= 1 and first_err:
-        return {**old, "fails": old.get("fails", 0) + 1, "error": first_err}, []
+    if not hubs:
+        return {**old, "fails": old.get("fails", 0) + 1, "error": first_err or "not-html"}, []
     fresh = [{"url": u, "text": t} for u, t in found.items() if u not in seen_links] if "links" in old else []
     return {"hubs": hubs, "links": {**seen_links, **found},
             "business": {**old.get("business", {}), **business}}, fresh
