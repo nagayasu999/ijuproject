@@ -384,19 +384,19 @@
    "form": "subsidy",
    "title": "秋田県 情報関連産業立地促進事業",
    "industries": "ソフトウェア、情報処理、インターネット関連、映像制作など",
-   "summary": "建物や機械の賃借料と通信回線の費用の20%、人材育成費1人年50万円を補助。年3,000万円まで。技術者5人以上の雇用が条件。",
+   "summary": "建物や機械の賃借料と通信回線の費用の20%、人材育成費1人年50万円を、操業開始から3年間補助。年3,000万円まで。情報関連の技術者5人以上の新しい雇用が条件。指定申請の受付は2030年3月31日まで。",
    "min_investment_yen": null,
    "min_new_jobs": 5,
    "rate": "賃借料・回線費の20%",
    "max_amount_yen": 30000000,
-   "apply_timing": "随時受付",
-   "valid_until": null,
+   "apply_timing": "操業を始める前に指定申請",
+   "valid_until": "2030-03-31",
    "contact": "秋田県 産業集積課 018-860-2250",
-   "source_url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000041735_00/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E3%80%80%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E7%AD%89%E6%94%AF%E6%8F%B4%E6%96%BD%E7%AD%96%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "source_url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000010087_00/%E4%BA%A4%E4%BB%98%E8%A6%81%E7%B6%B1_%E6%83%85%E5%A0%B1%E9%96%A2%E9%80%A3%E7%94%A3%E6%A5%AD%E7%AB%8B%E5%9C%B0%E4%BF%83%E9%80%B2%E4%BA%8B%E6%A5%AD%E8%B2%BB%E8%A3%9C%E5%8A%A9%E9%87%91.pdf",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額は1年あたり。補助の年数を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-06-hq-zei",
@@ -433,20 +433,20 @@
    ],
    "form": "subsidy",
    "title": "山形県企業立地促進補助金",
-   "industries": "業種の限定は未確認",
-   "summary": "企業立地と本社機能の補助。新しい正社員20人以上の雇用で最大10億円。",
-   "min_investment_yen": null,
-   "min_new_jobs": 20,
-   "rate": "",
+   "industries": "本社機能の移転は業種の限定の記載なし",
+   "summary": "県外から本社機能を移す企業へ、対象経費の20%（15億円を超える部分は5%）を補助。上限は新しい雇用10人以上で3億円、20人以上で10億円（移る社員も数える）。取得額5,000万円以上（空きオフィスなどは2,500万円以上）が条件。工場などの新設や増設にも別の枠がある。",
+   "min_investment_yen": 50000000,
+   "min_new_jobs": 10,
+   "rate": "対象経費の20%（15億円を超える部分は5%）",
    "max_amount_yen": 1000000000,
-   "apply_timing": "",
+   "apply_timing": "あらかじめ知事の指定が必要。事前に県へ相談",
    "valid_until": null,
    "contact": "山形県 産業立地室 023-630-3127",
-   "source_url": "https://www.chisou.go.jp/tiiki/tiikisaisei/pdf/260401_hozyoichiran.pdf",
+   "source_url": "https://www.pref.yamagata.jp/sr/quest/pdf/yamagatahozyo.pdf",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "内閣府の一覧（2026年4月1日時点）で確認した。県のページで条件を確かめる。率と投資額の条件が未確認。"
+   "needs_check": ""
   },
   {
    "key": "biz-07-hq",
@@ -563,14 +563,14 @@
    "min_new_jobs": 1,
    "rate": "賃借料・通信費の1/2以内",
    "max_amount_yen": 2100000,
-   "apply_timing": "",
+   "apply_timing": "賃貸借契約の前に届出（2024年の案内）",
    "valid_until": null,
    "contact": "栃木県 産業政策課 028-623-3202",
    "source_url": "https://www.pref.tochigi.lg.jp/f01/work/shoukougyou/kigyouricchi/joseikatsuyakuoffice2024.html",
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額は1年あたり。申請の時期を確かめる。"
+   "needs_check": "申請の時期は2024年の案内によるもの。案内の賃借料の上限（年300万円）が今のページ（賃借料と通信費で年120万円）と違うため、今年度の要件を県へ確かめる。"
   },
   {
    "key": "biz-10-ritchi",
@@ -759,7 +759,7 @@
    ],
    "form": "subsidy",
    "title": "セレクト神奈川NEXT 企業立地促進補助金",
-   "industries": "県が定める業種（一覧は未確認）",
+   "industries": "未病、ロボット、脱炭素、観光、先端素材、先端医療、IT・エレクトロニクス、輸送用機械などの産業。研究所は全産業",
    "summary": "投資額の3%（中小企業は6%、特区などは2倍）、上限5億円（特区などは10億円）。投資は大企業20億円以上、中小企業5千万円以上、雇用は30人以上（中小企業は10人以上）が条件。10年に分けて交付。",
    "min_investment_yen": 50000000,
    "min_new_jobs": 10,
@@ -768,11 +768,11 @@
    "apply_timing": "土地・建物の契約日の前日まで",
    "valid_until": "2028-03-31",
    "contact": "神奈川県 企業誘致・国際ビジネス課 045-210-5573",
-   "source_url": "https://www.pref.kanagawa.jp/osirase/0612/business-location-support/support-menu/select-kanagawa-next/index.html",
+   "source_url": "https://www.pref.kanagawa.jp/docs/pw3/selectkanagawanext/index.html",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "最低額は中小企業の値。対象の業種を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-15-mirai",
@@ -808,7 +808,7 @@
    "form": "subsidy",
    "title": "富山県企業立地助成金（本社機能）",
    "industries": "本社機能の部門",
-   "summary": "本社機能の移転に投資額の10%、上限5億円（最大30億円）。事業所の移転費や従業員の転居費も50%。投資5千万円以上と雇用5人以上（中小企業は1人以上）の増加が条件。",
+   "summary": "本社機能の移転に投資額の10%、上限5億円。事業所の移転費や従業員の転居費も50%。投資5千万円以上と雇用5人以上（中小企業は1人以上）の増加が条件。投資100億円以上と雇用60人以上で、知事が特に必要と認めた場合は上限30億円。",
    "min_investment_yen": 50000000,
    "min_new_jobs": 5,
    "rate": "投資額の10%、移転費50%",
@@ -816,11 +816,11 @@
    "apply_timing": "着工（賃借は契約）の1か月前までに事前申請",
    "valid_until": null,
    "contact": "富山県 立地通商課 076-444-3244",
-   "source_url": "https://www.pref.toyama.jp/1307/sangyou/shoukoukensetsu/kigyouricchi/top/shien.html",
+   "source_url": "https://www.pref.toyama.jp/documents/25021/ricchi-guide2026.pdf",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限30億円になる条件を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-16-office",
@@ -1160,14 +1160,14 @@
    "min_new_jobs": 5,
    "rate": "1人200万円",
    "max_amount_yen": 50000000,
-   "apply_timing": "",
+   "apply_timing": "公募制ではない。投資を検討している段階で、必ず県へ事前に相談",
    "valid_until": null,
    "contact": "三重県 企業誘致推進課 059-224-2819",
    "source_url": "https://www.pref.mie.lg.jp/common/content/001203713.pdf",
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-24-it",
@@ -1184,14 +1184,14 @@
    "min_new_jobs": 5,
    "rate": "設備20%、家賃50%",
    "max_amount_yen": 200000000,
-   "apply_timing": "",
+   "apply_timing": "公募制ではない。投資を検討している段階で、必ず県へ事前に相談",
    "valid_until": null,
    "contact": "三重県 企業誘致推進課 059-224-2819",
    "source_url": "https://www.pref.mie.lg.jp/common/content/001203713.pdf",
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-24-seicho",
@@ -1310,14 +1310,14 @@
    "min_new_jobs": 5,
    "rate": "設備投資の10%",
    "max_amount_yen": 300000000,
-   "apply_timing": "立地を決める前に相談",
+   "apply_timing": "工事着手の90日前までに指定申請。立地を決める前に相談",
    "valid_until": "2027-03-31",
    "contact": "京都府（企業立地のサイトの窓口）075-414-4848",
    "source_url": "https://www.kyotofuyouchibank.com/special/",
    "source_updated_on": "2025-10-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "雇用の補助の上限を確かめる。"
+   "needs_check": "雇用の補助の上限は要綱で1事業所8億円（京都市は4億円）と確認した。設備の上限は、案内では3億円、要綱では投資額と人数により最大6億円（地域で増減）と違うため、府へ確かめる。"
   },
   {
    "key": "biz-27-gaishi",
@@ -1356,7 +1356,7 @@
    "form": "subsidy",
    "title": "兵庫県 産業立地促進補助（本社機能立地事業）",
    "industries": "業種の限定は未確認",
-   "summary": "設備の5%、雇用1人60万円、賃料の1/2（3年間）と、不動産取得税・法人事業税の1/2の軽減。投資は大企業20億円以上、中小企業1億円以上、雇用は10人以上（中小企業は5人以上）が条件。",
+   "summary": "設備の5%、雇用1人60万円、賃料の1/2（3年間）と、不動産取得税・法人事業税の1/2の軽減。設備の補助は投資が大企業20億円以上、中小企業1億円以上、賃料の補助は新規雇用が大企業10人以上、中小企業5人以上で対象。",
    "min_investment_yen": 100000000,
    "min_new_jobs": 5,
    "rate": "設備5%、賃料1/2",
@@ -1368,7 +1368,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "最低額は中小企業の値。上限額と、賃借のときの投資の条件を確かめる。"
+   "needs_check": "最低額は中小企業の値。上限額がページに無い。"
   },
   {
    "key": "biz-28-seicho",
@@ -1410,14 +1410,14 @@
    "min_new_jobs": 5,
    "rate": "投資額の10%",
    "max_amount_yen": 100000000,
-   "apply_timing": "",
+   "apply_timing": "4月1日から翌年1月31日まで随時。原則、着工などの60日前までに提出",
    "valid_until": null,
    "contact": "奈良県 産業創造課 企業誘致係 0742-27-8813",
-   "source_url": "https://www.pref.nara.lg.jp/n100/63528.html",
+   "source_url": "https://www.pref.nara.lg.jp/documents/7104/2026_nara-lichi-guide_1-7.pdf",
    "source_updated_on": "2026-08-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-30-ict",
@@ -1460,14 +1460,14 @@
    "min_new_jobs": 2,
    "rate": "1/2",
    "max_amount_yen": 50000000,
-   "apply_timing": "",
+   "apply_timing": "事業を始める前に交付申請",
    "valid_until": null,
-   "contact": "鳥取県 立地戦略課 0857-26-7245",
+   "contact": "鳥取県 立地戦略課 0857-26-7220",
    "source_url": "https://www.pref.tottori.lg.jp/294244.htm",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-31-digital",
@@ -1484,14 +1484,14 @@
    "min_new_jobs": 5,
    "rate": "1/2",
    "max_amount_yen": 10000000,
-   "apply_timing": "",
+   "apply_timing": "事業を始める予定日までに知事の認定が必要。1年ごとの実績で交付申請",
    "valid_until": null,
-   "contact": "鳥取県 立地戦略課 0857-26-7245",
+   "contact": "鳥取県 立地戦略課 0857-26-7220",
    "source_url": "https://www.pref.tottori.lg.jp/311583.htm",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-31-lab",
@@ -1508,14 +1508,14 @@
    "min_new_jobs": null,
    "rate": "1/2",
    "max_amount_yen": 2000000,
-   "apply_timing": "",
+   "apply_timing": "事業を始める前に交付申請",
    "valid_until": null,
-   "contact": "鳥取県 立地戦略課 0857-26-7245",
+   "contact": "鳥取県 立地戦略課 0857-26-7220",
    "source_url": "https://www.pref.tottori.lg.jp/294244.htm",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-32-ritchi",
@@ -1534,14 +1534,14 @@
    "min_new_jobs": 5,
    "rate": "投資の15〜30%",
    "max_amount_yen": 1200000000,
-   "apply_timing": "",
+   "apply_timing": "立地計画の認定申請が必要。増設は申請が受理された日以降の雇用や面積が対象",
    "valid_until": null,
    "contact": "島根県 企業立地課 0852-22-5295",
    "source_url": "https://www.shimane-style.com/yugu/yugu-list/kigyo-ricchi-sokushin.html",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "最低額は中小企業の値。申請の時期を確かめる。"
+   "needs_check": "最低額は中小企業の値。新設のときの認定申請の期限を確かめる。"
   },
   {
    "key": "biz-32-yachin",
@@ -1565,7 +1565,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額は1年あたり。地域ごとの雇用の条件を確かめる。"
+   "needs_check": "上限額は1年あたり。雇用は一般が10人以上、中山間地域などが5人以上、特例が3人以上。特例の対象と、申請の時期を確かめる。"
   },
   {
    "key": "biz-33-hq",
@@ -1851,19 +1851,19 @@
    "form": "subsidy",
    "title": "香川県 情報処理関連企業や本社機能などの立地への助成",
    "industries": "情報処理、ソフトウェア、クリエイティブ、コールセンター、本社機能の事務所、研究所など",
-   "summary": "事務所の賃借料の50%（3年か5年）などを助成。上限5億円。",
+   "summary": "情報処理、ソフトウェア、クリエイティブなどの事業所に、事務所の賃借料の50%（年2,000万円まで）と投下固定資産額の15%（10億円を超える部分は10%）などを助成。上限5億円。新規雇用は5人以上（コールセンターと事務処理センターは10人以上）が条件。本社機能の事務所や研究所も対象。",
    "min_investment_yen": null,
-   "min_new_jobs": null,
+   "min_new_jobs": 5,
    "rate": "賃借料の50%など",
    "max_amount_yen": 500000000,
-   "apply_timing": "",
+   "apply_timing": "着手や契約の30日前までに指定申請",
    "valid_until": null,
    "contact": "香川県 企業立地推進課 087-832-3354",
-   "source_url": "https://yuchi-100plan.pref.kagawa.lg.jp/plan/pillar4/",
+   "source_url": "https://www.pref.kagawa.lg.jp/documents/15891/ichiran20260202.pdf",
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "投資額、雇用数、申請の時期を案内の PDF で確かめる。"
+   "needs_check": "本社機能の事務所の率と雇用の条件、指定申請の時期（2023年の規則による）が今も同じかを県へ確かめる。"
   },
   {
    "key": "biz-37-kojo",
@@ -2460,14 +2460,14 @@
    "min_new_jobs": 5,
    "rate": "新設8%、増設6%",
    "max_amount_yen": 150000000,
-   "apply_timing": "",
+   "apply_timing": "工事着工の60日前から30日後までに指定申請",
    "valid_until": null,
    "contact": "帯広市 経済企画課 0155-65-4163",
-   "source_url": "https://www.city.obihiro.hokkaido.jp/sangyo/kigyoshien/sangyo/1005546.html",
+   "source_url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/798/r8tebiki.pdf",
    "source_updated_on": "2026-04-30",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "needs_check": ""
   },
   {
    "key": "biz-01207-danchi",
