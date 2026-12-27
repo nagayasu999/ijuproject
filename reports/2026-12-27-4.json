@@ -1,0 +1,2286 @@
+{
+ "changes": [
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-02362-00"
+   ],
+   "url": "http://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/akiya/2026-0518-1039-22.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-02362-01"
+   ],
+   "url": "http://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/akiya/2026-0519-1311-22.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-05203-01"
+   ],
+   "url": "https://www.city.yokote.lg.jp/syoukougyo/1004374/1004848.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-05203-03"
+   ],
+   "url": "https://www.city.yokote.lg.jp/syoukougyo/1001359/1004475.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-05203-04"
+   ],
+   "url": "https://www.city.yokote.lg.jp/syoukougyo/1001359/1004634.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-05210-00"
+   ],
+   "url": "https://www.city.yurihonjo.lg.jp/business/norin/c1417/8278"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-05210-02"
+   ],
+   "url": "https://www.city.yurihonjo.lg.jp/kurashi/life-event/c1084/12628"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-05210-03"
+   ],
+   "url": "https://www.city.yurihonjo.lg.jp/business/shoko/11267"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-06213-00"
+   ],
+   "url": "http://www.city.nanyo.yamagata.jp/zyutaku/6451"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-14361-00"
+   ],
+   "url": "https://www.town.nakai.kanagawa.jp/soshiki/kikakukaseisakuhan/sumai/1/1/404.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-38402-00"
+   ],
+   "url": "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/1813.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-40448-00"
+   ],
+   "url": "https://vill.toho-info.com/10000/10600/10603/post-744.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-45208-02"
+   ],
+   "url": "https://www.city.saito.lg.jp/kurashi/hojokin/3_24"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-46204-00"
+   ],
+   "url": "https://www.city.makurazaki.lg.jp/site/ijyu/8231.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-46215-05"
+   ],
+   "url": "https://www.city.satsumasendai.lg.jp/gyoseijoho/hojokin/1/10964.html"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "nagano-listed-20452-56"
+   ],
+   "url": "https://www.vill.chikuhoku.lg.jp/docs/404.html"
+  }
+ ],
+ "date": "2026-12-27",
+ "first_run": false,
+ "new_links": [
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "家庭用ガスエンジンコジェネレーション機器補助金制度",
+   "url": "https://www.city.sapporo.jp/s076/204955.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "エネルギー源転換補助金制度",
+   "url": "https://www.city.sapporo.jp/s076/180654.html"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "函館市補助金評価委員会",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2025070800075/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "【募集終了】令和8年度「函館市特産品開発支援事業補助金」の募集について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2026012600012/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "函館市企業立地の促進に関する条例に基づく助成制度を拡充しました",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2025040200065/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "【募集終了】令和7年度『函館市海外向け展示商談会等出展補助金』のご案内",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2025030500045/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "【募集終了】令和7年度「函館市EC活用支援事業補助金」の募集について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2025032400022/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "【募集終了】令和7年度「函館市特産品開発支援事業補助金」の募集について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2025010600017/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "令和5(2023)年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2024082900117/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "【募集終了】函館市海外向け展示商談会等出展補助金のご案内",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2024030600090/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "【終了しました】令和6年度「函館市特産品開発支援事業補助金」の募集について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2024020700175/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "函館市農業法人参入支援事業費補助金",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2023062900031/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "令和4(2022)年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2023090400206/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "補助金の見直しについて",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2014060900024/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "令和3(2021)年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2022090600074/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "令和2(2020)年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2021090800064/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "平成29年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2018082300015/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2015091600013/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "平成30(2018)年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2019082900038/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "平成28年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2017070300013/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "令和元(2019)年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2020090700046/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "平成27年度に終期を迎えた補助金の見直し状況および新たなチェックシートの公表について",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2016092600033/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "補助金のあり方検討委員会",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2014022800720/"
+  },
+  {
+   "code": "01202",
+   "name": "北海道函館市",
+   "text": "補助金のあり方に関するガイドライン",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2014022800737/"
+  },
+  {
+   "code": "01203",
+   "name": "北海道小樽市",
+   "text": "小樽市移住・定住促進住宅取得費等補助金",
+   "url": "https://www.city.otaru.lg.jp/docs/2021030400033/"
+  },
+  {
+   "code": "01203",
+   "name": "北海道小樽市",
+   "text": "移住・定住促進住宅取得費等補助金チラシ[PDF:1.46MB]",
+   "url": "https://www.city.otaru.lg.jp/docs/2021030400033/file_contents/R8chirasi.pdf"
+  },
+  {
+   "code": "01203",
+   "name": "北海道小樽市",
+   "text": "小樽市住宅エコリフォーム助成事業資格登録者一覧[PDF:192KB]",
+   "url": "https://www.city.otaru.lg.jp/docs/2021030400033/file_contents/ecoreform_meibo_R7-10-24.pdf"
+  },
+  {
+   "code": "01204",
+   "name": "北海道旭川市",
+   "text": "補助金チラシ(令和8年5月1日~)(PDF形式 1,090キロバイト)",
+   "url": "https://www.city.asahikawa.hokkaido.jp/500/542/54501/545/d083685_d/fil/kikaihojo_chirashi2.pdf"
+  },
+  {
+   "code": "01204",
+   "name": "北海道旭川市",
+   "text": "申請の手引き(包装資材等転換支援補助金) (PDF形式 6,101キロバイト)",
+   "url": "https://www.city.asahikawa.hokkaido.jp/500/542/54501/545/d084416_d/fil/tebiki.pdf"
+  },
+  {
+   "code": "01205",
+   "name": "北海道室蘭市",
+   "text": "各種支援制度",
+   "url": "https://www.city.muroran.lg.jp/life/?category=106"
+  },
+  {
+   "code": "01205",
+   "name": "北海道室蘭市",
+   "text": "簡易申請フォーム(生ごみ処理機等購入助成金の申し込み)",
+   "url": "https://www.harp.lg.jp/SksJuminWeb/EntryForm?id=CkTSFsTD"
+  },
+  {
+   "code": "01206",
+   "name": "北海道釧路市",
+   "text": "くしろお試しワーキングホリデー(冬季)",
+   "url": "https://cool946.com/2026/03/17/post-67194/"
+  },
+  {
+   "code": "01207",
+   "name": "北海道帯広市",
+   "text": "両立支援等助成金 厚生労働省HP(外部リンク)新しいウィンドウで開きます",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/shokuba_kosodate/ryouritsu01/index.html"
+  },
+  {
+   "code": "01207",
+   "name": "北海道帯広市",
+   "text": "両立支援等助成金 リーフレット(外部リンク)新しいウィンドウで開きます",
+   "url": "https://www.mhlw.go.jp/content/001082093.pdf"
+  },
+  {
+   "code": "01207",
+   "name": "北海道帯広市",
+   "text": "子育て応援事業所促進奨励金",
+   "url": "https://www.city.obihiro.hokkaido.jp/kyoiku/kosodate/jigyosho/1004653.html"
+  },
+  {
+   "code": "01207",
+   "name": "北海道帯広市",
+   "text": "雇用調整助成金チラシ (PDF 320.8 KB)新しいウィンドウで開きます",
+   "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/023/890/koyocyosei.pdf"
+  },
+  {
+   "code": "01213",
+   "name": "北海道苫小牧市",
+   "text": "各種支援制度",
+   "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/shogyo/shienseido/"
+  },
+  {
+   "code": "01213",
+   "name": "北海道苫小牧市",
+   "text": "苫小牧市ICT・インバウンド環境整備補助金について",
+   "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/shogyo/shienseido/ictinbound.html"
+  },
+  {
+   "code": "01213",
+   "name": "北海道苫小牧市",
+   "text": "苫小牧市店舗改装費補助金について(通例)",
+   "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/shogyo/shienseido/tenpokaisou.html"
+  },
+  {
+   "code": "01213",
+   "name": "北海道苫小牧市",
+   "text": "各種支援制度",
+   "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/shogyo/shienseido/shienseido.html"
+  },
+  {
+   "code": "01214",
+   "name": "北海道稚内市",
+   "text": "木造住宅の耐震改修補助について",
+   "url": "https://www.city.wakkanai.hokkaido.jp/sangyo/toshikeikaku/kenchikubutsu/taisinkaisyuhozyo.html"
+  },
+  {
+   "code": "01214",
+   "name": "北海道稚内市",
+   "text": "木造住宅の耐震診断補助について",
+   "url": "https://www.city.wakkanai.hokkaido.jp/sangyo/toshikeikaku/kenchikubutsu/mokuzouzyutaku_taisinhozyo.html"
+  },
+  {
+   "code": "01216",
+   "name": "北海道芦別市",
+   "text": "企業振興事業補助金リーフレット (PDF 420KB)",
+   "url": "https://www.city.ashibetsu.hokkaido.jp/fs/3/3/9/2/7/9/_/_______________.pdf"
+  },
+  {
+   "code": "01216",
+   "name": "北海道芦別市",
+   "text": "芦別市移住支援金ガイドブック (PDF 1.26MB)",
+   "url": "https://www.city.ashibetsu.hokkaido.jp/fs/1/3/1/1/3/3/_/_______________R4.5.1___.pdf"
+  },
+  {
+   "code": "01216",
+   "name": "北海道芦別市",
+   "text": "芦別市移住支援金交付規則 (PDF 1.09MB)",
+   "url": "https://www.city.ashibetsu.hokkaido.jp/fs/2/6/0/2/1/1/_/____________.pdf"
+  },
+  {
+   "code": "01219",
+   "name": "北海道紋別市",
+   "text": "就職フェア等出展助成金リーフレット [PDF|528.2KB]",
+   "url": "https://mombetsu.jp/assets/images/content/content_20240404_113611.pdf"
+  },
+  {
+   "code": "01221",
+   "name": "北海道名寄市",
+   "text": "母子・父子・寡婦福祉資金貸付制度詳細 (PDF:124KB)",
+   "url": "http://www.city.nayoro.lg.jp/section/kodomo/vdh2d100000047zc-att/prkeql0000042x9w.pdf"
+  },
+  {
+   "code": "01222",
+   "name": "北海道三笠市",
+   "text": "広報みかさ記事「子どもの医療費助成事業」(2ページ目上段)",
+   "url": "https://www.city.mikasa.hokkaido.jp/hotnews/files/00012800/00012850/20230403113104.pdf"
+  },
+  {
+   "code": "01222",
+   "name": "北海道三笠市",
+   "text": "子ども医療費助成事業",
+   "url": "https://www.city.mikasa.hokkaido.jp/hotnews/files/00010700/00010785/20210706130917.pdf"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "初回産科受診費用助成事業について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/2136.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "妊婦等支援給付金事業について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/19507.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "新生児聴覚検査費用助成事業について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/2151.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "産婦健康診査費用助成について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/2135.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "1か月児健康診査費用助成について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/19457.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "多胎妊娠の妊婦健康診査費助成事業について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/24418.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "幼児教育・保育の無償化について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/2049.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "軽度・中等度の難聴のお子さんへ補聴器の購入費用を助成します",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/24341.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "妊婦健康診査費用の助成(妊婦健康診査受診票の交付)について",
+   "url": "https://www.city.takikawa.lg.jp/site/kosodate/2148.html"
+  },
+  {
+   "code": "01225",
+   "name": "北海道滝川市",
+   "text": "会計年度任用職員(児童厚生員・児童厚生補助員)を募集しています",
+   "url": "https://www.city.takikawa.lg.jp/page/23815.html"
+  },
+  {
+   "code": "01228",
+   "name": "北海道深川市",
+   "text": "福祉除雪助成金代理受領申出書 (DOCX:16.5KB)",
+   "url": "https://www.city.fukagawa.lg.jp/cms/section/shakaifu/ik75k40000007f0g-att/u4rdqr00000009nz.docx"
+  },
+  {
+   "code": "01228",
+   "name": "北海道深川市",
+   "text": "福祉除雪助成金代理受領委任状 (DOCX:16.6KB)",
+   "url": "https://www.city.fukagawa.lg.jp/cms/section/shakaifu/ik75k40000007f0g-att/u4rdqr00000009of.docx"
+  },
+  {
+   "code": "01228",
+   "name": "北海道深川市",
+   "text": "障がい/各種手当・助成",
+   "url": "https://www.city.fukagawa.lg.jp/cms/ik75k40000008850.html"
+  },
+  {
+   "code": "01229",
+   "name": "北海道富良野市",
+   "text": "西会津町「定住促進住宅」",
+   "url": "https://www.town.nishiaizu.fukushima.jp/soshiki/8/18945.html"
+  },
+  {
+   "code": "01229",
+   "name": "北海道富良野市",
+   "text": "西会津町「空き家バンク」",
+   "url": "https://www.town.nishiaizu.fukushima.jp/site/iju/5211.html"
+  },
+  {
+   "code": "01229",
+   "name": "北海道富良野市",
+   "text": "西会津町お試し移住「Otame」",
+   "url": "https://lifewithnishiaizu.wixsite.com/otame-2412/"
+  },
+  {
+   "code": "01231",
+   "name": "北海道恵庭市",
+   "text": "恵庭市移住支援金チラシ (PDFファイル: 690.4KB)",
+   "url": "https://www.city.eniwa.hokkaido.jp/material/files/group/87/R8C.pdf"
+  },
+  {
+   "code": "01231",
+   "name": "北海道恵庭市",
+   "text": "移住支援金特設ページ(法人向け)",
+   "url": "http://www.pref.hokkaido.lg.jp/kz/jzi/ui-turn/matching.htm"
+  },
+  {
+   "code": "01235",
+   "name": "北海道石狩市",
+   "text": "妊産婦さんの健康診査等にかかる通院交通費等助成 (PDF 306.0 KB)新しいウィンドウで開きます",
+   "url": "https://www.city.ishikari.hokkaido.jp/_res/projects/default_project/_page_/001/003/190/1003190_004.pdf"
+  },
+  {
+   "code": "01235",
+   "name": "北海道石狩市",
+   "text": "子ども医療費助成",
+   "url": "https://www.city.ishikari.hokkaido.jp/kosodate-kyoiku/ninshin/1006232.html"
+  },
+  {
+   "code": "01236",
+   "name": "北海道北斗市",
+   "text": "移住支援金(北斗市UIJターン新規就業支援事業)",
+   "url": "https://www.city.hokuto.hokkaido.jp/docs/6017.html"
+  },
+  {
+   "code": "01236",
+   "name": "北海道北斗市",
+   "text": "北斗市UIJターン奨学金償還支援事業補助金【北斗市独自制度】",
+   "url": "https://www.city.hokuto.hokkaido.jp/docs/9084.html"
+  },
+  {
+   "code": "01236",
+   "name": "北海道北斗市",
+   "text": "地方就職学生支援事業補助金~東京圏の学生を支援~",
+   "url": "https://www.city.hokuto.hokkaido.jp/docs/17590.html"
+  },
+  {
+   "code": "01236",
+   "name": "北海道北斗市",
+   "text": "北斗市空き家バンク利活用事業補助金【北斗市独自制度】",
+   "url": "https://www.city.hokuto.hokkaido.jp/docs/2105.html"
+  },
+  {
+   "code": "01236",
+   "name": "北海道北斗市",
+   "text": "「北斗市介護人材・障がい福祉人材就労奨励金」",
+   "url": "https://www.city.hokuto.hokkaido.jp/docs/16566.html"
+  },
+  {
+   "code": "01236",
+   "name": "北海道北斗市",
+   "text": "「北斗市就職活動交通費等助成事業補助金」",
+   "url": "https://www.city.hokuto.hokkaido.jp/docs/14161.html"
+  },
+  {
+   "code": "01304",
+   "name": "北海道新篠津村",
+   "text": "補助金対象・対象外工事一覧≪PDF≫",
+   "url": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00003500/00003545/20260407100818.pdf"
+  },
+  {
+   "code": "01333",
+   "name": "北海道知内町",
+   "text": "住宅リフォーム・庭木伐採等・組積造撤去等の補助",
+   "url": "https://www.town.yugawara.kanagawa.jp/soshiki/17/14319.html"
+  },
+  {
+   "code": "01333",
+   "name": "北海道知内町",
+   "text": "小児医療費助成",
+   "url": "https://www.town.yugawara.kanagawa.jp/soshiki/22/1014.html"
+  },
+  {
+   "code": "01333",
+   "name": "北海道知内町",
+   "text": "子ども医療費の助成",
+   "url": "https://www.city.kariya.lg.jp/kosodatenavi/1014911/1014915/1017168.html"
+  },
+  {
+   "code": "01333",
+   "name": "北海道知内町",
+   "text": "刈谷市多胎児養育費支援金",
+   "url": "https://www.city.kariya.lg.jp/kosodatenavi/1014910/1011901/1016642/1016652.html"
+  },
+  {
+   "code": "01333",
+   "name": "北海道知内町",
+   "text": "刈谷市「定住促進冊子『myKARIYA』」",
+   "url": "https://www.city.kariya.lg.jp/shisei/koho/1007387/1006520.html"
+  },
+  {
+   "code": "01334",
+   "name": "北海道木古内町",
+   "text": "国税庁ホームページ No2202 国庫補助金等を受け取ったとき",
+   "url": "http://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2202.htm"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町移住支援金(UIJターン新規就業支援事業)",
+   "url": "https://www.town.shikabe.lg.jp/soshiki/kikaku_shinko/gyomu/1/2183.html"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町空き家改修支援補助金",
+   "url": "https://www.town.shikabe.lg.jp/soshiki/kikaku_shinko/gyomu/1/2587.html"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町地方就職支援金(UIJターン新規就業支援事業)",
+   "url": "https://www.town.shikabe.lg.jp/soshiki/kikaku_shinko/gyomu/1/2819.html"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町マイホーム取得促進事業補助金",
+   "url": "https://www.town.shikabe.lg.jp/soshiki/kikaku_shinko/gyomu/1/2993.html"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町空き家家財道具等おかたづけ事業補助金",
+   "url": "https://www.town.shikabe.lg.jp/soshiki/kikaku_shinko/gyomu/1/2995.html"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町移住促進民間賃貸共同住宅家賃補助金",
+   "url": "https://www.town.shikabe.lg.jp/soshiki/kikaku_shinko/gyomu/1/3386.html"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "国税庁ホームページ No.2202 国庫補助金等を受け取ったとき",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2202.htm"
+  },
+  {
+   "code": "01343",
+   "name": "北海道鹿部町",
+   "text": "鹿部町空き家改修支援補助金チラシ (PDFファイル: 156.3KB)",
+   "url": "https://www.town.shikabe.lg.jp/material/files/group/4/R80323akiyakaishuchirashi.pdf"
+  },
+  {
+   "code": "01345",
+   "name": "北海道森町",
+   "text": "入学卒業祝い金",
+   "url": "https://www.town.hokkaido-mori.lg.jp/soshiki/hokenfukushi/kosodate_shien/3843.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "ひとり親家庭等医療費助成制度",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/jyuumin/hitorioya-ver1.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "重度心身障がい者医療費助成制度",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/jyuumin/jyuudo-ver1.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "医療費助成制度におけるマイナンバーを利用した情報連携について",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/jyuumin/iryojosei-johorenkei.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "不妊治療費等助成事業",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/hoken/infertilitytreatment01.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "子ども医療費助成制度",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/jyuumin/kodomo.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "入浴料助成事業",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/hoken/content0009.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "福祉タクシー助成事業",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/hoken/content0006-2022.html"
+  },
+  {
+   "code": "01346",
+   "name": "北海道八雲町",
+   "text": "高齢者等除雪費助成事業",
+   "url": "https://www.town.yakumo.lg.jp/soshiki/hoken/content0013.html"
+  },
+  {
+   "code": "01362",
+   "name": "北海道上ノ国町",
+   "text": "空き家等除却補助事業パンフレット",
+   "url": "https://www.town.kaminokuni.lg.jp/hotnews/files/00003700/00003744/r08_chirashi_a3mihiraki_10.pdf"
+  },
+  {
+   "code": "01363",
+   "name": "北海道厚沢部町",
+   "text": "移住支援金対象法人になりませんか?",
+   "url": "https://www.town.assabu.lg.jp/page/9692.html"
+  },
+  {
+   "code": "01367",
+   "name": "北海道奥尻町",
+   "text": "奥尻町不妊治療費等助成制度のご案内",
+   "url": "https://www.town.okushiri.lg.jp/hotnews/files/00008100/00008195/20261015102351.pdf"
+  },
+  {
+   "code": "01371",
+   "name": "北海道せたな町",
+   "text": "三重県伝統 【三重県東員町への移住】まちの魅力や暮らしを解説 三重県東員町は、「都会の便利さ」と「田舎の自然」をバランス良く兼ね備えた町です。四季の移り変わりや伝統行事を楽しめます。さらに、子育て支援制度を活... 続きを読む",
+   "url": "https://iju-chizu.com/introduce/toin/"
+  },
+  {
+   "code": "01371",
+   "name": "北海道せたな町",
+   "text": "四国山 【香川県まんのう町への移住】まちの魅力や暮らしを解説 まんのう町の魅力は、自然が豊かで特産物が豊富なこと、そして子育てがしやすい点です。また、町の魅力・活力アップのため、補助・応援金制度も充実していま... 続きを読む",
+   "url": "https://iju-chizu.com/introduce/manno/"
+  },
+  {
+   "code": "01371",
+   "name": "北海道せたな町",
+   "text": "和歌山県川 【和歌山県御坊市への移住】まちの魅力や暮らしを解説 御坊市の魅力は、自然が豊かで特産物が豊富なこと、そして子育てがしやすい点です。また、町の魅力・活力アップのため、補助・応援金制度も充実しています。... 続きを読む",
+   "url": "https://iju-chizu.com/introduce/gobo/"
+  },
+  {
+   "code": "01391",
+   "name": "北海道島牧村",
+   "text": "子ども・子育て支援金リーフレット",
+   "url": "https://www.vill.shimamaki.lg.jp/common/img/content/content_20251023_144843.pdf"
+  },
+  {
+   "code": "01402",
+   "name": "北海道岩内町",
+   "text": "「お試し移住体験事業」",
+   "url": "https://iwanai-iju.jp/topics/2026/04/976/"
+  },
+  {
+   "code": "01405",
+   "name": "北海道積丹町",
+   "text": "仕事:特性を活かした「起業」という選択肢なら、補助金も受け取れる",
+   "url": "https://ijyu.enmusubis.jp/tanabe-iju/"
+  },
+  {
+   "code": "01405",
+   "name": "北海道積丹町",
+   "text": ">>「田辺市移住者起業補助金」の詳細はこちら",
+   "url": "https://www.city.tanabe.lg.jp/soshiki/kikaku/2/4/6_1/198.html"
+  },
+  {
+   "code": "01405",
+   "name": "北海道積丹町",
+   "text": ">>「田辺市移住推進空き家活用事業補助金」の詳細はこちら",
+   "url": "https://www.city.tanabe.lg.jp/soshiki/kikaku/2/4/6_1/196.html"
+  },
+  {
+   "code": "01405",
+   "name": "北海道積丹町",
+   "text": ">>「田辺市移住支援金」の詳細はこちら",
+   "url": "https://www.city.tanabe.lg.jp/soshiki/kikaku/2/4/6_1/197.html"
+  },
+  {
+   "code": "01406",
+   "name": "北海道古平町",
+   "text": "古平町不妊治療費助成事業のチラシはこちら",
+   "url": "https://www.town.furubira.lg.jp/common/img/content/cassette_20_pdf01_20250115_135112.pdf"
+  },
+  {
+   "code": "01406",
+   "name": "北海道古平町",
+   "text": "不妊治療費等助成事業",
+   "url": "http://www.town.furubira.lg.jp/rearing/detail.php?id=169"
+  },
+  {
+   "code": "01406",
+   "name": "北海道古平町",
+   "text": "不育症治療費助成事業",
+   "url": "http://www.town.furubira.lg.jp/rearing/detail.php?id=337"
+  },
+  {
+   "code": "01407",
+   "name": "北海道仁木町",
+   "text": "令和8年度 高齢者肺炎球菌ワクチン接種助成のお知らせ (PDF:173KB)",
+   "url": "https://www.town.niki.hokkaido.jp/section/hokenka/ucpof700000004qk-att/btsphm0000004zrc.pdf"
+  },
+  {
+   "code": "01408",
+   "name": "北海道余市町",
+   "text": "余市町子育て応援金(出産祝い金)のお知らせPDFファイル(119KB)このリンクは別ウィンドウで開きます",
+   "url": "https://www.town.yoichi.hokkaido.jp/kurashi/kurashinojouhou/ninnsin-syussan-kosodate/files/syussaniwaikinR8.pdf"
+  },
+  {
+   "code": "01424",
+   "name": "北海道奈井江町",
+   "text": "町有地売却・譲渡のご案内(定住促進対策事業)",
+   "url": "https://www.town.naie.hokkaido.jp/kurashi/sumai/choyuchi_baikyaku/"
+  },
+  {
+   "code": "01429",
+   "name": "北海道栗山町",
+   "text": "栗山町若者移住促進助成制度",
+   "url": "https://www.town.kuriyama.hokkaido.jp/soshiki/46/10007.html"
+  },
+  {
+   "code": "01429",
+   "name": "北海道栗山町",
+   "text": "栗山町空き家バンク公式ウェブサイト",
+   "url": "http://www.kuriyama-iju.com/akiya/"
+  },
+  {
+   "code": "01429",
+   "name": "北海道栗山町",
+   "text": "UIターン等奨学金返済金助成事業",
+   "url": "https://www.town.kuriyama.hokkaido.jp/soshiki/46/810.html"
+  },
+  {
+   "code": "01434",
+   "name": "北海道秩父別町",
+   "text": "秩父別町事業者照明器具LED化補助金について",
+   "url": "https://www.town.chippubetsu.hokkaido.jp/news/detail.html?news=322"
+  },
+  {
+   "code": "01436",
+   "name": "北海道雨竜町",
+   "text": "北海道UIJターン新規就業支援事業移住支援金特設ページ",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/ui-turn/H31wakuwaku-iju-page.html"
+  },
+  {
+   "code": "01436",
+   "name": "北海道雨竜町",
+   "text": "移住支援金特設ページ(法人向け)北海道【UIJターン新規就業支援事業】",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/ui-turn/matching.html"
+  },
+  {
+   "code": "01436",
+   "name": "北海道雨竜町",
+   "text": "空地・空き家バンク(建物ページ) (2026年6月18日更新)",
+   "url": "https://www.town.uryu.hokkaido.jp/docs/akiya.html"
+  },
+  {
+   "code": "01436",
+   "name": "北海道雨竜町",
+   "text": "雨竜町空地・空き家バンク (2022年7月12日更新)",
+   "url": "https://www.town.uryu.hokkaido.jp/docs/akiya-bank.html"
+  },
+  {
+   "code": "01436",
+   "name": "北海道雨竜町",
+   "text": "空地・空き家バンク(空地ページ) (2022年7月12日更新)",
+   "url": "https://www.town.uryu.hokkaido.jp/docs/akichi.html"
+  },
+  {
+   "code": "01437",
+   "name": "北海道北竜町",
+   "text": "自治体支援制度検索 自治体支援制度検索",
+   "url": "https://www.iju-join.jp/support_search/index.html"
+  },
+  {
+   "code": "01438",
+   "name": "北海道沼田町",
+   "text": "PDFファイル 沼田町不妊治療助成事業 (PDF 146KB)",
+   "url": "https://www.town.numata.hokkaido.jp/section/hoken/h0opp20000002wax-att/t7ks5q000000031i.pdf"
+  },
+  {
+   "code": "01454",
+   "name": "北海道当麻町",
+   "text": "リーフレット(建売住宅の補助対象になる申請パターン)",
+   "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/user-data/kensui/pdf/03_mokuzaihojo_leaflet_pattern_R7.10.1_0.pdf"
+  },
+  {
+   "code": "01455",
+   "name": "北海道比布町",
+   "text": "PDFファイル 高校生医療費助成について (PDF:231KB)",
+   "url": "https://www.town.pippu.hokkaido.jp/cms/section/fukushi/i9kb6d0000001z1e-att/i9kb6d0000001zbd.pdf"
+  },
+  {
+   "code": "01455",
+   "name": "北海道比布町",
+   "text": "移住世帯民間賃貸住宅家賃補助金交付事業はこちら",
+   "url": "https://www.town.pippu.hokkaido.jp/cms/section/soumu/elhgch0000004yap.html"
+  },
+  {
+   "code": "01459",
+   "name": "北海道美瑛町",
+   "text": "令和4年7月1日より、UIJターン新規就業支援金の本申請受付を停止します",
+   "url": "https://www.town.biei.hokkaido.jp/move/work/"
+  },
+  {
+   "code": "01459",
+   "name": "北海道美瑛町",
+   "text": "移住定住促進協議会過年度活動報告",
+   "url": "https://town.biei.hokkaido.jp/move/news/r3kyougikai.html"
+  },
+  {
+   "code": "01459",
+   "name": "北海道美瑛町",
+   "text": "民間賃貸住宅家賃助成の対象物件更新しました",
+   "url": "https://town.biei.hokkaido.jp/move/house/yachinjyosei.html"
+  },
+  {
+   "code": "01459",
+   "name": "北海道美瑛町",
+   "text": "丘のまちびえい移住定住促進協議会 メンバー募集中!",
+   "url": "https://town.biei.hokkaido.jp/move/news/council.html"
+  },
+  {
+   "code": "01459",
+   "name": "北海道美瑛町",
+   "text": "美瑛町定住促進住宅の入居者募集について",
+   "url": "https://town.biei.hokkaido.jp/move/house/residentswanted/"
+  },
+  {
+   "code": "01459",
+   "name": "北海道美瑛町",
+   "text": "民間賃貸住宅家賃助成対象住宅の登録",
+   "url": "https://town.biei.hokkaido.jp/move/house/jutakushinnsei.html"
+  },
+  {
+   "code": "01463",
+   "name": "北海道占冠村",
+   "text": "新生児聴覚検査費助成事業について (PDF:105KB)",
+   "url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/jyumin/nmudtq0000039ltk-att/nmudtq0000039m6r.pdf"
+  },
+  {
+   "code": "01463",
+   "name": "北海道占冠村",
+   "text": "各種支援制度について",
+   "url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kikaku/nmudtq000002qtyx.html?cp=nmudtq0000001ytv&cs=c0"
+  },
+  {
+   "code": "01463",
+   "name": "北海道占冠村",
+   "text": "占冠村空き家バンク制度のお知らせ",
+   "url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kikaku/nmudtq000002psej.html?cp=nmudtq0000001ytv&cs=c0"
+  },
+  {
+   "code": "01463",
+   "name": "北海道占冠村",
+   "text": "空き家バンク登録状況",
+   "url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kikaku/banklist.html?cp=nmudtq0000001ytv&cs=c0"
+  },
+  {
+   "code": "01464",
+   "name": "北海道和寒町",
+   "text": "和寒町空き地・空き家バンク",
+   "url": "https://www.town.wassamu.hokkaido.jp/affairs/city-building/why-live-2-2-2/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "住宅新築・改修促進助成事業",
+   "url": "https://www.town.kembuchi.hokkaido.jp/kurashi/%e3%81%be%e3%81%a1%e3%81%a5%e3%81%8f%e3%82%8a/%e4%bd%8f%e3%81%be%e3%81%84%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%93%e3%81%a8/%e4%bd%8f%e5%ae%85%e6%96%b0%e7%af%89%e3%83%bb%e6%94%b9%e4%bf%ae%e4%bf%83%e9%80%b2%e5%8a%a9%e6%88%90%e4%ba%8b%e6%a5%ad/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "協働のまちづくり活動支援事業等補助金",
+   "url": "https://www.town.kembuchi.hokkaido.jp/kurashi/%e3%81%be%e3%81%a1%e3%81%a5%e3%81%8f%e3%82%8a/%e3%81%be%e3%81%a1%e3%81%a5%e3%81%8f%e3%82%8a/%e5%8d%94%e5%83%8d%e3%81%ae%e3%81%be%e3%81%a1%e3%81%a5%e3%81%8f%e3%82%8a%e6%b4%bb%e5%8b%95%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e7%ad%89%e8%a3%9c%e5%8a%a9%e9%87%91/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "既存住宅耐震改修補助金制度",
+   "url": "https://www.town.kembuchi.hokkaido.jp/kurashi/%e9%81%93%e8%b7%af%e3%83%bb%e5%9c%9f%e6%9c%a8%e3%83%bb%e5%bb%ba%e7%af%89/%e8%80%90%e9%9c%87%e6%94%b9%e4%bf%ae/%e6%97%a2%e5%ad%98%e4%bd%8f%e5%ae%85%e8%80%90%e9%9c%87%e6%94%b9%e4%bf%ae%e8%a3%9c%e5%8a%a9%e9%87%91%e5%88%b6%e5%ba%a6/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "剣淵町商店街空き店舗活用支援事業補助金",
+   "url": "https://www.town.kembuchi.hokkaido.jp/industry/%e5%95%86%e5%b7%a5%e6%a5%ad/shoukou_shien/%e5%89%a3%e6%b7%b5%e7%94%ba%e5%95%86%e5%ba%97%e8%a1%97%e7%a9%ba%e3%81%8d%e5%ba%97%e8%88%97%e6%b4%bb%e7%94%a8%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e8%a3%9c%e5%8a%a9%e9%87%91/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "中小企業等UIJターン者就業奨励金",
+   "url": "https://www.town.kembuchi.hokkaido.jp/industry/%e5%95%86%e5%b7%a5%e6%a5%ad/shoukou_shien/%e4%b8%ad%e5%b0%8f%e4%bc%81%e6%a5%ad%e7%ad%89%ef%bd%95%ef%bd%89%ef%bd%8a%e3%82%bf%e3%83%bc%e3%83%b3%e8%80%85%e5%b0%b1%e6%a5%ad%e5%a5%a8%e5%8a%b1%e9%87%91/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "起業化支援事業補助金",
+   "url": "https://www.town.kembuchi.hokkaido.jp/industry/%e5%95%86%e5%b7%a5%e6%a5%ad/shoukou_shien/%e8%b5%b7%e6%a5%ad%e5%8c%96%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e8%a3%9c%e5%8a%a9%e9%87%91/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "剣淵町新商品開発・販路開拓支援事業補助金",
+   "url": "https://www.town.kembuchi.hokkaido.jp/industry/%e5%95%86%e5%b7%a5%e6%a5%ad/shoukou_shien/%e5%89%a3%e6%b7%b5%e7%94%ba%e6%96%b0%e5%95%86%e5%93%81%e9%96%8b%e7%99%ba%e3%83%bb%e8%b2%a9%e8%b7%af%e9%96%8b%e6%8b%93%e6%94%af%e6%8f%b4%e4%ba%8b%e6%a5%ad%e8%a3%9c%e5%8a%a9%e9%87%91/"
+  },
+  {
+   "code": "01465",
+   "name": "北海道剣淵町",
+   "text": "剣淵町住宅新築・改修促進助成事業変更等届出書",
+   "url": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/b06c958ed20b1ca1b6e4fd09c589a579.rtf"
+  },
+  {
+   "code": "01471",
+   "name": "北海道中川町",
+   "text": "移住支援金対象法人登録マニュアル (PDF:2.01MB)",
+   "url": "https://www.town.nakagawa.hokkaido.jp/section/chiikisinko/b02d3l0000000qu4-att/uij_turn07.pdf"
+  },
+  {
+   "code": "01482",
+   "name": "北海道小平町",
+   "text": "小平町出産・子育て応援給付金について",
+   "url": "http://www.town.obira.hokkaido.jp/hotnews/detail/00003633.html"
+  },
+  {
+   "code": "01482",
+   "name": "北海道小平町",
+   "text": "保健師・看護師・准看護師 修学資金・就業資金の貸付制度について",
+   "url": "http://www.town.obira.hokkaido.jp/hotnews/detail/00003190.html"
+  },
+  {
+   "code": "01483",
+   "name": "北海道苫前町",
+   "text": "定住促進空家活用助成制度について",
+   "url": "http://www.town.tomamae.lg.jp/section/kensetsu/oa5p850000002zzu.html"
+  },
+  {
+   "code": "01483",
+   "name": "北海道苫前町",
+   "text": "苫前町省エネ設備等導入促進補助金について",
+   "url": "http://www.town.tomamae.lg.jp/section/kensetsu/sho-ene_hojo.html"
+  },
+  {
+   "code": "01483",
+   "name": "北海道苫前町",
+   "text": "苫前町空き家バンクについて",
+   "url": "http://www.town.tomamae.lg.jp/section/kensetsu/o9flkl000000446b.html"
+  },
+  {
+   "code": "01483",
+   "name": "北海道苫前町",
+   "text": "水洗便所改造等補助金制度",
+   "url": "http://www.town.tomamae.lg.jp/section/kensetsu/lg6iib0000000qhg.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "移住支援金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shisaku-keikaku/ijuteiju/ijushienkin.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "好きです東松島おかえり事業助成金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shisaku-keikaku/ijuteiju/sukidesu.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "空き家バンク",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/sumiyoimachini/sumai/akiya/akiyabanktoha.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "定住化促進事業補助金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shisaku-keikaku/ijuteiju/teijukasokushinjigyo.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "結婚新生活支援事業補助金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/kekkonshien/kakusyuhojo-josei/kekkonshinseikatsu.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "お試し移住補助金|移住マッチングサービス ピタマチ",
+   "url": "https://pitamachi.com/municipality/topics/865"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "東松島市創業支援補助金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/jigyosya/keizai-sangyo/sogyoshien/hojokin.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "宮城県就農準備資金・経営開始資金補助金|宮城県公式HP",
+   "url": "https://www.pref.miyagi.jp/soshiki/nosin/shinkisyunou.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "東松島市奨学金返還支援助成金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/sumiyoimachini/shigoto-koyo-kyujin/kinrosyashien/syogakukin.html"
+  },
+  {
+   "code": "01487",
+   "name": "北海道天塩町",
+   "text": "空き家バンク事業補助金|東松島市公式HP",
+   "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/sumiyoimachini/sumai/akiya/akiya_hojyo.html"
+  },
+  {
+   "code": "01512",
+   "name": "北海道浜頓別町",
+   "text": "月形町「空き家バンク」",
+   "url": "https://tsukigata-t01430.akiya-athome.jp/"
+  },
+  {
+   "code": "01512",
+   "name": "北海道浜頓別町",
+   "text": "浪江町「空き地・空き家バンク」",
+   "url": "https://www.town.namie.fukushima.jp/life/13/17/48/"
+  },
+  {
+   "code": "01512",
+   "name": "北海道浜頓別町",
+   "text": "一般社団法人 まちづくりなみえ「お試し滞在支援」",
+   "url": "https://iju.mdnamie.jp/support/support-04/"
+  },
+  {
+   "code": "01512",
+   "name": "北海道浜頓別町",
+   "text": "ふくしま移住希望者支援交通費補助金",
+   "url": "https://www.pref.fukushima.lg.jp/sec/11025b/10000.html"
+  },
+  {
+   "code": "01512",
+   "name": "北海道浜頓別町",
+   "text": "福島県12市町村移住支援金",
+   "url": "https://iju.mdnamie.jp/support/support-01/"
+  },
+  {
+   "code": "01513",
+   "name": "北海道中頓別町",
+   "text": "助成について",
+   "url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7966/"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "高齢者生活支援交通費助成",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/chominka/a7cug60000000u59.html?cp=a7cug60000002qjx&cs=c04s2"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "豊富町空家等に係る補助制度を開始",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/chominka/lepd6s0000007ppc.html?cp=a7cug60000002qjx&cs=c04s3"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "空き家バンク",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/chominka/lepd6s0000005emu.html?cp=a7cug60000002qjx&cs=c04s3"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "豊富町住宅改修補助制度",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/kensetuka/a7cug600000018xi.html?cp=a7cug60000002qjx&cs=c04s3"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "高齢者生活支援交通費助成",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/chominka/a7cug60000000u59.html"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "母子及び父子並びに寡婦福祉資金等貸付金制度",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/chominka/a7cug60000000uef.html"
+  },
+  {
+   "code": "01516",
+   "name": "北海道豊富町",
+   "text": "重度肢体不自由者等交通費助成",
+   "url": "https://www.town.toyotomi.hokkaido.jp/section/chominka/a7cug60000000v39.html"
+  },
+  {
+   "code": "01520",
+   "name": "北海道幌延町",
+   "text": "幌延町空家等除却支援補助制度",
+   "url": "https://www.town.horonobe.lg.jp/www4/section/jumin/zyokyakusien.html"
+  },
+  {
+   "code": "01544",
+   "name": "北海道津別町",
+   "text": "医療助成",
+   "url": "https://www.town.tsubetsu.hokkaido.jp/soshiki/hokenfukushi/4/index.html"
+  },
+  {
+   "code": "01544",
+   "name": "北海道津別町",
+   "text": "ひとり親家庭等医療費助成制度",
+   "url": "https://www.town.tsubetsu.hokkaido.jp/soshiki/hokenfukushi/4/495.html"
+  },
+  {
+   "code": "01544",
+   "name": "北海道津別町",
+   "text": "重度心身障­がい者医療­費助成制度",
+   "url": "https://www.town.tsubetsu.hokkaido.jp/soshiki/hokenfukushi/4/494.html"
+  },
+  {
+   "code": "01544",
+   "name": "北海道津別町",
+   "text": "【国民健康保険の方対象】 簡易脳ドック・心血管ドック助成事業",
+   "url": "https://www.town.tsubetsu.hokkaido.jp/soshiki/hokenfukushi/4/512.html"
+  },
+  {
+   "code": "01544",
+   "name": "北海道津別町",
+   "text": "ひとり親家庭等・子ども医療費助成における適正受診のお願い",
+   "url": "https://www.town.tsubetsu.hokkaido.jp/soshiki/hokenfukushi/4/4051.html"
+  },
+  {
+   "code": "01545",
+   "name": "北海道斜里町",
+   "text": "障がい・ひとり親・子ども医療費助成",
+   "url": "https://www.town.shari.hokkaido.jp/hoken_fukushi_iryo/shogai_hitorioya_kodomoiryohijosei/index.html"
+  },
+  {
+   "code": "01549",
+   "name": "北海道訓子府町",
+   "text": "訓子府町特定不妊治療助成事業チラシ (PDF 235KB)",
+   "url": "https://www.town.kunneppu.hokkaido.jp/fs/1/9/3/1/7/4/_/tokuteihunin.pdf"
+  },
+  {
+   "code": "01552",
+   "name": "北海道佐呂間町",
+   "text": "移住が気になったら、まずは「お試し移住」体験!",
+   "url": "https://www.chisou.go.jp/iikamo/column/column31.html"
+  },
+  {
+   "code": "01552",
+   "name": "北海道佐呂間町",
+   "text": "東京圏の大学生のみなさんへ!地元やお気に入りの地域へ就職しませんか?-地方就職学生支援制度について解説-",
+   "url": "https://www.chisou.go.jp/iikamo/column/column29.html"
+  },
+  {
+   "code": "01552",
+   "name": "北海道佐呂間町",
+   "text": "いろいろあります!移住に関する支援制度",
+   "url": "https://www.chisou.go.jp/iikamo/column/column25.html"
+  },
+  {
+   "code": "01552",
+   "name": "北海道佐呂間町",
+   "text": "「奨学金の返還を肩代わりして、地方の未来を担う若者を応援する」制度(奨学金返還支援制度)を活用しよう",
+   "url": "https://www.chisou.go.jp/iikamo/column/column20.html"
+  },
+  {
+   "code": "01552",
+   "name": "北海道佐呂間町",
+   "text": "知らないと損する支援金制度",
+   "url": "https://www.chisou.go.jp/iikamo/column/column08.html"
+  },
+  {
+   "code": "01559",
+   "name": "北海道湧別町",
+   "text": ".cls-1{fill:#3f72af;stroke-width:0px;} 令和8年度湧別町空き家除却支援事業補助金のお知らせ PDF(392KB)",
+   "url": "https://www.town.yubetsu.lg.jp/common/img/content/content_20260316_160931.pdf"
+  },
+  {
+   "code": "01578",
+   "name": "北海道白老町",
+   "text": "白老町不育症治療助成事業のご案内",
+   "url": "https://www.town.shiraoi.hokkaido.jp/fs/3/4/1/6/1/_/1huikusyougoannai.pdf"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "住まいのゼロカーボン化推進補助金",
+   "url": "https://www.town.atsuma.lg.jp/page/1317.html"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "厚真町特定空家解体事業補助金",
+   "url": "https://www.town.atsuma.lg.jp/page/1237.html"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "空き家等利活用資金補助金・貸付金",
+   "url": "https://www.town.atsuma.lg.jp/page/1129.html"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "厚真町既存住宅耐震改修費補助金",
+   "url": "https://www.town.atsuma.lg.jp/page/1110.html"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "人気の補助メニューと国費の併用について",
+   "url": "https://www.town.atsuma.lg.jp/site/sisetu-hojokin/"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "住まいのゼロカーボン化推進補助金交付金要綱",
+   "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/4827.pdf"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "住まいのゼロカーボン化推進補助金(新築・購入)本文・別紙 新築・購入補助メニュー",
+   "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/4826.pdf"
+  },
+  {
+   "code": "01581",
+   "name": "北海道厚真町",
+   "text": "住まいのゼロカーボン化推進補助金(性能性向上リフォーム・省エネ再エネ設備導入)本文・別紙",
+   "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/4829.pdf"
+  },
+  {
+   "code": "01586",
+   "name": "北海道むかわ町",
+   "text": "西会津町「定住促進住宅」",
+   "url": "https://www.town.nishiaizu.fukushima.jp/soshiki/8/18945.html"
+  },
+  {
+   "code": "01586",
+   "name": "北海道むかわ町",
+   "text": "西会津町「空き家バンク」",
+   "url": "https://www.town.nishiaizu.fukushima.jp/site/iju/5211.html"
+  },
+  {
+   "code": "01586",
+   "name": "北海道むかわ町",
+   "text": "西会津町お試し移住「Otame」",
+   "url": "https://lifewithnishiaizu.wixsite.com/otame-2412/"
+  },
+  {
+   "code": "01604",
+   "name": "北海道新冠町",
+   "text": "合併処理浄化槽の補助制度",
+   "url": "https://www.niikappu.jp/kurashi/sekatsu/suido/gesui/gappe.html"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "生ごみ堆肥化容器・生ごみ処理機の購入助成金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/life/?content=54"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "介護職員等研修費用の助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/welfare/?content=500"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "町外で予防接種を希望される方の費用の助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/welfare/?content=413"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "高齢者肺炎球菌ワクチン(定期・任意予防接種)の助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/welfare/?content=415"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "中高生ピロリ菌検査等助成事業について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/welfare/?content=418"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "自動車の改造費補助",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/welfare/?content=396"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "自動車運転免許の取得費補助",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/welfare/?content=397"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町不妊治療費助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=3462"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "不育症治療費助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=344"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "乳幼児等医療費の助成",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=623"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "ひとり親家庭などの医療費の助成",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=618"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "風しんワクチン(任意予防接種)の助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=334"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "「英語検定」「漢字検定」「算数数学検定」の検定料の助成について",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=213"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町保育士資格取得支援事業補助金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/education/?content=2659"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町アトツギサポート事業補助金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=2655"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町中心市街地空き店舗活用補助金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=2605"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "中小事業者向け補助制度",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=1910"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町特産品PR支援補助金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=1387"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "特産品開発支援事業補助金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=40"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "地元フレッシャーズ応援奨励金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=3675"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町UIJターン新規就業者移住支援金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=1423"
+  },
+  {
+   "code": "01607",
+   "name": "北海道浦河町",
+   "text": "浦河町新規学卒者雇用促進助成金",
+   "url": "https://www.town.urakawa.hokkaido.jp/gyosei/business/?content=20"
+  },
+  {
+   "code": "01608",
+   "name": "北海道様似町",
+   "text": "子どもの予防接種の助成",
+   "url": "http://www.samani.jp/konnatoki/index.html"
+  },
+  {
+   "code": "01608",
+   "name": "北海道様似町",
+   "text": "子ども(0~18歳)の医療費無料化",
+   "url": "http://www.samani.jp/annai/index5.html"
+  },
+  {
+   "code": "01608",
+   "name": "北海道様似町",
+   "text": "高校生の奨学資金",
+   "url": "http://www.samani.jp/konnatoki/index6.html"
+  },
+  {
+   "code": "01610",
+   "name": "北海道新ひだか町",
+   "text": "空家バンク",
+   "url": "https://www.shinhidaka-hokkaido.jp/taizai_ijunavi/detail/00000230.html"
+  },
+  {
+   "code": "01610",
+   "name": "北海道新ひだか町",
+   "text": "まちなか居住補助金交付事業について",
+   "url": "https://www.shinhidaka-hokkaido.jp/hotnews/detail/00002867.html"
+  },
+  {
+   "code": "01610",
+   "name": "北海道新ひだか町",
+   "text": "住宅・建築物の省エネ化に関する補助制度について",
+   "url": "https://www.shinhidaka-hokkaido.jp/hotnews/detail/00006124.html"
+  },
+  {
+   "code": "01610",
+   "name": "北海道新ひだか町",
+   "text": "新ひだか町空家バンク",
+   "url": "https://www.shinhidaka-hokkaido.jp/hotnews/detail/00002816.html"
+  },
+  {
+   "code": "01631",
+   "name": "北海道音更町",
+   "text": "がん患者ウィッグ等購入費助成事業のご案内(上記リーフレットのリンク)",
+   "url": "https://www.town.otofuke.hokkaido.jp/files/00005900/00005956/20260225110106.pdf"
+  },
+  {
+   "code": "01631",
+   "name": "北海道音更町",
+   "text": "音更町短期移住体験住宅について",
+   "url": "https://www.town.otofuke.hokkaido.jp/kurashi/iju/taiken_juutaku.html"
+  },
+  {
+   "code": "01631",
+   "name": "北海道音更町",
+   "text": "短期移住体験住宅の詳細",
+   "url": "https://www.town.otofuke.hokkaido.jp/kurashi/iju/jutaku_syousai.html"
+  },
+  {
+   "code": "01633",
+   "name": "北海道上士幌町",
+   "text": "妊産婦健診費用助成のご案内.pdf",
+   "url": "https://www.kamishihoro.jp/dl.php?up_code=7984"
+  },
+  {
+   "code": "01633",
+   "name": "北海道上士幌町",
+   "text": "上士幌町一般不妊治療費助成事業のご案内.pdf",
+   "url": "https://www.kamishihoro.jp/dl.php?up_code=9341"
+  },
+  {
+   "code": "01635",
+   "name": "北海道新得町",
+   "text": "空地・空家バンク さかさまバンク",
+   "url": "https://www.town.shikaoi.lg.jp/ijyuu/akitiakiya/"
+  },
+  {
+   "code": "01636",
+   "name": "北海道清水町",
+   "text": "R5年度 清水町介護人材育成確保事業助成金交付事業 実績",
+   "url": "https://www.town.shimizu.hokkaido.jp/living/05/R%EF%BC%95%E5%B9%B4%E5%BA%A6%E3%80%80%E6%B8%85%E6%B0%B4%E7%94%BA%E4%BB%8B%E8%AD%B7%E4%BA%BA%E6%9D%90%E8%82%B2%E6%88%90%E7%A2%BA%E4%BF%9D%E4%BA%8B%E6%A5%AD%E5%8A%A9%E6%88%90%E9%87%91%E4%BA%A4%E4%BB%98%E4%BA%8B%E6%A5%AD%E3%80%80%E5%AE%9F%E7%B8%BE.pdf"
+  },
+  {
+   "code": "01636",
+   "name": "北海道清水町",
+   "text": "R6年度 清水町介護人材育成確保事業助成金交付事業 実績",
+   "url": "https://www.town.shimizu.hokkaido.jp/living/05/files/5a8a9ac570777171237afc31b55c304f.pdf"
+  },
+  {
+   "code": "01636",
+   "name": "北海道清水町",
+   "text": "R7年度 清水町介護人材育成確保事業助成金交付事業 実績",
+   "url": "https://www.town.shimizu.hokkaido.jp/living/05/R7%E4%BA%BA%E6%9D%90%E8%82%B2%E6%88%90.pdf"
+  },
+  {
+   "code": "01636",
+   "name": "北海道清水町",
+   "text": "清水町移住・定住促進住宅整備事業制度チラシ.pdf",
+   "url": "https://www.town.shimizu.hokkaido.jp/living/08/files/839e95191ac943aef48299d51d0e3f84_1.pdf"
+  },
+  {
+   "code": "01637",
+   "name": "北海道芽室町",
+   "text": "医療費助成",
+   "url": "https://www.memuro.net/administration/soshiki/kosodateshien/jyosei/index.html"
+  },
+  {
+   "code": "01637",
+   "name": "北海道芽室町",
+   "text": "親と子の医療費助成",
+   "url": "https://www.memuro.net/administration/soshiki/kosodateshien/jyosei/"
+  },
+  {
+   "code": "01637",
+   "name": "北海道芽室町",
+   "text": "子ども医療費助成について",
+   "url": "https://www.memuro.net/administration/soshiki/kosodateshien/jyosei/kodomoiryouhi.html"
+  },
+  {
+   "code": "01637",
+   "name": "北海道芽室町",
+   "text": "未熟児養育医療費助成について",
+   "url": "https://www.memuro.net/administration/soshiki/kosodateshien/jyosei/mizyukuziyouikuiryouhi.html"
+  },
+  {
+   "code": "01637",
+   "name": "北海道芽室町",
+   "text": "ひとり親家庭等医療費助成について",
+   "url": "https://www.memuro.net/administration/soshiki/kosodateshien/jyosei/hitorioyairyouhi.html"
+  },
+  {
+   "code": "01637",
+   "name": "北海道芽室町",
+   "text": "病児保育利用料助成制度について",
+   "url": "https://www.memuro.net/administration/soshiki/kosodateshien/boshi-fukushi/byoujihoikur-josei.html"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "中札内村移住体験住宅利用マニュアル",
+   "url": "https://www.vill.nakasatsunai.hokkaido.jp/output/contents/file/release/1722/19455/ijiumanyuarur8.30.pdf"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "移住体験住宅A",
+   "url": "https://www.vill.nakasatsunai.hokkaido.jp/kurashi/jyuutaku_takuchi/ijutaikenjutaku/2343/"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "移住体験住宅B",
+   "url": "https://www.vill.nakasatsunai.hokkaido.jp/kurashi/jyuutaku_takuchi/ijutaikenjutaku/2344/"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "【交付申請】定住促進住宅取得奨励金(こちらをクリック)",
+   "url": "https://www.harp.lg.jp/SdsShinsei/directCall.harp?target=shinsei&lgCd=016381&shinseiFmtNo=120000&shinseiEdaban=01"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "中札内村スタイル住宅建設奨励金に係る誓約書(国費重複)",
+   "url": "https://www.vill.nakasatsunai.hokkaido.jp/output/contents/file/release/211/30667/seiyaku.docx"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "【交付申請】中札内スタイル住宅建設奨励金(こちらをクリック)",
+   "url": "https://www.harp.lg.jp/SdsShinsei/directCall.harp?target=shinsei&lgCd=016381&shinseiFmtNo=130000&shinseiEdaban=04"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "【登録申請】空き地・空き家バンク(こちらをクリック)",
+   "url": "https://www.harp.lg.jp/SdsShinsei/directCall.harp?target=shinsei&lgCd=016381&shinseiFmtNo=110000&shinseiEdaban=01"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "【変更申請】空き地・空き家バンク(こちらをクリック)",
+   "url": "https://www.harp.lg.jp/SdsShinsei/directCall.harp?target=shinsei&lgCd=016381&shinseiFmtNo=110000&shinseiEdaban=02"
+  },
+  {
+   "code": "01638",
+   "name": "北海道中札内村",
+   "text": "【登録抹消申請】空き地・空き家バンク(こちらをクリック)",
+   "url": "https://www.harp.lg.jp/SdsShinsei/directCall.harp?target=shinsei&lgCd=016381&shinseiFmtNo=110000&shinseiEdaban=03"
+  },
+  {
+   "code": "01641",
+   "name": "北海道大樹町",
+   "text": "子ども医療費の助成",
+   "url": "https://www.city.kariya.lg.jp/kosodatenavi/1014911/1014915/1017168.html"
+  },
+  {
+   "code": "01641",
+   "name": "北海道大樹町",
+   "text": "刈谷市多胎児養育費支援金",
+   "url": "https://www.city.kariya.lg.jp/kosodatenavi/1014910/1011901/1016642/1016652.html"
+  },
+  {
+   "code": "01641",
+   "name": "北海道大樹町",
+   "text": "刈谷市「定住促進冊子『myKARIYA』」",
+   "url": "https://www.city.kariya.lg.jp/shisei/koho/1007387/1006520.html"
+  },
+  {
+   "code": "01641",
+   "name": "北海道大樹町",
+   "text": "月形町「空き家バンク」",
+   "url": "https://tsukigata-t01430.akiya-athome.jp/"
+  },
+  {
+   "code": "01642",
+   "name": "北海道広尾町",
+   "text": "【移住支援金(求職者向け)パンフレット】移住支援金のご案内(R8.4.1更新版) (PDF 524KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/0/8/7/1/1/_/R8ijushien.pdf"
+  },
+  {
+   "code": "01642",
+   "name": "北海道広尾町",
+   "text": "★移住支援金関係市町村担当窓口(R8.4.1) (PDF 223KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/2/7/2/0/0/_/%E2%98%85%E7%A7%BB%E4%BD%8F%E6%94%AF%E6%8F%B4%E9%87%91%E9%96%A2%E4%BF%82%E5%B8%82%E7%94%BA%E6%9D%91%E6%8B%85%E5%BD%93%E7%AA%93%E5%8F%A3(R8.4.1).pdf"
+  },
+  {
+   "code": "01642",
+   "name": "北海道広尾町",
+   "text": "★移住支援金関係市町村担当窓口(R8.4.1) (PDF 223KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/2/7/4/5/5/_/%E2%98%85%E7%A7%BB%E4%BD%8F%E6%94%AF%E6%8F%B4%E9%87%91%E9%96%A2%E4%BF%82%E5%B8%82%E7%94%BA%E6%9D%91%E6%8B%85%E5%BD%93%E7%AA%93%E5%8F%A3(R8.4.1).pdf"
+  },
+  {
+   "code": "01642",
+   "name": "北海道広尾町",
+   "text": "★移住支援金関係市町村担当窓口(R8.4.1) (PDF 223KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/2/7/4/5/9/_/%E2%98%85%E7%A7%BB%E4%BD%8F%E6%94%AF%E6%8F%B4%E9%87%91%E9%96%A2%E4%BF%82%E5%B8%82%E7%94%BA%E6%9D%91%E6%8B%85%E5%BD%93%E7%AA%93%E5%8F%A3(R8.4.1).pdf"
+  },
+  {
+   "code": "01642",
+   "name": "北海道広尾町",
+   "text": "移住支援金制度(UIJターン新規就業支援事業)",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/a0003/b0002/"
+  },
+  {
+   "code": "01642",
+   "name": "北海道広尾町",
+   "text": "補助金等の交付に係る内容の公表",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/a0006/b0007/"
+  },
+  {
+   "code": "01644",
+   "name": "北海道池田町",
+   "text": "【移住支援金(求職者向け)パンフレット】移住支援金のご案内(R8.4.1更新版) (PDF 524KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/0/8/7/1/1/_/R8ijushien.pdf"
+  },
+  {
+   "code": "01644",
+   "name": "北海道池田町",
+   "text": "★移住支援金関係市町村担当窓口(R8.4.1) (PDF 223KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/2/7/2/0/0/_/%E2%98%85%E7%A7%BB%E4%BD%8F%E6%94%AF%E6%8F%B4%E9%87%91%E9%96%A2%E4%BF%82%E5%B8%82%E7%94%BA%E6%9D%91%E6%8B%85%E5%BD%93%E7%AA%93%E5%8F%A3(R8.4.1).pdf"
+  },
+  {
+   "code": "01644",
+   "name": "北海道池田町",
+   "text": "★移住支援金関係市町村担当窓口(R8.4.1) (PDF 223KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/2/7/4/5/5/_/%E2%98%85%E7%A7%BB%E4%BD%8F%E6%94%AF%E6%8F%B4%E9%87%91%E9%96%A2%E4%BF%82%E5%B8%82%E7%94%BA%E6%9D%91%E6%8B%85%E5%BD%93%E7%AA%93%E5%8F%A3(R8.4.1).pdf"
+  },
+  {
+   "code": "01644",
+   "name": "北海道池田町",
+   "text": "★移住支援金関係市町村担当窓口(R8.4.1) (PDF 223KB)",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/2/7/4/5/9/_/%E2%98%85%E7%A7%BB%E4%BD%8F%E6%94%AF%E6%8F%B4%E9%87%91%E9%96%A2%E4%BF%82%E5%B8%82%E7%94%BA%E6%9D%91%E6%8B%85%E5%BD%93%E7%AA%93%E5%8F%A3(R8.4.1).pdf"
+  },
+  {
+   "code": "01644",
+   "name": "北海道池田町",
+   "text": "移住支援金制度(UIJターン新規就業支援事業)",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/a0003/b0002/"
+  },
+  {
+   "code": "01644",
+   "name": "北海道池田町",
+   "text": "補助金等の交付に係る内容の公表",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/a0006/b0007/"
+  },
+  {
+   "code": "01649",
+   "name": "北海道浦幌町",
+   "text": "住まいの耐震対策に関する補助制度について [PDF|98.7KB]",
+   "url": "https://www.urahoro.jp/assets/images/content/content_20250516_170520.pdf"
+  },
+  {
+   "code": "01665",
+   "name": "北海道弟子屈町",
+   "text": "移住体験住宅",
+   "url": "https://teshikaga-iju.jp/support-desk/"
+  },
+  {
+   "code": "01691",
+   "name": "北海道別海町",
+   "text": "子ども医療費助成制度",
+   "url": "https://betsukai.jp/kurashi/fukushi/iryou_josei/kodomo_iryou/"
+  },
+  {
+   "code": "01691",
+   "name": "北海道別海町",
+   "text": "出産祝金の贈呈",
+   "url": "https://betsukai.jp/kurashi/tetsuzuki/koseki/syussaniwaikin/"
+  },
+  {
+   "code": "01691",
+   "name": "北海道別海町",
+   "text": "産婦・新生児への助成",
+   "url": "https://betsukai.jp/kurashi/birth/birth_sonota/h31jyoseijigyou/"
+  },
+  {
+   "code": "01691",
+   "name": "北海道別海町",
+   "text": "ひとり親家庭等医療費助成",
+   "url": "https://betsukai.jp/kurashi/fukushi/iryou_josei/hitorioya_iryou/"
+  },
+  {
+   "code": "01691",
+   "name": "北海道別海町",
+   "text": "幼児教育・保育の無償化について",
+   "url": "https://betsukai.jp/kurashi/birth/nyuen/mushoka/"
+  }
+ ],
+ "prefs": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47"
+ ],
+ "requests": 39989,
+ "seconds": 1758,
+ "sites": 1741,
+ "sources": 2902,
+ "thin_sites": [
+  "02425",
+  "05368",
+  "06323",
+  "07522",
+  "08447",
+  "11241",
+  "12219",
+  "13207",
+  "19202",
+  "20305",
+  "20388",
+  "20485",
+  "29322",
+  "31370",
+  "33203",
+  "40609",
+  "42321",
+  "43433",
+  "43505",
+  "45406",
+  "46524",
+  "47306"
+ ],
+ "thin_sources": [
+  "https://www.city.shirakawa.fukushima.jp/",
+  "https://www.city.nihonmatsu.lg.jp/page/page007224.html",
+  "https://www.city.nihonmatsu.lg.jp/page/page007221.html",
+  "https://www.city.nihonmatsu.lg.jp/page/page001080.html",
+  "https://www.city.nihonmatsu.lg.jp/page/page002453.html",
+  "https://www.city.tamura.lg.jp/",
+  "https://www.town.bandai.fukushima.jp/",
+  "https://www.town.inawashiro.fukushima.jp/",
+  "https://www.vill.samegawa.fukushima.jp/page/page002217.html",
+  "https://www.vill.samegawa.fukushima.jp/page/page002666.html",
+  "https://www.vill.samegawa.fukushima.jp/page/page002278.html",
+  "https://www.town.miharu.fukushima.jp",
+  "https://www.town.naraha.lg.jp",
+  "https://www.kawauchimura.jp/page/page001066.html",
+  "https://www.town.fukushima-futaba.lg.jp/10274.htm",
+  "https://www.city.mito.lg.jp/",
+  "https://www.city.tsuchiura.lg.jp/page/page018090.html",
+  "https://www.city.tsuchiura.lg.jp/page/page012116.html",
+  "http://www.city.tsuchiura.lg.jp/page/page006310.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page001001.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page001804.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page002264.html",
+  "https://www.city.hitachiota.ibaraki.jp/page/page007172.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page003747.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page003097.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page003669.html",
+  "https://www.city.takahagi.ibaraki.jp/jgcms/admin15684/page_view.php?code=8070",
+  "https://www.city.kasama.lg.jp/index.html",
+  "https://www.city.hitachiomiya.lg.jp/page/page006158.html",
+  "https://www.city.hitachiomiya.lg.jp/page/page004969.html",
+  "https://www.city.hitachiomiya.lg.jp/",
+  "https://www.city.hitachiomiya.lg.jp/page/page005384.html",
+  "https://www.city.naka.lg.jp/page/page002483.html",
+  "https://www.city.naka.lg.jp/page/page004654.html",
+  "http://www.city.chikusei.lg.jp/page/page001445.html",
+  "https://www.city.kasumigaura.lg.jp/page/dir008966.html",
+  "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page008964.html",
+  "https://www.town.shirosato.lg.jp/page/page005558.html",
+  "https://www.town.shirosato.lg.jp/page/page005557.html",
+  "https://www.town.shirosato.lg.jp/",
+  "https://www.town.ibaraki-kawachi.lg.jp/page/page002669.html",
+  "http://www.town.ibaraki-kawachi.lg.jp/page/page001494.html",
+  "http://www.town.ibaraki-kawachi.lg.jp/page/page001496.html",
+  "http://www.town.tone.ibaraki.jp/page/page004383.html",
+  "http://www.town.tone.ibaraki.jp/page/page001599.html",
+  "https://www.city.sapporo.jp/kurashi/sumai/jutaku/juutakukijun/juutakuhojo/index.html",
+  "https://relocation-guide-muroran.hub.arcgis.com/",
+  "https://www.city.muroran.lg.jp/main/org7310/akiya-jyosei.html",
+  "https://www.city.iwamizawa.hokkaido.jp/kurashi/hikkoshi_sumai/iju_teiju/2/index.html",
+  "https://www.city.ebetsu.hokkaido.jp/life/sub/5/13/61/",
+  "https://www.city.date.hokkaido.jp/hotnews/category/211.html",
+  "https://www.maoi-net.jp/kurashi/sumai_seikatsu/iju_teiju/otameshigurashi/taikenjutaku/index.html",
+  "https://www.town.tsukigata.hokkaido.jp/page/1649.html",
+  "https://www.town.aibetsu.hokkaido.jp/01/11/04",
+  "http://www.town.biei.hokkaido.jp/",
+  "http://www.town.rishirifuji.hokkaido.jp/rishirifuji/item/1638.htm#itemid1638",
+  "https://www.town.oketo.hokkaido.jp/chosei/hojo_shorei/minkan_shourei/",
+  "https://www.town.toyoura.hokkaido.jp/hotnews/category/317.html",
+  "https://www.town.mukawa.lg.jp/5294.htm",
+  "http://www.samani.jp/taiken_jutaku/a/",
+  "http://www.samani.jp/taiken_jutaku/b/",
+  "http://www.samani.jp/taiken_jutaku/c/",
+  "https://www.town.hokkaido-ikeda.lg.jp/kurashi/iju-jutaku/reform-josei/",
+  "https://www.urahoro.jp/life/?category=221",
+  "https://www.town.fukaura.lg.jp/category/bunya/izyuu/taiken_katsudo/ijuotamesijutaku/",
+  "https://www.town.fukaura.lg.jp/category/bunya/izyuu/izyuu_shien/jutakuseibishienhojokin/",
+  "https://www.town.fukaura.lg.jp/category/bunya/izyuu/izyuu_shien/yachinhojokin/",
+  "https://www.town.noheji.aomori.jp/life/seikatsu/bosai/1606/akiya/4044",
+  "https://www.town.noheji.aomori.jp/life/sangyo/1216/news-1",
+  "https://www.town.noheji.aomori.jp/life/sangyo/sangyo/2",
+  "https://www.town.noheji.aomori.jp/life/sangyo/1216/news",
+  "https://www.town.noheji.aomori.jp/life/sangyo/1216/3742",
+  "http://kitakami-akiya.net/",
+  "https://www.town.kuzumaki.lg.jp/category/bunya/iju/iju-otameshi/",
+  "https://www.vill.kunohe.iwate.jp/kurashi/shinchiku/",
+  "https://www.city.shiogama.miyagi.jp/soshiki/48/29764.html",
+  "https://www.city.shiogama.miyagi.jp/soshiki/48/2439.html",
+  "https://www.kesennuma.miyagi.jp/li/life/090/050/index.html",
+  "https://www.city.tome.miyagi.jp/",
+  "https://www.town.ogawara.miyagi.jp/1408.htm",
+  "https://yurihonjo-teiju.jp/",
+  "https://www.town.gojome.akita.jp/izyuu/kigyouizyuuhozyoseid/",
+  "https://www.city.nagai.yamagata.jp/furusato/nagaikurashi/",
+  "https://www.town.mamurogawa.yamagata.jp/soshiki/kensetsu/1/1/1/index.html",
+  "https://www.town.shirataka.lg.jp/1188.htm",
+  "http://www.yuza-iju.com/info2/house/",
+  "https://www.vill-nakajima.jp/page/page001574.html",
+  "http://www.city.choshi.chiba.jp/sisei/teiju/akiyabank.html",
+  "https://www.city.ichihara.chiba.jp/article?articleId=621da80eda6b9d24c2ffcfce",
+  "https://www.city.urayasu.lg.jp/todokede/machi/sumai/josei/index.html",
+  "https://www.city.yachimata.lg.jp/soshiki/24/53976.html",
+  "https://www.city.suginami.tokyo.jp/sports/bunka/otameshiijuu/index.html",
+  "https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/index.html",
+  "https://www.city.chofu.lg.jp/kurashi/sumai/hojo/index.html",
+  "https://www.town.okutama.tokyo.jp/kosodate/ijuteijujoho/2/2/index.html",
+  "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/jutaku/hojo/index.html",
+  "https://www.town.oi.kanagawa.jp/life/sub/4/14/85/",
+  "https://www.city.toyama.toyama.jp/katsuryokutoshisouzoubu/kyojutaisakuka/akiya-taisaku/akiya03.html",
+  "https://www.city.oyabe.toyama.jp/kurashi/1001729/1001737/index.html",
+  "https://www.city.oyabe.toyama.jp/sangyobusiness/1002809/1002810/index.html",
+  "https://www.town.tateyama.toyama.jp/teijyu/ijusuru/5285.html",
+  "https://www.town.asahi.toyama.jp/iju/tamesitemiru/index.html",
+  "http://www.city.suzu.lg.jp/kankounavi/spot/stay/penton/hiki_haouse.html",
+  "https://www.city.hakui.lg.jp/iju/news/index.html",
+  "https://www.city.nomi.lg.jp/kurashi/sumai/akiyabank/hojokin/",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/kinkyo.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/tasetai.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/akiya/kazaishobun.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-yachin.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-reform.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/teiju-akiya.html",
+  "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/index.html",
+  "https://www.vill.yamanakako.lg.jp/info/164",
+  "http://www.inacity.jp/iju/sumai/index.html",
+  "https://www.vill.shirakawa.lg.jp/1259.htm",
+  "https://www.vill.shirakawa.lg.jp/2394.htm",
+  "http://www.city.toyohashi.lg.jp/18827.htm",
+  "http://www.city.toyohashi.lg.jp/2994.htm",
+  "http://www.city.toyohashi.lg.jp/15738.htm",
+  "http://www.city.toyohashi.lg.jp/7511.htm",
+  "https://www.city.toyoake.lg.jp/22025.htm",
+  "https://www.town.oguchi.lg.jp/5151.htm",
+  "https://www.town.oguchi.lg.jp/5423.htm",
+  "https://www.town.toei.aichi.jp/1990.htm",
+  "https://www.town.toei.aichi.jp/3179.htm",
+  "https://www.town.toei.aichi.jp/1992.htm",
+  "https://www.town.toei.aichi.jp/1991.htm",
+  "https://akiyabank-toba.com/",
+  "https://www.city.shima.mie.jp/kakuka/sangyoshinkobu/shoko/sumai/index.html",
+  "https://www.city.koka.lg.jp/11014.htm",
+  "https://www.city.koka.lg.jp/10842.htm",
+  "https://www.city.higashiomi.shiga.jp/ijuu_teijuu/sumaiwosagasu/index.html",
+  "https://www.town.shiga-hino.lg.jp/category_list.php?frmCd=27-9-2-0-0",
+  "https://www.welcomeiju.city.fukuchiyama.lg.jp/cate/workstay/",
+  "https://www.town.tajiri.osaka.jp/kurashi_tetsuzuki/sumai/tennyu_teijusokushinjosei/index.html",
+  "https://www.town.tajiri.osaka.jp/mokutekibetsudesagasu/teate_josei/sansedaizyoseiteizyuuzyosei/index.html",
+  "http://www.town.taishi.osaka.jp/riyousha/iju/4219.html",
+  "https://www.city.takarazuka.hyogo.jp/1060678/1060691/1061537/index.html",
+  "http://akiyabank.city.kasai.hyogo.jp/?page_id=6",
+  "https://www.town.ichikawa.lg.jp/info/657",
+  "https://www.town.ichikawa.lg.jp/info/1427",
+  "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/teiju/teiju/index.html",
+  "https://www.city.wakayama.wakayama.jp/ijuteiju/1033814/index.html",
+  "https://www.town.kimino.wakayama.jp/sabusaito/izyuuteizyuu/hizyokinnitirann/3269.html",
+  "https://www.town.nachikatsuura.wakayama.jp/Info/1401",
+  "https://www.city.yonago.lg.jp/35535.htm",
+  "https://www.city.yonago.lg.jp/25512.htm",
+  "https://www.city.kurayoshi.lg.jp/1520.htm",
+  "http://www.iwami.gr.jp/dd.aspx?menuid=1129",
+  "https://www.town.hino.tottori.jp/3107.htm",
+  "http://www.city.hagi.lg.jp/site/teijyu/",
+  "https://www.city.naruto.lg.jp/faq/365/",
+  "https://www.town.ikata.ehime.jp/site/iju-teiju/list78-291.html",
+  "https://www.town.ainan.ehime.jp/norin/start/hojo/index.html",
+  "https://www.city.kochi-konan.lg.jp/sumuzu/u-turn/u-tanhojokin_joseikin/index.html",
+  "https://www.vill.geisei.kochi.jp/pages/m000765.php",
+  "https://www.vill.geisei.kochi.jp/pages/m001739.php",
+  "http://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=1328",
+  "http://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=1511",
+  "http://kleingarten-shimanto.com/",
+  "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=5621",
+  "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=4484",
+  "https://www.vill.mihara.kochi.jp/iju/info/otameshi.php",
+  "http://www.city.omuta.lg.jp/otameshi-kyoju.html",
+  "https://www.city.omuta.lg.jp/hpKiji/pub/detail.aspx?c_id=5&id=8169&class_set_id=7&class_id=639",
+  "https://www.city.omuta.lg.jp/kiji00321330/index.html",
+  "https://www.city.omuta.lg.jp/hpKiji/pub/detail.aspx?c_id=5&id=211&class_set_id=1&class_id=219",
+  "https://www.joho.tagawa.fukuoka.jp/ijuu/kiji0032215/index.html",
+  "https://www.city.nakama.lg.jp/life/sub/8/4/24/",
+  "https://www.city.onojo.fukuoka.jp/kiji0035776/index.html",
+  "https://www.city.munakata.lg.jp/live/kiji0032276/index.html",
+  "https://www.city.ukiha.fukuoka.jp/kiji0038514/index.html",
+  "https://www.city.ukiha.fukuoka.jp/kiji0038563/index.html",
+  "https://www.city.ukiha.fukuoka.jp/kiji0036968/index.html",
+  "https://www.city.miyawaka.lg.jp/kiji003445500/index.html",
+  "https://www.city.miyawaka.lg.jp/kiji003444721/index.html",
+  "https://ishokokai.net/",
+  "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=2213&bk=slist",
+  "https://www.town.tachiarai.fukuoka.jp/kiji003323/index.html",
+  "https://www.town.tachiarai.fukuoka.jp/list00736.html",
+  "https://www.town-kawasaki.com/kawasakinosaki/ijyu/",
+  "https://www.city.saga.lg.jp/kurashi/sumai/2/3/index.html",
+  "https://www.city.imari.saga.jp/21380.htm#ContentPane",
+  "https://www.city.imari.saga.jp/19914.htm#ContentPane",
+  "https://www.town.kiyama.lg.jp/kiji0032116/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036454/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036509/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036446/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0035329/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036418/index.html",
+  "https://www.town.kamimine.lg.jp/kiji003223/index.html",
+  "https://www.town.miyaki.lg.jp/teiju/shoreikin.html",
+  "https://www.town.arita.lg.jp/ijyu/kiji0032629/index.html",
+  "https://www.town.arita.lg.jp/ijyu/kiji00351/index.html",
+  "https://www.town.arita.lg.jp/ijyu/kiji003692/index.html",
+  "https://www.town.omachi.lg.jp/list00201.html",
+  "https://www.town.omachi.lg.jp/kiji00336/index.html",
+  "https://www.town.omachi.lg.jp/kiji00360/index.html",
+  "https://www.city.nagasaki.lg.jp/site/nagasakijin/list30-147.html",
+  "https://www.city.nagasaki.lg.jp/site/nagasakijin/list28-143.html",
+  "https://www.city.shimabara.lg.jp/page3626.html",
+  "https://www.city.isahaya.nagasaki.jp/life/1/5/29/",
+  "https://www.city-matsuura.jp/top/soshikikarasagasu/seisakukikakuka/kikakutokeikakari/2/teijusyoureikin/index.html",
+  "https://www.city.unzen.nagasaki.jp/kiji003744/index.html",
+  "https://www.city.unzen.nagasaki.jp/ijuu/list00512.html",
+  "https://www.city.unzen.nagasaki.jp/kiji0031614/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0035627/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0037334/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0037389/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0035679/index.html",
+  "https://webtown.nagayo.jp/kiji0033523/index.html",
+  "https://webtown.nagayo.jp/kiji0033756/index.html",
+  "https://www.town.hasami.lg.jp/kiji0031131/index.html",
+  "https://www.town.hasami.lg.jp/kiji0031117/index.html",
+  "https://www.sazacho-nagasaki.jp/kiji0033752/index.html",
+  "https://www.sazacho-nagasaki.jp/kiji0034523/index.html",
+  "https://kami510.com/",
+  "https://www.city.kumamoto.jp/list04114.html",
+  "https://www.city.minamata.lg.jp/kiji0033276/index.html",
+  "https://www.city.yamaga.kumamoto.jp/kiji0031278/index.html",
+  "http://inaka.amakusa-web.jp/",
+  "https://www.city.amakusa.kumamoto.jp/",
+  "https://www.town.kikuyo.lg.jp/kiji0031553/index.html",
+  "https://www.ubuyama-v.jp/kurashi_tetsuzuki/sumai_iju/reform/index.html",
+  "http://www.ubuyama-v.jp/kurashi_tetsuzuki/sumai_iju/otameshijutaku/index.html",
+  "https://www.ubuyama-v.jp/kurashi_tetsuzuki/seikatsukankyo/reformsupport/index.html",
+  "https://www.vill.nishihara.kumamoto.jp/ijyu/kiji003262/index.html",
+  "https://www.vill.minamiaso.lg.jp/kiji0034613/index.html",
+  "https://www.vill.minamiaso.lg.jp/kiji003434/index.html",
+  "https://www.vill.minamiaso.lg.jp/kiji003432/index.html",
+  "https://www.town.mifune.kumamoto.jp/iju/page5495.html",
+  "https://www.town.mifune.kumamoto.jp/iju/page8649.html",
+  "https://www.town.mifune.kumamoto.jp/iju/page7377.html",
+  "https://www.town.mashiki.lg.jp/kiji0035412/index.html",
+  "https://www.town.mashiki.lg.jp/kiji0037304/index.html",
+  "https://www.town.mashiki.lg.jp/kiji0033951/index.html",
+  "https://www.town.mashiki.lg.jp/kiji0032106/index.html",
+  "http://www.town.kumamoto-yamato.lg.jp/life/pub/detail.aspx?c_id=47&id=695&q=%e7%a9%ba%e3%81%8d%e5%ae%b6%e3%83%90%e3%83%b3%e3%82%af&radiobutton=4&now_P=1&show_num=20&type=search&sc_id=2",
+  "https://www.town.hikawa.kumamoto.jp/kiji0032590/index.html",
+  "https://www.town.tsunagi.lg.jp/page4538.html",
+  "https://www.town.kumamoto-nishiki.lg.jp/ijyuu/list00511.html",
+  "https://www.town.yunomae.lg.jp/kiji0032645/index.html",
+  "https://www.vill.mizukami.lg.jp/kiji0031158/index.html",
+  "https://www.vill.itsuki.lg.jp/teijuu/list00737.html",
+  "https://www.vill.yamae.lg.jp/kiji003318/index.html",
+  "https://www.vill.yamae.lg.jp/kiji003377/index.html",
+  "https://www.kumamura.com/kiji0031371/index.html",
+  "https://www.kumamura.com/ijuteiju-sabu/kiji0031379/index.html",
+  "https://www.town.asagiri.lg.jp/kiji0033879/index.html",
+  "https://www.town.asagiri.lg.jp/kiji003570/index.html",
+  "https://reihoku-kumamoto.jp/kiji0032777/index.html",
+  "https://www.city.saiki.oita.jp/kiji0034686/index.html",
+  "https://www.bungo-ohno.jp/categories/bunyabetsu/hoken_iryou_kaigo_fukushi/kaigo/koureisyafukusi/reform/",
+  "https://www.hyugacity.jp/kiji003455/index.html",
+  "https://www.hyugacity.jp/kiji003427/index.html",
+  "https://www.hyugacity.jp/kiji0031475/index.html",
+  "https://www.hyugacity.jp/kiji0031449/index.html",
+  "https://www.hyugacity.jp/kiji003925/index.html",
+  "https://www.town.mimata.lg.jp/categories/index/jyutakuhojo",
+  "https://www.town.miyazaki-misato.lg.jp/kiji003479/index.html",
+  "https://www.city.ibusuki.lg.jp/",
+  "https://www.city.minamisatsuma.lg.jp/living/sumai-tochi/iju-teiju/sokushinhojokin/",
+  "https://www.city.minamikyushu.lg.jp/ijuteijusite/otokuniijusuru/2/index.html",
+  "https://www.satsuma-net.jp/teiju/ijushien/2/index.html",
+  "https://www.town.minamiosumi.lg.jp/kyoiku/kyoikuijyu2.html",
+  "https://town.nakatane.kagoshima.jp/tiiki/kurashi/hojkyokin/hojyokin.html",
+  "https://www.yoron.jp/kiji0039105/index.html",
+  "https://www.yoron.jp/kiji0039035/index.html",
+  "https://www.yoron.jp/kiji0038655/index.html",
+  "https://www.city.itoman.lg.jp/life/2/6/37/",
+  "https://www.town.yonabaru.okinawa.jp/life/1/5/33/",
+  "https://www.tatsuno-life.jp/",
+  "https://www.vill.miyada.nagano.jp/life-pages/akiyakaisyutouhojyokin",
+  "https://www.town-kiso.com/kurashi/hojyokin1/100257/m100002/",
+  "https://www.vill.omi.nagano.jp/",
+  "https://www.city.chichibu.lg.jp/9829.html",
+  "https://www.city.honjo.lg.jp/kosodate/mokutekidesagasu/kakushusapoto/josei_teate/index.html",
+  "https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/kigyo_sogyoshien/index.html",
+  "https://www.city.tsurugashima.lg.jp/page/page011431.html",
+  "https://www.city.tsurugashima.lg.jp/page/page011431.html#A2",
+  "https://www.city.tsurugashima.lg.jp/page/page011237.html",
+  "https://www.city.tsurugashima.lg.jp/page/page010651.html",
+  "https://www.town.moroyama.saitama.jp/",
+  "https://www.town.kawajima.saitama.jp/1546.htm",
+  "https://www.town.tokigawa.lg.jp/menu/90",
+  "https://www.town.tokigawa.lg.jp/Info/757",
+  "https://ogano-iju.com/yachinhojo/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/wakamonohome/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/akiyakaishu/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/telework/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/ijutaiken/?utm_source=sumunara&utm_medium=link",
+  "https://www.vill.higashichichibu.saitama.jp/soshiki/09/kyuusyokumusyouka.html",
+  "http://www.town.kamisato.saitama.jp/1630.htm",
+  "https://www.town.kamisato.saitama.jp/5803.htm",
+  "https://www.town.kamisato.saitama.jp/6909.htm",
+  "https://www.town.kamisato.saitama.jp/3226.htm",
+  "http://www.town.mashiko.tochigi.jp/page/page000850.html",
+  "https://www.town.ichikai.tochigi.jp/info/1220",
+  "https://www.town.ichikai.tochigi.jp/info/1604",
+  "https://www.town.ichikai.tochigi.jp/Info/1636",
+  "https://www.town.ichikai.tochigi.jp/Info/1220",
+  "https://www.town.ichikai.tochigi.jp/info/1658",
+  "https://www.town.shioya.tochigi.jp/info/2064",
+  "https://www.town.shioya.tochigi.jp/info/1830#:~:text=%2D%20%E6%A0%83%E6%9C%A8%E7%9C%8C%E5%A1%A9%E8%B0%B7%E7%94%BA%20%2D%E7%A9%BA%E3%81%8D%E5%AE%B6"
+ ],
+ "unreadable_sites": {
+  "01518": "http-503",
+  "04322": "robots",
+  "04501": "unreachable",
+  "05213": "http-403",
+  "05327": "robots",
+  "09344": "robots",
+  "11216": "ConnectionRefusedError",
+  "11349": "robots",
+  "11361": "http-403",
+  "14366": "robots",
+  "15504": "robots",
+  "19423": "robots",
+  "21501": "SSLCertVerificationError",
+  "21604": "SSLCertVerificationError",
+  "22215": "http-403",
+  "28365": "SSLCertVerificationError",
+  "28382": "SSLCertVerificationError",
+  "29385": "robots",
+  "30207": "robots",
+  "31204": "robots",
+  "34215": "unreachable",
+  "47303": "http-404"
+ },
+ "unreadable_sources": {
+  "http://www.city.kitaakita.akita.jp/kurashi/juutaku/izyuusyazyuutakusien.html": "http-403",
+  "http://www.city.kitaakita.akita.jp/sangyou/zaisan/005.html": "http-403",
+  "http://www.city.kitami.lg.jp/docs/2013012100024/": "http-404",
+  "http://www.city.nanyo.yamagata.jp/zyutaku/6451": "http-404",
+  "http://www.nasukara-teijyu.jp/privilege/renovation.html": "gaierror",
+  "http://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/akiya/2026-0518-1039-22.html": "http-404",
+  "http://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/akiya/2026-0519-1311-22.html": "http-404",
+  "https://nayoroiju.com/group/": "http-404",
+  "https://vill.toho-info.com/10000/10600/10603/post-744.html": "http-404",
+  "https://www.akkeshi-town.jp/kurashi/work/shien/shien_kinoko/": "http-404",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/10113": "http-500",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/7452": "http-500",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056": "unreachable",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/821": "http-500",
+  "https://www.city.kitaakita.akita.jp/archive/p12913": "http-403",
+  "https://www.city.kitaakita.akita.jp/archive/p12949": "http-403",
+  "https://www.city.makurazaki.lg.jp/site/ijyu/8231.html": "http-404",
+  "https://www.city.saito.lg.jp/kurashi/hojokin/3_24": "http-404",
+  "https://www.city.sakaiminato.lg.jp/index.php?view=106327": "robots",
+  "https://www.city.sakaiminato.lg.jp/index.php?view=111112": "robots",
+  "https://www.city.sakaiminato.lg.jp/index.php?view=12080": "robots",
+  "https://www.city.sakaiminato.lg.jp/sakai-tochikousya/": "robots",
+  "https://www.city.satsumasendai.lg.jp/gyoseijoho/hojokin/1/10964.html": "http-404",
+  "https://www.city.yokote.lg.jp/syoukougyo/1001359/1004475.html": "http-404",
+  "https://www.city.yokote.lg.jp/syoukougyo/1001359/1004634.html": "http-404",
+  "https://www.city.yokote.lg.jp/syoukougyo/1004374/1004848.html": "http-404",
+  "https://www.city.yurihonjo.lg.jp/business/norin/c1417/8278": "http-404",
+  "https://www.city.yurihonjo.lg.jp/business/shoko/11267": "http-404",
+  "https://www.city.yurihonjo.lg.jp/kurashi/life-event/c1084/12628": "http-404",
+  "https://www.town.haga.tochigi.jp/kurashi/sumai/teijusokushin/main.html": "gaierror",
+  "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=43200": "robots",
+  "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=48680": "robots",
+  "https://www.town.nakai.kanagawa.jp/soshiki/kikakukaseisakuhan/sumai/1/1/404.html": "http-404",
+  "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/1813.html": "http-404",
+  "https://www.town.yokoze.saitama.jp/kurashi/teate/1032": "http-403",
+  "https://www.town.yokoze.saitama.jp/kurashi/teate/1127": "http-403",
+  "https://www.vill.chikuhoku.lg.jp/docs/404.html": "http-404"
+ }
+}
