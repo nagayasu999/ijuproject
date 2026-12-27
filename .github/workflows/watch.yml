@@ -15,26 +15,28 @@ jobs:
   watch:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
-      - name: 前回の記録を出す
+      # リポジトリが SHA-256 形式で actions/checkout では取り出せないため、git clone を使う
+      - name: コードと前回の記録を出す
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git fetch --depth=1 origin watch-data; then
-            git worktree add -B watch-data /tmp/watch FETCH_HEAD
+          gh auth setup-git
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          url="https://github.com/$GITHUB_REPOSITORY.git"
+          git clone -q --depth=1 -b "$GITHUB_REF_NAME" "$url" code
+          if git ls-remote --exit-code --heads "$url" watch-data; then
+            git clone -q --depth=1 -b watch-data "$url" record
           else
-            git worktree add --detach /tmp/watch
-            git -C /tmp/watch checkout --orphan watch-data
-            git -C /tmp/watch rm -rfq .
+            git init -q -b watch-data --object-format=sha256 record
+            git -C record remote add origin "$url"
           fi
-      - run: python tools/watch.py --prefs 01 --state /tmp/watch
+      - name: 変化を調べる
+        run: python3 code/tools/watch.py --prefs 01 --state record
       - name: 結果を置く
         run: |
-          cd /tmp/watch
+          cd record
           git add -A
-          git commit -m "watch: $(date -u +%F)"
-          git push origin watch-data
+          git commit -q -m "watch: $(date -u +%F)"
+          git push -q origin watch-data
