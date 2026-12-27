@@ -466,11 +466,12 @@ def summary(r):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--prefs", default="01", help="都道府県コード（例: 01,02）")
+    ap.add_argument("--prefs", default="01", help="都道府県コード（例: 01,02）。all で全国")
     ap.add_argument("--state", required=True)
     ap.add_argument("--workers", type=int, default=24)
     a = ap.parse_args()
-    r = run(set(a.prefs.split(",")), a.state, workers=a.workers)
+    prefs = {f"{i:02}" for i in range(1, 48)} if a.prefs == "all" else set(a.prefs.split(","))
+    r = run(prefs, a.state, workers=a.workers)
     print(summary(r)[:3000])
 
 
