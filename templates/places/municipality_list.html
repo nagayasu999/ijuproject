@@ -10,6 +10,7 @@
     <label class="field field-grow"><span>市区町村名</span><input type="search" name="q" value="{{ q }}" placeholder="例: 松本"></label>
     <button type="submit" class="btn btn-primary">絞り込む</button>
   </form>
+  {% include "places/_shindan_line.html" with place="shindan_list" %}
   <p class="result-count"><strong>{{ page.paginator.count }}</strong>市区町村</p>
   <ul class="muni-grid">
   {% for m in page %}<li><a href="{{ m.get_absolute_url }}"><span class="muni-pref">{{ m.prefecture.name }}</span><span class="muni-name">{{ m.short_name }}</span>{% if m.program_count %}<span class="chip">独自制度 {{ m.program_count }}</span>{% endif %}</a></li>{% empty %}<li class="empty">見つかりませんでした。</li>{% endfor %}

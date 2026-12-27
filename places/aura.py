@@ -19,10 +19,14 @@ UTM_SOURCE = "ijuproject"
 KINDS = {"aji": "名物", "machi": "町並み", "events": "催し", "onsen": "温泉"}
 
 
-def link(path, place):
-    """AURA の path への URL。place は画面上の場所（detail_side など）。"""
+def link(path, place, fragment=""):
+    """AURA の path への URL。place は画面上の場所（detail_side など）。
+
+    fragment は開いた先の位置や入り口（# の後ろ）。町診断なら sumu（住む町）か shima（離島）。
+    """
     query = urlencode({"lang": "ja", "utm_source": UTM_SOURCE, "utm_medium": "referral", "utm_content": place})
-    return f"{settings.AURA_BASE_URL.rstrip('/')}{path}?{query}"
+    url = f"{settings.AURA_BASE_URL.rstrip('/')}{path}?{query}"
+    return f"{url}#{fragment}" if fragment else url
 
 
 @lru_cache(maxsize=1)

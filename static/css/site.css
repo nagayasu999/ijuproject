@@ -90,6 +90,16 @@ h1,h2,h3{line-height:1.4;margin:0}
 .promo-visual img{display:block;width:100%;height:auto}
 .promo-credit{position:absolute;right:8px;bottom:6px;font-size:10px;background:rgba(255,255,255,.85);padding:1px 6px;border-radius:4px;color:var(--muted)}
 
+/* 町診断（AURA）への入り口 */
+.section-shindan{padding:40px 0 0}
+.shindan{display:grid;grid-template-columns:1fr auto;gap:24px 48px;align-items:center;background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px 32px;box-shadow:var(--shadow)}
+.shindan h2{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.03em}
+.shindan p{margin:10px 0 0;color:var(--ink-2)}
+.shindan .shindan-note{margin-top:6px;font-size:13px;color:var(--muted)}
+.shindan-actions{display:flex;flex-direction:column;gap:10px}
+.shindan-line{margin:0 0 20px;font-size:14px;color:var(--ink-2)}
+.note + .shindan-line{margin:16px 0 0}
+
 /* page head */
 .page-head{background:var(--paper-2);border-bottom:1px solid var(--line-soft);padding:36px 0 30px;margin-bottom:28px}
 .page-head h1{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3vw,34px);letter-spacing:.04em}
@@ -238,6 +248,9 @@ table.compare tbody tr:last-child th,table.compare tbody tr:last-child td{border
   .detail-side{position:static}
   .promo{grid-template-columns:1fr}
 }
+@media (max-width:860px){
+  .shindan{grid-template-columns:1fr}
+}
 @media (max-width:720px){
   .container{padding:0 16px}
   .header-inner{height:auto;padding:10px 16px;flex-direction:column;align-items:flex-start;gap:6px}
@@ -248,6 +261,9 @@ table.compare tbody tr:last-child th,table.compare tbody tr:last-child td{border
   .header-inner{gap:4px}
   .br-sp{display:inline}
   .hero-panel{padding:14px}
+  .section-shindan{padding-top:28px}
+  .shindan{padding:22px 20px}
+  .shindan h2{font-size:20px}
   .stats{gap:24px}
   .stats dd{font-size:22px}
   .cat-grid{grid-template-columns:repeat(2,1fr)}

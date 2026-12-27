@@ -47,7 +47,12 @@ AURA の Google アナリティクスで、セッションの参照元が `ijupr
 | `detail_side` / `detail_nearby` / `detail_nearby_more` | 自治体ページの紹介カード / 近くにあるもの / 「すべて見る」 |
 | `program_card` / `search_pref` | 検索結果などの制度カード / 県で絞ったときの県の案内 |
 | `list_pref` | 自治体一覧の県の案内 |
+| `shindan_home` / `shindan_home_shima` | トップの町診断（住む町 / 離島） |
+| `shindan_list` / `shindan_map` / `shindan_footer` | 自治体一覧 / 地図 / フッターの町診断 |
 | `compare` / `map_popup` / `home_town` / `footer` | 比較表 / 地図の吹き出し / トップの日替わりの町 / フッター |
+
+町診断（AURA の `/shindan/`）は、`{% aura_link '/shindan/' 場所 'sumu' %}` のように3つ目で入り口を選ぶ。
+`sumu`（住む町）と `shima`（離島）は、開くとすぐ最初の質問が出る。
 
 AURA の文章や催しが変わったら `python manage.py fetch_aura_teasers`（10分ほど）で取り直し、JSON をコミットする。
 

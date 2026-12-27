@@ -19,6 +19,6 @@ def man_yen(value):
 
 
 @register.simple_tag
-def aura_link(path, place):
+def aura_link(path, place, fragment=""):
     """姉妹サイト AURA へのリンク。place は計測用の場所の名前（places/aura.py）。"""
-    return aura.link(path, place)
+    return aura.link(path, place, fragment)
