@@ -681,3 +681,20 @@ class StatsTests(TestCase):
         self.assertEqual(res.context["tiles"][0]["periods"][0], {"days": 7, "now": 210, "before": 110, "change": 91})
         self.assertIsNone(res.context["tiles"][0]["periods"][1]["before"])  # 計測前にかかるので比べない
         self.assertEqual(res.context["effects"][0]["views"], {"before": 10, "after": 30, "change": 200})
+
+
+class CoverageTests(SimpleTestCase):
+    def test_coverage_matches_programs(self):
+        data = Path(settings.BASE_DIR) / "data"
+        rows = json.loads((data / "coverage_v1.json").read_text(encoding="utf-8"))["results"]
+        points = json.loads((data / "municipalities_v1.json").read_text(encoding="utf-8"))["points"]
+        programs = json.loads((data / "programs_v1.json").read_text(encoding="utf-8"))["programs"]
+        have = {p["municipality"] for p in programs if p["scope"] == "municipality"}
+        codes = [r["code"] for r in rows]
+        self.assertEqual(len(codes), len(set(codes)))
+        for r in rows:
+            self.assertIn(r["code"], points)
+            self.assertIn(r["result"], ("found", "none", "unreadable"))
+            dt.date.fromisoformat(r["checked_on"])
+            if r["result"] == "found":
+                self.assertIn(r["code"], have)
