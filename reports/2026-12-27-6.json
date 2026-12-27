@@ -1,0 +1,3087 @@
+{
+ "changes": [
+  {
+   "error": "http-500",
+   "kind": "unreadable",
+   "programs": [
+    "hiroshima-akiya-34215-00"
+   ],
+   "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/821"
+  },
+  {
+   "error": "http-500",
+   "kind": "unreadable",
+   "programs": [
+    "hiroshima-akiya-34215-01"
+   ],
+   "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/7452"
+  },
+  {
+   "error": "http-500",
+   "kind": "unreadable",
+   "programs": [
+    "hiroshima-akiya-34215-02"
+   ],
+   "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/10113"
+  },
+  {
+   "error": "unreachable",
+   "kind": "unreadable",
+   "programs": [
+    "hiroshima-akiya-34215-03",
+    "hiroshima-akiya-34215-04",
+    "hiroshima-akiya-34215-05",
+    "hiroshima-akiya-34215-06"
+   ],
+   "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056"
+  },
+  {
+   "error": "robots",
+   "kind": "unreadable",
+   "programs": [
+    "muni-31204-00"
+   ],
+   "url": "https://www.city.sakaiminato.lg.jp/index.php?view=12080"
+  },
+  {
+   "error": "robots",
+   "kind": "unreadable",
+   "programs": [
+    "muni-31204-01"
+   ],
+   "url": "https://www.city.sakaiminato.lg.jp/index.php?view=111112"
+  },
+  {
+   "error": "robots",
+   "kind": "unreadable",
+   "programs": [
+    "muni-31204-02"
+   ],
+   "url": "https://www.city.sakaiminato.lg.jp/sakai-tochikousya/"
+  },
+  {
+   "error": "robots",
+   "kind": "unreadable",
+   "programs": [
+    "muni-31204-03"
+   ],
+   "url": "https://www.city.sakaiminato.lg.jp/index.php?view=106327"
+  },
+  {
+   "error": "gaierror",
+   "kind": "unreadable",
+   "programs": [
+    "tochigi-iju-site-09215-00"
+   ],
+   "url": "http://www.nasukara-teijyu.jp/privilege/renovation.html"
+  },
+  {
+   "error": "robots",
+   "kind": "unreadable",
+   "programs": [
+    "tochigi-iju-site-09344-02"
+   ],
+   "url": "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=43200"
+  },
+  {
+   "error": "robots",
+   "kind": "unreadable",
+   "programs": [
+    "tochigi-iju-site-09344-06"
+   ],
+   "url": "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=48680"
+  },
+  {
+   "error": "gaierror",
+   "kind": "unreadable",
+   "programs": [
+    "tochigi-iju-site-09345-00"
+   ],
+   "url": "https://www.town.haga.tochigi.jp/kurashi/sumai/teijusokushin/main.html"
+  },
+  {
+   "added": 1,
+   "files": [],
+   "key": 46,
+   "kind": "text",
+   "programs": [
+    "saitama-sumunara-11362-00"
+   ],
+   "removed": 100,
+   "url": "https://www.town.minano.saitama.jp/section/kankou/18428/"
+  },
+  {
+   "added": 1,
+   "files": [],
+   "key": 21,
+   "kind": "text",
+   "programs": [
+    "saitama-sumunara-11362-03"
+   ],
+   "removed": 69,
+   "url": "https://www.town.minano.saitama.jp/section/kankou/28344/"
+  },
+  {
+   "added": 1,
+   "files": [],
+   "key": 17,
+   "kind": "text",
+   "programs": [
+    "muni-39205-02"
+   ],
+   "removed": 42,
+   "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5154"
+  },
+  {
+   "added": 56,
+   "files": [
+    "https://www.town.mashiko.lg.jp/data/doc/1721962196_doc_111_0.pdf",
+    "https://www.town.mashiko.lg.jp/data/doc/1721962200_doc_111_0.docx",
+    "https://www.town.mashiko.lg.jp/data/doc/1721962204_doc_111_0.docx",
+    "https://www.town.mashiko.lg.jp/data/doc/1721962208_doc_111_0.xlsx"
+   ],
+   "key": 17,
+   "kind": "text",
+   "moved": "https://www.town.mashiko.lg.jp:443/page/page000850.html",
+   "programs": [
+    "tochigi-iju-site-09342-03"
+   ],
+   "removed": 0,
+   "url": "http://www.town.mashiko.tochigi.jp/page/page000850.html"
+  },
+  {
+   "added": 1,
+   "files": [],
+   "key": 12,
+   "kind": "text",
+   "programs": [
+    "muni-39205-00"
+   ],
+   "removed": 27,
+   "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5161"
+  },
+  {
+   "added": 1,
+   "files": [],
+   "key": 9,
+   "kind": "text",
+   "programs": [
+    "muni-39205-01"
+   ],
+   "removed": 22,
+   "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5156"
+  },
+  {
+   "added": 24,
+   "files": [
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1745373153_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1745373248_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1752479294_doc_85_0.pdf"
+   ],
+   "key": 5,
+   "kind": "text",
+   "programs": [
+    "ibaraki-rebaraki-08447-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page002669.html"
+  },
+  {
+   "added": 25,
+   "files": [
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780645936_doc_85_0.pdf",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780645941_doc_85_0.pdf",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1746597399_doc_85_0.pdf",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780646543_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780646547_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780646551_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780646582_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780646578_doc_85_0.docx"
+   ],
+   "key": 3,
+   "kind": "text",
+   "moved": "https://www.town.ibaraki-kawachi.lg.jp/page/page001494.html",
+   "programs": [
+    "ibaraki-rebaraki-08447-01"
+   ],
+   "removed": 0,
+   "url": "http://www.town.ibaraki-kawachi.lg.jp/page/page001494.html"
+  },
+  {
+   "added": 1,
+   "files": [],
+   "key": 3,
+   "kind": "text",
+   "programs": [
+    "saitama-sumunara-11362-04"
+   ],
+   "removed": 42,
+   "url": "https://www.town.minano.saitama.jp/section/kankou/34276/"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.vill.otama.fukushima.jp/file/contents/2414/35993/hojyokinnyoukou.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "fukushima-jutaku-07322-01",
+    "fukushima-jutaku-07322-02",
+    "fukushima-jutaku-07322-03"
+   ],
+   "removed": 0,
+   "url": "https://www.vill.otama.fukushima.jp/kurashi/teijyuusien/jyuutakusyutoku/"
+  },
+  {
+   "added": 17,
+   "files": [
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1762933088_doc_85_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1632704364_doc_22_0.docx",
+    "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1712542237_doc_85_0.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "moved": "https://www.town.ibaraki-kawachi.lg.jp/page/page001496.html",
+   "programs": [
+    "ibaraki-rebaraki-08447-02"
+   ],
+   "removed": 0,
+   "url": "http://www.town.ibaraki-kawachi.lg.jp/page/page001496.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8jukaipanfu.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8online.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8jukaisinnseisyoP.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8jukaisinnseisyoW.docx",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8henkouP.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8henkouW.docx",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8henkou_rei.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8henkoukingakuP.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8henkoukingakuW.docx",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8kanryoannai.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8_kanryouP.pdf",
+    "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154_d/fil/R8_kanryouW.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-01204-03"
+   ],
+   "removed": 0,
+   "url": "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.higashikagura.lg.jp/fs/5/5/5/1/6/_/____________.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-01453-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.higashikagura.lg.jp/docs/739.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/7/9/_/___1________.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/7/8/_/___1________.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/8/0/_/___3___________.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/8/2/_/___4_____.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/8/5/_/___7_____.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/8/4/_/___7_____.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/8/6/_/_________.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-03461-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/442796.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.otsuchi.iwate.jp/fs/2/6/5/7/3/5/_/_________.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-03461-02"
+   ],
+   "removed": 0,
+   "url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/452195.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/2/_/R8___1______.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/1/_/R8___1______.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/8/_/___2_______.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/7/_/___2_______.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/5/0/_/___3______________.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/9/_/___3______________.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/4/_/R8___5______.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/4/3/_/R8___5______.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/5/8/_/___9______.pdf",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/5/7/_/___9______.doc",
+    "https://www.town.otsuchi.iwate.jp/fs/2/7/2/8/5/9/_/____________________.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-03461-03"
+   ],
+   "removed": 0,
+   "url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/433127.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.kakuda.lg.jp/uploaded/life/25567_92057_misc.pdf",
+    "https://www.city.kakuda.lg.jp/uploaded/life/25567_92058_misc.pdf",
+    "https://www.city.kakuda.lg.jp/uploaded/life/25567_92059_misc.pdf",
+    "https://www.city.kakuda.lg.jp/uploaded/life/25567_92060_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-04208-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.kakuda.lg.jp/soshiki/4/25567.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "http://www.city.kaminoyama.yamagata.jp/uploaded/life/50130_156482_misc.pdf",
+    "http://www.city.kaminoyama.yamagata.jp/uploaded/life/50130_156481_misc.pdf",
+    "http://www.city.kaminoyama.yamagata.jp/uploaded/life/50130_156476_misc.pdf",
+    "http://www.city.kaminoyama.yamagata.jp/uploaded/life/50130_156485_misc.pdf",
+    "http://www.city.kaminoyama.yamagata.jp/uploaded/life/50130_156488_misc.pdf",
+    "http://www.city.kaminoyama.yamagata.jp/uploaded/life/50130_156478_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-06207-01"
+   ],
+   "removed": 0,
+   "url": "http://www.city.kaminoyama.yamagata.jp/soshiki/12/kaminoyama-akiyabank.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/kekkonshinseisho-p.pdf",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/kekkonshinseisho.docx",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/koufuyouken-p.pdf",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/koufuyouken.docx",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/douisho-p.pdf",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/douisho.docx",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/shisansheet.xlsx",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/panfu.pdf",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/jisshikeikaku.pdf",
+    "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063_d/fil/youkou.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-12204-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.funabashi.lg.jp/machi/juutaku/005/p129063.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.hachioji.tokyo.jp/kurashi/life/003/001/sefunettojyutaku/p032784_d/fil/privatehouse.pdf",
+    "https://www.city.hachioji.tokyo.jp/kurashi/life/003/001/sefunettojyutaku/p032784_d/fil/nyukoysikaku.pdf",
+    "https://www.city.hachioji.tokyo.jp/kurashi/life/003/001/sefunettojyutaku/p032784_d/fil/nyukyosikakuJKK.pdf",
+    "https://www.city.hachioji.tokyo.jp/kurashi/life/003/001/sefunettojyutaku/p032784_d/fil/schedule.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-13201-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.hachioji.tokyo.jp/kurashi/life/003/001/sefunettojyutaku/p032784.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.kahoku.lg.jp/001/171/174/d000609_d/fil/00016358001.pdf",
+    "https://www.city.kahoku.lg.jp/001/171/174/d000609_d/fil/00016358003.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-17209-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.kahoku.lg.jp/001/171/174/d000609.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www1.city.obama.fukui.jp/kurashi/p006844_d/fil/R8-soukon.pdf",
+    "https://www1.city.obama.fukui.jp/kurashi/p006844_d/fil/R8-flowchart.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18204-01"
+   ],
+   "removed": 0,
+   "url": "https://www1.city.obama.fukui.jp/kurashi/p006844.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/akiya_flow.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form1.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form2.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form3.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form4.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form8.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form10.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form1.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form2.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form3.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form4.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117_d/fil/form6.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18208-00"
+   ],
+   "removed": 0,
+   "url": "http://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p011117.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/1.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/2.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/6.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/4.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/5.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/yoko.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/2.doc",
+    "https://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354_d/fil/6.doc"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18208-01"
+   ],
+   "removed": 0,
+   "url": "http://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001354.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yousiki1.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yosiki2.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yosiki3.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yousiki1.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yosiki2.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yosiki3.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yosiki5.docx",
+    "https://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113_d/fil/yosiki5.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18208-03"
+   ],
+   "removed": 0,
+   "url": "http://www.city.awara.lg.jp/mokuteki/life/ijyuuteijyuu1/p011113.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/youryou.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-1.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-2.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-3.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-4.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-5.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-6.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-7.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-8.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-9.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-10.pdf",
+    "https://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi_d/fil/AK-11.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18208-04"
+   ],
+   "removed": 0,
+   "url": "http://www.city.awara.lg.jp/mokuteki/life/life08/life0801/shiyuchi.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.echizen.lg.jp/office/070/040/teijyu/shinchikujyuutakusyutoku_d/fil/shinzeiflow.pdf",
+    "https://www.city.echizen.lg.jp/office/070/040/teijyu/shinchikujyuutakusyutoku_d/fil/sinchikujyutakujizen.docx",
+    "https://www.city.echizen.lg.jp/office/070/040/teijyu/shinchikujyuutakusyutoku_d/fil/shinchikujyutakukofu.docx",
+    "https://www.city.echizen.lg.jp/office/070/040/teijyu/shinchikujyuutakusyutoku_d/fil/chiikisyoushikataisaku.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18209-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.echizen.lg.jp/office/070/040/teijyu/shinchikujyuutakusyutoku.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002974_d/fil/youkou.pdf",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002974_d/fil/sinnseisyo.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002974_d/fil/jissekihoukokusyo.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002974_d/fil/seikyuusyo.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18404-01"
+   ],
+   "removed": 0,
+   "url": "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002974.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/hozyoyoukou.pdf",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki1-1.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki1-2.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki1-3.doc",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki1-4.doc",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki3.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki4.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousuki6.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki8.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/jissekihoukoku.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/yousiki11.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564_d/fil/syousakusyo.doc"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18404-02"
+   ],
+   "removed": 0,
+   "url": "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p001564.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/ninnteisinsei.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/gaisannsansyututou.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/seiyakusyo.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/sonotahozyozigyounosinnko.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/tasetaikinnkyokakuninn.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/hennkouninnteisinnsei.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/sinnseikenjissekihoukoku.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/kouhuseikyuu.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/hojyokinngakusannsyutu.docx",
+    "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375_d/fil/hojyokinkouhuyoukou.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-18404-03"
+   ],
+   "removed": 0,
+   "url": "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/p002375.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.seto.aichi.jp/docs/2018/01/17/00022/files/kouzahurikomi.xls"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-23204-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.seto.aichi.jp/docs/2018/01/17/00022/index.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292538_misc.docx",
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292531_misc.doc",
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292532_misc.docx",
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292533_misc.docx",
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292534_misc.doc",
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292535_misc.doc",
+    "https://www.city.uji.kyoto.jp/uploaded/life/107194_292536_misc.doc"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-26204-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.uji.kyoto.jp/soshiki/48/41715.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657195_misc.pdf",
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657197_misc.pdf",
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657196_misc.xlsx",
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657198_misc.pdf",
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657188_misc.pdf",
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657189_misc.docx",
+    "https://www.city.shimonoseki.lg.jp/uploaded/life/165758_657190_misc.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-35201-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.shimonoseki.lg.jp/soshiki/70/134729.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.hofu.yamaguchi.jp/uploaded/life/91658_105376_misc.docx",
+    "https://www.city.hofu.yamaguchi.jp/uploaded/life/91658_105377_misc.xls"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-35206-00"
+   ],
+   "removed": 0,
+   "url": "http://www.city.hofu.yamaguchi.jp/soshiki/22/shinkisyuno.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768285_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768278_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768279_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768280_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768281_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768282_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768283_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768284_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768276_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122628_768277_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-35208-01"
+   ],
+   "removed": 0,
+   "url": "https://www.city.iwakuni.lg.jp/site/shienseido-jyoseikin/83720.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773863_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773864_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773865_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773866_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773867_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773868_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773869_misc.pdf",
+    "https://www.city.iwakuni.lg.jp/uploaded/life/122989_773870_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-35208-02"
+   ],
+   "removed": 0,
+   "url": "https://www.city.iwakuni.lg.jp/site/shienseido-jyoseikin/91705.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.komatsushima.lg.jp/fs/6/2/8/5/8/6/_/%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E4%B8%80%E8%A6%A7(%E5%B0%8F%E6%9D%BE%E5%B3%B6%E5%B8%82%E7%A9%BA%E3%81%8D%E5%AE%B6%E5%86%8D%E7%94%9F%E7%AD%89%E4%BF%83%E9%80%B2%E4%BA%8B%E6%A5%AD).pdf",
+    "https://www.city.komatsushima.lg.jp/fs/6/3/2/4/0/7/_/seiyaku%20tenpo%E8%AA%93%E7%B4%84%E6%9B%B8(%E5%BA%97%E8%88%97%E5%90%91%E3%81%91).docx",
+    "https://www.city.komatsushima.lg.jp/fs/6/3/2/4/0/6/_/seiyaku%20jyutaku%E8%AA%93%E7%B4%84%E6%9B%B8(%E7%A7%BB%E4%BD%8F%E8%80%85%E5%90%91%E3%81%91%E4%BD%8F%E5%AE%85).docx",
+    "https://www.city.komatsushima.lg.jp/fs/6/2/8/5/8/5/_/%E5%90%8C%E6%84%8F%E6%9B%B8.pdf",
+    "https://www.city.komatsushima.lg.jp/fs/6/2/8/5/8/4/_/%E5%90%8C%E6%84%8F%E6%9B%B8.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-36203-01"
+   ],
+   "removed": 0,
+   "url": "https://www.city.komatsushima.lg.jp/docs/5740676.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.mima.lg.jp/fs/1/2/5/3/1/5/_/kisoku.pdf",
+    "https://www.city.mima.lg.jp/fs/1/2/5/3/2/0/_/shinsei.pdf",
+    "https://www.city.mima.lg.jp/fs/1/3/5/1/4/6/_/5.___.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-36207-00"
+   ],
+   "removed": 0,
+   "url": "http://www.city.mima.lg.jp/iju/oa-11/oa-11-01/index.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.miyoshi.i-tokushima.jp/fs/9/4/1/8/8/_/youkou.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/9/4/1/8/9/_/youshiki_1.docx",
+    "https://www.miyoshi.i-tokushima.jp/fs/9/4/1/9/0/_/youshiki_1.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-36208-00"
+   ],
+   "removed": 0,
+   "url": "https://www.miyoshi.i-tokushima.jp/docs/4870.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.miyoshi.i-tokushima.jp/fs/3/4/0/2/5/3/_/________________.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/6/2/4/0/1/7/_/%E4%B8%89%E5%A5%BD%E5%B8%82%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF%E3%81%AE%E3%81%97%E3%81%8F%E3%81%BF2026.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/3/3/8/5/5/0/_/01__________1__.doc",
+    "https://www.miyoshi.i-tokushima.jp/fs/3/3/8/5/4/9/_/01__________1__.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/2/0/1/0/4/_/sample_1.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/6/0/2/2/8/_/youshiki_2.doc",
+    "https://www.miyoshi.i-tokushima.jp/fs/6/0/2/2/9/_/youshiki_2.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/6/0/2/2/7/_/sample_2.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/3/3/8/5/4/8/_/03________3__.doc",
+    "https://www.miyoshi.i-tokushima.jp/fs/3/3/8/5/4/3/_/03________3__.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/5/6/9/8/5/6/_/09_%E5%88%A9%E7%94%A8%E7%99%BB%E9%8C%B2%E7%94%B3%E8%BE%BC%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC9%E5%8F%B7)%E9%81%8B%E7%94%A8%E7%89%88.doc",
+    "https://www.miyoshi.i-tokushima.jp/fs/5/6/9/8/6/3/_/09_%E5%88%A9%E7%94%A8%E7%99%BB%E9%8C%B2%E7%94%B3%E8%BE%BC%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC9%E5%8F%B7)%E9%81%8B%E7%94%A8%E7%89%88.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-36208-01"
+   ],
+   "removed": 0,
+   "url": "https://www.miyoshi.i-tokushima.jp/docs/4872.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.miyoshi.i-tokushima.jp/fs/5/9/6/0/5/8/_/%E4%B8%89%E5%A5%BD%E5%B8%82%E7%A7%BB%E4%BD%8F%E8%80%85%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E8%A3%9C%E5%8A%A9%E9%87%91%E4%BA%A4%E4%BB%98%E8%A6%81%E7%B6%B1.pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/6/4/8/2/1/4/_/%E4%BA%A4%E4%BB%98%E7%94%B3%E8%AB%8B%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC1%E5%8F%B7).docx",
+    "https://www.miyoshi.i-tokushima.jp/fs/6/4/8/2/1/5/_/%E4%BA%A4%E4%BB%98%E7%94%B3%E8%AB%8B%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC1%E5%8F%B7).pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/5/9/6/0/6/0/_/%E8%AA%93%E7%B4%84%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC2%E5%8F%B7).docx",
+    "https://www.miyoshi.i-tokushima.jp/fs/5/9/6/0/5/9/_/%E8%AA%93%E7%B4%84%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC2%E5%8F%B7).pdf",
+    "https://www.miyoshi.i-tokushima.jp/fs/2/0/1/6/2/_/jyuutakukaisyuusyoudakusyo.docx",
+    "https://www.miyoshi.i-tokushima.jp/fs/2/0/1/6/3/_/jyuutakukaisyuusyoudakusyo.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-36208-02"
+   ],
+   "removed": 0,
+   "url": "https://www.miyoshi.i-tokushima.jp/docs/4874.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.minami.lg.jp/fs/5/9/2/0/7/9/_/0%E7%BE%8E%E6%B3%A2%E7%94%BA%E7%B5%90%E5%A9%9A%E6%96%B0%E7%94%9F%E6%B4%BB%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E8%A3%9C%E5%8A%A9%E9%87%91%E4%BA%A4%E4%BB%98%E8%A6%81%E7%B6%B1(1).pdf",
+    "https://www.town.minami.lg.jp/fs/5/9/2/0/8/0/_/1%E7%BE%8E%E6%B3%A2%E7%94%BA%E7%B5%90%E5%A9%9A%E6%96%B0%E7%94%9F%E6%B4%BB%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E8%A3%9C%E5%8A%A9%E9%87%91%E4%BA%A4%E4%BB%98%E7%94%B3%E8%AB%8B%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC1%E5%8F%B7).pdf",
+    "https://www.town.minami.lg.jp/fs/5/9/2/0/8/1/_/2%E4%BD%8F%E5%AE%85%E6%89%8B%E5%BD%93%E6%94%AF%E7%B5%A6%E8%A8%BC%E6%98%8E%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC2%E5%8F%B7).pdf",
+    "https://www.town.minami.lg.jp/fs/5/9/2/0/8/2/_/3%E8%AA%93%E7%B4%84%E5%85%BC%E5%90%8C%E6%84%8F%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC3%E5%8F%B7).pdf",
+    "https://www.town.minami.lg.jp/fs/5/9/2/0/8/4/_/6%E8%A3%9C%E5%8A%A9%E9%87%91%E8%AB%8B%E6%B1%82%E6%9B%B8(%E6%A7%98%E5%BC%8F%E7%AC%AC6%E5%8F%B7).pdf",
+    "https://www.town.minami.lg.jp/fs/6/3/2/1/9/1/_/%E5%AE%9F%E6%96%BD%E8%A8%88%E7%94%BB%E6%9B%B8(R8%E4%BA%8B%E6%A5%AD).pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-36387-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.minami.lg.jp/docs/4737051.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/8762_14028_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-37403-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.kotohira.kagawa.jp/site/ijyuu/8762.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_16881_misc.pdf",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4337_misc.docx",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4338_misc.docx",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4339_misc.docx",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4340_misc.docx",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4341_misc.docx",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4342_misc.docx",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/4180_4343_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-37403-03"
+   ],
+   "removed": 0,
+   "url": "https://www.town.kotohira.kagawa.jp/site/ijyuu/4180.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/11405_26672_misc.pdf",
+    "https://www.town.kotohira.kagawa.jp/uploaded/life/11405_26673_misc.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-37403-04"
+   ],
+   "removed": 0,
+   "url": "https://www.town.kotohira.kagawa.jp/soshiki/0/11405.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753715_misc.pdf",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753938_misc.pdf",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753730_misc.pdf",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753732_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753707_misc.pdf",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753733_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753734_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753735_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/162733_753736_misc.doc"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38205-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.niihama.lg.jp/soshiki/promo/ijuushajuutakukaishuu2020.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.niihama.lg.jp/uploaded/life/106558_591759_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/106558_591767_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/106558_535661_misc.docx",
+    "https://www.city.niihama.lg.jp/uploaded/life/106558_591768_misc.doc",
+    "https://www.city.niihama.lg.jp/uploaded/life/106558_592408_misc.pdf",
+    "https://www.city.niihama.lg.jp/uploaded/life/106558_447311_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38205-01"
+   ],
+   "removed": 0,
+   "url": "https://www.city.niihama.lg.jp/soshiki/promo/otameshiiju.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.ozu.ehime.jp/uploaded/life/62874_322860_misc.pdf",
+    "https://www.city.ozu.ehime.jp/uploaded/life/62874_322950_misc.docx",
+    "https://www.city.ozu.ehime.jp/uploaded/life/62874_322862_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38207-00"
+   ],
+   "removed": 0,
+   "url": "http://www.city.ozu.ehime.jp/soshiki/nourin/40937.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.shikokuchuo.ehime.jp/uploaded/life/40399_71063_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38213-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.shikokuchuo.ehime.jp/site/akiyataisaku-matome/20845.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.kamijima.lg.jp/uploaded/life/14688_107295_misc.pdf",
+    "https://www.town.kamijima.lg.jp/uploaded/life/14688_98362_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38356-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.kamijima.lg.jp/soshiki/4/14688.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.ikata.ehime.jp/uploaded/life/17654_93463_misc.pdf",
+    "https://www.town.ikata.ehime.jp/uploaded/life/17654_93464_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38442-01"
+   ],
+   "removed": 0,
+   "url": "https://www.town.ikata.ehime.jp/soshiki/23/17654.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.matsuno.ehime.jp/uploaded/life/10109_18067_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38484-00"
+   ],
+   "removed": 0,
+   "url": "https://www.town.matsuno.ehime.jp/soshiki/3/10109.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16804_misc.doc",
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16805_misc.doc",
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16806_misc.doc",
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16807_misc.doc",
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16808_misc.doc",
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16809_misc.doc",
+    "https://www.town.matsuno.ehime.jp/uploaded/life/9635_16810_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-38484-01"
+   ],
+   "removed": 0,
+   "url": "https://www.town.matsuno.ehime.jp/soshiki/3/9635.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.kochi.kochi.jp/uploaded/life/259584_1116297_misc.pdf",
+    "https://www.city.kochi.kochi.jp/uploaded/life/259584_1116292_misc.docx",
+    "https://www.city.kochi.kochi.jp/uploaded/life/259584_1116294_misc.xlsx",
+    "https://www.city.kochi.kochi.jp/uploaded/life/259584_1116295_misc.xlsx",
+    "https://www.city.kochi.kochi.jp/uploaded/life/259584_1116296_misc.doc"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-39201-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.kochi.kochi.jp/soshiki/103/mokukatsu.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.iizuka.lg.jp/uploaded/life/22824_62119_misc.pdf",
+    "https://www.city.iizuka.lg.jp/uploaded/life/22824_62117_misc.pdf",
+    "https://www.city.iizuka.lg.jp/uploaded/life/22824_62120_misc.pdf",
+    "https://www.city.iizuka.lg.jp/uploaded/life/22824_62118_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-40205-02"
+   ],
+   "removed": 0,
+   "url": "https://www.city.iizuka.lg.jp/soshiki/46/19902.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.kama.lg.jp/uploaded/life/43504_91094_misc.pdf",
+    "https://www.city.kama.lg.jp/uploaded/life/43504_91096_misc.pdf",
+    "https://www.city.kama.lg.jp/uploaded/life/43504_91095_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-40227-02"
+   ],
+   "removed": 0,
+   "url": "https://www.city.kama.lg.jp/site/kurashi/2537.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.vill.otari.nagano.jp/material/files/group/17/koufuyoukou.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "nagano-listed-20486-61"
+   ],
+   "removed": 0,
+   "url": "https://www.vill.otari.nagano.jp/soshiki/kankochiikishinko-shurakushien/gyomu/1/408.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.vill.takayama.nagano.jp/fs/4/3/3/1/7/5/_/_________________9__.doc",
+    "https://www.vill.takayama.nagano.jp/fs/4/3/3/1/7/6/_/_______10__.doc",
+    "https://www.vill.takayama.nagano.jp/fs/4/3/3/1/7/4/_/_______________.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "nagano-listed-20543-66"
+   ],
+   "removed": 0,
+   "url": "https://www.vill.takayama.nagano.jp/akiyabank/borrow/"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sien/ininnjo.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "saitama-sumunara-11222-00"
+   ],
+   "removed": 0,
+   "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sien/kaisyusokusin2026-1.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.sakado.lg.jp/uploaded/life/61497_132802_misc.pdf",
+    "https://www.city.sakado.lg.jp/uploaded/life/61497_132793_misc.docx",
+    "https://www.city.sakado.lg.jp/uploaded/life/61497_132803_misc.pdf",
+    "https://www.city.sakado.lg.jp/uploaded/life/61497_132794_misc.docx",
+    "https://www.city.sakado.lg.jp/uploaded/life/61497_132796_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "saitama-sumunara-11239-06"
+   ],
+   "removed": 0,
+   "url": "https://www.city.sakado.lg.jp/soshiki/27/43815.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.vill.higashichichibu.saitama.jp/uploaded/life/5667_19901_misc.pdf",
+    "https://www.vill.higashichichibu.saitama.jp/uploaded/life/5667_19902_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "saitama-sumunara-11369-02"
+   ],
+   "removed": 0,
+   "url": "https://www.vill.higashichichibu.saitama.jp/soshiki/04/syussaniwai.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89150_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89148_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89147_misc.xlsx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89142_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89149_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89143_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89144_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89145_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89159_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89146_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89153_misc.docx",
+    "https://www.city.yaita.tochigi.jp/uploaded/life/40537_89154_misc.docx"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "tochigi-iju-site-09211-02"
+   ],
+   "removed": 0,
+   "url": "https://www.city.yaita.tochigi.jp/site/ijuuteiju/ringyouzyuuzisyasiennzigyou.html"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/2012/03/fe7b235937df583e311b988af3cec6dc.pdf",
+    "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/7861c4f51ff8ba0bd98d4d6c751be16c.pdf",
+    "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/793b091331699e4e1e6bd8a291634672.pdf",
+    "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/7e794e99d0a462ddf0d9334f50325620.pdf",
+    "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/1558a7f3940747d16abbe6279a64698d.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-01513-jutaku-kensetsu"
+   ],
+   "removed": 0,
+   "url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/5375/"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/2020/03/9b09c9c3eab3de3dfcc87fb9f8090b35-2.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-01513-kosodate-muryou"
+   ],
+   "removed": 0,
+   "url": "https://nakatombetsu-kurashitoshigoto.jp/parenting/"
+  },
+  {
+   "added": 0,
+   "files": [
+    "https://www.town.tobetsu.hokkaido.jp/uploaded/life/45330_82069_misc.pdf"
+   ],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-01303-kodomo-iryou"
+   ],
+   "removed": 0,
+   "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/hoken/12480.html"
+  },
+  {
+   "added": 0,
+   "files": [],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-26201-01"
+   ],
+   "removed": 1,
+   "url": "https://www.welcomeiju.city.fukuchiyama.lg.jp/events/fukufukutaikan/"
+  },
+  {
+   "added": 5,
+   "files": [],
+   "key": 0,
+   "kind": "text",
+   "programs": [
+    "muni-40230-02"
+   ],
+   "removed": 5,
+   "url": "https://ishokokai.net/"
+  }
+ ],
+ "date": "2026-12-27",
+ "first_run": false,
+ "new_links": [
+  {
+   "code": "01206",
+   "name": "北海道釧路市",
+   "text": "くしろお試しワーキングホリデー(秋季)",
+   "url": "https://cool946.com/2024/12/16/post-57318/"
+  },
+  {
+   "code": "02445",
+   "name": "青森県南部町",
+   "text": "南部町結婚・妊娠・共育ての相談機械提供・支援プログラム補助金 要綱",
+   "url": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7694.pdf"
+  },
+  {
+   "code": "04205",
+   "name": "宮城県気仙沼市",
+   "text": "#移住支援金",
+   "url": "https://www.minato-kesennuma.com/tag/移住支援金/"
+  },
+  {
+   "code": "04205",
+   "name": "宮城県気仙沼市",
+   "text": "#空き家バンク",
+   "url": "https://www.minato-kesennuma.com/tag/空き家バンク/"
+  },
+  {
+   "code": "04205",
+   "name": "宮城県気仙沼市",
+   "text": "#奨学生緊急支援金",
+   "url": "https://www.minato-kesennuma.com/tag/奨学生緊急支援金/"
+  },
+  {
+   "code": "04205",
+   "name": "宮城県気仙沼市",
+   "text": "#移住定住促進住宅",
+   "url": "https://www.minato-kesennuma.com/tag/移住定住促進住宅/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "移住支援金のお知らせ",
+   "url": "https://www.city.kakuda.lg.jp/soshiki/4/6395.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "空き家バンク(休止中)",
+   "url": "https://www.city.kakuda.lg.jp/soshiki/4/418.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "移住支援金のお知らせチラシ [PDFファイル/837KB]",
+   "url": "https://www.city.kakuda.lg.jp/uploaded/life/21659_68691_misc.pdf"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "移住支援金の支給対象法人募集チラシ [PDFファイル/1.78MB]",
+   "url": "https://www.city.kakuda.lg.jp/uploaded/life/21659_68690_misc.pdf"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "令和8年度 深川市移住体験住宅【先行申込】受付中!",
+   "url": "https://www.furusato-web.jp/event-info/p254844/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "お試し住宅",
+   "url": "https://www.furusato-web.jp/event-info/lifestyle/life/try-living/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "宗像で「ちょっと暮らす」。お試し居住体験",
+   "url": "https://www.furusato-web.jp/event-info/p302607/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "【勝浦市】~車付き・移住体験住宅~「いつか」をちょっと先取り勝浦暮らし体験募集 !!",
+   "url": "https://www.furusato-web.jp/topics/p305333/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "お試し住宅",
+   "url": "https://www.furusato-web.jp/topics/lifestyle/life/try-living/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "【出張レポート】上山市の街なか&お試し住宅",
+   "url": "https://www.furusato-web.jp/topics/p305207/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "お試し体験住宅",
+   "url": "https://www.fukushima-iju.jp/trial/index.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "移住支援制度サーチ",
+   "url": "https://www.fukushima-iju.jp/support/index.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "空き家バンク",
+   "url": "https://www.fukushima-iju.jp/vacant-house/index.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "神奈川県移住支援事業(移住支援金)",
+   "url": "https://www.pref.kanagawa.jp/docs/y2w/iju/ijutop2.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "神奈川県移住支援事業(移住支援金)のページ",
+   "url": "https://www.pref.kanagawa.jp/docs/y2w/ijushienkin.html"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "空き家バンク",
+   "url": "https://iju-ibaraki.jp/residence/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "お試し居住",
+   "url": "https://iju-ibaraki.jp/residence/stay/"
+  },
+  {
+   "code": "04208",
+   "name": "宮城県角田市",
+   "text": "移住支援金",
+   "url": "https://iju-ibaraki.jp/residence/emigration/"
+  },
+  {
+   "code": "04406",
+   "name": "宮城県利府町",
+   "text": "浪江町「空き地・空き家バンク」",
+   "url": "https://www.town.namie.fukushima.jp/life/13/17/48/"
+  },
+  {
+   "code": "04406",
+   "name": "宮城県利府町",
+   "text": "一般社団法人 まちづくりなみえ「お試し滞在支援」",
+   "url": "https://iju.mdnamie.jp/support/support-04/"
+  },
+  {
+   "code": "04406",
+   "name": "宮城県利府町",
+   "text": "ふくしま移住希望者支援交通費補助金",
+   "url": "https://www.pref.fukushima.lg.jp/sec/11025b/10000.html"
+  },
+  {
+   "code": "04406",
+   "name": "宮城県利府町",
+   "text": "福島県12市町村移住支援金",
+   "url": "https://iju.mdnamie.jp/support/support-01/"
+  },
+  {
+   "code": "05203",
+   "name": "秋田県横手市",
+   "text": "(令和9年3月7日 兵庫県新温泉町) 新温泉町空き家バンク個別相談会in東京",
+   "url": "https://www.iju-join.jp/join/iju_garden/12182.html"
+  },
+  {
+   "code": "06203",
+   "name": "山形県鶴岡市",
+   "text": "新着情報 随時更新!【求人情報】移住支援金対象企業@鶴岡 2026年10月09日 新着情報",
+   "url": "https://tsuruoka-iju.jp/news/13088/"
+  },
+  {
+   "code": "06206",
+   "name": "山形県寒河江市",
+   "text": "お試し住宅",
+   "url": "https://kurasube-iju.jp/pref/experience/"
+  },
+  {
+   "code": "06208",
+   "name": "山形県村山市",
+   "text": "空き家の売買・賃貸を考えている方へ助成します",
+   "url": "https://www.city.murayama.lg.jp/kurashi/sumai/akiyakazai.html"
+  },
+  {
+   "code": "06209",
+   "name": "山形県長井市",
+   "text": "不妊治療費助成に関するお知らせ",
+   "url": "https://www.city.nagai.yamagata.jp/kosodate_kyoiku/ninshin_shussan_iryo/3259.html"
+  },
+  {
+   "code": "06209",
+   "name": "山形県長井市",
+   "text": "不育症治療費の助成",
+   "url": "https://www.city.nagai.yamagata.jp/kosodate_kyoiku/ninshin_shussan_iryo/3281.html"
+  },
+  {
+   "code": "06209",
+   "name": "山形県長井市",
+   "text": "新生児聴覚検査費用の助成について",
+   "url": "http://www.city.nagai.yamagata.jp/kosodate_kyoiku/ninshin_shussan_iryo/11212.html"
+  },
+  {
+   "code": "06209",
+   "name": "山形県長井市",
+   "text": "長井市妊婦支援給付金について",
+   "url": "http://www.city.nagai.yamagata.jp/kosodate_kyoiku/ninshin_shussan_iryo/11935.html"
+  },
+  {
+   "code": "06210",
+   "name": "山形県天童市",
+   "text": "山形県移住支援金事業のご案内(東京23区在住または通勤の方対象)",
+   "url": "https://yamagata-iju.jp/special/ijushienkin.html"
+  },
+  {
+   "code": "06210",
+   "name": "山形県天童市",
+   "text": "【家賃補助金】令和8年度山形県移住世帯向け住まいの支援事業費補助金について",
+   "url": "https://yamagata-iju.jp/special/hojo.html"
+  },
+  {
+   "code": "06210",
+   "name": "山形県天童市",
+   "text": "自治体支援制度検索 自治体支援制度検索",
+   "url": "https://www.iju-join.jp/support_search/index.html"
+  },
+  {
+   "code": "06210",
+   "name": "山形県天童市",
+   "text": "移住支援金について",
+   "url": "https://job.yamagata-iju.jp/shienkin"
+  },
+  {
+   "code": "06210",
+   "name": "山形県天童市",
+   "text": "お試し住宅",
+   "url": "https://kurasube-iju.jp/pref/experience/"
+  },
+  {
+   "code": "06301",
+   "name": "山形県山辺町",
+   "text": "保育料の補助金について",
+   "url": "https://www.town.yamanobe.yamagata.jp/soshiki/8/hoikuryo2026-1.html"
+  },
+  {
+   "code": "06301",
+   "name": "山形県山辺町",
+   "text": "令和8年度から副食費無償化事業を開始します",
+   "url": "https://www.town.yamanobe.yamagata.jp/soshiki/8/hoiku.html"
+  },
+  {
+   "code": "06366",
+   "name": "山形県鮭川村",
+   "text": "お試し住宅",
+   "url": "https://kurasube-iju.jp/pref/experience/"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "移住支援金対象確認フロー",
+   "url": "https://a3317e54.form.kintoneapp.com/public/5121fe0af7a2eb641ea604f1d5c5616d0d5beec5061a1d1ca3bcd4a45169a1ac"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "移住支援金QA [PDFファイル/108KB]",
+   "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/127741.pdf"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "空き家バンク",
+   "url": "https://fukushima-sumai.net/vacant-house/"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "お試し住宅",
+   "url": "https://www.fukushima-iju.jp/trial/index.html"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "支援制度情報",
+   "url": "https://fukushima-sumai.net/column/tax_column/subsidies/"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "補助制度を活用する",
+   "url": "https://fukushima-sumai.net/column/911/"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "移住支援金のはなし",
+   "url": "https://www.chisou.go.jp/iikamo/ijushienkin/"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "「移住支援金」について、もっと詳しく",
+   "url": "https://www.chisou.go.jp/iikamo/shienkinkaisetsu/index.html"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "使いこなそう「地方就職支援金」",
+   "url": "https://www.chisou.go.jp/iikamo/shushokushienkin/index.html"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "使いこなそう「地方就職支援金」 解説 使いこなそう「地方就職支援金」",
+   "url": "https://www.chisou.go.jp/iikamo/shushokushienkin/"
+  },
+  {
+   "code": "07203",
+   "name": "福島県郡山市",
+   "text": "ふるさと求人 条件を満たせば最大100万円の支援を受けられます しごと探し 東京から地方移住のための仕事探し最大100万円の移住支援金",
+   "url": "https://www.chisou.go.jp/sousei/shienkin_index.html"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "空き家バンク",
+   "url": "https://shirakawa-iju.jp/house/"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "支援制度",
+   "url": "https://shirakawa-iju.jp/support/"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "お試し移住まずは試してみませんか?",
+   "url": "https://shirakawa-iju.jp/trial/"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "空き家バンク(外部サイト)",
+   "url": "https://7bf7c3d2.viewer.kintoneapp.com/public/befdd6ac5f890fe76864d254baf80dcdf99e70f8b34d5cca34ced66d3ee940c1"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "新婚生活応援補助金上限60万円(外部サイト・新しいタブで開きます)",
+   "url": "https://www.city.shirakawa.fukushima.jp/page/page004886.html"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "空き家改修補助金上限150万円(外部サイト・新しいタブで開きます)",
+   "url": "https://www.city.shirakawa.fukushima.jp/page/dir008070.html"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "行政分譲地建築助成金上限450万円",
+   "url": "https://shirakawa-iju.jp/house/bunjo/"
+  },
+  {
+   "code": "07205",
+   "name": "福島県白河市",
+   "text": "空き家バンク物件のリフォームと補助金の活用で憧れの田舎暮らし 千葉県 → 表郷地域 子育て 【特別編Vol.1~令和7年度】 今回の移住者インタビューは、市企画政策課で運営... 全文を読む →",
+   "url": "https://shirakawa-iju.jp/interview/%e7%a9%ba%e3%81%8d%e5%ae%b6%e3%83%90%e3%83%b3%e3%82%af%e7%89%a9%e4%bb%b6%e3%81%ae%e3%83%aa%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%a8%e8%a3%9c%e5%8a%a9%e9%87%91%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a7/"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "・不育症治療費助成のご案内 (PDFファイル: 130.6KB)",
+   "url": "https://www.city.minamisoma.lg.jp/material/files/group/18/huikushoutirashiomote.pdf"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "不妊治療・不育症治療への助成に関するお問い合わせ",
+   "url": "https://www.city.minamisoma.lg.jp/cgi-bin/inquiry.php/378?page_no=21891"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "福島県ホームページ 「不妊治療及び不妊検査に関する助成金について」",
+   "url": "https://www.pref.fukushima.lg.jp/sec/21035b/huninn-joseikin.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "・不妊治療費助成のご案内 (PDFファイル: 160.1KB)",
+   "url": "https://www.city.minamisoma.lg.jp/material/files/group/18/omote.pdf"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "・不妊治療費助成の申請に必要な書類一覧 (PDFファイル: 71.2KB)",
+   "url": "https://www.city.minamisoma.lg.jp/material/files/group/18/huninnshoutirashiura.pdf"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "不妊治療・不育症治療への助成に関するお問い合わせ",
+   "url": "https://www.city.minamisoma.lg.jp/cgi-bin/inquiry.php/378?page_no=19657"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "在宅保育支援金",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/15/1510/15102/4/2/12529.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "ひとり親家庭医療費助成",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/15/1510/15102/4/2/10510.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "基盤技術産業高度化支援事業補助金のご案内",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/1036.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "南相馬市企業立地助成制度のご案内",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/1462.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "基盤技術産業育成支援助成金のご案内",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/1465.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "中小企業販路拡大支援事業補助金のご案内",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/1926.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "創業者支援事業助成金のご案内",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/14989.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "魅力ある職場環境づくり事業補助金",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/1741.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "令和8年度版 雇用・環境整備支援制度ガイドブック",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/13109.html"
+  },
+  {
+   "code": "07212",
+   "name": "福島県南相馬市",
+   "text": "南相馬市外国人雇用事業者支援事業補助金",
+   "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/15086.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "令和8年度河内町創業支援促進事業補助金のご案内",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page003259.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町ブランド化支援事業費補助金について",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page001179.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町農産物ブランド化支援事業費補助金について",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page003271.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町ブランド化支援事業費補助金について",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1749781223_doc_38_0.pdf"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町農産物ブランド化支援事業費補助金について",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1789458527_doc_42_0.pdf"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "「かわち」の支援制度",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page001881.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町空き家バンク",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page003046.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町定住促進事業補助金",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page001494.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "わくわく茨城生活実現事業における河内町移住支援金",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page001895.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "上水道未給水世帯支援給付金について",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page002998.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町住宅リフォーム支援補助金について",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page002651.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "定住促進事業パンフレット",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780645941_doc_85_0.pdf"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "定住促進事業の手続きについて(チェックシート)",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1746597399_doc_85_0.pdf"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町空き家等解体費補助金",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page002668.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "河内町空き家登録制度および空き家活用促進奨励金",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page001496.html"
+  },
+  {
+   "code": "08447",
+   "name": "茨城県河内町",
+   "text": "解体補助金パンフレット",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1780878628_doc_85_0.pdf"
+  },
+  {
+   "code": "10201",
+   "name": "群馬県前橋市",
+   "text": "移住支援金 該当確認フォーム",
+   "url": "https://logoform.jp/form/dWZu/1349279"
+  },
+  {
+   "code": "10201",
+   "name": "群馬県前橋市",
+   "text": "移住支援金チラシ (PDFファイル: 638.8KB)",
+   "url": "https://www.city.maebashi.gunma.jp/material/files/group/192/R8ijushientirashi.pdf"
+  },
+  {
+   "code": "10201",
+   "name": "群馬県前橋市",
+   "text": "令和8年度移住支援金要項 (Wordファイル: 49.0KB)",
+   "url": "https://www.city.maebashi.gunma.jp/material/files/group/192/R8youkoukakuteibann.docx"
+  },
+  {
+   "code": "10201",
+   "name": "群馬県前橋市",
+   "text": "ぐんまな日々(群馬県移住支援金事業のご案内)",
+   "url": "https://gunmagurashi.pref.gunma.jp/shienkin/"
+  },
+  {
+   "code": "10201",
+   "name": "群馬県前橋市",
+   "text": "群馬県移住支援金マッチングサイト",
+   "url": "https://jobcafe.cloudbiz.jp/hp/jobsupport_search.php"
+  },
+  {
+   "code": "10201",
+   "name": "群馬県前橋市",
+   "text": "群馬県起業支援金のご案内",
+   "url": "https://www.g-inf.or.jp/html/startup_002.html"
+  },
+  {
+   "code": "10206",
+   "name": "群馬県沼田市",
+   "text": "地方就職支援金・詳細",
+   "url": "https://www.chisou.go.jp/sousei/pdf/r7_gakuseishien.pdf"
+  },
+  {
+   "code": "10206",
+   "name": "群馬県沼田市",
+   "text": "中途採用等支援助成金(UIJターンコース)※厚生労働省のページへ別ウインドウで開きます",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082805_00002.html"
+  },
+  {
+   "code": "10428",
+   "name": "群馬県高山村",
+   "text": "住宅用太陽光発電システム設置費補助金交付申請 [PDF|152.6KB]",
+   "url": "https://vill.takayama.gunma.jp/assets/images/content/content_20261125_165659.pdf"
+  },
+  {
+   "code": "11241",
+   "name": "埼玉県鶴ヶ島市",
+   "text": "住まいの補助金",
+   "url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/sumai/jyutaku/page011431.html"
+  },
+  {
+   "code": "11241",
+   "name": "埼玉県鶴ヶ島市",
+   "text": "空き家バンク",
+   "url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/sumai/akiya/page004141.html"
+  },
+  {
+   "code": "11241",
+   "name": "埼玉県鶴ヶ島市",
+   "text": "鶴ヶ島市空き家バンク媒介に関する協定を締結",
+   "url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/sumai/akiya/page003523.html"
+  },
+  {
+   "code": "11241",
+   "name": "埼玉県鶴ヶ島市",
+   "text": "空き家バンクの仕組み [PDF形式/171.5KB]",
+   "url": "https://www.city.tsurugashima.lg.jp/data/doc/1456303885_doc_444_0.pdf"
+  },
+  {
+   "code": "12206",
+   "name": "千葉県木更津市",
+   "text": "木更津市空家リフォーム助成制度(令和8年度)・リーフレット (PDFファイル: 517.9KB)",
+   "url": "https://www.city.kisarazu.lg.jp/material/files/group/44/R8panfu.pdf"
+  },
+  {
+   "code": "12206",
+   "name": "千葉県木更津市",
+   "text": "空家リフォーム助成制度の流れ (PDFファイル: 108.3KB)",
+   "url": "https://www.city.kisarazu.lg.jp/material/files/group/44/akiya_reform_flow_ver2.pdf"
+  },
+  {
+   "code": "13114",
+   "name": "東京都中野区",
+   "text": "環状7号線沿道の防音工事助成制度(東京都沿道整備事業)について",
+   "url": "https://www.city.tokyo-nakano.lg.jp/kurashi/kankyo/kankyo-kogai/soonkiseiho-todokede/kanjyo7go.html"
+  },
+  {
+   "code": "13227",
+   "name": "東京都羽村市",
+   "text": "補助金等支出一覧表",
+   "url": "https://www.city.hamura.tokyo.jp/0000005027.html"
+  },
+  {
+   "code": "14342",
+   "name": "神奈川県二宮町",
+   "text": "移住支援金のはなし",
+   "url": "https://www.chisou.go.jp/iikamo/ijushienkin/"
+  },
+  {
+   "code": "14342",
+   "name": "神奈川県二宮町",
+   "text": "「移住支援金」について、もっと詳しく",
+   "url": "https://www.chisou.go.jp/iikamo/shienkinkaisetsu/index.html"
+  },
+  {
+   "code": "14342",
+   "name": "神奈川県二宮町",
+   "text": "使いこなそう「地方就職支援金」",
+   "url": "https://www.chisou.go.jp/iikamo/shushokushienkin/index.html"
+  },
+  {
+   "code": "14342",
+   "name": "神奈川県二宮町",
+   "text": "使いこなそう「地方就職支援金」 解説 使いこなそう「地方就職支援金」",
+   "url": "https://www.chisou.go.jp/iikamo/shushokushienkin/"
+  },
+  {
+   "code": "14342",
+   "name": "神奈川県二宮町",
+   "text": "ふるさと求人 条件を満たせば最大100万円の支援を受けられます しごと探し 東京から地方移住のための仕事探し最大100万円の移住支援金",
+   "url": "https://www.chisou.go.jp/sousei/shienkin_index.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "住宅支援制度",
+   "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/sumai/27660.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "住宅建築等の際の支援制度について教えてください。",
+   "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/sumai/10534.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "金沢市定住促進会議",
+   "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/sumai/9826.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "補助・支援",
+   "url": "https://www4.city.kanazawa.lg.jp/kurashi_tetsuzuki/sumai/19145.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "新築戸建住宅「金沢市住宅取得奨励金」フローチャート (PDFファイル: 409.0KB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/shinseidofurotyato.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "(中古戸建住宅)「金沢市中古住宅取得・リフォーム奨励金」フローチャート (PDFファイル: 287.4KB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/cyukojyutakufurocyato7.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "住宅支援制度パンフレット",
+   "url": "https://cms3rd.smart-lgov.jp/material/local/1281/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "住宅支援制度",
+   "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/jutakuseisakuka/gyomuannai/1/jyuutakushienn/index.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "住宅支援制度パンフレット「金沢住まいのススメ」令和8年9月発行 (PDFファイル: 4.0MB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/74/kanazawashi_sumainosusume_2026.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "空き家に関する補助制度",
+   "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/kenchikushidoka/gyomuannai/2_1/akiya/25441.html"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "金沢市空き家等適正管理費補助金 チラシ (PDFファイル: 278.3KB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/akiyakanrihihozyochirashi.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "金沢市危険空き家等除却費補助金 チラシ (PDFファイル: 172.1KB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/akiya_kaitai_tirashi_r7.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "狭小隣地等統合促進事業費補助制度チラシ (PDFファイル: 1.1MB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/akiya_rinchi_tirashi_202404.pdf"
+  },
+  {
+   "code": "17201",
+   "name": "石川県金沢市",
+   "text": "シェアハウス再生空家活用補助制度チラシ (PDFファイル: 54.5KB)",
+   "url": "https://www4.city.kanazawa.lg.jp/material/files/group/76/syeahausutirashi.pdf"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "LIFULL HOME'S空き家バンク",
+   "url": "https://www.homes.co.jp/akiyabank/yamanashi/chuo/"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "at home 空き家バンク(中央市ページ)",
+   "url": "https://chuo-c19214.akiya-athome.jp/"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "中央市空き家バンクへの登録・利用の流れ (PDFファイル: 645.9KB)",
+   "url": "https://www.city.chuo.yamanashi.jp/material/files/group/31/akiyabank_touroku_riyou_nagare.pdf"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "中央市空き家バンク実施要綱 (PDFファイル: 276.1KB)",
+   "url": "https://www.city.chuo.yamanashi.jp/material/files/group/31/akiyabank_jissi_youkou.pdf"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "空き家バンクの流れ(空き家所有者編) (PDFファイル: 221.9KB)",
+   "url": "https://www.city.chuo.yamanashi.jp/material/files/group/31/akiyabank_syoyusya_nagare.pdf"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "空き家バンクの流れ(空き家利用者編) (PDFファイル: 207.1KB)",
+   "url": "https://www.city.chuo.yamanashi.jp/material/files/group/31/akiyabank_nagare_riyousyahen.pdf"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "空き家バンク物件リフォーム等補助金",
+   "url": "https://www.city.chuo.yamanashi.jp/soshiki/seisaku/siseisenryaku/akiabanku/5301.html"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "空き家バンク",
+   "url": "https://www.city.chuo.yamanashi.jp/soshiki/seisaku/siseisenryaku/akiabanku/index.html"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "中央市空き家バンク",
+   "url": "https://www.city.chuo.yamanashi.jp/soshiki/seisaku/siseisenryaku/akiabanku/409.html"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "中央市空き家バンク物件大募集!!",
+   "url": "https://www.city.chuo.yamanashi.jp/soshiki/seisaku/siseisenryaku/akiabanku/akiya20200629.html"
+  },
+  {
+   "code": "19214",
+   "name": "山梨県中央市",
+   "text": "中央市空き家バンク物件解体工事補助金(令和4年度~令和8年度)",
+   "url": "https://www.city.chuo.yamanashi.jp/soshiki/seisaku/siseisenryaku/akiabanku/10351.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村公式サイト「空き家等情報登録制度(空き家バンク制度)」",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/muradukuri696.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "空き家への補助制度についてはコチラ",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/anzen_bosai/shinko128.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村公式サイト「【村内に空き家をお持ちの方】空き家バンクに登録してみませんか?」",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/kurashi_sumai/muradukuri697.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "手当・補助金",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/index.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村補助事業情報",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/muradukuri268.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "結婚新生活支援事業(地域少子化対策重点推進補助事業)について",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/jumin2944.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村高齢者補聴器購入費用助成事業について",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/jumin2818.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村空き家等解体事業補助金",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/shinko3286.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "高等学校等通学費の助成について",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/kyoiku1662.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "花いっぱい運動補助金",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/muradukuri264.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "村づくり活動支援事業補助金",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/muradukuri262.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村住宅用太陽光発電システム設置事業補助金について",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/gomi/jumin927.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "医療費の窓口負担無料化について",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/kenko_iryo/iryo/jumin802.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "麻績村空き家改修及び片づけ等事業補助金",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/shinko128.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "補助事業要綱の改正について(振興課)",
+   "url": "https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/shinko351.html"
+  },
+  {
+   "code": "20446",
+   "name": "長野県麻績村",
+   "text": "補助金等交付事業実施に係る資金貸付事業の概要",
+   "url": "https://www.vill.omi.nagano.jp/jigyousha/hojokin_shien/muradukuri276.html"
+  },
+  {
+   "code": "20563",
+   "name": "長野県野沢温泉村",
+   "text": "野沢温泉村奨学資金貸付制度",
+   "url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1728026219435/index.html"
+  },
+  {
+   "code": "20563",
+   "name": "長野県野沢温泉村",
+   "text": "野沢温泉村フリースクール利用料等補助金",
+   "url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1743158896963/index.html"
+  },
+  {
+   "code": "20563",
+   "name": "長野県野沢温泉村",
+   "text": "手当て・助成",
+   "url": "https://www.vill.nozawaonsen.nagano.jp/www/genre/1000000000021/index.html"
+  },
+  {
+   "code": "20563",
+   "name": "長野県野沢温泉村",
+   "text": "不妊及び不育症治療費助成事業",
+   "url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000046/index.html"
+  },
+  {
+   "code": "20583",
+   "name": "長野県信濃町",
+   "text": "移住支援金の要件など、詳しくはこちら(内閣官房・内閣府総合サイト)をご覧ください。",
+   "url": "https://www.chisou.go.jp/sousei/ijyu_shienkin.html"
+  },
+  {
+   "code": "26212",
+   "name": "京都府京丹後市",
+   "text": "風しん予防接種助成金交付申請に係る同意書 (PDFファイル: 57.3KB)",
+   "url": "https://www.city.kyotango.lg.jp/material/files/group/25/fushindouisyo.pdf"
+  },
+  {
+   "code": "29206",
+   "name": "奈良県桜井市",
+   "text": "月形町「空き家バンク」",
+   "url": "https://tsukigata-t01430.akiya-athome.jp/"
+  },
+  {
+   "code": "29425",
+   "name": "奈良県王寺町",
+   "text": "地方就職支援金",
+   "url": "https://www.pref.nara.lg.jp/n102/p065012.html"
+  },
+  {
+   "code": "29425",
+   "name": "奈良県王寺町",
+   "text": "奨学金返還支援制度に関すること",
+   "url": "https://www.pref.nara.lg.jp/n102/55879.html"
+  },
+  {
+   "code": "29425",
+   "name": "奈良県王寺町",
+   "text": "地方就職支援金・詳細",
+   "url": "https://www.chisou.go.jp/sousei/pdf/r7_gakuseishien.pdf"
+  },
+  {
+   "code": "29425",
+   "name": "奈良県王寺町",
+   "text": "中途採用等支援助成金(UIJターンコース)※厚生労働省のページへ別ウインドウで開きます",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082805_00002.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "福祉医療費資金貸付制度",
+   "url": "https://www.town.koryo.nara.jp/0000008081.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "補助金・助成",
+   "url": "https://www.town.koryo.nara.jp/category/20-25-0-0-0-0-0-0-0-0.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "手当・助成",
+   "url": "https://www.town.koryo.nara.jp/category/27-1-4-0-0-0-0-0-0-0.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "未熟児養育医療費助成について",
+   "url": "https://www.town.koryo.nara.jp/0000000911.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "ドック費用助成",
+   "url": "https://www.town.koryo.nara.jp/soshiki/3-2-0-0-0_12.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "各種助成",
+   "url": "https://www.town.koryo.nara.jp/soshiki/3-2-0-0-0_24.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "助成",
+   "url": "https://www.town.koryo.nara.jp/category/16-3-4-0-0-0-0-0-0-0.html"
+  },
+  {
+   "code": "29426",
+   "name": "奈良県広陵町",
+   "text": "「奈良県不育症検査費用助成事業」別ウィンドウで開く",
+   "url": "https://www.pref.nara.lg.jp/n084/58735.html"
+  },
+  {
+   "code": "29442",
+   "name": "奈良県大淀町",
+   "text": "市町村支援制度 市町村支援制度",
+   "url": "https://www.pref.nara.lg.jp/site/okuyamato/soudan/municipality.html"
+  },
+  {
+   "code": "29442",
+   "name": "奈良県大淀町",
+   "text": "12月2日|奥大和移住体験住宅紹介イベント 週末は奥大和に「仮住まい」【募集終了】",
+   "url": "https://www.pref.nara.lg.jp/site/okuyamato/news/event-19.html"
+  },
+  {
+   "code": "33210",
+   "name": "岡山県新見市",
+   "text": "【2025年度版】移住っていいことあるんだ!!知らないと損する全国自治体支援制度 #JOINコラム #子育て #移住支援 #すまい 【2025年度版】移住っていいことあるんだ!!知らないと損する全国自治体支援制度",
+   "url": "https://www.iju-join.jp/feature_exp/shienseido.html"
+  },
+  {
+   "code": "34462",
+   "name": "広島県世羅町",
+   "text": "世羅町生殖補助医療等助成事業について",
+   "url": "https://www.town.sera.hiroshima.jp/soshiki/11/11606.html"
+  },
+  {
+   "code": "34462",
+   "name": "広島県世羅町",
+   "text": "世羅町特定不妊治療助成事業について",
+   "url": "https://www.town.sera.hiroshima.jp/soshiki/11/11019.html"
+  },
+  {
+   "code": "34462",
+   "name": "広島県世羅町",
+   "text": "世羅町不妊検査・一般不妊治療費助成事業について",
+   "url": "https://www.town.sera.hiroshima.jp/soshiki/11/352.html"
+  },
+  {
+   "code": "34462",
+   "name": "広島県世羅町",
+   "text": "子育て家庭家賃補助金について",
+   "url": "https://www.town.sera.hiroshima.jp/soshiki/11/344.html"
+  },
+  {
+   "code": "34462",
+   "name": "広島県世羅町",
+   "text": "補助・助成の一覧",
+   "url": "https://www.town.sera.hiroshima.jp/life/sub/4/6/24/"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "2025年05月26日 神石高原町地方就職学生支援金について",
+   "url": "https://www.jinsekigun.jp/town/formation/mirai/01/v562/"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "神石高原町移住・定住促進サイト いなかぞく(外部リンク) お申し込みはこちらから 必要事項を入力してください。 スマートフォンからお申し込みの方は,QRコードを読み取ってください。",
+   "url": "http://jinsekikogen-iju.jp/inquiry/"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "空き家バンク 神石高原町では,田舎暮らしを望まれる方のご相談に応じています。",
+   "url": "https://www.jinsekigun.jp/town/formation/mirai/01/jyutakushien/akiya/"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "神石高原町移住・定住促進サイトはこちら!",
+   "url": "http://jinsekikogen-iju.jp"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "(空き家バンクのしくみ:詳しくはこちら)",
+   "url": "https://jinseki-akiyab.tonan-tsubasa.com/"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "住宅取得促進奨励金交付事業 住宅を新築又は取得された方を対象に、5年間固定資産税額の1/2相当額を奨励金として支給します。",
+   "url": "https://www.jinsekigun.jp/town/formation/mirai/01/jyutakushien/syutoku/"
+  },
+  {
+   "code": "34545",
+   "name": "広島県神石高原町",
+   "text": "子育て応援住宅等取得支援事業 子育て世帯・新婚世帯・新規転入世帯、3世代同居・近居世帯が、町内に新たに住宅を取得(新築・購入)し居住する場合、最高150万円を予算の範囲内で助成します。(未来創造課)",
+   "url": "https://www.jinsekigun.jp/town/formation/mirai/01/jyutakushien/kenchiku/"
+  },
+  {
+   "code": "36489",
+   "name": "徳島県東みよし町",
+   "text": "空き家バンク",
+   "url": "http://www.homes.co.jp/akiyabank/tokushima/miyoshi_higashimiyoshi/"
+  },
+  {
+   "code": "39401",
+   "name": "高知県中土佐町",
+   "text": "短期体験(日帰り〜数ヶ月)で地域を知ろう。お試し移住ツアーや短期体験プログラム",
+   "url": "https://smout.jp/features/88/plans"
+  },
+  {
+   "code": "39401",
+   "name": "高知県中土佐町",
+   "text": "移住支援金",
+   "url": "https://smout.jp/plans/tag/1745"
+  },
+  {
+   "code": "42202",
+   "name": "長崎県佐世保市",
+   "text": "自治体支援制度検索 自治体支援制度検索",
+   "url": "https://www.iju-join.jp/support_search/index.html"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク制度チラシ(PDFファイル:1.6MB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/akiyachirashi.pdf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク物件登録カード(PDFファイル:380.1KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/akiyayoushiki-2.pdf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク物件登録カード(Wordファイル:24.2KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/akiyayoushiki-2.docx"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "全国版空き家バンク(at-home)",
+   "url": "https://tsushima-c42209.akiya-athome.jp/"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク制度利用申込書(PDFファイル:96.2KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/akiya.pdf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク制度利用申込書(RTFファイル:106.1KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/akiya.rtf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク物件交渉申込書(PDFファイル:280.5KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/bukkennkousyou.pdf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "空き家バンク物件交渉申込書(Wordファイル:15.4KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/bukkenkousyoumousikomisyo.docx"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "使ってみませんか?移住お試し住宅 チラシ(PDFファイル:187.1KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/otameshi-chirashi.pdf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "お試し住宅利用申込書 (RTFファイル: 86.2KB)",
+   "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/65/otameshi1.rtf"
+  },
+  {
+   "code": "42209",
+   "name": "長崎県対馬市",
+   "text": "お試し住宅(国分)の大きな地図を見る(GoogleMapページへ)",
+   "url": "https://maps.google.co.jp/maps?q=34.2023468,129.2882069&ll=34.2023468,129.2882069&z=18"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "大村市移住・定住促進PR動画",
+   "url": "https://www.city.omura.nagasaki.jp/sousei/shise/omuragurashi/ijuteiju/prmovie.html"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "各支援制度の紹介",
+   "url": "https://www.city.omura.nagasaki.jp/sousei/shise/omuragurashi/ijuteiju/shienseido.html"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "大村市移住支援金",
+   "url": "https://www.city.omura.nagasaki.jp/sousei/shisei/syokai/shisaku/torikumi/izyu_teizyu/shiennkinn.html"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "大村市移住支援金チラシ(PDF:518KB)",
+   "url": "https://www.city.omura.nagasaki.jp/sousei/shisei/syokai/shisaku/torikumi/izyu_teizyu/documents/shienkin.pdf"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "大村市補助金等交付規則(PDF:242KB)",
+   "url": "https://www.city.omura.nagasaki.jp/sousei/shisei/syokai/shisaku/torikumi/izyu_teizyu/documents/kouhukisoku.pdf"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "支援金の課税関係について(国税庁)(外部サイトへリンク)",
+   "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/h31/004/besshi.htm"
+  },
+  {
+   "code": "42308",
+   "name": "長崎県時津町",
+   "text": "東京から長崎県へのUIターンを考えている人向けの補助金(長崎県)(外部サイトへリンク)",
+   "url": "https://www.pref.nagasaki.jp/doc/page-391575.html"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "耐震診断等にかかる費用の一部を助成します",
+   "url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=00709wcid=i00002x6"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "こどもの医療費助成制度",
+   "url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=06514&wcid=i00004x6"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "出産補助制度について",
+   "url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=07568&wcid=i00004x1"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "ひとり親家庭への支援制度",
+   "url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=06508&wcid=i00004x5"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "伴走型相談支援及び妊婦のための支援給付金",
+   "url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=05945&wcid=i00004x1"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "児童手当・医療費補助など",
+   "url": "https://official.shinkamigoto.net/goto_kurashi.php?wcid=i00004x6"
+  },
+  {
+   "code": "42411",
+   "name": "長崎県新上五島町",
+   "text": "母子父子寡婦貸付金一覧表(0.16MB)",
+   "url": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=06508&fileid=00000037&/kasitukekin.pdf&disp=inline"
+  },
+  {
+   "code": "45209",
+   "name": "宮崎県えびの市",
+   "text": "京町定住促進住宅を改修しました",
+   "url": "https://www.city.ebino.lg.jp/sumai_kankyo_anzen/sumai_jutaku/teijusokushinjutaku/5715.html"
+  }
+ ],
+ "prefs": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47"
+ ],
+ "requests": 39388,
+ "seconds": 1682,
+ "sites": 1741,
+ "sources": 3072,
+ "thin_sites": [
+  "02425",
+  "05368",
+  "06323",
+  "07344",
+  "07522",
+  "12219",
+  "13207",
+  "15225",
+  "19202",
+  "20305",
+  "20388",
+  "20485",
+  "29322",
+  "31370",
+  "33203",
+  "40609",
+  "42321",
+  "43433",
+  "43505",
+  "45406",
+  "46524",
+  "47306"
+ ],
+ "thin_sources": [
+  "https://www.city.shirakawa.fukushima.jp/",
+  "https://www.city.nihonmatsu.lg.jp/page/page007224.html",
+  "https://www.city.nihonmatsu.lg.jp/page/page007221.html",
+  "https://www.city.nihonmatsu.lg.jp/page/page001080.html",
+  "https://www.city.nihonmatsu.lg.jp/page/page002453.html",
+  "https://www.city.tamura.lg.jp/",
+  "https://www.town.bandai.fukushima.jp/",
+  "https://www.town.inawashiro.fukushima.jp/",
+  "https://www.vill.samegawa.fukushima.jp/page/page002217.html",
+  "https://www.vill.samegawa.fukushima.jp/page/page002666.html",
+  "https://www.vill.samegawa.fukushima.jp/page/page002278.html",
+  "https://www.town.miharu.fukushima.jp",
+  "https://www.town.naraha.lg.jp",
+  "https://www.kawauchimura.jp/page/page001066.html",
+  "https://www.town.fukushima-futaba.lg.jp/10274.htm",
+  "https://www.city.mito.lg.jp/",
+  "https://www.city.tsuchiura.lg.jp/page/page018090.html",
+  "https://www.city.tsuchiura.lg.jp/page/page012116.html",
+  "http://www.city.tsuchiura.lg.jp/page/page006310.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page001001.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page001804.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page002264.html",
+  "https://www.city.hitachiota.ibaraki.jp/page/page007172.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page003747.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page003097.html",
+  "http://www.city.hitachiota.ibaraki.jp/page/page003669.html",
+  "https://www.city.takahagi.ibaraki.jp/jgcms/admin15684/page_view.php?code=8070",
+  "https://www.city.kasama.lg.jp/index.html",
+  "https://www.city.hitachiomiya.lg.jp/page/page006158.html",
+  "https://www.city.hitachiomiya.lg.jp/page/page004969.html",
+  "https://www.city.hitachiomiya.lg.jp/",
+  "https://www.city.hitachiomiya.lg.jp/page/page005384.html",
+  "https://www.city.naka.lg.jp/page/page002483.html",
+  "https://www.city.naka.lg.jp/page/page004654.html",
+  "http://www.city.chikusei.lg.jp/page/page001445.html",
+  "https://www.city.kasumigaura.lg.jp/page/dir008966.html",
+  "https://www.city.sakuragawa.lg.jp/kurashi/jinseiouenproject/page008964.html",
+  "https://www.town.shirosato.lg.jp/page/page005558.html",
+  "https://www.town.shirosato.lg.jp/page/page005557.html",
+  "https://www.town.shirosato.lg.jp/",
+  "http://www.town.tone.ibaraki.jp/page/page004383.html",
+  "http://www.town.tone.ibaraki.jp/page/page001599.html",
+  "https://www.city.sapporo.jp/kurashi/sumai/jutaku/juutakukijun/juutakuhojo/index.html",
+  "https://relocation-guide-muroran.hub.arcgis.com/",
+  "https://www.city.muroran.lg.jp/main/org7310/akiya-jyosei.html",
+  "https://www.city.iwamizawa.hokkaido.jp/kurashi/hikkoshi_sumai/iju_teiju/2/index.html",
+  "https://www.city.ebetsu.hokkaido.jp/life/sub/5/13/61/",
+  "https://www.city.date.hokkaido.jp/hotnews/category/211.html",
+  "https://www.maoi-net.jp/kurashi/sumai_seikatsu/iju_teiju/otameshigurashi/taikenjutaku/index.html",
+  "https://www.town.tsukigata.hokkaido.jp/page/1649.html",
+  "https://www.town.aibetsu.hokkaido.jp/01/11/04",
+  "http://www.town.biei.hokkaido.jp/",
+  "http://www.town.rishirifuji.hokkaido.jp/rishirifuji/item/1638.htm#itemid1638",
+  "https://www.town.oketo.hokkaido.jp/chosei/hojo_shorei/minkan_shourei/",
+  "https://www.town.toyoura.hokkaido.jp/hotnews/category/317.html",
+  "https://www.town.mukawa.lg.jp/5294.htm",
+  "http://www.samani.jp/taiken_jutaku/a/",
+  "http://www.samani.jp/taiken_jutaku/b/",
+  "http://www.samani.jp/taiken_jutaku/c/",
+  "https://www.town.hokkaido-ikeda.lg.jp/kurashi/iju-jutaku/reform-josei/",
+  "https://www.urahoro.jp/life/?category=221",
+  "https://www.town.fukaura.lg.jp/category/bunya/izyuu/taiken_katsudo/ijuotamesijutaku/",
+  "https://www.town.fukaura.lg.jp/category/bunya/izyuu/izyuu_shien/jutakuseibishienhojokin/",
+  "https://www.town.fukaura.lg.jp/category/bunya/izyuu/izyuu_shien/yachinhojokin/",
+  "https://www.town.noheji.aomori.jp/life/seikatsu/bosai/1606/akiya/4044",
+  "https://www.town.noheji.aomori.jp/life/sangyo/1216/news-1",
+  "https://www.town.noheji.aomori.jp/life/sangyo/sangyo/2",
+  "https://www.town.noheji.aomori.jp/life/sangyo/1216/news",
+  "https://www.town.noheji.aomori.jp/life/sangyo/1216/3742",
+  "http://kitakami-akiya.net/",
+  "https://www.town.kuzumaki.lg.jp/category/bunya/iju/iju-otameshi/",
+  "https://www.vill.kunohe.iwate.jp/kurashi/shinchiku/",
+  "https://www.city.shiogama.miyagi.jp/soshiki/48/29764.html",
+  "https://www.city.shiogama.miyagi.jp/soshiki/48/2439.html",
+  "https://www.kesennuma.miyagi.jp/li/life/090/050/index.html",
+  "https://www.city.tome.miyagi.jp/",
+  "https://www.town.ogawara.miyagi.jp/1408.htm",
+  "https://yurihonjo-teiju.jp/",
+  "https://www.town.gojome.akita.jp/izyuu/kigyouizyuuhozyoseid/",
+  "https://www.city.nagai.yamagata.jp/furusato/nagaikurashi/",
+  "https://www.town.mamurogawa.yamagata.jp/soshiki/kensetsu/1/1/1/index.html",
+  "https://www.town.shirataka.lg.jp/1188.htm",
+  "http://www.yuza-iju.com/info2/house/",
+  "https://www.vill-nakajima.jp/page/page001574.html",
+  "http://www.city.choshi.chiba.jp/sisei/teiju/akiyabank.html",
+  "https://www.city.ichihara.chiba.jp/article?articleId=621da80eda6b9d24c2ffcfce",
+  "https://www.city.urayasu.lg.jp/todokede/machi/sumai/josei/index.html",
+  "https://www.city.yachimata.lg.jp/soshiki/24/53976.html",
+  "https://www.city.suginami.tokyo.jp/sports/bunka/otameshiijuu/index.html",
+  "https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/index.html",
+  "https://www.city.chofu.lg.jp/kurashi/sumai/hojo/index.html",
+  "https://www.town.okutama.tokyo.jp/kosodate/ijuteijujoho/2/2/index.html",
+  "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/jutaku/hojo/index.html",
+  "https://www.town.oi.kanagawa.jp/life/sub/4/14/85/",
+  "https://www.city.toyama.toyama.jp/katsuryokutoshisouzoubu/kyojutaisakuka/akiya-taisaku/akiya03.html",
+  "https://www.city.oyabe.toyama.jp/kurashi/1001729/1001737/index.html",
+  "https://www.city.oyabe.toyama.jp/sangyobusiness/1002809/1002810/index.html",
+  "https://www.town.tateyama.toyama.jp/teijyu/ijusuru/5285.html",
+  "https://www.town.asahi.toyama.jp/iju/tamesitemiru/index.html",
+  "http://www.city.suzu.lg.jp/kankounavi/spot/stay/penton/hiki_haouse.html",
+  "https://www.city.hakui.lg.jp/iju/news/index.html",
+  "https://www.city.nomi.lg.jp/kurashi/sumai/akiyabank/hojokin/",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/kinkyo.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/tasetai.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/akiya/kazaishobun.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-yachin.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-reform.html",
+  "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/teiju-akiya.html",
+  "https://www.town.minamiechizen.lg.jp/izyu/jyuutakuhojyokinn/index.html",
+  "https://www.vill.yamanakako.lg.jp/info/164",
+  "http://www.inacity.jp/iju/sumai/index.html",
+  "https://www.vill.shirakawa.lg.jp/1259.htm",
+  "https://www.vill.shirakawa.lg.jp/2394.htm",
+  "http://www.city.toyohashi.lg.jp/18827.htm",
+  "http://www.city.toyohashi.lg.jp/2994.htm",
+  "http://www.city.toyohashi.lg.jp/15738.htm",
+  "http://www.city.toyohashi.lg.jp/7511.htm",
+  "https://www.city.toyoake.lg.jp/22025.htm",
+  "https://www.town.oguchi.lg.jp/5151.htm",
+  "https://www.town.oguchi.lg.jp/5423.htm",
+  "https://www.town.toei.aichi.jp/1990.htm",
+  "https://www.town.toei.aichi.jp/3179.htm",
+  "https://www.town.toei.aichi.jp/1992.htm",
+  "https://www.town.toei.aichi.jp/1991.htm",
+  "https://akiyabank-toba.com/",
+  "https://www.city.shima.mie.jp/kakuka/sangyoshinkobu/shoko/sumai/index.html",
+  "https://www.city.koka.lg.jp/11014.htm",
+  "https://www.city.koka.lg.jp/10842.htm",
+  "https://www.city.higashiomi.shiga.jp/ijuu_teijuu/sumaiwosagasu/index.html",
+  "https://www.town.shiga-hino.lg.jp/category_list.php?frmCd=27-9-2-0-0",
+  "https://www.welcomeiju.city.fukuchiyama.lg.jp/cate/workstay/",
+  "https://www.town.tajiri.osaka.jp/kurashi_tetsuzuki/sumai/tennyu_teijusokushinjosei/index.html",
+  "https://www.town.tajiri.osaka.jp/mokutekibetsudesagasu/teate_josei/sansedaizyoseiteizyuuzyosei/index.html",
+  "http://www.town.taishi.osaka.jp/riyousha/iju/4219.html",
+  "https://www.city.takarazuka.hyogo.jp/1060678/1060691/1061537/index.html",
+  "http://akiyabank.city.kasai.hyogo.jp/?page_id=6",
+  "https://www.town.ichikawa.lg.jp/info/657",
+  "https://www.town.ichikawa.lg.jp/info/1427",
+  "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/teiju/teiju/index.html",
+  "https://www.city.wakayama.wakayama.jp/ijuteiju/1033814/index.html",
+  "https://www.town.kimino.wakayama.jp/sabusaito/izyuuteizyuu/hizyokinnitirann/3269.html",
+  "https://www.town.nachikatsuura.wakayama.jp/Info/1401",
+  "https://www.city.yonago.lg.jp/35535.htm",
+  "https://www.city.yonago.lg.jp/25512.htm",
+  "https://www.city.kurayoshi.lg.jp/1520.htm",
+  "http://www.iwami.gr.jp/dd.aspx?menuid=1129",
+  "https://www.town.hino.tottori.jp/3107.htm",
+  "http://www.city.hagi.lg.jp/site/teijyu/",
+  "https://www.city.naruto.lg.jp/faq/365/",
+  "https://www.town.ikata.ehime.jp/site/iju-teiju/list78-291.html",
+  "https://www.town.ainan.ehime.jp/norin/start/hojo/index.html",
+  "https://www.city.kochi-konan.lg.jp/sumuzu/u-turn/u-tanhojokin_joseikin/index.html",
+  "https://www.vill.geisei.kochi.jp/pages/m000765.php",
+  "https://www.vill.geisei.kochi.jp/pages/m001739.php",
+  "http://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=1328",
+  "http://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=1511",
+  "http://kleingarten-shimanto.com/",
+  "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=5621",
+  "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=4484",
+  "https://www.vill.mihara.kochi.jp/iju/info/otameshi.php",
+  "http://www.city.omuta.lg.jp/otameshi-kyoju.html",
+  "https://www.city.omuta.lg.jp/hpKiji/pub/detail.aspx?c_id=5&id=8169&class_set_id=7&class_id=639",
+  "https://www.city.omuta.lg.jp/kiji00321330/index.html",
+  "https://www.city.omuta.lg.jp/hpKiji/pub/detail.aspx?c_id=5&id=211&class_set_id=1&class_id=219",
+  "https://www.joho.tagawa.fukuoka.jp/ijuu/kiji0032215/index.html",
+  "https://www.city.nakama.lg.jp/life/sub/8/4/24/",
+  "https://www.city.onojo.fukuoka.jp/kiji0035776/index.html",
+  "https://www.city.munakata.lg.jp/live/kiji0032276/index.html",
+  "https://www.city.ukiha.fukuoka.jp/kiji0038514/index.html",
+  "https://www.city.ukiha.fukuoka.jp/kiji0038563/index.html",
+  "https://www.city.ukiha.fukuoka.jp/kiji0036968/index.html",
+  "https://www.city.miyawaka.lg.jp/kiji003445500/index.html",
+  "https://www.city.miyawaka.lg.jp/kiji003444721/index.html",
+  "https://ishokokai.net/",
+  "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=2213&bk=slist",
+  "https://www.town.tachiarai.fukuoka.jp/kiji003323/index.html",
+  "https://www.town.tachiarai.fukuoka.jp/list00736.html",
+  "https://www.town-kawasaki.com/kawasakinosaki/ijyu/",
+  "https://www.city.saga.lg.jp/kurashi/sumai/2/3/index.html",
+  "https://www.city.imari.saga.jp/21380.htm#ContentPane",
+  "https://www.city.imari.saga.jp/19914.htm#ContentPane",
+  "https://www.town.kiyama.lg.jp/kiji0032116/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036454/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036509/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036446/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0035329/index.html",
+  "https://www.town.kiyama.lg.jp/kiji0036418/index.html",
+  "https://www.town.kamimine.lg.jp/kiji003223/index.html",
+  "https://www.town.miyaki.lg.jp/teiju/shoreikin.html",
+  "https://www.town.arita.lg.jp/ijyu/kiji0032629/index.html",
+  "https://www.town.arita.lg.jp/ijyu/kiji00351/index.html",
+  "https://www.town.arita.lg.jp/ijyu/kiji003692/index.html",
+  "https://www.town.omachi.lg.jp/list00201.html",
+  "https://www.town.omachi.lg.jp/kiji00336/index.html",
+  "https://www.town.omachi.lg.jp/kiji00360/index.html",
+  "https://www.city.nagasaki.lg.jp/site/nagasakijin/list30-147.html",
+  "https://www.city.nagasaki.lg.jp/site/nagasakijin/list28-143.html",
+  "https://www.city.shimabara.lg.jp/page3626.html",
+  "https://www.city.isahaya.nagasaki.jp/life/1/5/29/",
+  "https://www.city-matsuura.jp/top/soshikikarasagasu/seisakukikakuka/kikakutokeikakari/2/teijusyoureikin/index.html",
+  "https://www.city.unzen.nagasaki.jp/kiji003744/index.html",
+  "https://www.city.unzen.nagasaki.jp/ijuu/list00512.html",
+  "https://www.city.unzen.nagasaki.jp/kiji0031614/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0035627/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0037334/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0037389/index.html",
+  "https://www.city.minamishimabara.lg.jp/kiji0035679/index.html",
+  "https://webtown.nagayo.jp/kiji0033523/index.html",
+  "https://webtown.nagayo.jp/kiji0033756/index.html",
+  "https://www.town.hasami.lg.jp/kiji0031131/index.html",
+  "https://www.town.hasami.lg.jp/kiji0031117/index.html",
+  "https://www.sazacho-nagasaki.jp/kiji0033752/index.html",
+  "https://www.sazacho-nagasaki.jp/kiji0034523/index.html",
+  "https://kami510.com/",
+  "https://www.city.kumamoto.jp/list04114.html",
+  "https://www.city.minamata.lg.jp/kiji0033276/index.html",
+  "https://www.city.yamaga.kumamoto.jp/kiji0031278/index.html",
+  "http://inaka.amakusa-web.jp/",
+  "https://www.city.amakusa.kumamoto.jp/",
+  "https://www.town.kikuyo.lg.jp/kiji0031553/index.html",
+  "https://www.ubuyama-v.jp/kurashi_tetsuzuki/sumai_iju/reform/index.html",
+  "http://www.ubuyama-v.jp/kurashi_tetsuzuki/sumai_iju/otameshijutaku/index.html",
+  "https://www.ubuyama-v.jp/kurashi_tetsuzuki/seikatsukankyo/reformsupport/index.html",
+  "https://www.vill.nishihara.kumamoto.jp/ijyu/kiji003262/index.html",
+  "https://www.vill.minamiaso.lg.jp/kiji0034613/index.html",
+  "https://www.vill.minamiaso.lg.jp/kiji003434/index.html",
+  "https://www.vill.minamiaso.lg.jp/kiji003432/index.html",
+  "https://www.town.mifune.kumamoto.jp/iju/page5495.html",
+  "https://www.town.mifune.kumamoto.jp/iju/page8649.html",
+  "https://www.town.mifune.kumamoto.jp/iju/page7377.html",
+  "https://www.town.mashiki.lg.jp/kiji0035412/index.html",
+  "https://www.town.mashiki.lg.jp/kiji0037304/index.html",
+  "https://www.town.mashiki.lg.jp/kiji0033951/index.html",
+  "https://www.town.mashiki.lg.jp/kiji0032106/index.html",
+  "http://www.town.kumamoto-yamato.lg.jp/life/pub/detail.aspx?c_id=47&id=695&q=%e7%a9%ba%e3%81%8d%e5%ae%b6%e3%83%90%e3%83%b3%e3%82%af&radiobutton=4&now_P=1&show_num=20&type=search&sc_id=2",
+  "https://www.town.hikawa.kumamoto.jp/kiji0032590/index.html",
+  "https://www.town.tsunagi.lg.jp/page4538.html",
+  "https://www.town.kumamoto-nishiki.lg.jp/ijyuu/list00511.html",
+  "https://www.town.yunomae.lg.jp/kiji0032645/index.html",
+  "https://www.vill.mizukami.lg.jp/kiji0031158/index.html",
+  "https://www.vill.itsuki.lg.jp/teijuu/list00737.html",
+  "https://www.vill.yamae.lg.jp/kiji003318/index.html",
+  "https://www.vill.yamae.lg.jp/kiji003377/index.html",
+  "https://www.kumamura.com/kiji0031371/index.html",
+  "https://www.kumamura.com/ijuteiju-sabu/kiji0031379/index.html",
+  "https://www.town.asagiri.lg.jp/kiji0033879/index.html",
+  "https://www.town.asagiri.lg.jp/kiji003570/index.html",
+  "https://reihoku-kumamoto.jp/kiji0032777/index.html",
+  "https://www.city.saiki.oita.jp/kiji0034686/index.html",
+  "https://www.bungo-ohno.jp/categories/bunyabetsu/hoken_iryou_kaigo_fukushi/kaigo/koureisyafukusi/reform/",
+  "https://www.hyugacity.jp/kiji003455/index.html",
+  "https://www.hyugacity.jp/kiji003427/index.html",
+  "https://www.hyugacity.jp/kiji0031475/index.html",
+  "https://www.hyugacity.jp/kiji0031449/index.html",
+  "https://www.hyugacity.jp/kiji003925/index.html",
+  "https://www.town.mimata.lg.jp/categories/index/jyutakuhojo",
+  "https://www.town.miyazaki-misato.lg.jp/kiji003479/index.html",
+  "https://www.city.ibusuki.lg.jp/",
+  "https://www.city.minamisatsuma.lg.jp/living/sumai-tochi/iju-teiju/sokushinhojokin/",
+  "https://www.city.minamikyushu.lg.jp/ijuteijusite/otokuniijusuru/2/index.html",
+  "https://www.satsuma-net.jp/teiju/ijushien/2/index.html",
+  "https://www.town.minamiosumi.lg.jp/kyoiku/kyoikuijyu2.html",
+  "https://town.nakatane.kagoshima.jp/tiiki/kurashi/hojkyokin/hojyokin.html",
+  "https://www.yoron.jp/kiji0039105/index.html",
+  "https://www.yoron.jp/kiji0039035/index.html",
+  "https://www.yoron.jp/kiji0038655/index.html",
+  "https://www.city.itoman.lg.jp/life/2/6/37/",
+  "https://www.town.yonabaru.okinawa.jp/life/1/5/33/",
+  "https://www.tatsuno-life.jp/",
+  "https://www.vill.miyada.nagano.jp/life-pages/akiyakaisyutouhojyokin",
+  "https://www.town-kiso.com/kurashi/hojyokin1/100257/m100002/",
+  "https://www.vill.omi.nagano.jp/",
+  "https://www.city.chichibu.lg.jp/9829.html",
+  "https://www.city.honjo.lg.jp/kosodate/mokutekidesagasu/kakushusapoto/josei_teate/index.html",
+  "https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/kigyo_sogyoshien/index.html",
+  "https://www.city.tsurugashima.lg.jp/page/page011431.html",
+  "https://www.city.tsurugashima.lg.jp/page/page011431.html#A2",
+  "https://www.city.tsurugashima.lg.jp/page/page011237.html",
+  "https://www.city.tsurugashima.lg.jp/page/page010651.html",
+  "https://www.town.moroyama.saitama.jp/",
+  "https://www.town.kawajima.saitama.jp/1546.htm",
+  "https://www.town.tokigawa.lg.jp/menu/90",
+  "https://www.town.tokigawa.lg.jp/Info/757",
+  "https://www.town.minano.saitama.jp/section/kankou/18428/",
+  "https://www.town.minano.saitama.jp/section/kankou/28344/",
+  "https://www.town.minano.saitama.jp/section/kankou/34276/",
+  "https://ogano-iju.com/yachinhojo/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/wakamonohome/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/akiyakaishu/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/telework/?utm_source=sumunara&utm_medium=link",
+  "https://ogano-iju.com/ijutaiken/?utm_source=sumunara&utm_medium=link",
+  "https://www.vill.higashichichibu.saitama.jp/soshiki/09/kyuusyokumusyouka.html",
+  "http://www.town.kamisato.saitama.jp/1630.htm",
+  "https://www.town.kamisato.saitama.jp/5803.htm",
+  "https://www.town.kamisato.saitama.jp/6909.htm",
+  "https://www.town.kamisato.saitama.jp/3226.htm",
+  "https://www.town.ichikai.tochigi.jp/info/1220",
+  "https://www.town.ichikai.tochigi.jp/info/1604",
+  "https://www.town.ichikai.tochigi.jp/Info/1636",
+  "https://www.town.ichikai.tochigi.jp/Info/1220",
+  "https://www.town.ichikai.tochigi.jp/info/1658",
+  "https://www.town.shioya.tochigi.jp/info/2064",
+  "https://www.town.shioya.tochigi.jp/info/1830#:~:text=%2D%20%E6%A0%83%E6%9C%A8%E7%9C%8C%E5%A1%A9%E8%B0%B7%E7%94%BA%20%2D%E7%A9%BA%E3%81%8D%E5%AE%B6",
+  "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1517.htm",
+  "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1529.htm",
+  "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1530.htm"
+ ],
+ "unreadable_sites": {
+  "01518": "http-503",
+  "03303": "TimeoutError",
+  "04322": "robots",
+  "04501": "unreachable",
+  "04581": "unreachable",
+  "05327": "robots",
+  "06341": "http-403",
+  "06361": "http-403",
+  "06363": "http-403",
+  "06381": "http-403",
+  "06401": "http-403",
+  "06402": "http-403",
+  "06403": "http-403",
+  "06426": "http-403",
+  "06428": "http-403",
+  "06461": "http-403",
+  "07202": "http-403",
+  "07204": "http-403",
+  "07207": "http-403",
+  "07209": "http-403",
+  "07210": "http-403",
+  "07211": "http-403",
+  "07214": "http-403",
+  "07301": "http-403",
+  "07303": "http-403",
+  "07308": "http-403",
+  "07322": "http-403",
+  "07342": "http-403",
+  "07344": "http-403",
+  "07362": "http-403",
+  "07364": "http-403",
+  "07367": "http-403",
+  "07368": "http-403",
+  "07402": "http-403",
+  "07405": "http-403",
+  "07407": "http-403",
+  "07408": "http-403",
+  "07421": "http-403",
+  "07422": "http-403",
+  "07423": "http-403",
+  "07444": "http-403",
+  "07461": "http-403",
+  "07464": "http-403",
+  "07465": "http-403",
+  "07481": "http-403",
+  "07482": "http-403",
+  "07483": "http-403",
+  "07484": "http-403",
+  "07501": "http-403",
+  "07502": "http-403",
+  "07503": "http-403",
+  "07504": "http-403",
+  "07505": "http-403",
+  "07521": "http-403",
+  "07522": "http-403",
+  "07541": "http-403",
+  "07542": "http-403",
+  "07543": "http-403",
+  "07544": "http-403",
+  "07545": "http-403",
+  "07547": "http-403",
+  "07548": "http-403",
+  "07561": "http-403",
+  "07564": "http-403",
+  "09344": "robots",
+  "11349": "robots",
+  "14366": "robots",
+  "15202": "http-403",
+  "15204": "http-403",
+  "15205": "http-403",
+  "15208": "http-403",
+  "15209": "http-403",
+  "15213": "http-403",
+  "15217": "http-403",
+  "15218": "http-403",
+  "15222": "http-403",
+  "15223": "http-403",
+  "15224": "http-403",
+  "15226": "http-403",
+  "15227": "http-403",
+  "15307": "http-403",
+  "15342": "http-403",
+  "15361": "http-403",
+  "15385": "http-403",
+  "15405": "http-403",
+  "15461": "http-403",
+  "15482": "http-403",
+  "15504": "http-403",
+  "15581": "http-403",
+  "15586": "http-403",
+  "19423": "robots",
+  "21501": "SSLCertVerificationError",
+  "21604": "SSLCertVerificationError",
+  "22215": "http-403",
+  "24461": "TimeoutError",
+  "28365": "SSLCertVerificationError",
+  "28382": "SSLCertVerificationError",
+  "29385": "robots",
+  "29453": "TimeoutError",
+  "30207": "robots",
+  "31204": "robots",
+  "33586": "TimeoutError",
+  "34215": "unreachable",
+  "40605": "TimeoutError",
+  "47303": "http-404"
+ },
+ "unreadable_sources": {
+  "http://www.biei-agri-kikou.or.jp/": "TimeoutError",
+  "http://www.city.kitami.lg.jp/docs/2013012100024/": "http-404",
+  "http://www.city.nanyo.yamagata.jp/zyutaku/6451": "http-404",
+  "http://www.ebikyan.jp/stay/": "TimeoutError",
+  "http://www.ebikyan.jp/tours/": "TimeoutError",
+  "http://www.nasukara-teijyu.jp/privilege/renovation.html": "gaierror",
+  "http://www.town.onagawa.miyagi.jp/iju/live.html": "TimeoutError",
+  "http://www.town.onagawa.miyagi.jp/iju/support.html": "unreachable",
+  "http://www.town.onagawa.miyagi.jp/iju/work.html": "unreachable",
+  "http://www.town.onagawa.miyagi.jp/onagawa_bunjyo.html": "TimeoutError",
+  "http://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/akiya/2026-0518-1039-22.html": "http-404",
+  "http://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/akiya/2026-0519-1311-22.html": "http-404",
+  "https://kizuna.town.tamaki.mie.jp/kurashi/ijyuteijyu/akiyahojo.html": "TimeoutError",
+  "https://nayoroiju.com/group/": "http-404",
+  "https://ozoralife.com/support/5058/": "TimeoutError",
+  "https://ozoralife.com/support/9665/": "TimeoutError",
+  "https://town.biei.hokkaido.jp/life/celebration/": "http-403",
+  "https://town.iwate.iwate.jp/town/life/otameshi_staying/": "TimeoutError",
+  "https://vill.toho-info.com/10000/10600/10603/post-744.html": "http-404",
+  "https://www.akkeshi-town.jp/kurashi/work/shien/shien_kinoko/": "http-404",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/10113": "http-500",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/7452": "http-500",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/8056": "unreachable",
+  "https://www.city.etajima.hiroshima.jp/cms/articles/show/821": "http-500",
+  "https://www.city.makurazaki.lg.jp/site/ijyu/8231.html": "http-404",
+  "https://www.city.saito.lg.jp/kurashi/hojokin/3_24": "http-404",
+  "https://www.city.sakaiminato.lg.jp/index.php?view=106327": "robots",
+  "https://www.city.sakaiminato.lg.jp/index.php?view=111112": "robots",
+  "https://www.city.sakaiminato.lg.jp/index.php?view=12080": "robots",
+  "https://www.city.sakaiminato.lg.jp/sakai-tochikousya/": "robots",
+  "https://www.city.satsumasendai.lg.jp/gyoseijoho/hojokin/1/10964.html": "http-404",
+  "https://www.city.yokote.lg.jp/syoukougyo/1001359/1004475.html": "http-404",
+  "https://www.city.yokote.lg.jp/syoukougyo/1001359/1004634.html": "http-404",
+  "https://www.city.yokote.lg.jp/syoukougyo/1004374/1004848.html": "http-404",
+  "https://www.city.yurihonjo.lg.jp/business/norin/c1417/8278": "http-404",
+  "https://www.city.yurihonjo.lg.jp/business/shoko/11267": "http-404",
+  "https://www.city.yurihonjo.lg.jp/kurashi/life-event/c1084/12628": "http-404",
+  "https://www.kurumepr.com/main/105.html": "TimeoutError",
+  "https://www.kurumepr.com/main/1429.html": "TimeoutError",
+  "https://www.kurumepr.com/main/2384.html": "TimeoutError",
+  "https://www.town-kawasaki.com/kawasakinosaki/ijyu/": "TimeoutError",
+  "https://www.town.haga.tochigi.jp/kurashi/sumai/teijusokushin/main.html": "gaierror",
+  "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=43200": "robots",
+  "https://www.town.ichikai.tochigi.jp/forms/info/info.aspx?info_id=48680": "robots",
+  "https://www.town.nakai.kanagawa.jp/soshiki/kikakukaseisakuhan/sumai/1/1/404.html": "http-404",
+  "https://www.town.onagawa.miyagi.jp/11_32.html": "TimeoutError",
+  "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/1813.html": "http-404",
+  "https://www.vill.chikuhoku.lg.jp/docs/404.html": "http-404"
+ }
+}

@@ -972,6 +972,12 @@
   "url": "https://www.city.soma.fukushima.jp/shinososhiki/kikakuseisakuka/izyutezyu/13238.html"
  },
  {
+  "code": "07212",
+  "name": "福島県南相馬市",
+  "title": "南相馬市企業立地助成制度のご案内",
+  "url": "https://www.city.minamisoma.lg.jp/portal/sections/16/1620/16202/7/1462.html"
+ },
+ {
   "code": "07402",
   "name": "福島県北塩原村",
   "title": "企業誘致・立地",
@@ -1174,6 +1180,12 @@
   "name": "茨城県大子町",
   "title": "サテライトオフィス等進出支援事業補助金",
   "url": "https://www.town.daigo.ibaraki.jp/page/page005689.html"
+ },
+ {
+  "code": "08447",
+  "name": "茨城県河内町",
+  "title": "過疎地域における固定資産税の課税免除について",
+  "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page001771.html"
  },
  {
   "code": "08546",
@@ -1402,6 +1414,12 @@
   "name": "埼玉県久喜市",
   "title": "企業立地に関するご案内(事業者の方へ)",
   "url": "https://www.city.kuki.lg.jp/shisei/jigyo/shienjyoho/1005805.html"
+ },
+ {
+  "code": "11241",
+  "name": "埼玉県鶴ヶ島市",
+  "title": "企業立地・定住推進課",
+  "url": "https://www.city.tsurugashima.lg.jp/section.php?code=59"
  },
  {
   "code": "11242",
@@ -1948,6 +1966,12 @@
   "name": "富山県高岡市",
   "title": "高岡商工会議所 空き工場等有効活用事業「高岡市 事業用物件検索」",
   "url": "https://factory.ccis-takaoka.info"
+ },
+ {
+  "code": "16202",
+  "name": "富山県高岡市",
+  "title": "高岡商工会議所空き工場等有効活用事業",
+  "url": "https://factory.ccis-takaoka.info/"
  },
  {
   "code": "16204",
