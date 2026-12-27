@@ -32,6 +32,7 @@ def field_values(p):
         "source_url": p["source_url"],
         "verified_on": dt.date.fromisoformat(p["verified_on"]) if p.get("verified_on") else None,
         "valid_until": dt.date.fromisoformat(p["valid_until"]) if p.get("valid_until") else None,
+        "closed_on": dt.date.fromisoformat(p["closed_on"]) if p.get("closed_on") else None,
         "is_published": p.get("is_published", True),
     }
 

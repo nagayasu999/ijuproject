@@ -29668,7 +29668,8 @@
         "household"
       ],
       "source_url": "https://www.city.sapporo.jp/s098/28517.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01100-01",
@@ -29696,7 +29697,8 @@
         "household"
       ],
       "source_url": "https://www.city.sapporo.jp/s098/52031.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01202-00",
@@ -29783,7 +29785,8 @@
         "household"
       ],
       "source_url": "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d077025.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01204-03",
@@ -29797,7 +29800,8 @@
         "household"
       ],
       "source_url": "https://www.city.asahikawa.hokkaido.jp/kurashi/401/ho01/ho001/d053154.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01205-00",
@@ -29955,7 +29959,8 @@
         "household"
       ],
       "source_url": "https://www.city.obihiro.hokkaido.jp/kurashi/sumai/akiya/1003026.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01207-01",
@@ -30882,7 +30887,8 @@
         "household"
       ],
       "source_url": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003545.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01331-00",
@@ -31011,7 +31017,8 @@
         "household"
       ],
       "source_url": "https://www.town.shikabe.lg.jp/kurashi_tetsuzuki/iju_teiju/2940.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01343-03",
@@ -31575,7 +31582,8 @@
         "household"
       ],
       "source_url": "https://www.maoi-net.jp/kurashi/sumai/akiyataisaku/akiya_katsuyo.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01428-01",
@@ -31604,7 +31612,8 @@
         "household"
       ],
       "source_url": "https://www.maoi-net.jp/kurashi/sumai_seikatsu/jutaku_tochi/jutakureform_josei.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01428-04",
@@ -33798,7 +33807,8 @@
         "single"
       ],
       "source_url": "https://www.town.hiroo.lg.jp/kurashi/ijuu/ijuutaiken/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-01642-01",
@@ -34039,7 +34049,7 @@
       "municipality": "01646",
       "category": "trial",
       "title": "『本別町おためし暮らし住宅（市街地区）』の2次募集受付（北海道本別町）",
-      "summary": "「『本別町おためし暮らし住宅（市街地区）』の2次募集受付」の詳しい対象・金額・受付期間は公式ページでご確認ください。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（北海道本別町の公式ページ（抜粋）の記載。最新の要件と受付状況は北海道本別町にご確認ください）",
+      "summary": "「『本別町おためし暮らし住宅（市街地区）』の2次募集受付」の詳しい対象・金額・受付期間は公式ページでご確認ください。 令和8年度の1次募集は終わり、公式ページでは2次募集を案内している。（北海道本別町の公式ページ（抜粋）の記載。最新の要件と受付状況は北海道本別町にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household",
@@ -34284,7 +34294,7 @@
       "municipality": "01667",
       "category": "trial",
       "title": "鶴居村移住体験住宅（北海道鶴居村）",
-      "summary": "鶴居村での暮らしを体験していただくため、移住体験（お試し暮らし）住宅を2棟設置し、利用希望者を募集しています。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（北海道鶴居村の公式ページ（抜粋）の記載。最新の要件と受付状況は北海道鶴居村にご確認ください）",
+      "summary": "鶴居村での暮らしを体験していただくため、移住体験（お試し暮らし）住宅を2棟設置し、利用希望者を募集しています。 令和9年度の利用申込は2027年1月25日から29日まで。令和8年度の空き状況は村へお問い合わせください。（北海道鶴居村の公式ページ（抜粋）の記載。最新の要件と受付状況は北海道鶴居村にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household",
@@ -34632,7 +34642,8 @@
         "household"
       ],
       "source_url": "https://www.city.mutsu.lg.jp/kurashi/machi/sumai/2022-0125-1001-75.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-02209-00",
@@ -35198,7 +35209,8 @@
         "single"
       ],
       "source_url": "https://www.town.rokunohe.aomori.jp/docs/2023040300004/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-02405-01",
@@ -35638,7 +35650,8 @@
         "household"
       ],
       "source_url": "https://www.city.ichinoseki.iwate.jp/archive/p20260312144712",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-03210-00",
@@ -36631,7 +36644,8 @@
         "single"
       ],
       "source_url": "https://www.city.shiogama.miyagi.jp/soshiki/48/29764.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-04203-01",
@@ -38306,7 +38320,8 @@
         "household"
       ],
       "source_url": "https://www.town.gojome.akita.jp/kurashi/sinseisyo/3039",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-05363-00",
@@ -38773,7 +38788,7 @@
       "municipality": "06205",
       "category": "housing",
       "title": "新庄市住宅リフォーム補助金（山形県新庄市）",
-      "summary": "公式ページには「上限24万円」「上限44万円」とある。対象と受付期間は公式ページでご確認ください。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（山形県新庄市の公式ページ（抜粋）の記載。最新の要件と受付状況は山形県新庄市にご確認ください）",
+      "summary": "公式ページには「上限24万円」「上限44万円」とある。対象と受付期間は公式ページでご確認ください。 令和8年度は、移住・定住型の受付が終わっている。（山形県新庄市の公式ページ（抜粋）の記載。最新の要件と受付状況は山形県新庄市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -39548,7 +39563,7 @@
       "municipality": "07203",
       "category": "housing",
       "title": "郡山市空家対策補助金（福島県郡山市）",
-      "summary": "郡山市空家地域活用改修費補助金（地域活用の用途のための改修）。 金額は「ただし床面積×限度単価以内（木造33,000円/鉄骨造47,000円）」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（福島県郡山市の公式ページ（抜粋）の記載。最新の要件と受付状況は福島県郡山市にご確認ください）",
+      "summary": "郡山市空家地域活用改修費補助金（地域活用の用途のための改修）。 金額は「ただし床面積×限度単価以内（木造33,000円/鉄骨造47,000円）」とある。 令和8年度は、このうち空家地域活用改修費補助金と空家バンク活用支援事業費補助金の受付が終わっている。（福島県郡山市の公式ページ（抜粋）の記載。最新の要件と受付状況は福島県郡山市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -39568,7 +39583,8 @@
         "household"
       ],
       "source_url": "https://www.city.koriyama.lg.jp/soshiki/128/185279.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-07203-02",
@@ -39582,7 +39598,8 @@
         "household"
       ],
       "source_url": "https://www.city.koriyama.lg.jp/soshiki/128/187451.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-07368-00",
@@ -39785,7 +39802,8 @@
         "household"
       ],
       "source_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/37/4112.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-11227-00",
@@ -39799,7 +39817,8 @@
         "household"
       ],
       "source_url": "https://www.city.asaka.lg.jp/soshiki/13/reform.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-11228-00",
@@ -39841,7 +39860,8 @@
         "household"
       ],
       "source_url": "https://www.town.ranzan.saitama.jp/0000006071.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12202-00",
@@ -40062,7 +40082,8 @@
         "single"
       ],
       "source_url": "https://www.city.togane.chiba.jp/0000011171.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12215-00",
@@ -40091,7 +40112,8 @@
         "household"
       ],
       "source_url": "https://www.city.narashino.lg.jp/kurashi/jutaku/seido/3409201504140857.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12217-00",
@@ -40455,7 +40477,8 @@
         "household"
       ],
       "source_url": "https://www.city.yotsukaido.chiba.jp/kurashi/sumai/kenchiku/jyuutakureform.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12228-02",
@@ -40568,7 +40591,8 @@
         "household"
       ],
       "source_url": "https://www.city.tomisato.lg.jp/0000003060.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12234-00",
@@ -40786,7 +40810,8 @@
         "household"
       ],
       "source_url": "https://www.town.shisui.chiba.jp/docs/2020021000016/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12329-00",
@@ -40986,7 +41011,8 @@
         "household"
       ],
       "source_url": "https://www.town.mutsuzawa.chiba.jp/kurashi/%e5%b1%85%e4%bd%8f%e7%92%b0%e5%a2%83%e3%81%ae%e5%90%91%e4%b8%8a%e3%82%92%e6%94%af%e6%8f%b4%e3%81%97%e3%81%be%e3%81%99%e2%80%90%e4%bd%8f%e5%ae%85%e3%83%aa%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e8%a3%9c.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12422-02",
@@ -41348,7 +41374,8 @@
         "household"
       ],
       "source_url": "https://www.town.kyonan.chiba.jp/soshiki/13/0011365.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-12463-01",
@@ -41434,7 +41461,8 @@
         "household"
       ],
       "source_url": "https://www.city.meguro.tokyo.jp/juutaku/kurashi/sumai/family.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-13111-00",
@@ -41506,7 +41534,8 @@
         "household"
       ],
       "source_url": "https://www.city.kita.lg.jp/living/housing/1009223/1009226.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-13117-01",
@@ -41520,7 +41549,8 @@
         "household"
       ],
       "source_url": "https://www.city.kita.lg.jp/living/housing/1009223/1009227.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-13119-00",
@@ -41707,7 +41737,8 @@
         "startup"
       ],
       "source_url": "https://www.city.hamura.tokyo.jp/0000013808.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-13229-00",
@@ -41940,7 +41971,8 @@
         "household"
       ],
       "source_url": "https://www.city.miura.kanagawa.jp/kurashi/sumai/3833.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-14211-00",
@@ -42027,7 +42059,8 @@
         "household"
       ],
       "source_url": "https://www.city.zama.kanagawa.jp/kurashi/sumai/josei/1013056.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-14217-00",
@@ -44144,7 +44177,8 @@
         "household"
       ],
       "source_url": "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/kinkyo.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-18210-01",
@@ -44158,7 +44192,8 @@
         "household"
       ],
       "source_url": "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/tasetai.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-18210-02",
@@ -44172,7 +44207,8 @@
         "household"
       ],
       "source_url": "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/akiya/kazaishobun.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-18210-03",
@@ -44200,7 +44236,8 @@
         "household"
       ],
       "source_url": "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-reform.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-18210-05",
@@ -44214,7 +44251,8 @@
         "household"
       ],
       "source_url": "https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/teiju-akiya.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-18322-00",
@@ -44813,7 +44851,8 @@
         "household"
       ],
       "source_url": "https://www.vill.oshino.lg.jp/page/8242.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-19425-00",
@@ -45297,7 +45336,8 @@
         "household"
       ],
       "source_url": "https://www.city.okazaki.lg.jp/kurashi/hikkoshi/1012273/1012281/1003083/1003091.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-23202-01",
@@ -45445,7 +45485,7 @@
       "municipality": "23208",
       "category": "housing",
       "title": "津島市定住促進補助金（愛知県津島市）",
-      "summary": "リフォーム実施後では、補助金が交付できないため、予め当市へ申請ください。 金額は「納付した固定資産税相当額（家屋、土地それぞれ上限10万円）を3年間」「50万円（定額）」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（愛知県津島市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県津島市にご確認ください）",
+      "summary": "リフォーム実施後では、補助金が交付できないため、予め当市へ申請ください。 金額は「納付した固定資産税相当額（家屋、土地それぞれ上限10万円）を3年間」「50万円（定額）」とある。 令和8年度は、リフォームに関する補助金の受付が終わっている。（愛知県津島市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県津島市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -45473,7 +45513,7 @@
       "municipality": "23209",
       "category": "housing",
       "title": "新築・改築・エコ設備など補助金（愛知県碧南市）",
-      "summary": "この制度は、世代間で助け合い、子どもから高齢者世代までが安心して生活できる居住環境の形成を図ることを目的として、市内において新たに三世代で同居し、又は新たに近居するために住宅の新築若しくは購入又はリフォームなどを行った経費に対し、10万円から最大で60万円を補助します。 金額は「婚姻に伴う経済的負担を軽減するため、新規に婚姻した世帯を対象に住居費用、リフォーム費用及び引越費用を最大40万円補助します。」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（愛知県碧南市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県碧南市にご確認ください）",
+      "summary": "この制度は、世代間で助け合い、子どもから高齢者世代までが安心して生活できる居住環境の形成を図ることを目的として、市内において新たに三世代で同居し、又は新たに近居するために住宅の新築若しくは購入又はリフォームなどを行った経費に対し、10万円から最大で60万円を補助します。 金額は「婚姻に伴う経済的負担を軽減するため、新規に婚姻した世帯を対象に住居費用、リフォーム費用及び引越費用を最大40万円補助します。」とある。 公式ページに載っている制度のうち、新築住宅建設等促進補助金は令和7年度で終わっている。（愛知県碧南市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県碧南市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "with-children",
@@ -45488,7 +45528,7 @@
       "municipality": "23209",
       "category": "housing",
       "title": "建築物の建築、改修などの補助金（愛知県碧南市）",
-      "summary": "この制度は、世代間で助け合い、子どもから高齢者世代までが安心して生活できる居住環境の形成を図ることを目的として、市内において新たに三世代で同居し、又は新たに近居するために住宅の新築若しくは購入又はリフォームなどを行った経費に対し、10万円から最大で60万円を補助します。 金額は「婚姻に伴う経済的負担を軽減するため、新規に婚姻した世帯を対象に住居費用、リフォーム費用及び引越費用を最大40万円補助します。」とある。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（愛知県碧南市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県碧南市にご確認ください）",
+      "summary": "この制度は、世代間で助け合い、子どもから高齢者世代までが安心して生活できる居住環境の形成を図ることを目的として、市内において新たに三世代で同居し、又は新たに近居するために住宅の新築若しくは購入又はリフォームなどを行った経費に対し、10万円から最大で60万円を補助します。 金額は「婚姻に伴う経済的負担を軽減するため、新規に婚姻した世帯を対象に住居費用、リフォーム費用及び引越費用を最大40万円補助します。」とある。 公式ページに載っている制度のうち、新築住宅建設等促進補助金は令和7年度で終わっている。（愛知県碧南市の公式ページ（抜粋）の記載。最新の要件と受付状況は愛知県碧南市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "with-children",
@@ -46216,7 +46256,8 @@
         "household"
       ],
       "source_url": "https://www.city.yokkaichi.lg.jp/www/contents/1697682654159/index.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-24202-01",
@@ -46377,7 +46418,8 @@
         "household"
       ],
       "source_url": "https://www.city.suzuka.lg.jp/kurashi/sumai/1009632/1002597.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-24208-00",
@@ -46824,7 +46866,8 @@
         "household"
       ],
       "source_url": "https://www.city.nagahama.lg.jp/0000015227.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-25203-02",
@@ -46969,7 +47012,8 @@
         "single"
       ],
       "source_url": "https://www.city.takashima.lg.jp/kurashi_tetsuzuki/hikkoshi_iju_teiju/10262.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-25212-01",
@@ -47361,7 +47405,8 @@
         "job-change"
       ],
       "source_url": "https://www.city.uji.kyoto.jp/soshiki/48/41715.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-26204-01",
@@ -47815,7 +47860,8 @@
         "household"
       ],
       "source_url": "https://www.city.toyonaka.osaka.jp/kurashi/jutaku/sumaiyakudachi/sumikae.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-27203-01",
@@ -48338,7 +48384,8 @@
         "household"
       ],
       "source_url": "https://www.city.kobe.lg.jp/a94208/kurashi/sumai/jutaku/information/akiya-riyobank/renovation.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28201-00",
@@ -48427,7 +48474,8 @@
         "household"
       ],
       "source_url": "https://www.city.ashiya.lg.jp/juutaku/akiyakatuyousienjigyouhojyo.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28207-00",
@@ -48762,7 +48810,8 @@
         "household"
       ],
       "source_url": "https://www.city.kawanishi.hyogo.jp/kurashi/1017490/sumai/1007030.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28218-00",
@@ -48776,7 +48825,8 @@
         "household"
       ],
       "source_url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/chiikishinkobu_machizukurika/gyomuannai/7/14611.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28219-00",
@@ -48892,7 +48942,8 @@
         "startup"
       ],
       "source_url": "https://www.city.yabu.hyogo.jp/jigyosha/hojokin/13739.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28223-00",
@@ -49094,7 +49145,8 @@
         "household"
       ],
       "source_url": "https://www.city.kato.lg.jp/kakukanogoannai/toshiseibibu/toshiseisakuka/akiya/16588.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28229-00",
@@ -49285,7 +49337,8 @@
         "household"
       ],
       "source_url": "https://www.town.kamigori.hyogo.jp/kurashi_kankyo/iju_teiju/6765.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-28481-03",
@@ -50673,7 +50726,8 @@
         "household"
       ],
       "source_url": "https://www1.town.chizu.tottori.jp/chizu/town/emigration/01/m161/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-31329-00",
@@ -51147,7 +51201,8 @@
         "household"
       ],
       "source_url": "https://www.city.matsue.lg.jp/gyoseijoho/hojyokin/machidukuribu/19385.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-32201-05",
@@ -51521,7 +51576,7 @@
       "municipality": "32449",
       "category": "housing",
       "title": "空き家に関する助成制度（島根県邑南町）",
-      "summary": "「空き家に関する助成制度」の詳しい対象・金額・受付期間は公式ページでご確認ください。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（島根県邑南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県邑南町にご確認ください）",
+      "summary": "「空き家に関する助成制度」の詳しい対象・金額・受付期間は公式ページでご確認ください。 公式ページに載っている制度のうち、跡地活用のための空き家解体支援事業補助金は令和7年度で終わっている。（島根県邑南町の公式ページ（抜粋）の記載。最新の要件と受付状況は島根県邑南町にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -53050,7 +53105,8 @@
         "startup"
       ],
       "source_url": "https://www.town.kaita.lg.jp/soshiki/35/144563.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-34307-00",
@@ -53371,7 +53427,8 @@
         "single"
       ],
       "source_url": "https://www.city.iwakuni.lg.jp/site/shienseido-jyoseikin/91705.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-35210-00",
@@ -53844,7 +53901,7 @@
       "municipality": "36204",
       "category": "housing",
       "title": "住宅に関する補助等（徳島県阿南市）",
-      "summary": "「住宅に関する補助等」の詳しい対象・金額・受付期間は公式ページでご確認ください。 公式ページに受付終了や事業終了の記載がある（年度の予算に達した場合を含む）。（徳島県阿南市の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県阿南市にご確認ください）",
+      "summary": "「住宅に関する補助等」の詳しい対象・金額・受付期間は公式ページでご確認ください。 公式ページに載っている制度のうち、住宅リフォーム（あなんぐらし支援事業）、木造住宅の耐震化、危険な空き家の取り壊しは、令和8年度の受付が終わっている。（徳島県阿南市の公式ページ（抜粋）の記載。最新の要件と受付状況は徳島県阿南市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -54432,7 +54489,8 @@
         "single"
       ],
       "source_url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/shinotorikumi/iju/iju_koryu/seido/ijushienkin.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-37201-02",
@@ -55230,7 +55288,8 @@
         "with-children"
       ],
       "source_url": "https://www.city.imabari.ehime.jp/chiiki/ijyu/hojokin_reform/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-38202-02",
@@ -55628,7 +55687,8 @@
         "household"
       ],
       "source_url": "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/1813.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-38422-00",
@@ -57084,7 +57144,8 @@
         "household"
       ],
       "source_url": "https://www.city.nogata.fukuoka.jp/kurashi/_1203/_12179.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-40204-01",
@@ -57533,7 +57594,8 @@
         "startup"
       ],
       "source_url": "https://www.city.fukutsu.lg.jp/sangyou/shoko/5482.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-40225-00",
@@ -57620,7 +57682,8 @@
         "single"
       ],
       "source_url": "https://www.city.kama.lg.jp/soshiki/38/34956.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-40227-02",
@@ -59159,7 +59222,8 @@
         "household"
       ],
       "source_url": "https://www.city.nagasaki.lg.jp/page/5259.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-42201-05",
@@ -59173,7 +59237,8 @@
         "household"
       ],
       "source_url": "https://www.city.nagasaki.lg.jp/page/1816.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-42202-00",
@@ -59188,7 +59253,8 @@
         "household"
       ],
       "source_url": "https://www.city.sasebo.lg.jp/tosiseibi/jyutak/3sedaidoukyokinkyo.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-42202-02",
@@ -59837,7 +59903,8 @@
         "household"
       ],
       "source_url": "https://www.city.uto.lg.jp/article/view/1007/12355.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-43211-01",
@@ -60253,7 +60320,8 @@
         "household"
       ],
       "source_url": "http://www.ubuyama-v.jp/kurashinojoho/kakushuhozyokin/jyuutaku/746.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-43428-00",
@@ -61845,7 +61913,8 @@
         "household"
       ],
       "source_url": "https://www.town.aya.miyazaki.jp/site/iju/5087.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-45401-00",
@@ -63359,7 +63428,8 @@
         "household"
       ],
       "source_url": "https://www.city.urasoe.lg.jp/doc/2026032700082/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-47209-00",
@@ -63430,7 +63500,8 @@
         "household"
       ],
       "source_url": "https://www.city.tomigusuku.lg.jp/life_vent/hikkoshi_sumai/4824.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-47213-00",
@@ -63647,7 +63718,8 @@
         "household"
       ],
       "source_url": "https://www.town.yaese.lg.jp/docs/2026070600030/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "muni-47381-00",
@@ -63663,7 +63735,8 @@
         "single"
       ],
       "source_url": "https://www.town.taketomi.lg.jp/lifeevent/marriage/r7kekkonshinseikatsu/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "closed_on": "2026-12-27"
     },
     {
       "key": "nagano-city-ijuusha-akiya-kaishu",
@@ -66254,8 +66327,8 @@
         "job-change",
         "startup"
       ],
-      "source_url": "https://www.chisou.go.jp/sousei/pdf/ijushien_gaiyo2.pdf",
-      "verified_on": null
+      "source_url": "https://www.chisou.go.jp/sousei/ijyu_shienkin.html",
+      "verified_on": "2026-12-27"
     },
     {
       "key": "niigata-ui-15100-00",
