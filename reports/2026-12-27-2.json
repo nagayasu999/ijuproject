@@ -1,0 +1,561 @@
+{
+ "changes": [
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-01208-01"
+   ],
+   "url": "http://www.city.kitami.lg.jp/docs/2013012100024/"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-01221-00"
+   ],
+   "url": "https://nayoroiju.com/group/"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-01429-00"
+   ],
+   "url": "http://www.kuriyama-iju.com/akiya/"
+  },
+  {
+   "error": "http-404",
+   "kind": "gone",
+   "programs": [
+    "muni-01662-01"
+   ],
+   "url": "https://www.akkeshi-town.jp/kurashi/work/shien/shien_kinoko/"
+  }
+ ],
+ "date": "2026-12-27",
+ "first_run": false,
+ "new_links": [
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "住まいに関する主な支援制度",
+   "url": "https://www.city.sapporo.jp/kurashi/sumai/jutaku/sumaishien/index.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "住まいに関する主な支援制度",
+   "url": "https://www.city.sapporo.jp/s098/24156.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市住宅エコリフォーム補助制度",
+   "url": "https://www.city.sapporo.jp/s098/28517.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市既存集合住宅外断熱改修事業補助金",
+   "url": "https://www.city.sapporo.jp/s098/202406.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市既存集合住宅外断熱改修補助事業説明会",
+   "url": "https://www.city.sapporo.jp/s098/202414.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌版次世代住宅補助制度",
+   "url": "https://www.city.sapporo.jp/s098/52031.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "再エネ省エネ機器導入補助金制度",
+   "url": "https://www.city.sapporo.jp/s076/158494.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市木造住宅耐震改修工事等補助事業",
+   "url": "https://www.city.sapporo.jp/s102/24238.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市危険空家等除却補助制度",
+   "url": "https://www.city.sapporo.jp/s105/102150.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市住宅に関する主な支援制度リーフレット(2026年度版)(PDF:1,603KB)",
+   "url": "https://www.city.sapporo.jp/documents/24156/sougou.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "令和8年度札幌市既存集合住宅外断熱改修事業補助金(PDF:2,173KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/panfuretto_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "札幌市既存集合住宅外断熱改修事業補助金交付要綱(PDF:173KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/r8sotodannnetuyoukou_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【第1号様式】札幌市既存集合住宅外断熱改修事業補助金交付申請書(PDF:89KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/1goyoshikikofushinseisho_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【第1号様式】札幌市既存集合住宅外断熱改修事業補助金交付申請書(ワード:23KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/1goyoshikikofushinseisho_1.docx"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【別紙3】補助対象事業費内訳書(PDF:104KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/besshi3uchiwakesho_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【別紙3】補助対象事業費内訳書(ワード:34KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/besshi3uchiwakesho_1.docx"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【第4号様式】札幌市既存集合住宅外断熱改修事業補助金交付変更申請書(PDF:72KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/4goyoshikikofuhenkoshinseisho_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【第4号様式】札幌市既存集合住宅外断熱改修事業補助金交付変更申請書(ワード:26KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/4goyoshikikofuhenkoshinseisho_1.docx"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【別紙6】補助金精算額内訳書(PDF:125KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/besshi6sangakuuchiwakesho_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【別紙6】補助金精算額内訳書(ワード:34KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/besshi6sangakuuchiwakesho_1.docx"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【第7号様式】札幌市既存集合住宅外断熱改修事業補助金交付申請取下書(PDF:68KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/7goyoshikikofushinseitorisagesho_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【第7号様式】札幌市既存集合住宅外断熱改修事業補助金交付申請取下書(ワード:26KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/7goyoshikikofushinseitorisagesho_1.docx"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "令和8年度札幌市既存集合住宅外断熱改修事業補助金申請マニュアル(PDF:1,586KB)",
+   "url": "https://www.city.sapporo.jp/documents/202406/r8_shinsei_manyuaru_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "補助金交付申請・完了届記入ガイド(PDF:1,676KB)",
+   "url": "https://www.city.sapporo.jp/documents/158494/kanryotodoke_guide.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "補助金交付申請添付書類作成ガイド(PDF:2,517KB)",
+   "url": "https://www.city.sapporo.jp/documents/158494/tenpushorui_guide.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "住宅用太陽光発電設備導入(リース・PPA)補助金制度(市民向け(事業者が申込みを行います))",
+   "url": "https://www.city.sapporo.jp/s076/167092.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "自家消費型太陽光発電設備導入補助金制度(企業、マンション管理組合等向け)",
+   "url": "https://www.city.sapporo.jp/s076/181212.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "2026年度_再エネ省エネ機器導入補助金制度のご案内(PDF:2,627KB)",
+   "url": "https://www.city.sapporo.jp/documents/158494/saiene_pamphlet_2026_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "再エネ省エネ機器導入補助金制度Q&A",
+   "url": "https://www.city.sapporo.jp/s076/158591.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "再エネ省エネ機器導入補助金交付要綱(PDF:733KB)",
+   "url": "https://www.city.sapporo.jp/documents/158494/saiene_youkou.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "再エネ省エネ機器導入補助金交付要綱実施要領(PDF:264KB)",
+   "url": "https://www.city.sapporo.jp/documents/158494/saiene_youryou.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "2026年度_住宅用太陽光発電設備導入(リース・PPA)補助金制度のご案内(PDF:948KB)",
+   "url": "https://www.city.sapporo.jp/documents/167092/leaseppa_pamphlet.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "住宅用太陽光発電設備導入(リース・PPA)補助金制度Q&A",
+   "url": "https://www.city.sapporo.jp/s076/167093.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "住宅用太陽光発電設備導入(リース・PPA)補助金交付要綱(PDF:645KB)",
+   "url": "https://www.city.sapporo.jp/documents/167092/zerohojo_youkou.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "住宅用太陽光発電設備導入(リース・PPA)補助金交付要綱実施要領(PDF:277KB)",
+   "url": "https://www.city.sapporo.jp/documents/167092/zerohojo_youryou.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "2026年度_自家消費型太陽光発電設備導入補助金制度のご案内(PDF:1,109KB)",
+   "url": "https://www.city.sapporo.jp/documents/181212/jikashohi_pamphlet_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "【リース又はオンサイトPPAの場合】補助金交付申請兼完了届(様式6)の添付書類一覧(PDF:210KB)",
+   "url": "https://www.city.sapporo.jp/documents/181212/jikashohi_leaseppa_tenpushoruiichiran_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "自家消費型太陽光発電設備導入補助金交付要綱(PDF:286KB)",
+   "url": "https://www.city.sapporo.jp/documents/181212/jikashohi_yoko_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "自家消費型太陽光発電設備導入補助金交付要綱実施要領(PDF:110KB)",
+   "url": "https://www.city.sapporo.jp/documents/181212/jikashohi_yoryo_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "自家消費型太陽光発電設備リース・PPA導入補助金交付要綱(PDF:339KB)",
+   "url": "https://www.city.sapporo.jp/documents/181212/jikashohi_leaseppa_yoko_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "自家消費型太陽光発電設備リース・PPA導入補助金交付要綱実施要領(PDF:111KB)",
+   "url": "https://www.city.sapporo.jp/documents/181212/jikashosi_leaseppa_yoryo_1.pdf"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "補助金制度",
+   "url": "https://www.city.sapporo.jp/kurashi/kankyo_midori/kankyo/hojokinseido/index.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "再エネ省エネ機器導入補助金制度",
+   "url": "https://www.city.sapporo.jp/kurashi/kankyo_midori/kankyo/hojokinseido/shimimmuke/dounyuuhojo/index.html"
+  },
+  {
+   "code": "01100",
+   "name": "北海道札幌市",
+   "text": "再エネ機器導入初期費用ゼロ事業補助金制度",
+   "url": "https://www.city.sapporo.jp/kurashi/kankyo_midori/kankyo/hojokinseido/shimimmuke/shokizero/index.html"
+  },
+  {
+   "code": "01206",
+   "name": "北海道釧路市",
+   "text": "くしろお試しワーキングホリデー(秋季)",
+   "url": "https://cool946.com/2024/03/06/post-51749/"
+  },
+  {
+   "code": "01206",
+   "name": "北海道釧路市",
+   "text": "くしろお試しワーキングホリデー(冬季)",
+   "url": "https://cool946.com/2024/03/14/post-51776/"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "医療費助成",
+   "url": "https://www.town.tobetsu.hokkaido.jp/life/8/84/"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "臨時特別給付金",
+   "url": "https://www.town.tobetsu.hokkaido.jp/life/8/90/"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町不妊治療費助成事業のお知らせ",
+   "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/hoken/45035.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町子ども医療費助成制度",
+   "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/hoken/12480.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町ひとり親家庭等医療費助成制度について",
+   "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/hoken/46579.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "重度心身障がい者医療費助成制度について",
+   "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/fukushi/152.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "不妊治療費助成",
+   "url": "https://www.town.tobetsu.hokkaido.jp/life/8/84/296/"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町不妊治療費助成のお知らせ [PDFファイル/196KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/life/53327_100917_misc.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町不妊治療費助成金支給申請書 [Wordファイル/23KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/24548.docx"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町不妊治療費助成金支給申請書 [PDFファイル/113KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/24549.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町不妊治療費助成事業受診等証明書 [Wordファイル/19KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/24550.docx"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町不妊治療費助成事業受診等証明書 [PDFファイル/108KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/24552.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "子ども医療費助成申請書 [PDFファイル/15KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/25581.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "東京圏から当別町に移住して就業または起業した方に移住支援金を支給します!",
+   "url": "https://www.town.tobetsu.hokkaido.jp/site/iju/23265.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "令和8年度当別町高等学校等生徒通学交通費助成金制度について",
+   "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/machi/44886.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町住宅購入支援金について",
+   "url": "https://www.town.tobetsu.hokkaido.jp/site/iju/32687.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "助成金額の計算例について [PDFファイル/92KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/30209.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "移住支援金事業",
+   "url": "https://www.town.tobetsu.hokkaido.jp/site/iju/list233-778.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "移住支援金のご案内",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/25458.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "移住支援金特設ページ(移住者向け)北海道【UIJターン新規就業支援事業】",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/ui-turn/H31wakuwaku-iju-page.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "北海道公式 移住支援金対象求人就業マッチングサイト",
+   "url": "https://hokkaido.saiyo-job.jp/2jhy/recruit/"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "支援金対象要件チェックリストでもご確認いただけます [PDFファイル/728KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/28493.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町移住支援金交付予備登録申請書(別記様式第1号) [PDFファイル/77KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/23112.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "当別町移住支援金交付申請書(別記様式第2号) [PDFファイル/66KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/30329.pdf"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "移住支援金特設ページ(法人向け)北海道【UIJターン新規就業支援事業】",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/jzi/ui-turn/matching.html"
+  },
+  {
+   "code": "01303",
+   "name": "北海道当別町",
+   "text": "移住支援金のご案内(法人向け) [PDFファイル/890KB]",
+   "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/25459.pdf"
+  },
+  {
+   "code": "01364",
+   "name": "北海道乙部町",
+   "text": "不妊治療等費用の助成について",
+   "url": "https://www.town.otobe.lg.jp/section/choumin/e0taal0000000q5e.html?cp=lfsrqq0000001psv&cs=c07s0"
+  },
+  {
+   "code": "01394",
+   "name": "北海道蘭越町",
+   "text": "井戸(飲用水施設)の設置整備補助について",
+   "url": "https://www.town.rankoshi.hokkaido.jp/administration/life/detail.html?content=45"
+  },
+  {
+   "code": "01394",
+   "name": "北海道蘭越町",
+   "text": "蘭越町民間賃貸共同住宅建設促進事業補助金について",
+   "url": "https://www.town.rankoshi.hokkaido.jp/administration/life/detail.html?content=472"
+  },
+  {
+   "code": "01394",
+   "name": "北海道蘭越町",
+   "text": "誕生祝い金",
+   "url": "https://www.town.rankoshi.hokkaido.jp/administration/life/detail.html?content=256"
+  },
+  {
+   "code": "01394",
+   "name": "北海道蘭越町",
+   "text": "補助金交付要綱(PDF/164KB)",
+   "url": "https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20250417_145213.pdf"
+  },
+  {
+   "code": "01394",
+   "name": "北海道蘭越町",
+   "text": "様式(補助金申請等に係る様式)(PDF/91KB)",
+   "url": "https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20220221_091318.pdf"
+  },
+  {
+   "code": "01394",
+   "name": "北海道蘭越町",
+   "text": "補助の概要はこちら(別ページに遷移します)",
+   "url": "https://www.town.rankoshi.hokkaido.jp/administration/life/detail.html?content=665&domain_status=hakgy39gjamvyha022gaz"
+  },
+  {
+   "code": "01668",
+   "name": "北海道白糠町",
+   "text": "空き家バンク",
+   "url": "https://shiranuka-iju.jp/live/vacant-house/"
+  }
+ ],
+ "prefs": [
+  "01"
+ ],
+ "requests": 3915,
+ "seconds": 428,
+ "sites": 179,
+ "sources": 366,
+ "thin_sites": [],
+ "thin_sources": [
+  "https://www.city.sapporo.jp/kurashi/sumai/jutaku/juutakukijun/juutakuhojo/index.html",
+  "https://relocation-guide-muroran.hub.arcgis.com/",
+  "https://www.city.muroran.lg.jp/main/org7310/akiya-jyosei.html",
+  "https://www.city.iwamizawa.hokkaido.jp/kurashi/hikkoshi_sumai/iju_teiju/2/index.html",
+  "https://www.city.ebetsu.hokkaido.jp/life/sub/5/13/61/",
+  "https://www.city.date.hokkaido.jp/hotnews/category/211.html",
+  "https://www.maoi-net.jp/kurashi/sumai_seikatsu/iju_teiju/otameshigurashi/taikenjutaku/index.html",
+  "https://www.town.tsukigata.hokkaido.jp/page/1649.html",
+  "https://www.town.aibetsu.hokkaido.jp/01/11/04",
+  "http://www.town.biei.hokkaido.jp/",
+  "http://www.town.rishirifuji.hokkaido.jp/rishirifuji/item/1638.htm#itemid1638",
+  "https://www.town.oketo.hokkaido.jp/chosei/hojo_shorei/minkan_shourei/",
+  "https://www.town.toyoura.hokkaido.jp/hotnews/category/317.html",
+  "https://www.town.mukawa.lg.jp/5294.htm",
+  "http://www.samani.jp/taiken_jutaku/a/",
+  "http://www.samani.jp/taiken_jutaku/b/",
+  "http://www.samani.jp/taiken_jutaku/c/",
+  "https://www.town.hokkaido-ikeda.lg.jp/kurashi/iju-jutaku/reform-josei/",
+  "https://www.urahoro.jp/life/?category=221"
+ ],
+ "unreadable_sites": {
+  "01518": "http-503"
+ },
+ "unreadable_sources": {
+  "http://www.biei-agri-kikou.or.jp/": "TimeoutError",
+  "http://www.city.kitami.lg.jp/docs/2013012100024/": "http-404",
+  "http://www.kuriyama-iju.com/akiya/": "http-404",
+  "https://nayoroiju.com/group/": "http-404",
+  "https://ozoralife.com/support/5058/": "TimeoutError",
+  "https://ozoralife.com/support/9665/": "TimeoutError",
+  "https://www.akkeshi-town.jp/kurashi/work/shien/shien_kinoko/": "http-404"
+ }
+}
