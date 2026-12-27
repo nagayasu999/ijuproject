@@ -7,13 +7,14 @@ from pathlib import Path
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
+from django.core.cache import cache
 from django.core.management import call_command
 from django.db import IntegrityError
 from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
-from . import aura
+from . import aura, dots
 from .management.commands.fetch_aura_teasers import parse
 from .models import Municipality, PageHit, Prefecture, SiteEvent, SupportProgram, Target
 from .prefectures import PREF_SLUGS, PREFECTURES, REGIONS
@@ -552,6 +553,32 @@ class SiteTests(TestCase):
         self.assertEqual(self.client.get(url).status_code, 405)
         res = self.client.post(url, {"next": "//evil.example.com/"})
         self.assertEqual(res["Location"], reverse("places:compare"))
+
+
+class MapDotsTests(TestCase):
+    def setUp(self):
+        cache.clear()
+        self.addCleanup(cache.clear)
+
+    def test_dots_follow_program_counts(self):
+        pref = Prefecture.objects.create(code="20", name="長野県")
+        muni = Municipality.objects.create(code="20202", prefecture=pref, name="長野県松本市", short_name="松本市", lat=36.238, lng=137.972)
+        none, one = (f'<path stroke="{color}" stroke-width="{size}" d="M267 360h0"' for _, color, size in dots.LEVELS[:2])
+        url = reverse("places:map_dots")
+        self.assertContains(self.client.get(reverse("places:home")), f'src="{url}"')
+        res = self.client.get(url)
+        self.assertEqual(res["Content-Type"], "image/svg+xml")
+        self.assertContains(res, none)
+        SupportProgram.objects.create(scope="municipality", municipality=muni, prefecture=pref, category="housing",
+                                      title="制度", summary="x", source_url="https://example.com/a")
+        self.assertContains(self.client.get(url), none)  # しばらくは描いたものを使い回す
+        cache.clear()
+        self.assertContains(self.client.get(url), one)
+
+    def test_islands(self):
+        svg = dots.draw([(26.212, 127.679, 6), (27.094, 142.192, 6)])
+        self.assertEqual(svg.count("h0"), 1)  # 那覇は左上の枠の中、小笠原は図の外
+        self.assertIn("M160 144h0", svg)
 
 
 class AuraTests(SimpleTestCase):
