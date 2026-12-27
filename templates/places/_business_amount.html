@@ -1,0 +1,1 @@
+{% load ijuu %}{% if p.max_amount_yen %}<p class="amount"><span class="amount-label">{{ p.max_amount_period|default:"最大" }}</span><span class="amount-value">{{ p.max_amount_yen|oku_yen|big_number }}</span></p>{% else %}<p class="amount amount-none">決まった上限額の登録なし</p>{% endif %}

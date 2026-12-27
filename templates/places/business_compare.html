@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}法人向けの制度を比べる｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block content %}
+<section class="page-head page-head-eve scene scene-eve">
+  <div class="container">
+    <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:business' %}">法人の移転に使える支援</a></nav>
+    <h1>選んだ制度を比べる</h1>
+    <p class="lead">{{ compare_limit }}件まで並べて比べられます。</p>
+  </div>
+</section>
+<div class="container" id="biz-compare" data-keys="{% for p in programs %}{{ p.key }}{% if not forloop.last %},{% endif %}{% endfor %}">
+{% if programs %}
+<div class="table-wrap" tabindex="0" role="region" aria-label="制度の比較表"><table class="compare">
+  <thead><tr><th scope="col"><span class="sr">項目</span></th>{% for p in programs %}<th scope="col"><span class="muni-pref">{{ p.owner }}</span><span class="cmp-title">{{ p.title }}</span><a class="cmp-remove" href="{{ p.remove_url }}"><span class="sr">{{ p.title }}を</span>外す</a></th>{% endfor %}</tr></thead>
+  <tbody>
+  <tr><th scope="row">上限額</th>{% for p in programs %}<td>{% include "places/_business_amount.html" %}{{ p.max_amount_note }}</td>{% endfor %}</tr>
+  <tr><th scope="row">補助率・内容</th>{% for p in programs %}<td>{{ p.rate }}</td>{% endfor %}</tr>
+  <tr><th scope="row">増やす人数</th>{% for p in programs %}<td>{{ p.jobs_label }}</td>{% endfor %}</tr>
+  <tr><th scope="row">投資額</th>{% for p in programs %}<td>{{ p.investment_label }}</td>{% endfor %}</tr>
+  <tr><th scope="row">申請の時期</th>{% for p in programs %}<td>{{ p.apply_timing }}{% if p.ended %}<br><strong>受付終了</strong>{% elif p.valid_until %}<br>受付期限 {{ p.valid_until|date:"Y.n.j" }}{% endif %}</td>{% endfor %}</tr>
+  <tr><th scope="row">対象の業種</th>{% for p in programs %}<td>{{ p.industries }}</td>{% endfor %}</tr>
+  <tr><th scope="row">説明</th>{% for p in programs %}<td>{{ p.summary }}</td>{% endfor %}</tr>
+  <tr><th scope="row">問い合わせ</th>{% for p in programs %}<td>{{ p.contact }}</td>{% endfor %}</tr>
+  <tr><th scope="row">確認日と出典</th>{% for p in programs %}<td>{{ p.verified_on|date:"Y.n.j" }} 確認<br><a href="{{ p.source_url }}" target="_blank" rel="noopener">出典 ↗</a></td>{% endfor %}</tr>
+  </tbody>
+</table></div>
+<p class="note"><a href="{% url 'places:business' %}">一覧に戻って選び直す</a></p>
+{% else %}
+<div class="empty-state"><p>比べる制度が選ばれていません。</p><p>一覧で「比べる」に印を付けると、ここに{{ compare_limit }}件まで並びます。</p><a class="btn btn-primary" href="{% url 'places:business' %}">法人向けの制度を見る</a></div>
+{% endif %}
+</div>
+<script src="{% static 'js/business.js' %}" defer></script>
+{% endblock %}

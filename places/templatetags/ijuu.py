@@ -23,6 +23,13 @@ def man_yen(value):
 
 
 @register.filter
+def oku_yen(value):
+    """150000000 → '1億5,000万円'。会社向けの大きな金額に使う。"""
+    oku, rest = divmod(int(value), 100_000_000)
+    return f"{oku}億{man_yen(rest) if rest else '円'}" if oku else man_yen(rest)
+
+
+@register.filter
 def big_number(text):
     """'1億5,000万円' → 数字だけを <b> で囲む。大きく見せる金額に使う。"""
     return mark_safe(re.sub(r"[\d,.]+", r"<b>\g<0></b>", escape(text)))

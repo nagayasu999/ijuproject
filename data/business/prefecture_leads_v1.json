@@ -1,0 +1,195 @@
+{
+ "v": 1,
+ "note": "都道府県の企業立地の補助金を調べる入口。内閣府の一覧（2026年4月1日時点）の URL を元に、移転していたものと滋賀県を直した。2026-12-27 に開いて確かめ、愛媛県だけは開けなかった。",
+ "source_url": "https://www.chisou.go.jp/tiiki/tiikisaisei/pdf/260401_hozyoichiran.pdf",
+ "prefectures": [
+  {
+   "code": "01",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/ssg/sgr/yugu/sinhojoseido.html"
+  },
+  {
+   "code": "02",
+   "url": "https://aomori-ritti-guide.jp/03_yugu/data/2026_yugu_01.pdf"
+  },
+  {
+   "code": "03",
+   "url": "https://www2.pref.iwate.jp/~ritti/shien/shien01.html"
+  },
+  {
+   "code": "04",
+   "url": "https://www.pref.miyagi.jp/site/ritchi-guide/syoreikin.html"
+  },
+  {
+   "code": "05",
+   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000041735_00/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E3%80%80%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E7%AD%89%E6%94%AF%E6%8F%B4%E6%96%BD%E7%AD%96%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf"
+  },
+  {
+   "code": "06",
+   "url": "https://www.pref.yamagata.jp/110001/sangyo/sangyoricchi.html"
+  },
+  {
+   "code": "07",
+   "url": "https://www.pref.fukushima.lg.jp/sec/32021a/itensokushin.html"
+  },
+  {
+   "code": "08",
+   "url": "https://www.indus.pref.ibaraki.jp/kakushu_yugu/"
+  },
+  {
+   "code": "09",
+   "url": "https://www.pref.tochigi.lg.jp/f01/work/shoukougyou/kigyouricchi/ritti.html"
+  },
+  {
+   "code": "10",
+   "url": "https://www.pref.gunma.jp/site/invest/744225.html"
+  },
+  {
+   "code": "11",
+   "url": "https://www.pref.saitama.lg.jp/a0804/saitama-ricchi-incentive.html"
+  },
+  {
+   "code": "12",
+   "url": "https://www.pref.chiba.lg.jp/rich/ashisuto/yuuguuseido/yuuguu.html"
+  },
+  {
+   "code": "13",
+   "url": "https://www.ilsc.metro.tokyo.lg.jp/support_system.html"
+  },
+  {
+   "code": "14",
+   "url": "https://www.pref.kanagawa.jp/osirase/0612/business-location-support/index.html"
+  },
+  {
+   "code": "15",
+   "url": "https://www.pref.niigata.lg.jp/sec/sangyoritchi/1356850431915.html"
+  },
+  {
+   "code": "16",
+   "url": "https://www.pref.toyama.jp/1307/sangyou/shoukoukensetsu/kigyouricchi/top/shien.html"
+  },
+  {
+   "code": "17",
+   "url": "https://www.ishikawa-ritchi.com/subsidy-office/"
+  },
+  {
+   "code": "18",
+   "url": "https://kigyoritti.pref.fukui.lg.jp/"
+  },
+  {
+   "code": "19",
+   "url": "https://www.pref.yamanashi.jp/sangyo/seido/joseikin/index.html"
+  },
+  {
+   "code": "20",
+   "url": "https://ritchi.pref.nagano.lg.jp/supportsystem/view/8"
+  },
+  {
+   "code": "21",
+   "url": "https://www.pref.gifu.lg.jp/page/13654.html"
+  },
+  {
+   "code": "22",
+   "url": "https://www.pref.shizuoka.jp/sangyoshigoto/kigyoshien/kigyoricchi/index.html"
+  },
+  {
+   "code": "23",
+   "url": "https://www.pref.aichi.jp/soshiki/ricchitsusho/yuuguu-ken.html"
+  },
+  {
+   "code": "24",
+   "url": "https://www.pref.mie.lg.jp/KIGYORI/HP/p0013000007.htm"
+  },
+  {
+   "code": "25",
+   "url": "https://www.pref.shiga.lg.jp/fa01/7331.html"
+  },
+  {
+   "code": "26",
+   "url": "https://www.kyotofuyouchibank.com/special/"
+  },
+  {
+   "code": "27",
+   "url": "https://www.pref.osaka.lg.jp/o110030/ritchi/treatment/hojogaiyou_gaishi.html"
+  },
+  {
+   "code": "28",
+   "url": "https://web.pref.hyogo.lg.jp/sr03/sr03_000000002.html"
+  },
+  {
+   "code": "29",
+   "url": "https://www.pref.nara.lg.jp/n100/63528.html"
+  },
+  {
+   "code": "30",
+   "url": "https://ritti.pref.wakayama.jp/ict/"
+  },
+  {
+   "code": "31",
+   "url": "https://www.pref.tottori.lg.jp/secure/1357471/chirashi_kennkyuukaihatu_202406.pdf"
+  },
+  {
+   "code": "32",
+   "url": "https://www.shimane-style.com/yugu/"
+  },
+  {
+   "code": "33",
+   "url": "https://yappari-okayama.com/"
+  },
+  {
+   "code": "34",
+   "url": "https://invest.pref.hiroshima.lg.jp/system/"
+  },
+  {
+   "code": "35",
+   "url": "https://kigyo-r.pref.yamaguchi.lg.jp/salespoint/incentive/"
+  },
+  {
+   "code": "36",
+   "url": "https://www.pref.tokushima.lg.jp/kigyou-yuchi/support-subsidy/manufacturing/"
+  },
+  {
+   "code": "37",
+   "url": "https://yuchi-100plan.pref.kagawa.lg.jp/plan/pillar4/"
+  },
+  {
+   "code": "38",
+   "url": "https://www.ehime-kigyoricchi.jp/treatment/location.html"
+  },
+  {
+   "code": "39",
+   "url": "https://www.pref.kochi.lg.jp/doc/2025061700254/"
+  },
+  {
+   "code": "40",
+   "url": "https://www.kigyorichi.pref.fukuoka.lg.jp/ja/preferentiall/"
+  },
+  {
+   "code": "41",
+   "url": "https://www.saga-kigyorichi.jp/Portals/0/%E4%BC%81%E6%A5%AD%E8%AA%98%E8%87%B4%E3%81%AE%E3%81%93%E3%82%99%E6%A1%88%E5%86%852024.pdf"
+  },
+  {
+   "code": "42",
+   "url": "https://www.nagasaki-tabinet.com/houjin/kigyoricchi"
+  },
+  {
+   "code": "43",
+   "url": "https://www.kumamoto-investment.jp/kiji003145/index.html"
+  },
+  {
+   "code": "44",
+   "url": "https://ritti-oita.jp/yugu/"
+  },
+  {
+   "code": "45",
+   "url": "https://www.miyazaki-investment.com/preferential"
+  },
+  {
+   "code": "46",
+   "url": "https://kagoshima-kigyouricchi-guide.jp/subsidy-search/"
+  },
+  {
+   "code": "47",
+   "url": "https://www.pref.okinawa.lg.jp/shigoto/keizai/1009879/1010203/1010225.html"
+  }
+ ]
+}

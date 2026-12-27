@@ -29,7 +29,7 @@
     if (document.fonts) document.fonts.ready.then(measure);
 
     card.addEventListener("click", function (e) {
-      if (btn.hidden || e.target.closest("a")) return;
+      if (btn.hidden || e.target.closest("a, label, input")) return;
       // 文章を選択してコピーしようとしているときは開閉しない
       if (!e.target.closest("button") && String(window.getSelection())) return;
       show(!card.classList.contains("is-open"));

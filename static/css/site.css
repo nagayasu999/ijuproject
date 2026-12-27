@@ -217,6 +217,48 @@ table.compare tr>:first-child{width:132px;position:sticky;left:0;background:#fff
 .empty-state{position:relative;margin-top:-64px;background:#fff;border-radius:var(--radius);padding:48px 28px;text-align:center;box-shadow:0 10px 40px -18px rgba(14,42,33,.35)}
 .empty-state .btn{margin-top:20px}
 
+/* 法人向け（/business/） */
+.page-head-eve .crumbs a{display:flex;align-items:center;min-height:44px}
+.page-head-eve .lead{max-width:36em;margin-top:12px}
+body:has(.page-head-eve) .site-header :is(.brand,.site-nav a:not([aria-current])){color:#fff}
+body:has(.page-head-eve) .site-header :focus-visible{outline-color:#fff}
+body:has(.page-head-eve) .site-nav a:not([aria-current]):hover{background:rgba(255,255,255,.16)}
+body:has(.page-head-eve) .site-header .badge{background:#fff;color:var(--green)}
+.check{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.check input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--green)}
+.check:has(:disabled){opacity:.5;cursor:default}
+.goals{display:flex;flex-wrap:wrap;gap:8px;min-width:0;margin:0 0 16px;padding:0;border:0}
+.goals legend{padding:0;margin-bottom:4px;font-size:14px;color:var(--sub)}
+.goals label{position:relative}
+.goals input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.goals span{display:flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:var(--pale)}
+.goals input:checked+span{background:var(--green);color:#fff;font-weight:500}
+.goals input:focus-visible+span{outline:2px solid var(--green);outline-offset:3px}
+.biz-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:14px}
+.biz-actions a{display:flex;align-items:center;min-height:44px;font-size:15px}
+.biz-actions .btn{margin-left:auto}
+.biz-note{margin:-6px 0 20px;font-size:15px;color:var(--sub)}
+.biz-rate{margin-top:4px;font-size:15px}
+.biz-terms{margin-top:14px;font-size:15px;line-height:1.7}
+.biz-terms div{display:grid;grid-template-columns:6em minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.biz-terms dt{font-size:14px;color:var(--sub)}
+.biz-card .pcard-summary{padding-top:12px;margin:0;border-top:1px solid var(--line)}
+.pcard-foot .biz-pick{margin-left:auto;font-size:15px;font-weight:500;color:var(--green)}
+.biz-more{margin-top:28px}
+.biz-more summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:24px;background:var(--pale);font-weight:500;color:var(--green);cursor:pointer}
+.biz-more summary::-webkit-details-marker{display:none}
+.biz-more summary::before{content:"＋"}.biz-more[open] summary::before{content:"－"}
+.biz-more .biz-note{margin:16px 0}
+.pick-bar{position:sticky;bottom:14px;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:10px 10px 10px 24px;border-radius:34px;background:#fff;box-shadow:0 10px 40px -12px rgba(14,42,33,.5)}
+.pick-bar[hidden]{display:none}
+.biz-about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px}
+.biz-about h2{font-size:20px;margin-bottom:8px}
+.biz-about p{font-size:15px}
+.biz-about a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.cmp-title{display:block;font:600 18px/1.6 var(--serif)}
+table.compare thead .cmp-remove{display:inline-flex;align-items:center;min-height:44px;font:400 14px var(--sans);color:var(--sub);text-decoration:underline;text-underline-offset:3px}
+table.compare .amount{min-height:0}table.compare .amount b{font-size:32px}
+
 /* map */
 .map-count{margin:0 0 0 auto;min-height:48px;display:flex;align-items:center;font-size:15px;color:var(--sub)}
 .map-wrap{position:relative}
@@ -256,15 +298,17 @@ main:has(>.shindan:last-child,>.section-last:last-child)+.site-footer{margin-top
 .footer-bottom{padding-bottom:32px;font-size:13px}
 
 @media (max-width:1000px){
+  .page-head-eve .container{padding-bottom:180px}
   .pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid-1{grid-template-columns:minmax(0,1fr)}
   .muni-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .near-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .town-grid,.story,.promo,.shindan .container{grid-template-columns:minmax(0,1fr)}
+  .town-grid,.story,.promo,.shindan .container,.biz-about{grid-template-columns:minmax(0,1fr)}
   .shindan-actions{justify-items:start}
   .searchbar{display:grid;grid-template-columns:1fr 1fr}
   .searchbar .field-grow,.searchbar .btn,.searchbar .map-count{grid-column:1/-1}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
+@media (max-width:820px){:root{--head:150px}} /* メニューが2行になる幅 */
 @media (max-width:640px){
   :root{--head:130px}
   body:has(.messages){--head:200px}
@@ -296,9 +340,12 @@ main:has(>.shindan:last-child,>.section-last:last-child)+.site-footer{margin-top
   .closed-count{margin-left:8px}
   .search-panel.is-folded{padding:8px 18px;margin-bottom:28px}
   .is-folded .search-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:500;font-size:15px}
-  .is-folded .searchbar{display:none}
+  .is-folded .searchbar,.is-folded .biz-form{display:none}
+  .biz-actions .btn{width:100%}
   .table-wrap{padding:8px 16px}
   table.compare{min-width:560px}
+  table.compare .amount b{font-size:22px}
+  table.compare .amount{font-size:15px}
   table.compare tr>:first-child{width:96px}
   .map-legend{position:static;padding:12px 0 0}
   .legend-title{margin:0}
@@ -312,4 +359,5 @@ main:has(>.shindan:last-child,>.section-last:last-child)+.site-footer{margin-top
   .search-panel.is-folded{padding:18px 16px}
   .is-folded .search-summary{display:none}
   .is-folded .searchbar{display:grid}
+  .is-folded .biz-form{display:block}
 }

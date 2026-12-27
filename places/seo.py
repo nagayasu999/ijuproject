@@ -15,6 +15,8 @@ SITE_NAME = "AURA移住・多拠点まとめ情報"
 # 絞り込んだ結果は組み合わせが多く中身も重なるので、検索結果に出すのは都道府県ページと自治体ページに絞る
 FILTER_PARAMS = ("pref", "category", "target", "q")
 
+BUSINESS_PARAMS = ("goal", "jobs", "inv", "form", "sme", "sort")
+
 SHORT_LABELS = {
     "moving": "移住支援金", "housing": "住まい", "childcare": "子育て",
     "work": "仕事・起業", "trial": "お試し移住", "other": "その他",
@@ -34,9 +36,9 @@ def canonical_url(request):
 
 def is_noindex(request):
     match = request.resolver_match
-    if match and match.url_name == "compare":
+    if match and match.url_name in ("compare", "business_compare"):
         return True
-    return any(request.GET.get(p) for p in FILTER_PARAMS)
+    return any(request.GET.get(p) for p in (*FILTER_PARAMS, *BUSINESS_PARAMS))
 
 
 def _counts_text(counts):

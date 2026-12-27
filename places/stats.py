@@ -25,7 +25,7 @@ BOT_RE = re.compile(r"bot|crawl|spider|slurp|headless|lighthouse|preview|python|
 SEARCH_RE = re.compile(r"(^|\.)(google|bing|yahoo|duckduckgo|ecosia|baidu|yandex|naver)\.[a-z.]+$")
 PAGES = {
     "home": "トップ", "municipality_list": "自治体一覧", "program_search": "支援制度を探す",
-    "compare": "比較", "map": "地図",
+    "compare": "比較", "map": "地図", "business": "法人向け", "business_compare": "法人向けの比較",
 }
 CHART_DAYS = 90
 COMPARE_DAYS = 14

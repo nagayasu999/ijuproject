@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}会社の本社移転・地方オフィスに使える補助金を比べる｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block og_title %}会社の移転に使える支援を、条件で比べる｜AURA移住・多拠点まとめ情報{% endblock %}
+{% block description %}本社の移転や地方のオフィス開設に使える国・道府県・市の補助金と税の優遇を、必要な雇用数、投資額、上限額で比べられます。公式の資料で確認した制度だけを、出典と確認日つきで掲載しています。{% endblock %}
+{% block og_description %}本社の移転や地方のオフィス開設に使える補助金と税の優遇を、必要な雇用数、投資額、上限額で比べられます。{% endblock %}
+{% block head %}{{ breadcrumbs }}{% endblock %}
+{% block content %}
+<section class="page-head page-head-eve scene scene-eve">
+  <div class="container">
+    <h1>会社の移転に使える<br class="br-sp">支援を、<br>条件で比べる。</h1>
+    <p class="lead">本社の移転や地方のオフィス開設に使える、国、道府県、市の補助金と税の優遇です。公式の資料で金額と条件を確認した{{ confirmed_count }}件だけを載せています。</p>
+  </div>
+</section>
+<div class="container">
+  <div class="panel panel-up search-panel{% if searched %} is-folded{% endif %}" id="search-panel">
+    {% if searched %}<p class="search-summary"><span>{{ conditions|default:"条件なし（すべての制度）" }}</span><button type="button" class="search-edit" aria-controls="search-panel" aria-expanded="false">条件を変える</button></p>{% endif %}
+    <form class="biz-form" action="{% url 'places:business' %}" method="get" role="search">
+      <fieldset class="goals"><legend>目的</legend>
+        {% for v, l in goals %}<label><input type="radio" name="goal" value="{{ v }}"{% if v == f.goal %} checked{% endif %}><span>{{ l }}</span></label>{% endfor %}
+      </fieldset>
+      <div class="searchbar">
+        <label class="field"><span>進出先</span><select name="pref"><option value="">全国</option>{% for v, l in prefectures %}<option value="{{ v }}"{% if v == f.pref %} selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+        <label class="field"><span>増やす人数</span><select name="jobs">{% for v, l in jobs %}<option value="{{ v }}"{% if v == f.jobs %} selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+        <label class="field"><span>投資額</span><select name="inv">{% for v, l in investments %}<option value="{{ v }}"{% if v == f.inv %} selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+        <label class="field"><span>支援の形</span><select name="form">{% for v, l in forms %}<option value="{{ v }}"{% if v == f.form %} selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+        <label class="field"><span>並べ方</span><select name="sort">{% for v, l in sorts %}<option value="{{ v }}"{% if v == f.sort %} selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+      </div>
+      <div class="biz-actions">
+        <label class="check"><input type="checkbox" name="sme" value="1"{% if f.sme %} checked{% endif %}>中小企業の条件で探す</label>
+        {% if searched %}<a href="{% url 'places:business' %}">条件を消す</a>{% endif %}
+        <button type="submit" class="btn btn-primary">検索する</button>
+      </div>
+    </form>
+  </div>
+  <p class="result-count"><strong>{{ programs|length }}</strong>件の制度{% if ended %}<span class="closed-count">ほかに受付終了 {{ ended|length }}件</span>{% endif %}</p>
+  <p class="biz-note">{{ sort_note }}{% if pref_note %}<br>{{ pref_note }}{% endif %}</p>
+  <div class="biz-list">
+    <div class="pgrid pgrid-2">{% for p in programs %}{% include "places/_business_card.html" %}{% empty %}<p class="empty">条件に合う制度は見つかりませんでした。人数か投資額の条件を外してお試しください。</p>{% endfor %}</div>
+    {% if short %}<details class="biz-more"><summary>人数か投資額が条件に届かない制度 {{ short|length }}件</summary>
+      <p class="biz-note">制度の基本の条件より、人数か投資額が少ないものです。区分や地域によって条件が緩くなることがあるため、隠さずに載せています。</p>
+      <div class="pgrid pgrid-2">{% for p in short %}{% include "places/_business_card.html" %}{% endfor %}</div></details>{% endif %}
+    {% if ended %}<details class="biz-more"><summary>受付が終わった制度 {{ ended|length }}件</summary>
+      <p class="biz-note">次の募集の参考に残しています。</p>
+      <div class="pgrid pgrid-2">{% for p in ended %}{% include "places/_business_card.html" %}{% endfor %}</div></details>{% endif %}
+    <form class="pick-bar" id="pick-form" action="{% url 'places:business_compare' %}" method="get" data-limit="{{ compare_limit }}">
+      <p aria-live="polite">比べる制度を{{ compare_limit }}件まで選べます</p>
+      <button type="submit" class="btn btn-primary">並べて比べる</button>
+    </form>
+  </div>
+</div>
+<section class="section section-alt section-last">
+  <div class="container biz-about">
+    <div><h2>載せている制度</h2><p>公式の案内や要綱で金額と条件を確認した{{ confirmed_count }}件です。1件ずつ、出典と確認日を付けています。業種の限定だけ確認できていない制度には、「未確認」と書いています。</p></div>
+    <div><h2>確認中の制度</h2><p>ほかに{{ pending_count }}件を確認中です。申請の時期や金額などを確かめるまで、この一覧には混ぜません。</p></div>
+    <div><h2>社員の引っ越しに使える支援</h2><p>個人が使える移住支援金や住まい、子育ての支援も、合わせてご覧ください。</p><p><a href="{% if pref %}{{ pref.get_absolute_url }}{% else %}{% url 'places:program_search' %}{% endif %}">{% if pref %}{{ pref.name }}の{% endif %}個人向けの支援制度を探す</a></p></div>
+  </div>
+</section>
+<script src="{% static 'js/business.js' %}" defer></script>
+{% if searched %}<script>
+document.querySelector(".search-edit").addEventListener("click", function () {
+  document.getElementById("search-panel").classList.remove("is-folded");
+  this.setAttribute("aria-expanded", "true");
+  document.querySelector("#search-panel select").focus();
+});
+</script>{% endif %}
+{% endblock %}
