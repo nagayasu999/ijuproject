@@ -83362,6 +83362,245 @@
       ],
       "source_url": "https://www.town.hidaka.hokkaido.jp/education/?content=640",
       "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01228-funin",
+      "scope": "municipality",
+      "municipality": "01228",
+      "category": "childcare",
+      "title": "特定不妊治療費助成事業（深川市）",
+      "summary": "夫婦のどちらかが深川市に住民登録し、女性が43歳未満のときに始めた、保険が適用される特定不妊治療の自己負担額と証明書の文書料を助成する。40歳未満は通算6回、40歳以上43歳未満は通算3回まで。保険が適用されない治療は対象外。申請前に、深川市健康・子ども課健康推進係（電話 0164-26-2609）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.fukagawa.lg.jp/cms/section/kenkofuk/ik75k40000005ya0.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01235-funin",
+      "scope": "municipality",
+      "municipality": "01235",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（石狩市）",
+      "summary": "夫婦のどちらかが石狩市民の人に助成する。特定不妊治療は1回5万円または25,000円まで、先進不妊治療は、保険外の先進医療費と5万円の低い方の7割。妻の年齢が40歳未満は1子ごとに6回、40歳以上43歳未満は3回まで。申請は治療を終えた年度の3月31日まで（3月に終えたときは翌年度の5月末まで）。申請前に、石狩市こども家庭センター母子保健担当（電話 0133-72-3116）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ishikari.hokkaido.jp/kenko/iryo/1001871/1003192.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01303-funin",
+      "scope": "municipality",
+      "municipality": "01303",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（当別町）",
+      "summary": "夫婦のどちらかが当別町に住民登録し、妻が43歳未満のときに始めた先進不妊治療の、自己負担額の7割（1回の上限35,000円）を助成する。40歳未満は6回、40歳以上43歳未満は3回まで。申請は治療の終了から90日以内。申請前に、当別町保健福祉課健康推進係（電話 0133-23-4044）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.tobetsu.hokkaido.jp/soshiki/hoken/45035.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01398-funin",
+      "scope": "municipality",
+      "municipality": "01398",
+      "category": "childcare",
+      "title": "先進不妊治療費等助成事業（喜茂別町）",
+      "summary": "夫婦のどちらかが喜茂別町に住所があり、保険が適用される生殖補助医療と併用した先進医療を受けた人に、治療費の7割（上限35,000円）を助成する。片道25kmを超える通院には交通費の助成もある。妻の年齢が40歳未満は1子ごとに6回、40歳以上43歳未満は3回まで。申請は治療の終了の翌日から2か月以内で、同じ年度のうち。申請前に、喜茂別町子育て支援室子育て支援係（電話 0136-55-5101）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.kimobetsu.hokkaido.jp/education/detail.php?content=531",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01453-funin",
+      "scope": "municipality",
+      "municipality": "01453",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（東神楽町）",
+      "summary": "夫婦のどちらかが東神楽町に住所があり、妻が43歳未満のときに始めた不妊治療の先進医療の、自己負担額の7割（上限35,000円）を助成する。妻の年齢が40歳未満は1子ごとに6回、40歳以上43歳未満は3回まで。申請前に、東神楽町健康ふくし課保健指導係（電話 0166-83-5431）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "http://www.town.higashikagura.lg.jp/docs/13714.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01455-funin",
+      "scope": "municipality",
+      "municipality": "01455",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（比布町）",
+      "summary": "夫婦とも比布町に住み、妻が43歳未満の法律上の夫婦に助成する。一般不妊治療は年間3万円まで、生殖補助医療は1回8万円まで（40歳未満は通算6回、40歳以上43歳未満は通算3回）。申請は治療と同じ年度のうち。申請前に、比布町保健センター（電話 0166-85-2555）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.pippu.hokkaido.jp/cms/section/fukushi/p1rhin0000001zg3.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01462-funin",
+      "scope": "municipality",
+      "municipality": "01462",
+      "category": "childcare",
+      "title": "不妊治療費助成（南富良野町）",
+      "summary": "夫婦とも南富良野町に住民登録があり、引き続き住む人の不妊治療の費用を、対象経費の4分の3まで助成する。申請前に、南富良野町保健福祉課保健指導係（電話 0167-52-2211）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.minamifurano.hokkaido.jp/?p=5695",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01487-funin",
+      "scope": "municipality",
+      "municipality": "01487",
+      "category": "childcare",
+      "title": "不妊治療費等助成事業（天塩町）",
+      "summary": "夫婦とも1年以上天塩町に住民登録して住んでいる人に助成する。一般不妊治療は自己負担の7割で年度10万円まで（連続3年間）、特定不妊治療は1回20万円まで、男性不妊治療は1回10万円まで。不育症治療と先進不妊治療の助成もある。申請は治療を終えた年度のうち。申請前に、天塩町福祉課ふれあい係（電話 01632-2-1728）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.teshiotown.hokkaido.jp/?page_id=9719",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01519-funin",
+      "scope": "municipality",
+      "municipality": "01519",
+      "category": "childcare",
+      "title": "不妊治療費等助成（利尻富士町）",
+      "summary": "夫婦とも利尻富士町に住所がある法律上の夫婦に助成する。特定不妊治療は1回30万円まで（40歳未満は通算6回、40歳以上43歳未満は通算3回）、一般不妊治療は年間15万円まで（通算2年間）。通院の交通費の3分の2（フェリーは全額）と、宿泊費の一部も助成する。申請は治療の終了から2か月以内。申請前に、利尻富士町総合保健福祉センター（電話 0163-82-2320）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1530.htm",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01543-funin",
+      "scope": "municipality",
+      "municipality": "01543",
+      "category": "childcare",
+      "title": "先進不妊治療費の助成（美幌町）",
+      "summary": "美幌町に住民票がある人が、保険の適用される特定不妊治療と併せて受けた先進医療の自己負担分を、1回の治療期間につき35,000円まで助成する。通院の交通費の一部も5回まで助成する。申請は証明書の発行から60日以内。申請前に、美幌町保健福祉課健康推進グループ（電話 0152-77-6544）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.bihoro.hokkaido.jp/site/kosodate/2685.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01550-funin",
+      "scope": "municipality",
+      "municipality": "01550",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（置戸町）",
+      "summary": "置戸町に住民票があり、妻が43歳未満のときに始めた不妊治療の費用を、1回につき8万円まで助成する。40歳未満は通算6回、40歳以上43歳未満は通算3回まで。申請前に、置戸町地域福祉センター健康推進係（電話 0157-52-3333）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.oketo.hokkaido.jp/kenko_fukushi/tokuteifuninn/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01559-funin",
+      "scope": "municipality",
+      "municipality": "01559",
+      "category": "childcare",
+      "title": "不妊治療費助成事業（湧別町）",
+      "summary": "町内に住所がある夫婦に助成する。一般不妊治療は1年度5万円まで、生殖補助医療は1回15万円までで、どちらも回数の制限はない。男性不妊治療は1回15万円まで上乗せする。先進不妊治療を受ける人には、片道25kmを超える通院の交通費の助成もある。申請前に、湧別町健康こども課子育て相談グループ（電話 01586-5-3765）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.yubetsu.lg.jp/administration/education/detail.html?content=641",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01609-funin",
+      "scope": "municipality",
+      "municipality": "01609",
+      "category": "childcare",
+      "title": "先進不妊治療費等助成事業（えりも町）",
+      "summary": "夫婦のどちらかがえりも町民で、妻が43歳未満のときに始めた不妊治療の先進医療の、自己負担分の7割（上限35,000円）を助成する。片道25kmを超える通院には交通費の助成もある。妻の年齢が40歳未満は1子ごとに6回、40歳以上43歳未満は3回まで。申請は治療を終えた年度のうち（1〜3月に終えたときは4月30日まで）。申請前に、えりも町保健福祉課健康推進係（電話 01466-2-4630）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.town.erimo.lg.jp/section/hoken/sg6h940000001i6y.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01693-funin",
+      "scope": "municipality",
+      "municipality": "01693",
+      "category": "childcare",
+      "title": "不妊治療費等助成事業（標津町）",
+      "summary": "妻が43歳未満のときに始めた不妊治療の先進医療の、自己負担額の7割（上限35,000円）を助成する。40歳未満は通算6回、43歳未満は通算3回まで。片道25kmを超える通院の交通費の一部も、1回の治療につき5回まで助成する。申請前に、標津町保健福祉センター（電話 0153-82-1515）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.shibetsutown.jp/education/?content=648",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01694-funin",
+      "scope": "municipality",
+      "municipality": "01694",
+      "category": "childcare",
+      "title": "不妊治療等助成事業（羅臼町）",
+      "summary": "夫婦のどちらかが羅臼町に住所があり、妻が43歳未満のときに始めた不妊治療の先進医療の、自己負担額の7割（上限35,000円）を助成する。片道25kmを超える通院の交通費の一部も、5往復分まで助成する。妻の年齢が40歳未満は1子ごとに6回、40歳以上43歳未満は3回まで。申請は原則、治療の終了から60日以内。申請前に、羅臼町保健福祉課（電話 0153-87-2161）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.rausu-town.jp/pages/view/408",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01638-tsugaku",
+      "scope": "municipality",
+      "municipality": "01638",
+      "category": "childcare",
+      "title": "高校生などの通学費等助成（中札内村）",
+      "summary": "中札内村に住所があり、就学援助の認定基準に当てはまる世帯の高校生などに、通学のバス定期代と下宿代の2分の1以内を、月15,000円まで助成する。令和8年度分の認定申請は令和9年1月29日まで。申請前に、中札内村教育委員会教育グループ（電話 0155-67-2929）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/kyouikujosei/tsugakuhi_josei/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01632-shogakukin",
+      "scope": "municipality",
+      "municipality": "01632",
+      "category": "work",
+      "title": "看護職員等奨学金返還支援事業（士幌町）",
+      "summary": "奨学金を利用して看護師、介護福祉士、幼稚園教諭と保育士の資格を取り、町内の医療機関や福祉施設などに就職した人の奨学金の返還を支援する。年間の上限は看護師が36万円、介護福祉士、幼稚園教諭と保育士が24万円で、10年間。新卒か中途かは問わない。就業から1か月以内に認定の申請が必要。申請前に、士幌町保健福祉課子ども家庭係（電話 01564-5-2108）で最新の情報をご確認ください。",
+      "max_amount_yen": 3600000,
+      "targets": [
+        "job-change",
+        "young"
+      ],
+      "source_url": "https://www.shihoro.jp/education/detail.php?content=991",
+      "verified_on": "2026-12-27"
     }
   ]
 }
