@@ -1,0 +1,42 @@
+# 出典ページと自治体サイトの変化を毎週調べ、結果を watch-data ブランチに置く（AI は使わない）
+name: watch
+on:
+  schedule:
+    - cron: "17 18 * * 6" # 日曜 3:17（日本時間）
+  workflow_dispatch:
+  push:
+    branches-ignore: [main, watch-data]
+    paths: ["tools/watch.py", ".github/workflows/watch.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # リポジトリが SHA-256 形式で actions/checkout では取り出せないため、git clone を使う
+      - name: コードと前回の記録を出す
+        run: |
+          gh auth setup-git
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          url="https://github.com/$GITHUB_REPOSITORY.git"
+          git clone -q --depth=1 -b "$GITHUB_REF_NAME" "$url" code
+          if git ls-remote --exit-code --heads "$url" watch-data; then
+            git clone -q --depth=1 -b watch-data "$url" record
+          else
+            git init -q -b watch-data --object-format=sha256 record
+            git -C record remote add origin "$url"
+          fi
+      - name: 変化を調べる
+        run: python3 code/tools/watch.py --prefs all --workers 64 --state record
+      - name: 結果を置く
+        run: |
+          cd record
+          git add -A
+          git commit -q -m "watch: $(date -u +%F)"
+          git push -q origin watch-data

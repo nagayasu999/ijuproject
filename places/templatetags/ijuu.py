@@ -1,4 +1,8 @@
+import re
+
 from django import template
+from django.utils.html import escape
+from django.utils.safestring import mark_safe
 
 from places import aura
 
@@ -16,6 +20,12 @@ def man_yen(value):
     if value >= 10000 and value % 1000 == 0:
         return f"{value / 10000:,.1f}万円"
     return f"{value:,}円"
+
+
+@register.filter
+def big_number(text):
+    """'1億5,000万円' → 数字だけを <b> で囲む。大きく見せる金額に使う。"""
+    return mark_safe(re.sub(r"[\d,.]+", r"<b>\g<0></b>", escape(text)))
 
 
 @register.simple_tag

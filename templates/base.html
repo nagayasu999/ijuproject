@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{% static 'css/site.css' %}">
   {% block head %}{% endblock %}
 </head>
@@ -26,14 +26,13 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="{% url 'places:home' %}" aria-label="AURA移住・多拠点まとめ情報 トップへ">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-text"><span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span></span>
+      <span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span>
     </a>
     <nav class="site-nav" aria-label="メイン">
       {% with p=request.resolver_match.url_name %}
-      <a href="{% url 'places:program_search' %}"{% if p == 'program_search' %} aria-current="page"{% endif %}>支援制度を探す</a>
-      <a href="{% url 'places:map' %}"{% if p == 'map' %} aria-current="page"{% endif %}>地図で探す</a>
-      <a href="{% url 'places:municipality_list' %}"{% if p == 'municipality_list' or p == 'municipality_detail' %} aria-current="page"{% endif %}>自治体一覧</a>
+      <a href="{% url 'places:program_search' %}"{% if p == 'program_search' %} aria-current="page"{% endif %}><span class="nav-long">支援制度を探す</span><span class="nav-short">制度</span></a>
+      <a href="{% url 'places:map' %}"{% if p == 'map' %} aria-current="page"{% endif %}><span class="nav-long">地図で探す</span><span class="nav-short">地図</span></a>
+      <a href="{% url 'places:municipality_list' %}"{% if p == 'municipality_list' or p == 'municipality_detail' or p == 'prefecture_detail' %} aria-current="page"{% endif %}><span class="nav-long">自治体一覧</span><span class="nav-short">自治体</span></a>
       <a class="nav-compare" href="{% url 'places:compare' %}"{% if p == 'compare' %} aria-current="page"{% endif %}>比較{% if compare_count %}<span class="badge">{{ compare_count }}</span>{% endif %}</a>
       {% endwith %}
     </nav>
@@ -46,7 +45,7 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <div class="brand brand-footer"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span></span></div>
+      <div class="brand brand-footer"><span class="brand-aura">AURA</span><span class="brand-sub">移住・多拠点まとめ情報</span></div>
       <p>全国の自治体の移住・多拠点生活の支援を、出典つきでまとめています。姉妹サイトの <a href="{% aura_link '/' 'footer' %}" target="_blank" rel="noopener">AURA</a> では、各地の物語を紹介しています。</p>
     </div>
     <div>

@@ -1,34 +1,15 @@
 {% extends "base.html" %}
-{% load static ijuu %}
+{% load static humanize ijuu %}
 {% block head %}{{ website_ld }}{% endblock %}
 {% block content %}
-<section class="hero">
+<section class="scene scene-day hero">
   <div class="container">
-    <p class="eyebrow">移住・多拠点生活の支援を、出典つきでひとつに。</p>
-    <h1 class="hero-title">あなたが使える移住支援を、<br class="br-sp">全国から探す。</h1>
-    <p class="hero-lead">移住支援金、住まいの補助、子育て支援、お試し暮らし。移住も二拠点・多拠点の暮らしも、家族構成や働き方から全国{{ municipality_count }}市区町村の制度を絞り込めます。</p>
-    <div class="hero-panel">{% include "places/_search_form.html" %}</div>
-    <dl class="stats">
-      <div><dt>掲載自治体</dt><dd>{{ municipality_count }}</dd></div>
-      <div><dt>登録制度</dt><dd>{{ program_count }}</dd></div>
-      <div><dt>都道府県</dt><dd>{{ prefectures|length }}</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="section-shindan">
-  <div class="container">
-    <div class="shindan">
-      <div>
-        <h2>住みたい町が、<br class="br-sp">まだ決まっていない方へ</h2>
-        <p>仕事、病院、冬の寒さ、家賃などの質問に答えると、全国の市区町村から条件に合う町を3つ、合う理由と一緒に紹介します。1〜2分で終わり、登録はいりません。</p>
-        <p class="shindan-note">姉妹サイトAURAの「町診断」が開きます。</p>
-      </div>
-      <div class="shindan-actions">
-        <a class="btn btn-primary" href="{% aura_link '/shindan/' 'shindan_home' 'sumu' %}" target="_blank" rel="noopener">住む町を診断で探す<span aria-hidden="true">↗</span></a>
-        <a class="btn btn-outline" href="{% aura_link '/shindan/' 'shindan_home_shima' 'shima' %}" target="_blank" rel="noopener">離島だけから探す<span aria-hidden="true">↗</span></a>
-      </div>
+    <div class="hero-text">
+      <h1 class="hero-title">あなたが使える<br class="br-sp">移住支援を、<br>全国から探す。</h1>
+      <p class="hero-lead">移住支援金、住まいの補助、子育て支援、お試し暮らし。移住も二拠点・多拠点の暮らしも、家族構成や働き方から全国{{ municipality_count|intcomma }}市区町村の{{ program_count|intcomma }}件を絞り込めます。</p>
     </div>
+    <div class="panel">{% include "places/_search_form.html" %}</div>
+    <p class="scene-note">風景は絵です。実在の場所ではありません。</p>
   </div>
 </section>
 
@@ -36,41 +17,19 @@
   <div class="container">
     <div class="section-head"><h2>分類から探す</h2></div>
     <ul class="cat-grid">
-      {% for v, l in categories %}
+      {% for v, l, n in category_counts %}
       <li><a class="cat-tile cat-{{ v }}" href="{% url 'places:program_search' %}?category={{ v }}">
         <span class="cat-icon" aria-hidden="true">{% include "places/_icon.html" with name=v %}</span>
-        <span class="cat-name">{{ l }}</span></a></li>
+        <span class="cat-name">{{ l }}<small>{{ n|intcomma }}件</small></span></a></li>
       {% endfor %}
     </ul>
   </div>
 </section>
 
-<section class="section section-tight" id="prefs">
-  <div class="container">
-    <div class="section-head"><h2>都道府県から探す</h2></div>
-    <ul class="pref-links">{% for p in prefectures %}<li><a href="{{ p.get_absolute_url }}">{{ p.name }}</a></li>{% endfor %}</ul>
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="container promo">
-    <div>
-      <p class="eyebrow">地図で探す</p>
-      <h2>独自の支援が多い地域が、ひと目でわかる。</h2>
-      <p>市区町村ごとの制度の数を地図に色で示しました。気になる場所を押すと、制度の概要と、どんな所かを紹介するAURAへのリンクが出ます。</p>
-      <a class="btn btn-primary" href="{% url 'places:map' %}">地図をひらく</a>
-    </div>
-    <a class="promo-visual" href="{% url 'places:map' %}" tabindex="-1" aria-hidden="true">
-      <img src="{% static 'img/map-preview.jpg' %}" alt="" width="760" height="624" loading="lazy">
-      <span class="promo-credit">背景地図: 国土地理院</span>
-    </a>
-  </div>
-</section>
-
 {% if towns_of_day %}
-<section class="section">
+<section class="section section-alt">
   <div class="container">
-    <div class="section-head"><h2>制度の前に、町を知る</h2><span class="section-note">日替わりで3つの町を紹介</span></div>
+    <div class="section-head"><h2>制度の前に、町を知る</h2><p>日替わりで3つの町を紹介</p></div>
     <ul class="town-grid">
       {% for m in towns_of_day %}
       <li class="town">
@@ -85,12 +44,53 @@
 </section>
 {% endif %}
 
+<section class="section">
+  <div class="container promo">
+    <div>
+      <h2>独自の支援が多い地域が、<br>ひと目でわかる。</h2>
+      <p>市区町村ごとの制度の数を地図に色で示しました。気になる場所を押すと、制度の概要と、どんな所かを紹介するAURAへのリンクが出ます。</p>
+      <ul class="legend-row">
+        <li><span class="dot d6"></span>6件以上</li>
+        <li><span class="dot d3"></span>3〜5件</li>
+        <li><span class="dot d1"></span>1〜2件</li>
+        <li><span class="dot d0"></span>登録なし・受付終了のみ</li>
+      </ul>
+      <a class="btn btn-primary" href="{% url 'places:map' %}">地図をひらく</a>
+    </div>
+    <a class="promo-visual" href="{% url 'places:map' %}" tabindex="-1" aria-hidden="true"><img src="{% static 'img/map-dots.svg' %}" alt="" width="520" height="580" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="section section-alt" id="prefs">
+  <div class="container">
+    <div class="section-head"><h2>都道府県から探す</h2></div>
+    <div class="region-grid">
+      {% for name, prefs in regions %}{% if prefs %}
+      <div><h3>{{ name }}</h3><ul>{% for p in prefs %}<li><a href="{{ p.get_absolute_url }}">{{ p.name }}</a></li>{% endfor %}</ul></div>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
 {% if recent_programs %}
 <section class="section">
   <div class="container">
-    <div class="section-head"><h2>最近更新された制度</h2><a href="{% url 'places:program_search' %}">すべて見る →</a></div>
+    <div class="section-head"><h2>最近更新された制度</h2><a href="{% url 'places:program_search' %}">すべて見る</a></div>
     <div class="pgrid">{% for p in recent_programs %}{% include "places/_program_card.html" with show_town=True %}{% endfor %}</div>
   </div>
 </section>
 {% endif %}
+
+<section class="scene scene-eve shindan">
+  <div class="container">
+    <div>
+      <h2>住みたい町が、<br class="br-sp">まだ決まっていない方へ</h2>
+      <p>仕事、病院、冬の寒さ、家賃などの質問に答えると、全国の市区町村から条件に合う町を3つ、合う理由と一緒に紹介します。1〜2分で終わり、登録はいりません。姉妹サイトAURAの「町診断」が開きます。</p>
+    </div>
+    <div class="shindan-actions">
+      <a class="btn btn-light" href="{% aura_link '/shindan/' 'shindan_home' 'sumu' %}" target="_blank" rel="noopener">住む町を診断で探す<span aria-hidden="true">↗</span></a>
+      <a class="btn btn-night" href="{% aura_link '/shindan/' 'shindan_home_shima' 'shima' %}" target="_blank" rel="noopener">離島だけから探す<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
 {% endblock %}

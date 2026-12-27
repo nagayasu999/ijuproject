@@ -30,6 +30,8 @@ AURA の姉妹サイトとして独立して運用する（コード・Heroku �
   説明文（`summary`）で読む人へ案内するときは「〜でご確認ください」「〜へご相談ください」と書き、「〜で確認すること」とは書かない（テストで検査する）
 - `data/municipality_links_v1.json` … 自治体ごとの移住ページ・相談窓口・空き家バンク・お試し移住のURL。開いて確認できたものだけ書く
 
+- `data/coverage_v1.json` … 市区町村ごとに、公式サイトを調べた日と結果（制度あり・見つからない・読めない）。画面には出さない。制度を足したり調べ直したりしたら書き換える
+
 - `data/aura_teasers_v1.json` … AURA の自治体ページの書き出しの一文と、近くの名物・町並み・催し・温泉。画面はこのファイルを直接読む（DB への取り込みは不要）
 
 ```bash
@@ -37,6 +39,15 @@ python manage.py import_municipalities   # --dry-run で件数だけ確認
 python manage.py load_programs           # --dry-run で検査と、DB と違う件数の確認だけ
 python manage.py load_municipality_links # --dry-run で検査だけ
 ```
+
+### 出典ページの変化を見つける
+
+`.github/workflows/watch.yml` が毎週日曜 3:17 に `tools/watch.py` を動かす（AI は使わない）。全国の出典ページと、1,741市区町村の公式サイトを見る。
+
+- 出典ページの本文を前回と比べ、変わった行と、金額・条件・受付に関わる行の数、添付ファイルの差し替えを数える。メニュー、日付、リンクだけの行は比べない
+- 自治体の公式サイトの支援制度の一覧をたどり、新しく増えた補助・助成などのリンクを拾う
+- 結果は `watch-data` ブランチの `reports/` に置く。main は変えない。制度データは、報告を読んで人か Claude が直す
+- 手元で試すとき: `python tools/watch.py --prefs 01 --state /tmp/watch`
 
 ## AURA への導線
 
