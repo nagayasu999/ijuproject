@@ -33,6 +33,7 @@
       <a href="{% url 'places:program_search' %}"{% if p == 'program_search' %} aria-current="page"{% endif %}><span class="nav-long">支援制度を探す</span><span class="nav-short">制度</span></a>
       <a href="{% url 'places:map' %}"{% if p == 'map' %} aria-current="page"{% endif %}><span class="nav-long">地図で探す</span><span class="nav-short">地図</span></a>
       <a href="{% url 'places:municipality_list' %}"{% if p == 'municipality_list' or p == 'municipality_detail' or p == 'prefecture_detail' %} aria-current="page"{% endif %}><span class="nav-long">自治体一覧</span><span class="nav-short">自治体</span></a>
+      <a href="{% url 'places:business' %}"{% if p == 'business' or p == 'business_compare' %} aria-current="page"{% endif %}><span class="nav-long">法人の方へ</span><span class="nav-short">法人向け</span></a>
       <a class="nav-compare" href="{% url 'places:compare' %}"{% if p == 'compare' %} aria-current="page"{% endif %}>比較{% if compare_count %}<span class="badge">{{ compare_count }}</span>{% endif %}</a>
       {% endwith %}
     </nav>
@@ -56,6 +57,7 @@
         <li><a href="{% url 'places:municipality_list' %}">自治体一覧</a></li>
         <li><a href="{% url 'places:home' %}#prefs">都道府県から探す</a></li>
         <li><a href="{% url 'places:compare' %}">自治体を比べる</a></li>
+        <li><a href="{% url 'places:business' %}">法人の移転に使える支援</a></li>
         <li><a href="{% aura_link '/shindan/' 'shindan_footer' 'sumu' %}" target="_blank" rel="noopener">町診断で探す（AURA）<span aria-hidden="true"> ↗</span></a></li>
       </ul>
     </div>

@@ -1,0 +1,21 @@
+<article class="pcard biz-card{% if p.ended %} is-closed{% endif %}">
+  {% include "places/_business_amount.html" %}
+  <p class="biz-rate">{{ p.rate }}{% if p.max_amount_note %}{% if p.rate %}。{% endif %}{{ p.max_amount_note }}{% endif %}</p>
+  <p class="pcard-head"><span class="owner">{{ p.owner }}</span> <span class="cat">{{ p.form_label }}</span></p>
+  <h3 class="pcard-title">{{ p.title }}</h3>
+  <dl class="biz-terms">
+    <div><dt>目的</dt><dd>{{ p.kind_labels|join:"、" }}</dd></div>
+    <div><dt>増やす人数</dt><dd>{{ p.jobs_label }}</dd></div>
+    <div><dt>投資額</dt><dd>{{ p.investment_label }}</dd></div>
+    <div><dt>申請の時期</dt><dd>{{ p.apply_timing }}</dd></div>
+    <div><dt>対象の業種</dt><dd>{{ p.industries }}</dd></div>
+    <div><dt>問い合わせ</dt><dd>{{ p.contact }}</dd></div>
+  </dl>
+  <p class="pcard-summary">{{ p.summary }}</p>
+  <footer class="pcard-foot">
+    {% if p.ended %}<span class="closed-mark">受付終了</span>{% elif p.valid_until %}<span>受付期限 {{ p.valid_until|date:"Y.n.j" }}</span>{% endif %}
+    <span>{{ p.verified_on|date:"Y.n.j" }} 確認</span>
+    <a class="source" href="{{ p.source_url }}" target="_blank" rel="noopener">出典<span aria-hidden="true"> ↗</span></a>
+    <label class="check biz-pick"><input type="checkbox" name="k" value="{{ p.key }}" form="pick-form"><span class="sr">{{ p.owner }} {{ p.title }}を</span>比べる</label>
+  </footer>
+</article>

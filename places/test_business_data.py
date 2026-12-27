@@ -1,4 +1,4 @@
-"""法人向けの試作データ（data/business/）の形を検査する。DB は使わない。"""
+"""法人向けのデータ（data/business/）の形を検査する。DB は使わない。"""
 import json
 import re
 from datetime import date
@@ -11,7 +11,8 @@ KINDS = {"hq", "factory", "research", "office", "jobs", "tax", "site"}
 FORMS = {"subsidy", "tax", "loan", "facility", "service"}
 FIELDS = {
     "key", "scope", "area", "kinds", "form", "title", "industries", "summary", "min_investment_yen", "min_new_jobs",
-    "rate", "max_amount_yen", "apply_timing", "valid_until", "contact", "source_url", "source_updated_on",
+    "sme_min_investment_yen", "sme_min_new_jobs", "investment_text", "jobs_text", "investment_optional",
+    "rate", "max_amount_yen", "max_amount_period", "max_amount_note", "apply_timing", "valid_until", "contact", "source_url", "source_updated_on",
     "verified_on", "closed_on", "needs_check",
 }
 
@@ -46,8 +47,10 @@ class BusinessDataTests(SimpleTestCase):
                 for name in ("valid_until", "source_updated_on", "closed_on"):
                     if p[name]:
                         date.fromisoformat(p[name])
-                for name in ("min_investment_yen", "min_new_jobs", "max_amount_yen"):
+                for name in ("min_investment_yen", "min_new_jobs", "sme_min_investment_yen", "sme_min_new_jobs", "max_amount_yen"):
                     self.assertTrue(p[name] is None or (type(p[name]) is int and p[name] > 0), name)
+                self.assertIn(p["max_amount_period"], ("", "年", "初年度"))
+                self.assertIs(type(p["investment_optional"]), bool)
                 self.assertIsNone(re.search(r"確認すること", p["summary"]))
 
     def test_keys_are_unique_and_separate_from_personal_programs(self):

@@ -6,7 +6,7 @@ from .models import Municipality, Prefecture
 
 class PageSitemap(Sitemap):
     def items(self):
-        return ["home", "program_search", "municipality_list", "map"]
+        return ["home", "program_search", "municipality_list", "map", "business"]
 
     def location(self, name):
         return reverse(f"places:{name}")
