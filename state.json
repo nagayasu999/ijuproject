@@ -327,6 +327,7 @@
     "https://cool946.com/migration/"
    ],
    "links": {
+    "https://cool946.com/2019/10/29/post-7386/": "くしろお試しワーキングホリデー1",
     "https://cool946.com/2019/10/30/post-7429/": "くしろお試しワーキングホリデー2",
     "https://cool946.com/2024/01/05/post-50164/": "くしろお試しワーキングホリデー",
     "https://cool946.com/2024/03/06/post-51749/": "くしろお試しワーキングホリデー(秋季)",
@@ -3237,6 +3238,11 @@
     "https://warpcity.jp/projects/6469": "イベント03月05日【挑戦×交流】2022年は国内離島へ!7泊8日の「冬のお試し島留学」を開催しますワープシティ公式",
     "https://www.pref.hokkaido.lg.jp/hf/kms/hunin_josei.html": "北海道不妊治療等助成事業のご案内 - 保健福祉部子ども政策局 (hokkaido.lg.jp)",
     "https://www.pref.hokkaido.lg.jp/kz/csk/sougyou/146546.html": "地域課題解決型企業支援事業費補助金",
+    "https://www.town.higashikagura.lg.jp/fs/3/8/3/5/2/_/04__________________.docx": "道外での妊婦健康診査の助成について (DOCX 513KB)",
+    "https://www.town.higashikagura.lg.jp/fs/4/2/7/0/0/_/__________________page-0001.jpg": "北海道不妊治療費等助成事業のご案内_page-0001.jpg",
+    "https://www.town.higashikagura.lg.jp/fs/5/5/0/7/5/_/__8_____________.pdf": "令和8年度妊産婦受診券助成額一覧 (PDF 261KB)",
+    "https://www.town.higashikagura.lg.jp/fs/5/5/1/8/1/_/________________R8.10___.pdf": "幼児教育・保育の無償化(概要)(PDF 311KB)",
+    "https://www.town.higashikagura.lg.jp/fs/5/5/1/8/2/_/________________________________R8.10___.pdf": "保育所・幼稚園・認可外保育施設等の無償化に関する手続きについて (PDF 48KB)",
     "https://www.town.higashikagura.lg.jp/top-banner/12361.html?redirect=https%3A%2F%2Fhokkaido.saiyo-job.jp%2F2jhy%2Frecruit%2F": "北海道公式 移住支援金対象求人 就業マッチングサイト"
    }
   },
@@ -4382,7 +4388,7 @@
   },
   "01518": {
    "error": "http-503",
-   "fails": 2
+   "fails": 3
   },
   "01519": {
    "hubs": [
@@ -4890,7 +4896,7 @@
     "https://www.town.yubetsu.lg.jp/administration/purpose/?purpose=12": "補助・助成・支援",
     "https://www.town.yubetsu.lg.jp/administration/reiki/reiki_honbun/r383RG00000157.html": "湧別町補助金交付規則(平成21年規則第41号)",
     "https://www.town.yubetsu.lg.jp/administration/reiki/reiki_honbun/r383RG00000243.html": "生涯学習振興奨励事業補助金交付要綱",
-    "https://www.town.yubetsu.lg.jp/administration/reiki/reiki_honbun/r383RG00001034.html": "湧別町大学夜間主コース修学補助金交付要綱",
+    "https://www.town.yubetsu.lg.jp/administration/reiki/reiki_honbun/r383RG00001034.html": "第2条(補助対象者)",
     "https://www.town.yubetsu.lg.jp/administration/sightseeing/detail.html?content=1337": "湧別町元気ゆうべつイベント支援事業補助",
     "https://www.town.yubetsu.lg.jp/administration/town/detail.html?content=60": "地域づくり振興事業補助金",
     "https://www.town.yubetsu.lg.jp/administration/welfare/detail.html?content=773": "成人の健康(各種健診・費用助成ほか)",
@@ -6947,8 +6953,6 @@
    "moved": "https://www.akaigawa.com/kurashi/kensetu/post_35.html"
   },
   "http://www.biei-agri-kikou.or.jp/": {
-   "error": "TimeoutError",
-   "fails": 1,
    "files": {},
    "lines": {
     "032bace652c0": 0,
@@ -7320,7 +7324,7 @@
   },
   "http://www.city.kitami.lg.jp/docs/2013012100024/": {
    "error": "http-404",
-   "fails": 1,
+   "fails": 2,
    "files": {},
    "lines": {
     "45d9443d714d": 0,
@@ -7894,8 +7898,6 @@
    }
   },
   "http://www.kuriyama-iju.com/akiya/": {
-   "error": "http-404",
-   "fails": 1,
    "files": {},
    "lines": {
     "0873b7fe7ad9": 0,
@@ -9542,7 +9544,7 @@
   },
   "https://nayoroiju.com/group/": {
    "error": "http-404",
-   "fails": 1,
+   "fails": 2,
    "files": {},
    "lines": {
     "02003139d7b5": 0,
@@ -9671,8 +9673,6 @@
    }
   },
   "https://ozoralife.com/support/5058/": {
-   "error": "TimeoutError",
-   "fails": 1,
    "files": {
     "https://ozoralife.com/wp/wp-content/uploads/2023/05/c74972df6c669bb5e24e617e61609d4b.docx": "84072d760fc0",
     "https://ozoralife.com/wp/wp-content/uploads/2023/05/c74972df6c669bb5e24e617e61609d4b.pdf": "8fb59819143a"
@@ -9756,8 +9756,6 @@
    }
   },
   "https://ozoralife.com/support/9665/": {
-   "error": "TimeoutError",
-   "fails": 1,
    "files": {
     "https://ozoralife.com/wp/wp-content/uploads/2023/05/c74972df6c669bb5e24e617e61609d4b.docx": "84072d760fc0",
     "https://ozoralife.com/wp/wp-content/uploads/2023/05/c74972df6c669bb5e24e617e61609d4b.pdf": "8fb59819143a"
@@ -10235,7 +10233,7 @@
   },
   "https://www.akkeshi-town.jp/kurashi/work/shien/shien_kinoko/": {
    "error": "http-404",
-   "fails": 1,
+   "fails": 2,
    "files": {},
    "lines": {
     "29be82337636": 0,

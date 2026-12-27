@@ -1,0 +1,80 @@
+{
+ "changes": [],
+ "date": "2026-12-27",
+ "first_run": false,
+ "new_links": [
+  {
+   "code": "01206",
+   "name": "北海道釧路市",
+   "text": "くしろお試しワーキングホリデー1",
+   "url": "https://cool946.com/2019/10/29/post-7386/"
+  },
+  {
+   "code": "01453",
+   "name": "北海道東神楽町",
+   "text": "保育所・幼稚園・認可外保育施設等の無償化に関する手続きについて (PDF 48KB)",
+   "url": "https://www.town.higashikagura.lg.jp/fs/5/5/1/8/2/_/________________________________R8.10___.pdf"
+  },
+  {
+   "code": "01453",
+   "name": "北海道東神楽町",
+   "text": "幼児教育・保育の無償化(概要)(PDF 311KB)",
+   "url": "https://www.town.higashikagura.lg.jp/fs/5/5/1/8/1/_/________________R8.10___.pdf"
+  },
+  {
+   "code": "01453",
+   "name": "北海道東神楽町",
+   "text": "北海道不妊治療費等助成事業のご案内_page-0001.jpg",
+   "url": "https://www.town.higashikagura.lg.jp/fs/4/2/7/0/0/_/__________________page-0001.jpg"
+  },
+  {
+   "code": "01453",
+   "name": "北海道東神楽町",
+   "text": "令和8年度妊産婦受診券助成額一覧 (PDF 261KB)",
+   "url": "https://www.town.higashikagura.lg.jp/fs/5/5/0/7/5/_/__8_____________.pdf"
+  },
+  {
+   "code": "01453",
+   "name": "北海道東神楽町",
+   "text": "道外での妊婦健康診査の助成について (DOCX 513KB)",
+   "url": "https://www.town.higashikagura.lg.jp/fs/3/8/3/5/2/_/04__________________.docx"
+  }
+ ],
+ "prefs": [
+  "01"
+ ],
+ "requests": 3911,
+ "seconds": 385,
+ "sites": 179,
+ "sources": 366,
+ "thin_sites": [],
+ "thin_sources": [
+  "https://www.city.sapporo.jp/kurashi/sumai/jutaku/juutakukijun/juutakuhojo/index.html",
+  "https://relocation-guide-muroran.hub.arcgis.com/",
+  "https://www.city.muroran.lg.jp/main/org7310/akiya-jyosei.html",
+  "https://www.city.iwamizawa.hokkaido.jp/kurashi/hikkoshi_sumai/iju_teiju/2/index.html",
+  "https://www.city.ebetsu.hokkaido.jp/life/sub/5/13/61/",
+  "https://www.city.date.hokkaido.jp/hotnews/category/211.html",
+  "https://www.maoi-net.jp/kurashi/sumai_seikatsu/iju_teiju/otameshigurashi/taikenjutaku/index.html",
+  "https://www.town.tsukigata.hokkaido.jp/page/1649.html",
+  "https://www.town.aibetsu.hokkaido.jp/01/11/04",
+  "http://www.town.biei.hokkaido.jp/",
+  "http://www.town.rishirifuji.hokkaido.jp/rishirifuji/item/1638.htm#itemid1638",
+  "https://www.town.oketo.hokkaido.jp/chosei/hojo_shorei/minkan_shourei/",
+  "https://www.town.toyoura.hokkaido.jp/hotnews/category/317.html",
+  "https://www.town.mukawa.lg.jp/5294.htm",
+  "http://www.samani.jp/taiken_jutaku/a/",
+  "http://www.samani.jp/taiken_jutaku/b/",
+  "http://www.samani.jp/taiken_jutaku/c/",
+  "https://www.town.hokkaido-ikeda.lg.jp/kurashi/iju-jutaku/reform-josei/",
+  "https://www.urahoro.jp/life/?category=221"
+ ],
+ "unreadable_sites": {
+  "01518": "http-503"
+ },
+ "unreadable_sources": {
+  "http://www.city.kitami.lg.jp/docs/2013012100024/": "http-404",
+  "https://nayoroiju.com/group/": "http-404",
+  "https://www.akkeshi-town.jp/kurashi/work/shien/shien_kinoko/": "http-404"
+ }
+}
