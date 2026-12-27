@@ -82221,6 +82221,356 @@
       ],
       "source_url": "https://www.shihoro.jp/move/oribe/",
       "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01202-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01202",
+      "category": "childcare",
+      "title": "子ども医療費助成（函館市）",
+      "summary": "函館市に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、函館市子ども未来部子育て支援課（電話 0138-21-3267）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.hakodate.hokkaido.jp/docs/2014012000574/",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01214-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01214",
+      "category": "childcare",
+      "title": "こども医療費の助成（稚内市）",
+      "summary": "稚内市に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。入院、通院、調剤、歯科などの保険診療の自己負担額を助成する。所得の確認が必要。食事代や、保険が適用されない費用は対象外。申請前に、稚内市総合窓口課（電話 0162-23-6410）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/kodomojosei.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01218-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01218",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（赤平市）",
+      "summary": "赤平市に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、赤平市社会福祉課（電話 0125-32-2216）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.akabira.hokkaido.jp/docs/2013012900167.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01236-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01236",
+      "category": "childcare",
+      "title": "子ども医療費助成（北斗市）",
+      "summary": "北斗市に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、北斗市民生部国保医療課（電話 0138-73-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.hokuto.hokkaido.jp/docs/1557.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01235-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01235",
+      "category": "childcare",
+      "title": "子ども医療費等助成（石狩市）",
+      "summary": "石狩市に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。令和7年4月から高校生年齢まで広がった。高校生年齢の自己負担は、初診のときの一部負担金（医科580円、歯科510円など）。中学生以下の自己負担は、市にお問い合わせください。食事代や、保険が適用されない費用は対象外。申請前に、石狩市子育て支援課（電話 0133-72-3128）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.ishikari.hokkaido.jp/kenko/iryo/1001871/1005888.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01303-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01303",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（当別町）",
+      "summary": "当別町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。入院は無料。通院は初診のときの一部負担金（医科580円、歯科510円、柔道整復270円）だけを支払う。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、当別町保健福祉課福祉係（電話 0133-23-3019）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.tobetsu.hokkaido.jp/soshiki/hoken/12480.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01401-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01401",
+      "category": "childcare",
+      "title": "子ども医療費の助成（共和町）",
+      "summary": "共和町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、共和町こども家庭センター（代表電話 0135-73-2011）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kyowa.hokkaido.jp/welfare/?content=496",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01404-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01404",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成事業（神恵内村）",
+      "summary": "神恵内村に住む子どもの医療費の助成。対象は高校3年生まで。医療費の自己負担分を全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、神恵内村（代表電話 0135-76-5011）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.kamoenai.hokkaido.jp/hotnews/detail/00000426.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01406-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01406",
+      "category": "childcare",
+      "title": "子ども医療費助成事業（古平町）",
+      "summary": "古平町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。所得制限はない。結婚または就職した人は対象外。食事代や、保険が適用されない費用は対象外。申請前に、古平町町民課保険係（電話 0135-48-9838）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.furubira.lg.jp/rearing/detail.php?id=157",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01407-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01407",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成（仁木町）",
+      "summary": "仁木町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。入院と通院の一部負担金を全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、仁木町福祉課国保医療係（電話 0135-32-2514）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.niki.hokkaido.jp/section/hokenka/ucpof700000003ya.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01436-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01436",
+      "category": "childcare",
+      "title": "乳幼児、児童及び生徒医療費助成（雨竜町）",
+      "summary": "雨竜町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。入院、通院（医科・歯科・調剤）、訪問看護の保険診療の自己負担分を全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、雨竜町住民課保健担当（電話 0125-77-2212）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.uryu.hokkaido.jp/docs/iryou-jidou-seito.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01455-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01455",
+      "category": "childcare",
+      "title": "子ども医療費の助成（比布町）",
+      "summary": "比布町に住む子どもの医療費の助成。対象は中学生まで（15歳になる年度の末まで）。保険診療の自己負担分を助成する。所得制限はない。町のページは2021年12月の更新。食事代や、保険が適用されない費用は対象外。申請前に、比布町保健福祉課国保医療係（電話 0166-85-4804）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.pippu.hokkaido.jp/cms/section/fukushi/p1rhin0000001suj.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01456-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01456",
+      "category": "childcare",
+      "title": "乳幼児等の医療費助成（愛別町）",
+      "summary": "愛別町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を助成する。毎年、保護者の所得と課税の状況を確認する。食事代や、保険が適用されない費用は対象外。申請前に、愛別町保健福祉課福祉係（電話 01658-6-5116）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.aibetsu.hokkaido.jp/01/04/04/447",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01470-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01470",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成（音威子府村）",
+      "summary": "音威子府村に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。通院、入院、歯科、薬代の一部負担金を全額助成する。ページの見出しには「中学生まで」とあり、本文と違うため、対象の年齢は村にお問い合わせください。食事代や、保険が適用されない費用は対象外。申請前に、音威子府村住民課保健福祉室（電話 01656-9-3050）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.otoineppu.hokkaido.jp/kurashi/kenkou_fukushi/nyuuyouji1.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01543-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01543",
+      "category": "childcare",
+      "title": "子ども医療費助成（美幌町）",
+      "summary": "美幌町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。道内の医療機関は自己負担なし。道外の分は、支払ったあとに払い戻しを受ける。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、美幌町社会福祉課（電話 0152-77-6539）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.bihoro.hokkaido.jp/site/kosodate/1553.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01545-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01545",
+      "category": "childcare",
+      "title": "子ども医療費助成（斜里町）",
+      "summary": "斜里町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の本人負担分を助成する。食事代や、保険が適用されない費用は対象外。申請前に、斜里町住民生活課医療年金係（電話 0152-26-8314）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shari.hokkaido.jp/hoken_fukushi_iryo/shogai_hitorioya_kodomoiryohijosei/454.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01549-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01549",
+      "category": "childcare",
+      "title": "子ども医療費助成（訓子府町）",
+      "summary": "訓子府町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。通院、入院、訪問看護が対象。自己負担は初診のときだけで、医科580円、歯科510円、柔道整復270円。食事代や、保険が適用されない費用は対象外。申請前に、訓子府町福祉保健課医療給付係（電話 0157-47-5555）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kunneppu.hokkaido.jp/life/hukusihoken/iryokyuhu/nyuuyoujiiryou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01559-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01559",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成制度（湧別町）",
+      "summary": "湧別町に住む子どもの医療費の助成。対象は高校生まで。自己負担分を町が全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、湧別町健康こども課医療グループ（電話 01586-5-3765）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.yubetsu.lg.jp/administration/education/detail.html?content=471",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01562-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01562",
+      "category": "childcare",
+      "title": "乳幼児・子ども医療費助成制度（西興部村）",
+      "summary": "西興部村に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の医療費を助成する。医療機関でいったん支払い、あとで払い戻しを請求する。所得制限はない。村のページは2015年3月の更新。食事代や、保険が適用されない費用は対象外。申請前に、西興部村保健福祉課保健係（電話 0158-87-2114）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.nishiokoppe.lg.jp/section/hokenfukushi/feeuub0000001njk.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01633-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01633",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（上士幌町）",
+      "summary": "上士幌町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、上士幌町保健福祉課国保医療担当（電話 01564-2-4295）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.kamishihoro.jp/page/00000434",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01636-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01636",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成制度（清水町）",
+      "summary": "清水町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。保険診療の自己負担分を全額助成する。食事代や、保険が適用されない費用は対象外。申請前に、清水町町民生活課保険係（電話 0156-62-1151）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shimizu.hokkaido.jp/life-event/04/details/post_23.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01645-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01645",
+      "category": "childcare",
+      "title": "乳幼児等医療費給付助成制度（豊頃町）",
+      "summary": "豊頃町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。初診のときの一部負担金を含め、医療費の自己負担分を全額助成する。訪問看護は一部の負担がある。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、豊頃町福祉課（代表電話 015-574-2211）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.toyokoro.jp/page/1270.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01646-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01646",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成（本別町）",
+      "summary": "本別町に住む子どもの医療費の助成。対象は18歳になる年度の末（高校卒業相当）まで。入院と通院の自己負担分を全額助成する。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、本別町住民課国民健康保険担当（電話 0156-22-8128）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.honbetsu.hokkaido.jp/web/procedure/datails/nyuyoujiiryou.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01693-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01693",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成（標津町）",
+      "summary": "標津町に住む子どもの医療費の助成。対象は小学6年生まで。小学生は入院と訪問看護だけが対象。自己負担は、3歳未満と町道民税の非課税世帯は初診のときの一部負担金（医科580円など）だけ、3歳以上の課税世帯は1割。所得制限がある。食事代や、保険が適用されない費用は対象外。申請前に、標津町住民生活課（電話 0153-85-7243）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.shibetsutown.jp/welfare/?content=663",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01609-kodomo-iryou",
+      "scope": "municipality",
+      "municipality": "01609",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成制度（えりも町）",
+      "summary": "えりも町に住む子どもの医療費の助成。対象は中学3年生まで。外来、入院、訪問看護の保険診療の自己負担はない。所得制限はない。食事代や、保険が適用されない費用は対象外。申請前に、えりも町保健福祉課医療給付係（電話 01466-2-4622）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.erimo.lg.jp/section/hoken/sg6h94000000cf26.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }
