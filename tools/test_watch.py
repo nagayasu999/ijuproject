@@ -125,3 +125,7 @@ class WatchTests(unittest.TestCase):
         self.site.pages["/home"] = "<body><a href='/1'>住宅取得補助金</a><a href='/b'>b</a></body>"
         state, _ = watch.check_site(watch.Fetcher(delay=0), self.site.root + "/", None)
         self.assertIn(self.site.root + "/1", state["links"])
+
+    def test_individual_page_sent_to_top_is_gone_but_new_site_is_not(self):
+        for final, gone in (("https://a.jp/", True), ("https://www.a.jp/", True), ("https://akiya.a.jp/", False)):
+            self.assertEqual(watch.is_missing("https://a.jp/docs/1", final, "", ["あ" * 500]), gone)

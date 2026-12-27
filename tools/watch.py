@@ -56,7 +56,7 @@ NOISE_RE = re.compile(
 # 金額、条件、受付に関わる行
 KEY_RE = re.compile(r"[\d,]+(万|千)?円|\d+(%|パーセント)|\d+分の\d+|令和\d+年度|年度|上限|限度|対象|要件|条件|期間|期限|締切|受付|終了|廃止|休止|募集|予算|申請|以上|以下|未満|歳")
 PROGRAM_RE = re.compile(r"補助|助成|支援金|支援制度|奨励金|奨学金?|祝い?金|給付金|報奨金|貸付|無償化|無料化|お試し|体験住宅|体験施設|空き?家バンク|定住促進")
-NOT_PROGRAM_RE = re.compile(r"結果|入札|落札|議事録|会議録|パブリックコメント|職員給与|決算|政務活動")
+NOT_PROGRAM_RE = re.compile(r"結果|入札|落札|議事録|会議録|パブリックコメント|職員給与|決算|政務活動|様式|申請書|請求書|証明書|報告書|内訳書|変更届|交付要綱|記入例|記載例")
 HUB_WORDS = [(re.compile(p), w) for p, w in (
     (r"支援制度|補助金|助成", 9), (r"移住|定住", 8), (r"空き?家", 6), (r"住宅|住まい", 5), (r"子育て|出産", 4),
     (r"就農|漁業|起業|創業|しごと|就業", 3), (r"くらし|暮らし|産業", 2),
@@ -317,7 +317,8 @@ def check_source(fetcher, url, old):
 
 def is_missing(url, final, title, lines):
     path = lambda u: urllib.parse.urlsplit(u).path.strip("/")
-    if path(url) and not path(final) and not urllib.parse.urlsplit(final).query:
+    host = lambda u: urllib.parse.urlsplit(u).netloc.split(":")[0].removeprefix("www.")
+    if host(url) == host(final) and path(url) and not path(final) and not urllib.parse.urlsplit(final).query:
         return True    # 個別のページがトップへ転送された
     return bool(MISSING_RE.search(norm(title)) or re.search(r"(^|/)(err(or)?_?)?404(\.html?)?$", path(final))
                 or (sum(map(len, lines)) < 400 and any(MISSING_RE.search(x) for x in lines)))
