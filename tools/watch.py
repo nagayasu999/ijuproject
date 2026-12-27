@@ -197,6 +197,18 @@ def quote_url(url):
                                     urllib.parse.quote(p.query, safe="=&%/:?@!$'()*+,;~-._"), ""))
 
 
+# 2026-12-27 に続けて読んで、まとめて断られた県。同じ仕組みの後ろにあるとみて、合わせて1列で読む
+TOGETHER = {"03", "04", "05", "06", "07", "15"}
+REFUSED = ("http-403", "http-429")
+TIME_LIMIT = 4.5 * 3600   # これを過ぎたら新しいサイトを読み始めず、結果を残す（秒）
+REFUSALS_TO_STOP = 3    # 続けてこの数のサイトに断られたら、その県は次の回まで休む
+
+
+def lane(code):
+    """同時に読まない範囲。県ごとに1列。"""
+    return "03-07,15" if code[:2] in TOGETHER else code[:2]
+
+
 class Fetcher:
     """サイトごとに1件ずつ、間隔を空けて読む。robots.txt で断られた所は読まない。"""
 
@@ -263,14 +275,23 @@ class Fetcher:
 
 
 def file_mark(fetcher, url):
-    """ファイルの差し替えを見分ける印。まず大きさと更新日時、無ければ中身で比べる。"""
+    """ファイルの差し替えを見分ける印。まず大きさ、無ければ中身で比べる。
+
+    更新日時は、同じファイルでも読むたびに違う値を返すサイトがあるので使わない。
+    大きさが1バイトも変わらない差し替えは見逃す。
+    """
     _, h, _, err = fetcher.get(url, "HEAD")
-    if not err and h.get("Content-Length") and h.get("Last-Modified"):
-        return short_hash(f"{h['Content-Length']}|{h['Last-Modified']}"), None
+    if not err and h.get("Content-Length"):
+        return f"size:{h['Content-Length']}", None
     if err and err not in ("http-403", "http-405", "http-501"):
         return None, err
     _, _, body, err = fetcher.get(url)
     return (None, err) if err else (short_hash(body.hex()), None)
+
+
+def swapped(was, now):
+    """印の作り方が前回と違うときは比べない。"""
+    return bool(was and now and was != now and was.startswith("size:") == now.startswith("size:"))
 
 
 def check_source(fetcher, url, old):
@@ -281,14 +302,14 @@ def check_source(fetcher, url, old):
         if err:
             return failed(old, err)
         new = {"file": mark}
-        return new, ({"kind": "file"} if old.get("file") and old["file"] != mark else None)
+        return new, ({"kind": "file"} if swapped(old.get("file"), mark) else None)
     final, headers, body, err = fetcher.get(url)
     if err:
         return failed(old, err)
     ctype = headers.get("Content-Type") or ""
     if "html" not in ctype and "xml" not in ctype and body[:200].lstrip()[:1] != b"<":
         mark = short_hash(body.hex())
-        return {"file": mark}, ({"kind": "file"} if old.get("file") and old["file"] != mark else None)
+        return {"file": mark}, ({"kind": "file"} if swapped(old.get("file"), mark) else None)
     page = Page(final)
     page.feed(decode(body, ctype))
     lines, files = page.result()
@@ -307,7 +328,7 @@ def check_source(fetcher, url, old):
     added = {h: k for h, k in new["lines"].items() if h not in old["lines"]}
     removed = {h: k for h, k in old["lines"].items() if h not in new["lines"]}
     was = old.get("files", {})
-    changed_files = [f for f, m in new["files"].items() if f not in was or (m and was[f] and m != was[f])]
+    changed_files = [f for f, m in new["files"].items() if f not in was or swapped(was[f], m)]
     moved = new.get("moved") if new.get("moved") != old.get("moved") else None
     if not (added or removed or changed_files or moved):
         return new, None
@@ -323,7 +344,7 @@ def is_missing(url, final, title, lines):
     host = lambda u: urllib.parse.urlsplit(u).netloc.split(":")[0].removeprefix("www.")
     if host(url) == host(final) and path(url) and not path(final) and not urllib.parse.urlsplit(final).query:
         return True    # 個別のページがトップへ転送された
-    return bool(MISSING_RE.search(norm(title)) or re.search(r"(^|/)(err(or)?_?)?404(\.html?)?$", path(final))
+    return bool(MISSING_RE.search(norm(title)) or (path(url) != path(final) and re.search(r"(^|/)(err(or)?_?)?404(\.html?)?$", path(final)))
                 or (sum(map(len, lines)) < 400 and any(MISSING_RE.search(x) for x in lines)))
 
 
@@ -391,7 +412,7 @@ def check_site(fetcher, top, old):
             "business": {**old.get("business", {}), **business}}, fresh
 
 
-def run(prefs, state_dir, sources=True, sites=True, workers=24, delay=DELAY, today=None):
+def run(prefs, state_dir, sources=True, sites=True, workers=47, delay=DELAY, today=None):
     today = today or dt.date.today().isoformat()
     load = lambda p: json.loads(p.read_text(encoding="utf-8"))
     programs = [p for p in load(ROOT / "data/programs_v1.json")["programs"]
@@ -401,6 +422,7 @@ def run(prefs, state_dir, sources=True, sites=True, workers=24, delay=DELAY, tod
     path = Path(state_dir) / "state.json"
     old = load(path) if path.exists() else {"sources": {}, "sites": {}}
     state = {"sources": dict(old["sources"]), "sites": dict(old["sites"])}
+    code_of = {p["key"]: p["municipality"] for p in programs}
     by_url = {}
     for p in programs:
         by_url.setdefault(p["source_url"], []).append(p["key"])
@@ -416,25 +438,54 @@ def run(prefs, state_dir, sources=True, sites=True, workers=24, delay=DELAY, tod
             return ({**before, "fails": before.get("fails", 0) + 1, "error": type(e).__name__},
                     None if fn is check_source else [])
 
+    # 県ごとに1列に並べ、同じ県のサイトを同時に読まない
+    lanes = {}
+    if sources:
+        for u, keys in by_url.items():
+            lanes.setdefault(lane(code_of[keys[0]]), []).append(("sources", u, u))
+    if sites:
+        for c, u in tops.items():
+            lanes.setdefault(lane(c), []).append(("sites", c, u))
+
+    def read_lane(jobs):
+        done, refused = [], set()
+        for i, (part, key, url) in enumerate(jobs):
+            if time.monotonic() - started > TIME_LIMIT:
+                return done, len(jobs) - i, "時間切れ"
+            before = old[part].get(key)
+            new, found = guard(check_source if part == "sources" else check_site, url, before)
+            done.append((part, key, new, found))
+            err = new.get("error")
+            if err not in REFUSED:
+                refused.clear()
+            elif (before or {}).get("error") not in REFUSED:   # 前から断られているサイトは数えない
+                refused.add(urllib.parse.urlsplit(url).netloc)
+            if len(refused) >= REFUSALS_TO_STOP:
+                return done, len(jobs) - i - 1, "断られた"
+        return done, 0, None
+
+    read, paused = {"sources": [], "sites": []}, {}
     with ThreadPoolExecutor(workers) as pool:
-        jobs = {u: pool.submit(guard, check_source, u, old["sources"].get(u)) for u in by_url} if sources else {}
-        site_jobs = {c: pool.submit(guard, check_site, u, old["sites"].get(c)) for c, u in tops.items()} if sites else {}
-        for u, job in jobs.items():
-            state["sources"][u], change = job.result()
-            if change:
-                changes.append({"url": u, "programs": by_url[u], **change})
-        for c, job in site_jobs.items():
-            state["sites"][c], fresh = job.result()
-            new_links += [{"code": c, "name": names[c], **x} for x in fresh]
+        for name, (done, skipped, why) in zip(lanes, pool.map(read_lane, lanes.values())):
+            if skipped:
+                paused[name] = {"left": skipped, "why": why}
+            for part, key, new, found in done:
+                state[part][key] = new
+                read[part].append(key)
+                if part == "sites":
+                    new_links += [{"code": key, "name": names[key], **x} for x in found]
+                elif found:
+                    changes.append({"url": key, "programs": by_url[key], **found})
     changes.sort(key=lambda x: (x["kind"] == "text" and not x["key"] and not x["files"], -x.get("key", 99)))
     bad = lambda part, keys: {k: state[part][k]["error"] for k in keys if state[part][k].get("error")}
     report = {
         "date": today, "prefs": sorted(prefs), "first_run": not path.exists(), "seconds": round(time.monotonic() - started),
-        "requests": fetcher.count, "sources": len(jobs), "sites": len(site_jobs),
+        "requests": fetcher.count, "sources": len(read["sources"]), "sites": len(read["sites"]),
         "changes": changes, "new_links": new_links,
-        "thin_sources": [u for u in jobs if state["sources"][u].get("thin")],
-        "thin_sites": [c for c in site_jobs if len(state["sites"][c].get("hubs", [])) == 1],
-        "unreadable_sources": bad("sources", jobs), "unreadable_sites": bad("sites", site_jobs),
+        "thin_sources": [u for u in read["sources"] if state["sources"][u].get("thin")],
+        "thin_sites": [c for c in read["sites"] if len(state["sites"][c].get("hubs", [])) == 1],
+        "unreadable_sources": bad("sources", read["sources"]), "unreadable_sites": bad("sites", read["sites"]),
+        "paused": paused,
     }
     write(state_dir, state, report)
     rows = [{"code": c, "name": names[c], "title": t, "url": u}
@@ -462,6 +513,8 @@ def summary(r):
            f"変化 {len(r['changes'])}、新しいリンク {len(r['new_links'])}、"
            f"読めない出典 {len(r['unreadable_sources'])}、読めないサイト {len(r['unreadable_sites'])}、"
            f"本文をほとんど取れない出典 {len(r['thin_sources'])}、一覧をたどれないサイト {len(r['thin_sites'])}。"]
+    if r["paused"]:
+        out.append("途中でやめた県: " + "、".join(f"{k}（{v['why']}、残り {v['left']} 件）" for k, v in sorted(r["paused"].items())))
     if r["first_run"]:
         out.append("初回なので、比べる相手がない。次の回から変化が出る。")
     label = {"text": "本文", "file": "ファイルの差し替え", "gone": "ページが無い", "unreadable": "続けて読めない"}
@@ -477,7 +530,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--prefs", default="01", help="都道府県コード（例: 01,02）。all で全国")
     ap.add_argument("--state", required=True)
-    ap.add_argument("--workers", type=int, default=24)
+    ap.add_argument("--workers", type=int, default=47)
     a = ap.parse_args()
     prefs = {f"{i:02}" for i in range(1, 48)} if a.prefs == "all" else set(a.prefs.split(","))
     r = run(prefs, a.state, workers=a.workers)

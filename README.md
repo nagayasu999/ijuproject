@@ -46,6 +46,8 @@ python manage.py load_municipality_links # --dry-run で検査だけ
 
 - 出典ページの本文を前回と比べ、変わった行と、金額・条件・受付に関わる行の数、添付ファイルの差し替えを数える。メニュー、日付、リンクだけの行は比べない
 - 自治体の公式サイトの支援制度の一覧をたどり、新しく増えた補助・助成などのリンクを拾う
+- 同じ県のサイトは1つずつ読む（岩手、宮城、秋田、山形、福島、新潟は合わせて1列）。続けて3サイトに断られたら、その県は次の回まで休む。何度も続けて動かさない
+- 止めるときは、GitHub の Actions の画面で watch を開き、Disable workflow を選ぶ
 - 結果は `watch-data` ブランチの `reports/` に置く。main は変えない。制度データは、報告を読んで人か Claude が直す
 - 手元で試すとき: `python tools/watch.py --prefs 01 --state /tmp/watch`
 

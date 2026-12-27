@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "17 18 * * 6" # 日曜 3:17（日本時間）
   workflow_dispatch:
-  push:
-    branches-ignore: [main, watch-data]
-    paths: ["tools/watch.py", ".github/workflows/watch.yml"]
 permissions:
   contents: write
 concurrency:
@@ -14,7 +11,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -33,7 +30,7 @@ jobs:
             git -C record remote add origin "$url"
           fi
       - name: 変化を調べる
-        run: python3 code/tools/watch.py --prefs all --workers 64 --state record
+        run: python3 code/tools/watch.py --prefs all --state record
       - name: 結果を置く
         run: |
           cd record
