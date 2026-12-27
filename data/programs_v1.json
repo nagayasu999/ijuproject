@@ -80121,6 +80121,168 @@
       ],
       "source_url": "https://www.pref.yamanashi.jp/jinko-taisaku/tiikisousei/ijuusesaku.html",
       "verified_on": "2026-12-20"
+    },
+    {
+      "key": "muni-01517-kosodate-myhome",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "housing",
+      "title": "子育て世代マイホーム新築等助成（礼文町）",
+      "summary": "礼文町内に自分が住む住宅を新築・増改築・購入した45歳以下の人で、18歳以下の子と同居し、助成の決定から3年以上住む場合が対象。費用が200万円以上の工事や購入について、その20%を助成する（上限600万円）。土砂災害特別警戒区域で基準を満たす対策工事をした場合は、その費用の2分の1（上限250万円）を加算。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": 6000000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002040.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-mochiie",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "housing",
+      "title": "持ち家住宅支援助成（礼文町）",
+      "summary": "礼文町内に自分が住む住宅を新築・増改築・購入し、助成の決定から3年以上住む人が対象。費用が200万円以上の工事や購入について、その20%を助成する（上限300万円）。新築で65歳以上の人か高校生までの子が入居する場合は30万円を加算。土砂災害特別警戒区域で基準を満たす対策工事をした場合の加算（上限250万円）もある。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": 3000000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002040.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-teijuu-jutaku-a",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "housing",
+      "title": "定住促進住宅A棟（礼文町）",
+      "summary": "町外から転入して礼文町内の事業所に正社員として勤める人向けの1LDKの住宅。転入から1年以内の人も対象で、転勤による転入、短期のアルバイト、季節労働は対象外。家賃は月7万円、敷金は2か月分、入居は最長3年。ストーブ、冷蔵庫、洗濯機、IHコンロなどが付く。空きの有無と申し込みは、礼文町役場総務課企画係（電話 0163-86-1001）へご相談ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/hotnews/detail/00003407.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-gyogyou-ninaite",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "work",
+      "title": "漁業担い手支援事業（礼文町）",
+      "summary": "礼文町で新しく漁業に就く人などへの支援。定着支援は月10万円を最長24か月、研修支援は70万円を一括、家賃支援は月1万円を超えた分の2分の1（上限は月3万円）を最長36か月。漁業協同組合が推薦する漁業後継者には90万円の報奨金もある。年齢や漁協への加入などの要件があり、受けられる支援は就業の形によって異なる。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "farming"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002042.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-shoukou-kigyou",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "work",
+      "title": "商工業担い手支援事業（新規起業者支援）（礼文町）",
+      "summary": "礼文町内で新しく事業を起こす人に、対象額の10分の1以内（上限100万円）を補助する。町の商工会員の資格があり、商工会長の推薦を受けることが要件。すでに商工業を営む人の規模拡大（上限100万円）や、経営に必要な資格の取得（2分の1以内、上限5万円）への補助もある。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "startup"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002042.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-gijutsusha-shuugyou",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "work",
+      "title": "医療・福祉・建設の技術者への就業支援金（礼文町）",
+      "summary": "医療技術者・福祉系技術者・建設技術者の資格を持ち、礼文町でその職に就くことを希望する人に、就業支援金を貸す制度。就業予定期間が2年の人は60万円、3年の人は100万円。予定した期間を勤めると返還が免除される。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "single",
+        "household",
+        "job-change"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002042.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-shussan-iwaikin",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "childcare",
+      "title": "出産祝い金・誕生日祝い金（礼文町）",
+      "summary": "第1子と第2子は出生時に20万円。第3子以降は出生時と1歳から4歳までの誕生日に20万円ずつ、合計100万円を支給する。礼文町の住民基本台帳に6か月以上記録があり、町内に住んで子を育てている人が対象で、町税などの滞納がないことが要件。子が町外へ転出すると、その後の分は支給されない。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00003279.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-hoikuryou-iryouhi",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "childcare",
+      "title": "保育料の無料化と子ども医療費助成（礼文町）",
+      "summary": "町内の保育所の保育料が無料。0歳から18歳（高校卒業まで）の通院と入院の医療費は、自己負担分の助成を受けられる。町外で受診したときは、いったん支払い、申請すると後から戻る。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00003279.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-ninsanpu-kenshin",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "childcare",
+      "title": "妊産婦健診の交通費・宿泊費などの助成（礼文町）",
+      "summary": "島の外で受ける妊産婦の定期健診の交通費を全額助成する。宿泊費や定期外の健診費などには一律5万円を支給し、里帰り出産も対象。5万円の支給には、妊娠11週以内に母子手帳交付時の面談を受けること、生後3か月以降に母子とも町内に住所があること、出産後3か月の健診を町内で受けることなどの要件がある。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00003279.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-koukousei",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "childcare",
+      "title": "礼文高校生への支援（学生寮・通学・帰省など）（礼文町）",
+      "summary": "礼文高校の生徒が対象で、町外からの「れぶん留学生」のための学生寮（朝夕2食付き）もある。制服などの購入費（入学年度のみ）と端末の購入費（入学時）は各上限5万円、教科書などは半額を助成。通学バスの定期券は月3,000円の負担で使える。帰省の往復交通費（年4回まで）と町外に住む保護者の来島交通費（年2回まで）は、半額を各上限5万円で助成する。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002038.html",
+      "verified_on": "2026-12-27"
+    },
+    {
+      "key": "muni-01517-ritou-waribiki",
+      "scope": "municipality",
+      "municipality": "01517",
+      "category": "other",
+      "title": "フェリー・飛行機の島民割引と航空運賃助成（礼文町）",
+      "summary": "礼文町に住所のある人は、利尻・礼文・稚内を結ぶフェリーと、利尻と札幌（丘珠・新千歳）を結ぶ飛行機を割引運賃で利用できる。割引書などは役場や支所で発行する。町民が稚内・利尻と札幌を結ぶ飛行機を使ったときは、費用の一部（上限5,000円）の助成もある。割引後の運賃は変わることがあります。申請前に、礼文町の移住相談窓口（電話 0163-85-7251）で最新の要件と受付状況をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.town.rebun.hokkaido.jp/iju/detail/00002041.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }

@@ -1082,6 +1082,13 @@
       "official_ijuu_url": "https://www.city.yamanashi.yamanashi.jp/site/iju/",
       "verified_on": "2026-12-20",
       "source": "https://www.pref.yamanashi.jp/iju/local-map/index.html"
+    },
+    {
+      "code": "01517",
+      "official_ijuu_url": "https://www.town.rebun.hokkaido.jp/iju/",
+      "consultation_url": "https://www.town.rebun.hokkaido.jp/hotnews/detail/00002036.html",
+      "akiya_bank_url": "https://www.town.rebun.hokkaido.jp/hotnews/detail/00001887.html",
+      "verified_on": "2026-12-27"
     }
   ]
 }
