@@ -3,13 +3,138 @@
   "note": "市区町村ごとに、公式サイトで独自の支援制度を調べた日と結果。result は found（制度あり）、none（見つからない）、unreadable（サイトを読めない）。行が無い市区町村は、この形での調査がまだ。",
   "results": [
     {
+      "code": "01202",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01205",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01208",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01209",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01214",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01216",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01218",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01219",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01225",
       "checked_on": "2026-12-27",
       "result": "found",
       "note": "令和8年度の新築・改修・解体の助成は7月に受付終了。"
     },
     {
+      "code": "01226",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01227",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01228",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01229",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01230",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01231",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01233",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01235",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01236",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01303",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01304",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01333",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01334",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01346",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01347",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01361",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01362",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01363",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -32,6 +157,11 @@
       "note": "住宅リフォーム助成は平成30年度までで終了とみられる。空家の除却支援は対象外とした。"
     },
     {
+      "code": "01371",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01391",
       "checked_on": "2026-12-27",
       "result": "found",
@@ -44,10 +174,150 @@
       "note": "住宅建築等促進支援条例（新築の奨励）は2019年3月で失効。子育て支援住宅は募集のちらしが2022年のもので入れていない。"
     },
     {
+      "code": "01396",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01398",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01400",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01401",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01402",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01403",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01404",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01405",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01406",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01407",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01408",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01423",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01425",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01429",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01430",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01433",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01434",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01436",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01437",
       "checked_on": "2026-12-27",
       "result": "found",
       "note": "令和8年度の一覧は画像のPDFで、文字の取り出しができない。"
+    },
+    {
+      "code": "01438",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01453",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01454",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01455",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01456",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01457",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01458",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01459",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01461",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01462",
+      "checked_on": "2026-12-27",
+      "result": "found"
     },
     {
       "code": "01463",
@@ -56,10 +326,70 @@
       "note": "村の一覧ページは2022年6月の更新。事業者向けの制度は入れていない。"
     },
     {
+      "code": "01464",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01465",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01468",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01469",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01470",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01471",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01472",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01481",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01482",
       "checked_on": "2026-12-27",
       "result": "found",
       "note": "住宅新築等助成金と住環境整備費助成金は終了（町の案内ページは無く、外部の検索サイトに終了と記載）。"
+    },
+    {
+      "code": "01484",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01485",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01486",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01487",
+      "checked_on": "2026-12-27",
+      "result": "found"
     },
     {
       "code": "01512",
@@ -74,6 +404,11 @@
       "note": "おためし暮らしは令和9年度の募集停止のお知らせがあり、入れていない。"
     },
     {
+      "code": "01514",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01517",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -85,7 +420,117 @@
       "note": "公式サイトが応答せず、読めなかった。"
     },
     {
+      "code": "01519",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01520",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01543",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01544",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01545",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01546",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01549",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01550",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01552",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01555",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01559",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01561",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01562",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01563",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01564",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01578",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01581",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01585",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01601",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01602",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01604",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01607",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01608",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -94,6 +539,121 @@
       "checked_on": "2026-12-27",
       "result": "found",
       "note": "奨学金の貸付、給食費補助などは入れていない。"
+    },
+    {
+      "code": "01632",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01633",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01634",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01635",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01636",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01637",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01638",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01639",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01641",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01643",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01644",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01645",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01646",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01647",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01649",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01662",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01663",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01667",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01668",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01691",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01692",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01693",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01694",
+      "checked_on": "2026-12-27",
+      "result": "found"
     },
     {
       "code": "10345",
