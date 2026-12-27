@@ -1,0 +1,40 @@
+# 出典ページと自治体サイトの変化を毎週調べ、結果を watch-data ブランチに置く（AI は使わない）
+name: watch
+on:
+  schedule:
+    - cron: "17 18 * * 6" # 日曜 3:17（日本時間）
+  workflow_dispatch:
+  push:
+    branches-ignore: [main, watch-data]
+    paths: ["tools/watch.py", ".github/workflows/watch.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: 前回の記録を出す
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth=1 origin watch-data; then
+            git worktree add -B watch-data /tmp/watch FETCH_HEAD
+          else
+            git worktree add --detach /tmp/watch
+            git -C /tmp/watch checkout --orphan watch-data
+            git -C /tmp/watch rm -rfq .
+          fi
+      - run: python tools/watch.py --prefs 01 --state /tmp/watch
+      - name: 結果を置く
+        run: |
+          cd /tmp/watch
+          git add -A
+          git commit -m "watch: $(date -u +%F)"
+          git push origin watch-data
