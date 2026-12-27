@@ -23,6 +23,11 @@
       "result": "found"
     },
     {
+      "code": "01213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01214",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -39,6 +44,11 @@
     },
     {
       "code": "01219",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01224",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -80,6 +90,11 @@
     },
     {
       "code": "01233",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01234",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -239,6 +254,11 @@
       "result": "found"
     },
     {
+      "code": "01424",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "01425",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -393,6 +413,11 @@
     },
     {
       "code": "01487",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "01511",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -661,6 +686,11 @@
       "result": "found"
     },
     {
+      "code": "02201",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "02208",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -671,7 +701,17 @@
       "result": "found"
     },
     {
+      "code": "02387",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "02408",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "02423",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -686,12 +726,47 @@
       "result": "found"
     },
     {
+      "code": "03213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "04322",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "04323",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "04404",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "04505",
       "checked_on": "2026-12-27",
       "result": "found"
     },
     {
+      "code": "05327",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "05349",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "06210",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "06403",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -711,7 +786,27 @@
       "result": "found"
     },
     {
+      "code": "08222",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "08223",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "08224",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "08235",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "08341",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -881,6 +976,11 @@
       "result": "found"
     },
     {
+      "code": "12224",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "12225",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -897,6 +997,11 @@
     },
     {
       "code": "12230",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12232",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -932,6 +1037,11 @@
     },
     {
       "code": "12422",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "12427",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1047,6 +1157,11 @@
     },
     {
       "code": "13201",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "13202",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1236,6 +1351,11 @@
       "result": "found"
     },
     {
+      "code": "14100",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "14130",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -1361,6 +1481,11 @@
       "result": "found"
     },
     {
+      "code": "19443",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "20304",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -1395,6 +1520,11 @@
       "checked_on": "2026-12-27",
       "result": "none",
       "note": "村の公式サイトで制度のページを見つけられなかった。県の移住サイトに出産祝い金などの記載があるが、いつの内容か確かめられず入れていない。"
+    },
+    {
+      "code": "20563",
+      "checked_on": "2026-12-27",
+      "result": "found"
     },
     {
       "code": "21209",
@@ -1443,6 +1573,11 @@
     },
     {
       "code": "23213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "23216",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1592,6 +1727,11 @@
       "result": "found"
     },
     {
+      "code": "26100",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "26204",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -1643,6 +1783,11 @@
     },
     {
       "code": "26463",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "27100",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -1822,6 +1967,11 @@
       "result": "found"
     },
     {
+      "code": "28100",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "28202",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -1878,6 +2028,11 @@
     },
     {
       "code": "28382",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "29201",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -2062,6 +2217,11 @@
       "result": "found"
     },
     {
+      "code": "38201",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "38386",
       "checked_on": "2026-12-27",
       "result": "found"
@@ -2088,6 +2248,11 @@
     },
     {
       "code": "39428",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "40130",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -2228,7 +2393,17 @@
       "result": "found"
     },
     {
+      "code": "43100",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
       "code": "43202",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "43203",
       "checked_on": "2026-12-27",
       "result": "found"
     },
@@ -2270,6 +2445,16 @@
     },
     {
       "code": "43511",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "44213",
+      "checked_on": "2026-12-27",
+      "result": "found"
+    },
+    {
+      "code": "45201",
       "checked_on": "2026-12-27",
       "result": "found"
     },
