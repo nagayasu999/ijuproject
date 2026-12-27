@@ -6,23 +6,29 @@
 {% block og_description %}{{ seo_description }}{% endblock %}
 {% block head %}{{ breadcrumbs }}{% endblock %}
 {% block content %}
-<section class="page-head">
+<section class="page-head scene scene-snow-low">
   <div class="container page-head-row">
     <div>
       <nav class="crumbs" aria-label="パンくず"><a href="{% url 'places:municipality_list' %}">自治体一覧</a><span>›</span><a href="{{ muni.prefecture.get_absolute_url }}">{{ muni.prefecture.name }}</a><span>›</span>{{ muni.short_name }}</nav>
-      <p class="eyebrow">{{ muni.prefecture.name }}</p>
       <h1>{{ muni.short_name }}の移住支援</h1>
       <p class="lead">使える可能性のある制度 <strong>{{ program_total }}</strong>件{% if closed_programs %}<span class="closed-count">ほかに受付終了 {{ closed_programs|length }}件</span>{% endif %}</p>
     </div>
     <form method="post" action="{% url 'places:compare_toggle' muni.code %}">{% csrf_token %}
       <input type="hidden" name="next" value="{{ request.path }}">
-      <button type="submit" class="btn {% if in_compare %}btn-ghost{% else %}btn-outline{% endif %}">{% if in_compare %}比較から外す{% else %}＋ 比較に追加{% endif %}</button>
+      <button type="submit" class="btn btn-light">{% if in_compare %}比較から外す{% else %}＋ 比較に追加{% endif %}</button>
     </form>
   </div>
 </section>
-<div class="container detail">
-  <aside class="detail-side">
-    <div class="side-card">
+<div class="container">
+  <div class="story{% if not muni.aura_path %} story-single{% endif %}">
+    {% if muni.aura_path %}
+    <a class="story-town" href="{% aura_link muni.aura_path 'detail_side' %}" target="_blank" rel="noopener">
+      <span class="story-title">{{ muni.short_name }}は、どんな所？</span>
+      {% if muni.aura_lead %}<span class="story-lead">{{ muni.aura_lead }}</span>{% else %}<span class="story-text">風景や暮らし、季節の催しを、姉妹サイトのAURAで紹介しています。</span>{% endif %}
+      <span class="story-more">{% if muni.aura_lead %}続きを{% endif %}AURAで読む<span aria-hidden="true"> ↗</span></span>
+    </a>
+    {% endif %}
+    <div class="story-links">
       <h2>窓口とリンク</h2>
       <ul class="linklist">
         {% if muni.official_site_url %}<li><a href="{{ muni.official_site_url }}" target="_blank" rel="noopener">{{ muni.short_name }}の公式サイト<span aria-hidden="true">↗</span></a></li>{% endif %}
@@ -34,39 +40,31 @@
         {% if not muni.official_site_url and not muni.official_ijuu_url and not muni.consultation_url and not muni.akiya_bank_url and not muni.trial_stay_url and not muni.prefecture.ijuu_portal_url %}<li class="muted">窓口の情報は準備中です。</li>{% endif %}
       </ul>
     </div>
-    {% if muni.aura_path %}
-    <a class="aura-card" href="{% aura_link muni.aura_path 'detail_side' %}" target="_blank" rel="noopener">
-      <span class="aura-card-label">AURA</span>
-      <span class="aura-card-title">{{ muni.short_name }}は、どんな所？</span>
-      {% if muni.aura_lead %}<span class="aura-card-lead">{{ muni.aura_lead }}</span>{% else %}<span class="aura-card-text">風景や暮らし、季節の催しを紹介する姉妹サイトです。</span>{% endif %}
-      <span class="aura-more">{% if muni.aura_lead %}続きを{% endif %}AURAで読む<span aria-hidden="true"> ↗</span></span>
-    </a>
-    {% endif %}
-    {% if muni.intro %}<div class="side-card"><h2>{{ muni.short_name }}について</h2><p>{{ muni.intro|linebreaksbr }}</p></div>{% endif %}
-  </aside>
-  <div class="detail-main">
+  </div>
+  {% if muni.intro %}<section class="cat-section"><h2 class="cat-heading">{{ muni.short_name }}について</h2><p>{{ muni.intro|linebreaksbr }}</p></section>{% endif %}
     {% for label, programs in grouped %}
       <section class="cat-section">
         <h2 class="cat-heading">{{ label }}<span>{{ programs|length }}件</span></h2>
-        <div class="pgrid pgrid-2">{% for p in programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+        <div class="pgrid pgrid-{{ programs|length }}">{% for p in programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
       </section>
     {% empty %}<p class="empty">{% if closed_programs %}いま使える可能性のある制度は登録されていません。{% else %}登録済みの制度はまだありません。{% endif %}</p>{% endfor %}
     {% if closed_programs %}
       <section class="cat-section">
         <h2 class="cat-heading">受付が終わった制度<span>{{ closed_programs|length }}件</span></h2>
         <p class="note closed-note">今年度の受付や制度そのものが終わったものです。次の年度に再開する制度もあるため、最新の状況は出典の公式ページでご確認ください。</p>
-        <div class="pgrid pgrid-2">{% for p in closed_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
+        <div class="pgrid pgrid-{{ closed_programs|length }}">{% for p in closed_programs %}{% include "places/_program_card.html" %}{% endfor %}</div>
       </section>
     {% endif %}
-    {% if aura_nearby %}
-    <section class="cat-section">
-      <h2 class="cat-heading">{{ muni.short_name }}で暮らすと、近くにあるもの</h2>
-      <ul class="near-grid">
-        {% for n in aura_nearby %}<li><a href="{{ n.url }}" target="_blank" rel="noopener"><span class="near-kind near-{{ n.kind }}">{{ n.label }}</span><span class="near-title">{{ n.title }}</span>{% if n.km %}<span class="near-km">役所から約{{ n.km|floatformat:0 }}km</span>{% endif %}</a></li>{% endfor %}
-      </ul>
-      <p class="note">姉妹サイトAURAの紹介ページが開きます。<a href="{% aura_link muni.aura_path 'detail_nearby_more' %}" target="_blank" rel="noopener">{{ muni.short_name }}のページですべて見る ↗</a></p>
-    </section>
-    {% endif %}
-  </div>
 </div>
+{% if aura_nearby %}
+<section class="section section-alt section-last">
+  <div class="container">
+    <div class="section-head"><h2>{{ muni.short_name }}で暮らすと、<br class="br-sp">近くにあるもの</h2></div>
+    <ul class="near-grid">
+      {% for n in aura_nearby %}<li><a href="{{ n.url }}" target="_blank" rel="noopener"><span class="near-kind">{{ n.label }}</span><span class="near-title">{{ n.title }}</span>{% if n.km %}<span class="near-km">役所から約{{ n.km|floatformat:0 }}km</span>{% endif %}</a></li>{% endfor %}
+    </ul>
+    <p class="note">姉妹サイトAURAの紹介ページが開きます。<a href="{% aura_link muni.aura_path 'detail_nearby_more' %}" target="_blank" rel="noopener">{{ muni.short_name }}のページですべて見る ↗</a></p>
+  </div>
+</section>
+{% endif %}
 {% endblock %}

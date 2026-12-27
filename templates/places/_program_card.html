@@ -1,20 +1,14 @@
 {% load ijuu %}<article class="pcard{% if p.closed_on %} is-closed{% endif %}">
-  <header class="pcard-head">
-    {% if p.closed_on %}<span class="closed-mark">受付終了</span>{% endif %}
-    {% if show_town and p.scope == "municipality" and p.municipality %}<a class="owner owner-{{ p.scope }}" href="{{ p.municipality.get_absolute_url }}">{{ p.owner_label }}</a>{% else %}<span class="owner owner-{{ p.scope }}">{{ p.owner_label }}</span>{% endif %}
-    <span class="cat cat-{{ p.category }}">{{ p.get_category_display }}</span>
-  </header>
+  {% if p.max_amount_yen %}<p class="amount"><span class="amount-label">最大</span><span class="amount-value">{{ p.max_amount_yen|man_yen|big_number }}</span></p>{% else %}<p class="amount amount-none">金額の登録なし</p>{% endif %}
+  <p class="pcard-head">{% if show_town and p.scope == "municipality" and p.municipality %}<a class="owner owner-{{ p.scope }}" href="{{ p.municipality.get_absolute_url }}">{{ p.owner_label }}</a>{% else %}<span class="owner owner-{{ p.scope }}">{{ p.owner_label }}</span>{% endif %} <span class="cat">{{ p.get_category_display }}</span></p>
   <h3 class="pcard-title">{{ p.title }}</h3>
-  {% if p.max_amount_yen %}<p class="amount"><span class="amount-label">最大</span><span class="amount-value">{{ p.max_amount_yen|man_yen }}</span></p>{% endif %}
   <p class="pcard-summary">{{ p.summary }}</p>
-  {% if p.targets.all %}<ul class="targets" aria-label="対象">{% for t in p.targets.all %}<li>{{ t.label }}</li>{% endfor %}</ul>{% endif %}
+  {% with targets=p.targets.all %}{% if targets %}<p class="targets"><span>対象</span>{% for t in targets %}{{ t.label }}{% if not forloop.last %}、{% endif %}{% endfor %}</p>{% endif %}{% endwith %}
   <footer class="pcard-foot">
-    <dl>
-      {% if p.valid_until %}<div><dt>受付期限</dt><dd>{{ p.valid_until|date:"Y.n.j" }}</dd></div>{% endif %}
-      {% if p.closed_on %}<div><dt>受付終了の確認</dt><dd>{{ p.closed_on|date:"Y.n.j" }}</dd></div>{% endif %}
-      <div><dt>最終確認</dt><dd>{% if p.verified_on %}<span class="verified">{{ p.verified_on|date:"Y.n.j" }}</span>{% else %}<span class="unverified">未確認</span>{% endif %}</dd></div>
-    </dl>
+    {% if p.closed_on %}<span class="closed-mark">受付終了</span><span>{{ p.closed_on|date:"Y.n.j" }} 終了を確認</span>{% endif %}
+    {% if p.valid_until %}<span>受付期限 {{ p.valid_until|date:"Y.n.j" }}</span>{% endif %}
+    {% if p.verified_on %}<span>{{ p.verified_on|date:"Y.n.j" }} 確認</span>{% else %}<span class="unverified">未確認</span>{% endif %}
     <a class="source" href="{{ p.source_url }}" target="_blank" rel="noopener">出典<span aria-hidden="true"> ↗</span></a>
+    {% if show_town and p.scope == "municipality" and p.municipality.aura_path %}<a href="{% aura_link p.municipality.aura_path 'program_card' %}" target="_blank" rel="noopener">{{ p.municipality.short_name }}はどんな所？<span aria-hidden="true"> ↗</span></a>{% endif %}
   </footer>
-  {% if show_town and p.scope == "municipality" and p.municipality.aura_path %}<p class="pcard-town"><a href="{{ p.municipality.get_absolute_url }}">ほかの制度</a><a href="{% aura_link p.municipality.aura_path 'program_card' %}" target="_blank" rel="noopener">{{ p.municipality.short_name }}はどんな所？<span aria-hidden="true"> ↗</span></a></p>{% endif %}
 </article>

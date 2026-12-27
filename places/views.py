@@ -12,7 +12,7 @@ from django.views.decorators.http import require_POST
 
 from . import aura, seo
 from .models import Municipality, Prefecture, SupportProgram, Target
-from .prefectures import PREF_CODES
+from .prefectures import PREF_CODES, REGIONS
 
 COMPARE_KEY = "compare_codes"
 
@@ -47,18 +47,24 @@ def _towns_of_day():
 
 
 def home(request):
+    prefectures = list(Prefecture.objects.order_by("code"))
+    counts = dict(
+        SupportProgram.objects.not_closed().order_by().values_list("category").annotate(n=Count("id"))
+    )
     return render(
         request,
         "places/home.html",
         {
-            "prefectures": Prefecture.objects.all(),
+            "prefectures": prefectures,
+            "regions": [(name, [p for p in prefectures if first <= p.code <= last]) for name, first, last in REGIONS],
             "categories": SupportProgram.Category.choices,
+            "category_counts": [(v, label, counts.get(v, 0)) for v, label in SupportProgram.Category.choices],
             "targets": Target.objects.all(),
             "municipality_count": Municipality.objects.count(),
-            "program_count": SupportProgram.objects.not_closed().count(),
+            "program_count": sum(counts.values()),
             "recent_programs": SupportProgram.objects.not_closed()
             .select_related("prefecture", "municipality")
-            .order_by("-updated_at")[:6],
+            .order_by("-updated_at")[:3],
             "towns_of_day": _towns_of_day(),
             "website_ld": seo.website(request),
         },

@@ -24,4 +24,9 @@ PREF_SLUGS = {
     "37": "kagawa", "38": "ehime", "39": "kochi", "40": "fukuoka", "41": "saga", "42": "nagasaki",
     "43": "kumamoto", "44": "oita", "45": "miyazaki", "46": "kagoshima", "47": "okinawa",
 }
+# 都道府県を地方ごとに並べるときの区切り（コードの範囲、両端を含む）
+REGIONS = [
+    ("北海道・東北", "01", "07"), ("関東", "08", "14"), ("中部", "15", "23"), ("近畿", "24", "30"),
+    ("中国", "31", "35"), ("四国", "36", "39"), ("九州・沖縄", "40", "47"),
+]
 PREF_CODES = {slug: code for code, slug in PREF_SLUGS.items()}

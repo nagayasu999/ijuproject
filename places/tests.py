@@ -16,7 +16,7 @@ from django.utils import timezone
 from . import aura
 from .management.commands.fetch_aura_teasers import parse
 from .models import Municipality, PageHit, Prefecture, SiteEvent, SupportProgram, Target
-from .prefectures import PREF_SLUGS, PREFECTURES
+from .prefectures import PREF_SLUGS, PREFECTURES, REGIONS
 from .stats import classify_source
 
 
@@ -296,6 +296,13 @@ class ClosedDataTests(SimpleTestCase):
         self.assertEqual([p["key"] for p in programs if said.search(p["summary"]) and not p.get("closed_on")], [])
 
 
+class PrefectureRegionTests(SimpleTestCase):
+    def test_every_prefecture_is_in_one_region(self):
+        for code, name in PREFECTURES:
+            with self.subTest(name=name):
+                self.assertEqual(sum(first <= code <= last for _, first, last in REGIONS), 1)
+
+
 class SiteTests(TestCase):
     @classmethod
     def setUpTestData(cls):
@@ -327,6 +334,18 @@ class SiteTests(TestCase):
         with self.assertRaises(IntegrityError):
             SupportProgram.objects.create(scope="prefecture", category="other", title="県なし",
                                           summary="x", source_url="https://example.com")
+
+    def test_home_lists_counts_and_regions(self):
+        res = self.client.get(reverse("places:home"))
+        self.assertContains(res, "住まい（家賃・購入・改修）<small>1件</small>")
+        self.assertContains(res, "子育て<small>1件</small>")
+        self.assertContains(res, "<h3>北海道・東北</h3>")
+        self.assertNotContains(res, "<h3>関東</h3>")  # 県の登録がない地方は出さない
+
+    def test_card_amount(self):
+        res = self.client.get(self.hakodate.get_absolute_url())
+        self.assertContains(res, '<span class="amount-value"><b>50</b>万円</span>')
+        self.assertContains(res, "金額の登録なし", count=2)
 
     def test_pages_render(self):
         for url in [reverse("places:home"), reverse("places:municipality_list"),
