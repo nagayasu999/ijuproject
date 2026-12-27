@@ -60,7 +60,10 @@ class BusinessPageTests(TestCase):
         res = self.client.get(self.url, {"pref": "01"})
         self.assertEqual({p["pref"] for p in res.context["programs"]}, {"", "01"})
         self.assertContains(res, 'href="/pref/hokkaido/"')
-        self.assertContains(self.client.get(self.url, {"pref": "38"}), "愛媛県の制度はまだ載せていません")
+        confirmed, pending = business._load()
+        code = min(set(pending) - {p["area"][:2] for p in confirmed if p["area"]} - {""})
+        self.assertContains(
+            self.client.get(self.url, {"pref": code}), f"{business.PREF_NAMES[code]}の制度はまだ載せていません")
 
     def test_unknown_values_are_ignored(self):
         everything = self.keys()
