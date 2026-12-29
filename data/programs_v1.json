@@ -5194,7 +5194,7 @@
       "municipality": "04606",
       "category": "moving",
       "title": "移住支援金（宮城県・南三陸町）",
-      "summary": "南三陸町は、国の「地方創生移住支援事業」を宮城県と連携して実施する市町村（国の一覧、令和8年4月1日時点）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、対象求人への就業、テレワーク、起業、関係人口などの要件に当てはまると対象になる。国の基準では2人以上の世帯100万円、単身60万円で、18歳未満の世帯員を連れて移住すると加算がある（加算額や独自の要件は宮城県・南三陸町で異なる）。予算や受付期間があるため、必ず移住前に南三陸町へご確認ください。",
+      "summary": "東京圏に住んでいた人（年数などの条件がある）が南三陸町へ移住し、新しい就業や起業などの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入後3か月から1年以内。要綱は令和5年4月から適用の版。申請前に、南三陸町の役場で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -5204,8 +5204,8 @@
         "job-change",
         "startup"
       ],
-      "source_url": "https://www.chisou.go.jp/sousei/pdf/ichiran_iju.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/9/20230905-160512.pdf",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "chisou-ijuu-shienkin-05201",
@@ -10265,8 +10265,8 @@
       "municipality": "24204",
       "category": "moving",
       "title": "移住支援金（三重県・松阪市）",
-      "summary": "東京圏から松阪市へ移住し、対象の企業への就業や個人事業主などの要件に当てはまる人への補助金。子どもがいる世帯の加算もある。額と申請の期間は市のページの本文に書かれていない。公式ページは2024年4月の更新のため、今年度の受付や額は変わっていることがある。申請前に、松阪市の地域づくり連携課（0598-46-7113）で最新の情報をご確認ください。",
-      "max_amount_yen": null,
+      "summary": "東京圏から松阪市へ移住し、対象の企業への就業や個人事業主などの要件に当てはまる人への補助金。移住・交流の案内サイト（JOIN）の記載では、単身60万円、2人以上の世帯100万円で、18歳未満の子1人につき100万円の加算がある。額は市のページの本文には書かれていない。公式ページは2024年4月の更新のため、今年度の受付や額は変わっていることがある。申請前に、松阪市の地域づくり連携課（0598-46-7113）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
       "targets": [
         "single",
         "household",
@@ -17577,7 +17577,7 @@
       "municipality": "43202",
       "category": "moving",
       "title": "移住支援金（熊本県・八代市）",
-      "summary": "八代市は、国の「地方創生移住支援事業」を熊本県と連携して実施する市町村（国の一覧、令和8年4月1日時点）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、対象求人への就業、テレワーク、起業、関係人口などの要件に当てはまると対象になる。国の基準では2人以上の世帯100万円、単身60万円で、18歳未満の世帯員を連れて移住すると加算がある（加算額や独自の要件は熊本県・八代市で異なる）。予算や受付期間があるため、必ず移住前に八代市へご確認ください。",
+      "summary": "東京圏に住んでいた人（年数などの条件がある）が八代市へ移住し、就業、起業、テレワークのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。その年度の2月末日までに出す。要綱は令和5年10月の改正の版。申請前に、八代市の市役所で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -17587,8 +17587,8 @@
         "job-change",
         "startup"
       ],
-      "source_url": "https://www.chisou.go.jp/sousei/pdf/ichiran_iju.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.city.yatsushiro.lg.jp/reiki/reiki_honbun/r371RG00001269.html",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "chisou-ijuu-shienkin-43203",
@@ -19155,7 +19155,7 @@
       "municipality": "45442",
       "category": "moving",
       "title": "移住支援金（宮崎県・日之影町）",
-      "summary": "日之影町は、国の「地方創生移住支援事業」を宮崎県と連携して実施する市町村（国の一覧、令和8年4月1日時点）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、対象求人への就業、テレワーク、起業、関係人口などの要件に当てはまると対象になる。国の基準では2人以上の世帯100万円、単身60万円で、18歳未満の世帯員を連れて移住すると加算がある（加算額や独自の要件は宮崎県・日之影町で異なる）。予算や受付期間があるため、必ず移住前に日之影町へご確認ください。",
+      "summary": "東京圏などに住んでいた人（年数などの条件がある）が日之影町へ移住し、求人への就業、テレワークなどの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年未満。事前の相談が必要。公式ページに今年度の期限は書かれていない。申請前に、日之影町の地域振興課（0982-87-3801）で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -19165,8 +19165,8 @@
         "job-change",
         "startup"
       ],
-      "source_url": "https://www.chisou.go.jp/sousei/pdf/ichiran_iju.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.town.hinokage.lg.jp/docs/2023072000011/",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "chisou-ijuu-shienkin-45443",
@@ -35331,7 +35331,8 @@
         "job-change"
       ],
       "source_url": "https://www.town.yokohama.lg.jp/index.cfm/6,11903,18,202,html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-02411-00",
@@ -35746,7 +35747,8 @@
         "single"
       ],
       "source_url": "https://www.city.rikuzentakata.iwate.jp/soshiki/kouryusuishinka/teijukoryugakari/2/7611.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-03210-02",
@@ -36125,7 +36127,8 @@
         "single"
       ],
       "source_url": "https://www.town.yahaba.iwate.jp/soshiki/kikaku/kurashi/2019122600034/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-03322-01",
@@ -36934,7 +36937,8 @@
         "single"
       ],
       "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/shiminkyodousuishimbu/machizukurisuishinka/5_1/3592.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-04216-00",
@@ -46445,7 +46449,8 @@
         "household"
       ],
       "source_url": "https://www.city.matsusaka.mie.jp/site/ijyu-teijyu/ijyuusienhojyokin2.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-24205-00",
