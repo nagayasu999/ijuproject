@@ -176,7 +176,11 @@ class ImportTests(TestCase):
         # 県の一覧では30市町村のうち粟島浦村を除く29市町村が移住支援金を載せている
         shienkin = listed.filter(category="moving", title__startswith="移住支援金")
         self.assertGreaterEqual(shienkin.count(), 25)
-        self.assertEqual(shienkin.filter(max_amount_yen=1000000).count(), shienkin.count())
+        # 長岡市は、18歳未満の人がいる世帯が200万円（市のページで確認）
+        nagaoka = shienkin.filter(municipality__code="15202")
+        self.assertEqual(nagaoka.get().max_amount_yen, 2000000)
+        others = shienkin.exclude(municipality__code="15202")
+        self.assertEqual(others.filter(max_amount_yen=1000000).count(), others.count())
 
     def test_bundled_fukushima_programs(self):
         call_command("import_municipalities", verbosity=0)
