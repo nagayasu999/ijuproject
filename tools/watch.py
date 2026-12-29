@@ -3,7 +3,7 @@
   python tools/watch.py --prefs 01 --state <前回の記録のフォルダー>
 
 見るもの
-  1. data/programs_v1.json の出典ページ … 本文の行と、本文にある PDF などの差し替え・追加
+  1. data/programs_v1.json と data/business/programs_v1.json（法人向け）の出典ページ … 本文の行と、本文にある PDF などの差し替え・追加
   2. 自治体の公式サイト … 支援制度の一覧らしいページをたどり、新しく増えた補助・助成などのリンク
 
 記録（--state のフォルダー）
@@ -419,15 +419,19 @@ def run(prefs, state_dir, sources=True, sites=True, workers=47, delay=DELAY, tod
                 if p["scope"] == "municipality" and p["municipality"][:2] in prefs]
     names = {c: m["name"] for c, m in load(ROOT / "data/municipalities_v1.json")["points"].items()}
     tops = {c: u for c, u in load(ROOT / "data/official_sites_v1.json")["sites"].items() if c[:2] in prefs}
+    # 法人向け。都道府県と国の制度も見る（国の制度は全国を見るときだけ）
+    business = [p for p in load(ROOT / "data/business/programs_v1.json")["programs"]
+                if (p["area"][:2] in prefs if p["area"] else len(prefs) == 47)]
     path = Path(state_dir) / "state.json"
     old = load(path) if path.exists() else {"sources": {}, "sites": {}}
     state = {"sources": dict(old["sources"]), "sites": dict(old["sites"])}
     code_of = {p["key"]: p["municipality"] for p in programs}
+    code_of.update({p["key"]: p["area"] or "00" for p in business})
     by_url = {}
-    for p in programs:
+    for p in programs + business:
         by_url.setdefault(p["source_url"], []).append(p["key"])
     fetcher, started = Fetcher(delay), time.monotonic()
-    changes, new_links = [], []
+    changes, new_links, new_business = [], [], []
 
     def guard(fn, url, before):
         try:
@@ -474,6 +478,9 @@ def run(prefs, state_dir, sources=True, sites=True, workers=47, delay=DELAY, tod
                 read[part].append(key)
                 if part == "sites":
                     new_links += [{"code": key, "name": names[key], **x} for x in found]
+                    was = old["sites"].get(key, {}).get("business")
+                    new_business += [{"code": key, "name": names[key], "url": u, "text": t}
+                                     for u, t in new.get("business", {}).items() if was is not None and u not in was]
                 elif found:
                     changes.append({"url": key, "programs": by_url[key], **found})
     changes.sort(key=lambda x: (x["kind"] == "text" and not x["key"] and not x["files"], -x.get("key", 99)))
@@ -481,7 +488,7 @@ def run(prefs, state_dir, sources=True, sites=True, workers=47, delay=DELAY, tod
     report = {
         "date": today, "prefs": sorted(prefs), "first_run": not path.exists(), "seconds": round(time.monotonic() - started),
         "requests": fetcher.count, "sources": len(read["sources"]), "sites": len(read["sites"]),
-        "changes": changes, "new_links": new_links,
+        "changes": changes, "new_links": new_links, "new_business_links": new_business,
         "thin_sources": [u for u in read["sources"] if state["sources"][u].get("thin")],
         "thin_sites": [c for c in read["sites"] if len(state["sites"][c].get("hubs", [])) == 1],
         "unreadable_sources": bad("sources", read["sources"]), "unreadable_sites": bad("sites", read["sites"]),
@@ -510,7 +517,7 @@ def write(state_dir, state, report):
 def summary(r):
     out = [f"# {r['date']} の確認", "",
            f"出典 {r['sources']} ページ、自治体サイト {r['sites']}。読み込み {r['requests']} 回、{r['seconds']} 秒。",
-           f"変化 {len(r['changes'])}、新しいリンク {len(r['new_links'])}、"
+           f"変化 {len(r['changes'])}、新しいリンク {len(r['new_links'])}、新しい法人向けリンク {len(r['new_business_links'])}、"
            f"読めない出典 {len(r['unreadable_sources'])}、読めないサイト {len(r['unreadable_sites'])}、"
            f"本文をほとんど取れない出典 {len(r['thin_sources'])}、一覧をたどれないサイト {len(r['thin_sites'])}。"]
     if r["paused"]:
@@ -523,6 +530,7 @@ def summary(r):
         + (f" 増えた行 {c['added']}、消えた行 {c['removed']}、うち金額や条件など {c['key']}、添付 {len(c['files'])}"
            if c["kind"] == "text" else "") for c in r["changes"]]
     out += ["", "## 新しいリンク"] + [f"- {x['name']}: {x['text']} {x['url']}" for x in r["new_links"]]
+    out += ["", "## 新しい法人向けリンク"] + [f"- {x['name']}: {x['text']} {x['url']}" for x in r["new_business_links"]]
     return "\n".join(out) + "\n"
 
 
