@@ -17900,7 +17900,7 @@
       "municipality": "43369",
       "category": "moving",
       "title": "移住支援金（熊本県・和水町）",
-      "summary": "和水町は、国の「地方創生移住支援事業」を熊本県と連携して実施する市町村（国の一覧、令和8年4月1日時点）。東京23区に住んでいたか、東京圏から23区へ通勤していた人（移住前10年で通算5年以上、直前1年は連続）が移住し、対象求人への就業、テレワーク、起業、関係人口などの要件に当てはまると対象になる。国の基準では2人以上の世帯100万円、単身60万円で、18歳未満の世帯員を連れて移住すると加算がある（加算額や独自の要件は熊本県・和水町で異なる）。予算や受付期間があるため、必ず移住前に和水町へご確認ください。",
+      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が和水町へ移住し、就業、テレワーク、起業、町との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の子1人につき100万円の加算がある。申請は転入から1年以内。公式ページの期限は令和7年度のもの（2026年2月27日）で、今年度の受付や額は変わっていることがある。申請前に、和水町のまちづくり課（0968-86-5721）で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -17910,8 +17910,8 @@
         "job-change",
         "startup"
       ],
-      "source_url": "https://www.chisou.go.jp/sousei/pdf/ichiran_iju.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.town.nagomi.lg.jp/iju/hojyokin/ijyusien/174773896524769/",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "chisou-ijuu-shienkin-43403",
@@ -109730,6 +109730,39 @@
         "household"
       ],
       "source_url": "https://www.city.nakatsugawa.lg.jp/works/forest/3/5473.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-36201-osaka-iju",
+      "scope": "municipality",
+      "municipality": "36201",
+      "category": "moving",
+      "title": "徳島市移住支援金（大阪圏）",
+      "summary": "京都府、大阪府、兵庫県から徳島市へ移住し、就業、専門人材、テレワーク、市との関わり、創業のどれかの要件に当てはまると受け取れる。単身30万円、2人以上の世帯50万円で、18歳未満の世帯員1人につき50万円の加算がある。申請は原則として転入から1年以内で、年度の2月末日までに持参する。予算がなくなると受付が終わる。申請前に、徳島市移住交流支援センター（088-621-5083）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "single",
+        "household",
+        "with-children"
+      ],
+      "source_url": "https://www.city.tokushima.tokushima.jp/shisei/machi_keikaku/townplanning/ijyu_sokushin/ijusienkinosaka.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-03302-wakamono-ui",
+      "scope": "municipality",
+      "municipality": "03302",
+      "category": "moving",
+      "title": "いわて若者U・Iターン支援金（葛巻町）",
+      "summary": "岩手県の外から葛巻町へ移住し、要件に当てはまる40歳未満の人への支援金。世帯25万円、単身15万円（新卒の人は15万円）で、18歳未満の子ども1人につき25万円（新卒の人を除く）、18歳から25歳までの人と女性にはそれぞれ5万円の加算がある。申請は移住から1年以内で、令和8年度の期限は令和9年1月29日必着。申請前に、葛巻町のいらっしゃい葛巻推進課（0195-65-8983）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "with-children",
+        "young"
+      ],
+      "source_url": "https://www.town.kuzumaki.lg.jp/docs/2026052600027",
       "verified_on": "2026-12-29"
     }
   ]
