@@ -108897,6 +108897,39 @@
       ],
       "source_url": "https://www.minamimakimura.jp/main/gov/jumin/news/1186.html",
       "verified_on": "2026-12-29"
+    },
+    {
+      "key": "saitama-sumunara-11327-05",
+      "scope": "municipality",
+      "municipality": "11327",
+      "category": "work",
+      "title": "移住者起業支援金（越生町）",
+      "summary": "東京23区に在住又は通勤の方が町に移住して就業等をした場合に支援金を支給します。（埼玉県の移住ポータル「住むなら埼玉」の市町村別支援制度の記載。金額や受付期間は出典の越生町のページでご確認ください）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household",
+        "startup"
+      ],
+      "source_url": "https://sumunara-saitama.pref.saitama.lg.jp/saitama/immigration-63city/ogose/",
+      "verified_on": "2026-12-20",
+      "is_published": false
+    },
+    {
+      "key": "yamanashi-akiya-19209-00",
+      "scope": "municipality",
+      "municipality": "19209",
+      "category": "housing",
+      "title": "空き家リフォーム補助（北杜市空き家バンク活用促進リフォーム費等補助金）",
+      "summary": "空き家バンクに登録された物件の住宅としての機能回復を図るための修繕又は取替に係る工事に補助金を交付するもの。（建物の主要構造部の修繕工事、設備関係の改修工事等）。対象経費: 建物の主要構造部の修繕や設備関係の改修に係る費用等（総額5万円以上）。所有者 補助率：2/3 限度額：150万円購入者 借受者 補助率：2/3 限度額：100万円（所有者の家財処分事業と合算して）（山梨県「市町村における空き家対策関連の補助制度一覧表」R8.4.1現在の記載。金額や受付期間は北杜市の担当課でご確認ください）",
+      "max_amount_yen": null,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.pref.yamanashi.jp/documents/65976/akiyar8sityousonhojoseidoitiran.pdf",
+      "verified_on": "2026-12-20",
+      "is_published": false
     }
   ]
 }
