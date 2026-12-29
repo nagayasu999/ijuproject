@@ -1,6 +1,6 @@
 {
  "v": 1,
- "note": "法人の移転・進出に関わる制度の試作。画面にもDBにも出していない。項目の説明は data/business/README.md。",
+ "note": "法人の移転・進出に関わる制度。法人向けページが読む。DBには入れない。項目の説明は data/business/README.md。",
  "programs": [
   {
    "key": "biz-nat-kyoten-zeisei",
@@ -32,6 +32,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -64,6 +65,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "北海道の案内で確認した。適用期限と国の出典を確かめる。"
   },
   {
@@ -95,6 +97,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "支給額はページの画像にあり、まだ読み取れていない。"
   },
   {
@@ -126,6 +129,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": "2026-12-27",
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -157,6 +161,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -189,6 +194,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -221,6 +227,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "業種ごとの条件と上限を、行を分けて持つか決める。"
   },
   {
@@ -254,6 +261,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -276,17 +284,18 @@
    "jobs_text": "",
    "investment_optional": false,
    "rate": "5%（投資額により10%）",
-   "max_amount_yen": null,
+   "max_amount_yen": 1000000000,
    "max_amount_period": "",
-   "max_amount_note": "",
+   "max_amount_note": "投資100億円以上と雇用100人以上の場合。基本は3億円まで",
    "apply_timing": "",
    "valid_until": null,
    "contact": "",
    "source_url": "https://aomori-ritti-guide.jp/03_yugu/data/2026_yugu_01.pdf",
    "source_updated_on": null,
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "新設と増設の表の対応、最大の上限額、窓口を確かめる。"
+   "site_note": "新設と増設、業種で条件が変わります。区分は公式の資料の表をご覧ください。窓口は資料に載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-03-ritchi",
@@ -318,6 +327,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -350,6 +360,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -382,6 +393,7 @@
    "source_updated_on": "2026-07-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -413,6 +425,7 @@
    "source_updated_on": "2026-07-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -444,6 +457,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -476,6 +490,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -508,6 +523,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -540,6 +556,7 @@
    "source_updated_on": "2026-05-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -572,6 +589,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -603,6 +621,7 @@
    "source_updated_on": "2026-12-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -635,7 +654,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率、投資額、雇用数、申請の時期がページに無い。県へ確かめる。"
+   "site_note": "補助率、投資額、雇用の人数は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-08-seisan",
@@ -667,6 +687,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "率、投資額、雇用数、申請の時期がページに無い。県へ確かめる。"
   },
   {
@@ -699,6 +720,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -731,7 +753,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期は2024年の案内によるもの。案内の賃借料の上限（年300万円）が今のページ（賃借料と通信費で年120万円）と違うため、今年度の要件を県へ確かめる。"
+   "site_note": "申請の時期は2024年の案内によります。賃借料の上限は、その案内（年300万円）と今のページで違うため、今のページの額を載せています。",
+   "needs_check": ""
   },
   {
    "key": "biz-10-ritchi",
@@ -765,6 +788,7 @@
    "source_updated_on": "2026-03-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -796,6 +820,7 @@
    "source_updated_on": "2026-03-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -829,6 +854,7 @@
    "source_updated_on": "2026-10-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -860,6 +886,7 @@
    "source_updated_on": "2026-05-29",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -892,6 +919,7 @@
    "source_updated_on": "2026-05-29",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -925,6 +953,7 @@
    "source_updated_on": "2026-05-29",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -956,6 +985,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "都の移転向けの補助があるか、都の地域振興施策のページで確かめる。"
   },
   {
@@ -989,6 +1019,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1020,6 +1051,7 @@
    "source_updated_on": "2026-07-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1051,6 +1083,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1082,6 +1115,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1113,6 +1147,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1145,6 +1180,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1176,6 +1212,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1210,6 +1247,7 @@
    "source_updated_on": "2026-08-13",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1241,7 +1279,8 @@
    "source_updated_on": "2026-08-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-19-hq",
@@ -1273,6 +1312,7 @@
    "source_updated_on": "2026-03-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1305,6 +1345,7 @@
    "source_updated_on": "2026-03-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1337,6 +1378,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1369,6 +1411,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1401,6 +1444,7 @@
    "source_updated_on": "2026-12-10",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "率と上限は2026年12月31日までの値。2027年からの値を確かめる。"
   },
   {
@@ -1433,6 +1477,7 @@
    "source_updated_on": "2026-12-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1464,6 +1509,7 @@
    "source_updated_on": "2026-12-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1496,6 +1542,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1527,6 +1574,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1558,6 +1606,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページが2025年4月のまま。今年度の内容と申請の時期を確かめる。"
   },
   {
@@ -1590,6 +1639,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": "2026-12-27",
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1622,6 +1672,7 @@
    "source_updated_on": "2026-10-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "担当課の電話番号を確かめる。"
   },
   {
@@ -1653,6 +1704,7 @@
    "source_updated_on": "2026-10-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1688,7 +1740,8 @@
    "source_updated_on": "2025-10-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "雇用の補助の上限は要綱で1事業所8億円（京都市は4億円）と確認した。設備の上限は、案内では3億円、要綱では投資額と人数により最大6億円（地域で増減）と違うため、府へ確かめる。"
+   "site_note": "設備の上限は、案内では3億円、要綱では投資額と人数により最大6億円と書かれています。",
+   "needs_check": ""
   },
   {
    "key": "biz-27-gaishi",
@@ -1720,6 +1773,7 @@
    "source_updated_on": "2026-12-10",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1753,7 +1807,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "最低額は中小企業の値。上限額がページに無い。"
+   "site_note": "上限額は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-28-seicho",
@@ -1784,6 +1839,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "最低額は中小企業の値。上限額を確かめる。"
   },
   {
@@ -1816,6 +1872,7 @@
    "source_updated_on": "2026-08-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1848,7 +1905,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-31-rd",
@@ -1880,6 +1938,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1911,6 +1970,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1942,6 +2002,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -1975,7 +2036,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "最低額は中小企業の値。新設のときの認定申請の期限を確かめる。"
+   "site_note": "新設のときの認定申請の期限は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-32-yachin",
@@ -2006,7 +2068,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額は1年あたり。雇用は一般が10人以上、中山間地域などが5人以上、特例が3人以上。特例の対象と、申請の時期を確かめる。"
+   "site_note": "雇用の条件が3人以上になる特例の対象は、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-33-hq",
@@ -2038,6 +2101,7 @@
    "source_updated_on": "2026-12-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2069,6 +2133,7 @@
    "source_updated_on": "2026-12-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2101,6 +2166,7 @@
    "source_updated_on": "2026-12-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2134,6 +2200,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2165,6 +2232,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2196,6 +2264,7 @@
    "source_updated_on": "2025-06-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2227,6 +2296,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2259,6 +2329,7 @@
    "source_updated_on": "2026-09-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "同じページの説明に30億円ともある。条件と申請の時期を確かめる。"
   },
   {
@@ -2291,6 +2362,7 @@
    "source_updated_on": "2026-09-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -2322,7 +2394,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-36-it",
@@ -2355,7 +2428,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-37-office",
@@ -2388,7 +2462,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "本社機能の事務所の率と雇用の条件、指定申請の時期（2023年の規則による）が今も同じかを県へ確かめる。"
+   "site_note": "本社機能の率と雇用の条件は、2023年の規則によります。",
+   "needs_check": ""
   },
   {
    "key": "biz-37-kojo",
@@ -2419,6 +2494,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "2026年2月の一覧で確認した。着手の何日前までに申請するかを確かめる。"
   },
   {
@@ -2451,7 +2527,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "内閣府の一覧（2026年4月1日時点）で確認した。県のページで条件を確かめる。県のサイトは開けなかった。窓口も未確認。"
+   "site_note": "県のページではなく、内閣府の一覧（2026年4月1日時点）の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-39-satellite",
@@ -2483,7 +2560,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "コンタクトセンターとIT・コンテンツの雇用の条件を確かめる。"
+   "site_note": "コンタクトセンターとIT・コンテンツの雇用の条件は、公式の資料をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-40-hq",
@@ -2515,7 +2593,8 @@
    "source_updated_on": "2025-09-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "今年度の要綱が別にあるか確かめる。"
+   "site_note": "2025年9月1日の要綱の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-40-kojo",
@@ -2547,7 +2626,8 @@
    "source_updated_on": "2025-09-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "今年度の要綱が別にあるか、県のサイトの「最大50億円」との違いを確かめる。"
+   "site_note": "2025年9月1日の要綱の内容です。県のサイトには「最大50億円」とも書かれています。",
+   "needs_check": ""
   },
   {
    "key": "biz-41-hq",
@@ -2580,7 +2660,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "内閣府の一覧（2026年4月1日時点）で確認した。県のページで条件を確かめる。投資額の条件と申請の時期が未確認。"
+   "site_note": "県のページではなく、内閣府の一覧（2026年4月1日時点）の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-42-office",
@@ -2612,7 +2693,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "雇用数は2024年4月の資料による。今も同じかと、申請の時期を確かめる。"
+   "site_note": "雇用の人数は、2024年4月の資料によります。",
+   "needs_check": ""
   },
   {
    "key": "biz-42-kojo",
@@ -2644,6 +2726,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "投資額、雇用数、申請の時期を確かめる。"
   },
   {
@@ -2671,14 +2754,15 @@
    "max_amount_yen": 5000000000,
    "max_amount_period": "",
    "max_amount_note": "",
-   "apply_timing": "",
+   "apply_timing": "操業開始の30日前までに指定申請",
    "valid_until": null,
    "contact": "熊本県 企業立地課 096-333-2330",
    "source_url": "https://www.kumamoto-investment.jp/kiji003145/index.html",
    "source_updated_on": "2024-05-31",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページが2024年のまま。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-43-hq",
@@ -2711,7 +2795,8 @@
    "source_updated_on": "2020-07-06",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "県のページには2026年3月31日までとあるが、内閣府の2026年4月1日時点の一覧にも載っている。続いているか県へ確かめる。"
+   "site_note": "",
+   "needs_check": "県のページと要項の対象の期間が過ぎている（ページは2026年3月31日まで）。内閣府の2026年4月1日時点の一覧には載っており、続いているか分からない。"
   },
   {
    "key": "biz-44-hq",
@@ -2743,7 +2828,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-44-first",
@@ -2774,7 +2860,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-44-kojo",
@@ -2805,6 +2892,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -2837,6 +2925,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -2868,7 +2957,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "情報関連などの率と人数を表から読み取れていない。"
+   "site_note": "情報関連の企業などの率と人数は、公式ページの表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-46-hq",
@@ -2900,7 +2990,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-46-it",
@@ -2932,7 +3023,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-47-innovation",
@@ -2964,6 +3056,7 @@
    "source_updated_on": "2026-05-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "業種、投資額の条件、適用期限が県の資料に無い。"
   },
   {
@@ -2997,6 +3090,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3029,7 +3123,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "賃料の率と区分の対応を表から読み取れていない。"
+   "site_note": "賃料の率は区分で変わります。公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-01100-backoffice",
@@ -3061,7 +3156,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "雇用の補助の額を表から読み取れていない。"
+   "site_note": "区分ごとの率と額は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-01100-setsubi",
@@ -3092,6 +3188,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "一覧だけを確認した。個別のページを読む。"
   },
   {
@@ -3125,7 +3222,8 @@
    "source_updated_on": "2025-04-02",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率と上限は PDF の表にあり、9つの区分との対応を読み取れていない。"
+   "site_note": "率と上限額は9つの区分で変わります。市のちらしの表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-01207-jorei",
@@ -3160,6 +3258,7 @@
    "source_updated_on": "2026-04-30",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3192,6 +3291,7 @@
    "source_updated_on": "2026-04-30",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -3226,7 +3326,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "投資額の条件は固定資産の評価額。上限額は1年あたり。ページに更新日が無い。"
+   "site_note": "公式ページに更新日の記載がありません。投資額の条件は固定資産の評価額です。上限額は1年あたりです。",
+   "needs_check": ""
   },
   {
    "key": "biz-01208-it",
@@ -3257,7 +3358,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01371-otameshi",
@@ -3288,7 +3390,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "料金と通信環境の記載が無い。"
+   "site_note": "料金と通信環境は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01455-jorei",
@@ -3320,6 +3423,7 @@
    "source_updated_on": "2021-09-15",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページが2021年のまま。今も同じ条件か確かめる。"
   },
   {
@@ -3351,6 +3455,7 @@
    "source_updated_on": "2021-09-15",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページが2021年のまま。今も同じ条件か確かめる。"
   },
   {
@@ -3384,6 +3489,7 @@
    "source_updated_on": "2013-10-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページが2013年のまま。今も続いているか町へ確かめるまで公開しない。"
   },
   {
@@ -3417,6 +3523,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。"
   },
   {
@@ -3448,6 +3555,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。"
   },
   {
@@ -3479,7 +3587,8 @@
    "source_updated_on": "2026-04-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-02201-it",
@@ -3510,6 +3619,7 @@
    "source_updated_on": "2026-04-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3541,7 +3651,8 @@
    "source_updated_on": "2023-10-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年10月。今年度も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03201-contact",
@@ -3573,7 +3684,8 @@
    "source_updated_on": "2023-10-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年10月。今年度も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03201-kojo",
@@ -3605,6 +3717,7 @@
    "source_updated_on": "2023-10-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年10月。今年度も同じ内容か確かめる。"
   },
   {
@@ -3636,6 +3749,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3668,6 +3782,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3699,6 +3814,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3730,6 +3846,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3761,6 +3878,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3792,6 +3910,7 @@
    "source_updated_on": "2018-06-29",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2018年6月。今も同じ内容か、申請の時期とあわせて確かめる。"
   },
   {
@@ -3823,7 +3942,8 @@
    "source_updated_on": "2026-11-02",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-06201-kiban",
@@ -3856,6 +3976,7 @@
    "source_updated_on": "2026-11-02",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -3888,6 +4009,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3921,6 +4043,7 @@
    "source_updated_on": "2025-07-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。工業団地の外は用地の契約前に事前協議。"
   },
   {
@@ -3953,7 +4076,8 @@
    "source_updated_on": "2025-06-18",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。オフィス向けの制度のページ（page/1812.html）は開けず未確認。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-09201-office",
@@ -3985,6 +4109,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -3999,7 +4124,7 @@
    "form": "subsidy",
    "title": "宇都宮市の本社機能の移転・拡充への補助",
    "industries": "業種の限定なし（工場と店舗は対象外）",
-   "summary": "本社機能を市内に新しく整える企業へ、改修費（新規は500万円まで）、賃料の1/2（3年間で50万円まで）、雇用1人20万円（新卒と女性は各10万円の加算、上限2,000万円）を補助。栃木県の計画の認定が必要。",
+   "summary": "本社機能を市内に新しく整える企業へ、改修費（新規は500万円まで）、業務用の駐車場の借上料の1/2（3年間で50万円まで）、雇用1人20万円（新卒と女性は各10万円の加算、上限2,000万円）を補助。栃木県の計画の認定が必要。",
    "min_investment_yen": null,
    "min_new_jobs": null,
    "sme_min_investment_yen": null,
@@ -4013,12 +4138,13 @@
    "max_amount_note": "雇用の補助",
    "apply_timing": "",
    "valid_until": null,
-   "contact": "宇都宮市 産業政策課 028-632-2461",
-   "source_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/013/716/honsyatirasir7.pdf",
-   "source_updated_on": null,
-   "verified_on": "2026-12-27",
+   "contact": "宇都宮市 産業政策課 028-632-2442",
+   "source_url": "https://www.city.utsunomiya.lg.jp/sangyo/kigyo/kigyorichi/1013716.html",
+   "source_updated_on": "2025-04-28",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "読んだのは令和7年度のちらし。令和8年度の内容と申請の時期を確かめる。"
+   "site_note": "市のページの更新日は2025年4月28日です。令和8年度の案内は見つかりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-10201-ritchi",
@@ -4052,6 +4178,7 @@
    "source_updated_on": "2026-03-06",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4085,6 +4212,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4118,6 +4246,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4151,7 +4280,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "面積と雇用の条件を表から読み取れていない。"
+   "site_note": "面積と雇用の条件は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-12100-shinki-chinshaku",
@@ -4183,7 +4313,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "対象の業種、面積と雇用の条件を表から読み取れていない。"
+   "site_note": "対象の業種、面積と雇用の条件は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-12100-shoyu",
@@ -4216,7 +4347,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "本社の区分で補助される税の種類を表から読み取れていない。"
+   "site_note": "本社の場合に補助される税の種類は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-14100-tenant",
@@ -4248,7 +4380,8 @@
    "source_updated_on": "2024-07-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "従業者の人数と免除の年数の対応、対象の業種を確かめる。"
+   "site_note": "人数ごとの免除の年数と対象の業種は、市のページをご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-14100-jisedai",
@@ -4279,7 +4412,8 @@
    "source_updated_on": "2026-06-22",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "今年度の受付は2026年12月28日まで。来年度の募集が出たら直す。電話番号も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-14130-monozukuri",
@@ -4310,6 +4444,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "読んだのは令和7年度の案内。令和8年度の内容を確かめる。"
   },
   {
@@ -4344,6 +4479,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4376,6 +4512,7 @@
    "source_updated_on": "2026-06-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4409,6 +4546,7 @@
    "source_updated_on": "2026-06-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4441,6 +4579,7 @@
    "source_updated_on": "2026-05-11",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4472,6 +4611,7 @@
    "source_updated_on": "2026-12-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4505,6 +4645,7 @@
    "source_updated_on": "2026-12-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4536,6 +4677,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4568,6 +4710,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4600,6 +4743,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4632,6 +4776,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4664,7 +4809,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率、上限、条件が研究開発施設と同じ表にあり、対応を読み取れていない。"
+   "site_note": "率、上限額、条件は、市の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-19201-honsha",
@@ -4695,6 +4841,7 @@
    "source_updated_on": "2026-10-14",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4726,6 +4873,7 @@
    "source_updated_on": "2026-10-14",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4757,6 +4905,7 @@
    "source_updated_on": "2026-10-19",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4789,6 +4938,7 @@
    "source_updated_on": "2026-04-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4821,6 +4971,7 @@
    "source_updated_on": "2026-04-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4854,6 +5005,7 @@
    "source_updated_on": "2026-06-10",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4866,7 +5018,7 @@
    "form": "subsidy",
    "title": "静岡市スタートアップ立地促進事業補助金",
    "industries": "急成長を目指す法人、社会課題の解決に取り組む法人など",
-   "summary": "市内に事業所を置くスタートアップへ、費用の2/3、合計400万円まで（年度ごとに200万円まで）補助。給与を受ける人が1人以上その事業所にいることが条件。",
+   "summary": "静岡・清水地区の中心市街地に事業所を借りるスタートアップへ、賃借料や施設の利用料の2/3、合計400万円まで（年度ごとに200万円まで、24か月）補助。給与を受ける人が1人以上いることと、認定から6か月以内に市内で登記することなどが条件。",
    "min_investment_yen": null,
    "min_new_jobs": 1,
    "sme_min_investment_yen": null,
@@ -4874,18 +5026,19 @@
    "investment_text": "",
    "jobs_text": "事業所に在籍する人1人以上",
    "investment_optional": false,
-   "rate": "費用の2/3",
+   "rate": "賃借料の2/3",
    "max_amount_yen": 4000000,
    "max_amount_period": "",
    "max_amount_note": "年度ごとに200万円まで",
-   "apply_timing": "",
+   "apply_timing": "費用が発生する前に事業計画の認定を申請",
    "valid_until": null,
-   "contact": "静岡市",
-   "source_url": "https://www.city.shizuoka.lg.jp/s2859/s013102.html",
-   "source_updated_on": "2025-10-23",
-   "verified_on": "2026-12-27",
+   "contact": "静岡市 産業政策課 スタートアップ支援係 054-354-2313",
+   "source_url": "https://www.city.shizuoka.lg.jp/s2859/hojokin.html",
+   "source_updated_on": "2026-05-19",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。令和8年度も続いているか、電話番号もあわせて確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-22130-office",
@@ -4916,6 +5069,7 @@
    "source_updated_on": "2026-06-05",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4948,6 +5102,7 @@
    "source_updated_on": "2026-06-05",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -4979,6 +5134,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5011,7 +5167,8 @@
    "source_updated_on": "2026-06-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "人数と投資額の条件がページに無い。"
+   "site_note": "人数と投資額の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-23100-honsha-kyoka",
@@ -5042,6 +5199,7 @@
    "source_updated_on": "2025-10-17",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5073,6 +5231,7 @@
    "source_updated_on": "2026-04-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -5105,6 +5264,7 @@
    "source_updated_on": "2026-04-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -5136,7 +5296,8 @@
    "source_updated_on": "2026-04-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-25201-honsha-kensetsu",
@@ -5168,6 +5329,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5200,6 +5362,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5231,6 +5394,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5252,17 +5416,18 @@
    "jobs_text": "",
    "investment_optional": false,
    "rate": "利用料と交通費の50%",
-   "max_amount_yen": null,
+   "max_amount_yen": 250000,
    "max_amount_period": "",
-   "max_amount_note": "",
+   "max_amount_note": "5人以上で61〜90日使う場合の利用料。1人で7〜30日なら1万6,000円",
    "apply_timing": "オフィスの利用を始める日までに指定申請",
    "valid_until": null,
    "contact": "京都市 産業観光局",
    "source_url": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000310/310196/R8_youkou.pdf",
    "source_updated_on": null,
-   "verified_on": "2026-12-28",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "上限額（日数ごとの1人分の額）の表と、電話番号を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-26100-shinzosetsu",
@@ -5274,8 +5439,8 @@
    ],
    "form": "subsidy",
    "title": "京都市 本社・工場等の新増設への支援",
-   "industries": "業種の限定は未確認",
-   "summary": "本社や工場などを新設・増設する企業へ、固定資産税などにあたる額を補助。中小企業の上限は1億円。設備2,500万円以上（中小企業は1,000万円以上）、5人以上が条件。",
+   "industries": "製造業など（本社、工場など）",
+   "summary": "本社や工場などを新設・増設する企業へ、固定資産税などにあたる額を補助。中小企業は規模により2年度分か3年度分、1億円まで。大企業は1年度分の50%で、増える常用雇用の人数により1億円まで。設備2,500万円以上（中小企業は1,000万円以上）、5人以上が条件。",
    "min_investment_yen": 25000000,
    "min_new_jobs": 5,
    "sme_min_investment_yen": 10000000,
@@ -5286,15 +5451,16 @@
    "rate": "固定資産税などにあたる額",
    "max_amount_yen": 100000000,
    "max_amount_period": "",
-   "max_amount_note": "中小企業の場合",
+   "max_amount_note": "",
    "apply_timing": "着手するまで",
    "valid_until": null,
    "contact": "京都市 産業観光局",
    "source_url": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000310/310196/R8_youkou.pdf",
    "source_updated_on": null,
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "中小企業以外の上限額と補助の年数を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-27100-honsha",
@@ -5326,6 +5492,7 @@
    "source_updated_on": "2026-10-15",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5358,6 +5525,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5390,6 +5558,7 @@
    "source_updated_on": "2026-08-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5423,6 +5592,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5456,6 +5626,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5488,6 +5659,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5519,6 +5691,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5550,6 +5723,7 @@
    "source_updated_on": "2026-12-17",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5582,6 +5756,7 @@
    "source_updated_on": "2026-10-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5607,13 +5782,14 @@
    "max_amount_period": "年",
    "max_amount_note": "",
    "apply_timing": "工事などの着手の30日前まで",
-   "valid_until": null,
+   "valid_until": "2026-02-28",
    "contact": "和歌山市 産業政策課 073-435-1040",
    "source_url": "https://www.city.wakayama.wakayama.jp/1016047/sangyoukigyousien/1001189/1003058.html",
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページに書かれた受付は2026年2月末まで。その後も続いているか確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-30201-setchi",
@@ -5646,6 +5822,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに書かれた受付は2026年2月末まで。その後も続いているか確かめる。"
   },
   {
@@ -5677,6 +5854,7 @@
    "source_updated_on": "2025-03-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5708,7 +5886,8 @@
    "source_updated_on": "2025-03-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "補助率を表から読み取れていない。"
+   "site_note": "賃料の補助率は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-32201-it",
@@ -5739,6 +5918,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5772,6 +5952,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5803,6 +5984,7 @@
    "source_updated_on": "2026-11-19",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -5834,7 +6016,8 @@
    "source_updated_on": "2026-11-19",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "補助額が本社機能の区分のものか、表から読み取れていない。"
+   "site_note": "補助の率と上限額は、公式ページの表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-35203-it",
@@ -5866,7 +6049,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "補助率、申請の時期、電話番号を確かめる。"
+   "site_note": "補助率は、確認した資料では分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-35203-ritchi",
@@ -5899,6 +6083,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期と電話番号を確かめる。"
   },
   {
@@ -5931,7 +6116,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-36201-it",
@@ -5963,7 +6149,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-36201-kojo",
@@ -5996,6 +6183,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -6027,6 +6215,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6060,7 +6249,8 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率、上限、条件がページに無い。"
+   "site_note": "率、上限額、条件は施設の種類で変わります。市のページにあるパンフレットをご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-38201-ritchi",
@@ -6094,6 +6284,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6126,6 +6317,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6158,6 +6350,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6191,7 +6384,8 @@
    "source_updated_on": "2023-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年4月。今も同じ内容か、申請の時期とあわせて確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-39201-contents",
@@ -6223,7 +6417,8 @@
    "source_updated_on": "2023-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年4月。今も同じ内容か、申請の時期とあわせて確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-40100-otameshi",
@@ -6254,6 +6449,7 @@
    "source_updated_on": "2026-05-20",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6286,7 +6482,8 @@
    "source_updated_on": "2025-10-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ビルを建てる事業者向けで、移転する会社向けではない。画面に出すか決める。"
+   "site_note": "",
+   "needs_check": "ビルを建てる事業者向けで、移転する会社向けではない。"
   },
   {
    "key": "biz-40130-honsha",
@@ -6319,7 +6516,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額、面積と雇用の条件を表から読み取れていない。申請の時期も確かめる。"
+   "site_note": "上限額、面積と雇用の条件は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-40130-kenkyu",
@@ -6352,7 +6550,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額と条件を表から読み取れていない。申請の時期も確かめる。"
+   "site_note": "上限額と条件は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-42201-ritchi",
@@ -6385,7 +6584,8 @@
    "source_updated_on": "2026-06-11",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "投資額と雇用の条件、対象の業種がページの画像の中にあり、読み取れていない。"
+   "site_note": "投資額と雇用の条件、対象の業種は、市のページの画像の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-43100-honsha",
@@ -6418,7 +6618,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "読んだのは2025年4月の資料。今年度のガイドは画像だけで読めない。申請の時期もあわせて確かめる。"
+   "site_note": "2025年4月の資料の内容です。今年度のガイドは市のサイトでご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-44201-honsha",
@@ -6451,6 +6652,7 @@
    "source_updated_on": "2026-04-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6483,6 +6685,7 @@
    "source_updated_on": "2026-04-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6514,6 +6717,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6547,6 +6751,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "製造業の4つの規模の区分を表から読み取れていない。"
   },
   {
@@ -6580,7 +6785,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限3億円が本社機能の区分のものか、表の対応を確かめる。"
+   "site_note": "本社機能の場合の上限額は、公式の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-46201-it",
@@ -6612,7 +6818,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額が画像の表にあり、読み取れていない。"
+   "site_note": "上限額は、市のページの画像の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-47201-chinryo",
@@ -6643,6 +6850,7 @@
    "source_updated_on": "2026-07-21",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6675,7 +6883,8 @@
    "source_updated_on": "2025-06-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "県の認定の期限が2026年3月31日と書かれている。延長されたか確かめる。"
+   "site_note": "",
+   "needs_check": "県の認定の期限が2026年3月31日と書かれている。延長を示すページは開けなかった。"
   },
   {
    "key": "biz-08226-menjo",
@@ -6707,6 +6916,7 @@
    "source_updated_on": "2025-06-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6738,6 +6948,7 @@
    "source_updated_on": "2025-06-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -6770,6 +6981,7 @@
    "source_updated_on": "2022-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2022年4月。今も同じ内容か確かめる。"
   },
   {
@@ -6802,6 +7014,7 @@
    "source_updated_on": "2024-01-19",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年1月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -6827,14 +7040,15 @@
    "max_amount_yen": 300000000,
    "max_amount_period": "",
    "max_amount_note": "",
-   "apply_timing": "",
+   "apply_timing": "着工の30日前まで（建物の取得などは契約の30日前まで）に認定申請",
    "valid_until": null,
    "contact": "金ケ崎町 商工観光課 0197-42-2111",
    "source_url": "https://www.town.kanegasaki.iwate.jp/docs/2017072100932/",
    "source_updated_on": "2025-03-17",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページの更新日が2025年3月。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03381-zei",
@@ -6867,6 +7081,7 @@
    "source_updated_on": "2025-03-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。ページの更新日が2025年3月。"
   },
   {
@@ -6899,6 +7114,7 @@
    "source_updated_on": "2025-04-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "上限額と申請の時期がページに無い。"
   },
   {
@@ -6931,7 +7147,8 @@
    "source_updated_on": "2025-04-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "上限額が月額か年額かと、申請の時期を確かめる。"
+   "site_note": "上限額が月額か年額かは、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-04422-kojo",
@@ -6964,6 +7181,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "業種、投資額、雇用数、金額、申請の時期がページに無い。"
   },
   {
@@ -6996,6 +7214,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か、申請の時期とあわせて確かめる。"
   },
   {
@@ -7028,6 +7247,7 @@
    "source_updated_on": "2023-06-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年6月。今も同じ内容か確かめる。"
   },
   {
@@ -7060,6 +7280,7 @@
    "source_updated_on": "2016-10-21",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2016年10月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -7091,7 +7312,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページに更新日が無く、2022年の情報とみられる。今も受け付けているか確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。2022年の情報とみられます。今も受け付けているかは、サイトでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-11385-kigyo",
@@ -7123,6 +7345,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。ページに更新日が無い。"
   },
   {
@@ -7155,6 +7378,7 @@
    "source_updated_on": "2026-08-19",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "対象の業種と、指定を申請する時期を確かめる。"
   },
   {
@@ -7186,6 +7410,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7217,6 +7442,7 @@
    "source_updated_on": "2026-10-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "投資額と雇用数の条件がページに無い。"
   },
   {
@@ -7249,6 +7475,7 @@
    "source_updated_on": "2026-09-29",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "奨励金の額と対象の業種がページに無い。条例と規則で確かめる。"
   },
   {
@@ -7281,6 +7508,7 @@
    "source_updated_on": "2025-09-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "投資額、雇用数、面積の条件と申請の時期がページに無い。"
   },
   {
@@ -7312,6 +7540,7 @@
    "source_updated_on": "2026-10-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7343,6 +7572,7 @@
    "source_updated_on": "2026-10-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7374,6 +7604,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7405,7 +7636,8 @@
    "source_updated_on": "2024-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページの更新日が2024年4月。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-15205-kojo",
@@ -7438,6 +7670,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7469,6 +7702,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7501,7 +7735,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "業種ごとの投資額、雇用数、上限額の表を読み取れていない。申請の時期も確かめる。"
+   "site_note": "業種ごとの投資額、雇用の人数、上限額は、市の資料の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-16209-satellite",
@@ -7532,7 +7767,8 @@
    "source_updated_on": "2025-01-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページの更新日が2025年1月。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-17202-satellite",
@@ -7564,7 +7800,8 @@
    "source_updated_on": "2024-11-18",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年11月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-17202-ritchi",
@@ -7598,7 +7835,8 @@
    "source_updated_on": "2026-04-20",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-17211-honsha",
@@ -7629,7 +7867,8 @@
    "source_updated_on": "2025-07-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-17211-it",
@@ -7661,7 +7900,8 @@
    "source_updated_on": "2025-07-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-17211-kojo",
@@ -7692,6 +7932,7 @@
    "source_updated_on": "2025-07-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -7724,6 +7965,7 @@
    "source_updated_on": "2018-01-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2018年1月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -7756,7 +7998,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。業種ごとの雇用数と申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。業種ごとの雇用の人数は、市のページをご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-19208-kojo",
@@ -7788,6 +8031,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。業種ごとの雇用数と申請の時期も確かめる。"
   },
   {
@@ -7820,6 +8064,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7855,7 +8100,8 @@
    "source_updated_on": "2025-05-19",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-22203-honsha",
@@ -7887,7 +8133,8 @@
    "source_updated_on": "2024-05-08",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年5月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-22203-yochi",
@@ -7921,6 +8168,7 @@
    "source_updated_on": "2026-05-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7955,6 +8203,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -7988,6 +8237,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -8022,6 +8272,7 @@
    "source_updated_on": "2025-12-24",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "面積と雇用数の条件がページに無い。"
   },
   {
@@ -8053,6 +8304,7 @@
    "source_updated_on": "2026-06-15",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8087,6 +8339,7 @@
    "source_updated_on": "2026-01-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8119,6 +8372,7 @@
    "source_updated_on": "2026-07-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8150,6 +8404,7 @@
    "source_updated_on": "2025-06-12",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8182,6 +8437,7 @@
    "source_updated_on": "2025-04-08",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8214,6 +8470,7 @@
    "source_updated_on": "2026-07-15",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "交付の年数と申請の時期がページに無い。"
   },
   {
@@ -8247,6 +8504,7 @@
    "source_updated_on": "2026-07-22",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "認定をいつまでに申請するかを確かめる。"
   },
   {
@@ -8278,6 +8536,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8309,6 +8568,7 @@
    "source_updated_on": "2021-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2021年4月。今も同じ内容か確かめる。"
   },
   {
@@ -8341,6 +8601,7 @@
    "source_updated_on": "2026-09-24",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "9分野の内容、雇用の条件、申請の時期がページに無い。"
   },
   {
@@ -8373,6 +8634,7 @@
    "source_updated_on": "2025-10-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -8406,6 +8668,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "県の2026年の立地ガイドにも載っている。村のページに更新日が無く、申請の時期を確かめる。"
   },
   {
@@ -8438,6 +8701,7 @@
    "source_updated_on": "2024-07-02",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年7月。今も同じ内容か確かめる。新設の後、いつまでに指定を申請するかも確かめる。"
   },
   {
@@ -8471,7 +8735,8 @@
    "source_updated_on": "2023-08-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "業種ごとの投資額と雇用数の表を読み取れていない。ページの更新日が2023年8月。今も同じ内容か確かめる。"
+   "site_note": "業種ごとの投資額と雇用の人数は、市のページの表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-31364-ritchi",
@@ -8503,7 +8768,8 @@
    "source_updated_on": "2024-06-21",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年6月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-33681-kojo",
@@ -8537,6 +8803,7 @@
    "source_updated_on": "2023-12-27",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年12月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -8568,6 +8835,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8599,7 +8867,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "市の2023年の資料に、要綱は2024年度末で失効するとある。今も受け付けているか確かめる。率と上限額もページに無い。"
+   "site_note": "",
+   "needs_check": "市の2023年の資料に、要綱は2024年度末で失効するとある。続いていることを示す資料がサイトに見つからない。"
   },
   {
    "key": "biz-34212-office",
@@ -8630,6 +8899,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8661,7 +8931,8 @@
    "source_updated_on": "2023-12-18",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページの更新日が2023年12月。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35202-machinaka",
@@ -8693,7 +8964,8 @@
    "source_updated_on": "2026-09-02",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35202-it",
@@ -8725,7 +8997,8 @@
    "source_updated_on": "2025-01-24",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2025年1月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35202-shisatsu",
@@ -8749,14 +9022,15 @@
    "max_amount_yen": 30000,
    "max_amount_period": "",
    "max_amount_note": "1人あたり。1回の視察につき3人まで",
-   "apply_timing": "",
+   "apply_timing": "視察の後、費用が決まったら速やかに申請",
    "valid_until": null,
    "contact": "宇部市 企業立地推進課 0836-34-8361",
    "source_url": "https://www.city.ube.yamaguchi.jp/shisei/hojyojyosei/1010994/1009200.html",
    "source_updated_on": "2025-01-24",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページの更新日が2025年1月。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-36205-satellite",
@@ -8788,6 +9062,7 @@
    "source_updated_on": "2026-04-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8820,7 +9095,8 @@
    "source_updated_on": "2017-04-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2017年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-37203-kojo",
@@ -8853,7 +9129,8 @@
    "source_updated_on": "2019-05-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2019年5月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-37386-ritchi",
@@ -8886,6 +9163,7 @@
    "source_updated_on": "2025-08-26",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8917,6 +9195,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -8949,7 +9228,8 @@
    "source_updated_on": "2026-06-24",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率、上限額、人数の表が画像で読み取れていない。申請の時期も確かめる。"
+   "site_note": "率、上限額、人数の条件は、市のページの画像の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-40204-kojo",
@@ -8981,6 +9261,7 @@
    "source_updated_on": "2026-09-04",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "奨励金の率と上限額がページに無い。"
   },
   {
@@ -9014,6 +9295,7 @@
    "source_updated_on": "2018-09-03",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2018年9月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -9045,7 +9327,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "2021年に作られたページで更新日が無い。今も同じ内容か確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。2021年に作られたページです。",
+   "needs_check": ""
   },
   {
    "key": "biz-42307-ritchi",
@@ -9078,7 +9361,8 @@
    "source_updated_on": "2024-03-04",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年3月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-43208-ritchi",
@@ -9112,6 +9396,7 @@
    "source_updated_on": "2026-11-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期と担当の電話番号を確かめる。"
   },
   {
@@ -9145,6 +9430,7 @@
    "source_updated_on": "2026-05-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -9177,7 +9463,8 @@
    "source_updated_on": "2023-12-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。ページの更新日が2023年12月。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-43403-kojo",
@@ -9211,6 +9498,7 @@
    "source_updated_on": "2023-12-05",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。ページの更新日が2023年12月。"
   },
   {
@@ -9243,7 +9531,8 @@
    "source_updated_on": "2023-12-20",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年12月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-44206-ritchi",
@@ -9276,6 +9565,7 @@
    "source_updated_on": "2026-09-14",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -9309,7 +9599,8 @@
    "source_updated_on": "2022-10-25",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年10月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-46203-satellite",
@@ -9341,7 +9632,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "資料に年度の記載が無く、書かれた担当課も今と違う。今年度も同じ内容か確かめる。"
+   "site_note": "資料に年度の記載がなく、書かれた担当課の名前も今と違います。",
+   "needs_check": ""
   },
   {
    "key": "biz-46203-kojo",
@@ -9376,7 +9668,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "資料に年度の記載が無く、書かれた担当課も今と違う。今年度も同じ内容か確かめる。"
+   "site_note": "資料に年度の記載がなく、書かれた担当課の名前も今と違います。",
+   "needs_check": ""
   },
   {
    "key": "biz-46217-kojo",
@@ -9410,6 +9703,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。申請の時期も確かめる。"
   },
   {
@@ -9442,7 +9736,8 @@
    "source_updated_on": "2026-02-04",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "制度の適用期限と、認定を申請する時期を確かめる。"
+   "site_note": "制度の適用期限は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-02203-it",
@@ -9454,15 +9749,15 @@
    ],
    "form": "subsidy",
    "title": "八戸IT関連企業立地促進事業補助金",
-   "industries": "IT関連の誘致企業",
+   "industries": "コンタクトセンター・バックオフィス、情報処理・提供サービス業、インターネット付随サービス業、ソフトウェア業、デジタルコンテンツ業の誘致企業",
    "summary": "貸しオフィスの賃料の1/4を3年間、年600万円（ソフトウェア業などは200万円）まで補助。青森県の制度と合わせると最大3/4。圏域内に住む人の新規雇用1人30万円を3年間、総額6,000万円（同1,200万円）までの補助もある。",
    "min_investment_yen": null,
-   "min_new_jobs": null,
+   "min_new_jobs": 3,
    "sme_min_investment_yen": null,
    "sme_min_new_jobs": null,
    "investment_text": "",
-   "jobs_text": "",
-   "investment_optional": false,
+   "jobs_text": "賃料の補助は5人以上、雇用の補助は20人以上（ソフトウェア業などはどちらも3人以上）",
+   "investment_optional": true,
    "rate": "賃料の1/4、雇用1人30万円",
    "max_amount_yen": 6000000,
    "max_amount_period": "年",
@@ -9472,9 +9767,10 @@
    "contact": "八戸市 産業労政課 企業誘致推進グループ 0178-43-9048",
    "source_url": "https://www.city.hachinohe.aomori.jp/jigyoshamuke/yuchi_sogyo_zigyosyashien/kigyoyuchi/8052.html",
    "source_updated_on": "2026-04-23",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "雇用数などの要件と申請の時期がページに無い。"
+   "site_note": "人数の条件は、令和7年度の交付要領によります。",
+   "needs_check": ""
   },
   {
    "key": "biz-02203-ritchi",
@@ -9507,6 +9803,7 @@
    "source_updated_on": "2026-04-23",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "業種、投資額、雇用数の要件がページに無い。"
   },
   {
@@ -9519,7 +9816,7 @@
    "form": "subsidy",
    "title": "横手市IT・ソフトウエア関連企業立地優遇制度助成金",
    "industries": "ソフトウェア業、情報処理提供サービス業、インターネット付随サービス業、コールセンター、BPOオフィス、データセンター、設計開発関連業、デジタルコンテンツ業",
-   "summary": "市内に新しく立地するか事業を広げるIT関連の法人への助成。3人以上の新規の正規雇用が条件。",
+   "summary": "市内に新しく立地するか事業を広げるIT関連の法人へ、雇用1人30万円、賃借料の30%（年300万円まで、5年間）、事務所の取得費の30%（1,500万円まで）、通信費の50%（年200万円まで、5年間）などを助成。3人以上の新規の正規雇用が条件。",
    "min_investment_yen": null,
    "min_new_jobs": 3,
    "sme_min_investment_yen": null,
@@ -9527,18 +9824,19 @@
    "investment_text": "",
    "jobs_text": "新規の正規雇用3人以上",
    "investment_optional": false,
-   "rate": "",
-   "max_amount_yen": null,
+   "rate": "賃借料と取得費の30%、雇用1人30万円",
+   "max_amount_yen": 15000000,
    "max_amount_period": "",
-   "max_amount_note": "",
+   "max_amount_note": "事務所の取得費。賃借料は年300万円まで",
    "apply_timing": "要件を満たしてから半年以内に計画の認定申請",
    "valid_until": null,
    "contact": "横手市 企業誘致課 0182-32-2116",
    "source_url": "https://www.city.yokote.lg.jp/syoukougyo/1004371/1004682.html",
    "source_updated_on": "2026-04-22",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "助成率と上限額がページに無い（案内の PDF にある）。"
+   "site_note": "助成の額と率は、2020年4月の市の案内によります。",
+   "needs_check": ""
   },
   {
    "key": "biz-05203-shinko",
@@ -9573,7 +9871,8 @@
    "source_updated_on": "2025-03-31",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2025年3月。今年度も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-07204-honsha",
@@ -9599,13 +9898,14 @@
    "max_amount_period": "",
    "max_amount_note": "",
    "apply_timing": "着工の前に県の計画の認定を申請。奨励金は、計画の終了後の報告書が受理されてから90日以内",
-   "valid_until": null,
+   "valid_until": "2026-03-31",
    "contact": "いわき市 産業みらい課 0246-22-1142",
    "source_url": "https://www.city.iwaki.lg.jp/www/contents/1001000002878/index.html",
    "source_updated_on": "2026-04-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "案内の PDF では計画の認定の期限が2025年度末。延長されたか確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-07204-kojo",
@@ -9636,6 +9936,7 @@
    "source_updated_on": "2026-04-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "率、投資額、雇用数の条件が別の PDF にあり、読み取れていない。"
   },
   {
@@ -9667,7 +9968,8 @@
    "source_updated_on": "2022-04-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35201-chushin",
@@ -9699,6 +10001,7 @@
    "source_updated_on": "2025-07-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -9731,7 +10034,8 @@
    "source_updated_on": "2025-07-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35201-seibi",
@@ -9762,7 +10066,8 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35212-satellite",
@@ -9793,7 +10098,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。資料に年度の記載が無い。"
+   "site_note": "資料に年度の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-35212-it",
@@ -9825,7 +10131,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。資料に年度の記載が無い。"
+   "site_note": "資料に年度の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-44205-it",
@@ -9850,14 +10157,15 @@
    "max_amount_yen": 10000000,
    "max_amount_period": "",
    "max_amount_note": "新規雇用20人以上の場合。20人未満は500万円",
-   "apply_timing": "",
+   "apply_timing": "原則として操業の10日前までに指定申請",
    "valid_until": null,
    "contact": "佐伯市 0972-22-3111（代表）",
-   "source_url": "https://www.city.saiki.oita.jp/kiji0032485/index.html",
-   "source_updated_on": "2020-04-14",
-   "verified_on": "2026-12-27",
+   "source_url": "https://www.city.saiki.oita.jp/reiki/reiki_honbun/r159RG00001113.html",
+   "source_updated_on": "2026-06-08",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2020年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "市の要綱の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-44205-ritchi",
@@ -9885,14 +10193,15 @@
    "max_amount_yen": 50000000,
    "max_amount_period": "",
    "max_amount_note": "用地の助成",
-   "apply_timing": "",
+   "apply_timing": "着工の10日前までに指定申請",
    "valid_until": null,
    "contact": "佐伯市 0972-22-3111（代表）",
-   "source_url": "https://www.city.saiki.oita.jp/kiji0032485/index.html",
-   "source_updated_on": "2020-04-14",
-   "verified_on": "2026-12-27",
+   "source_url": "https://www.city.saiki.oita.jp/reiki/reiki_honbun/r159RG00000728.html",
+   "source_updated_on": "2024-03-15",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2020年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "市の条例の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-45202-it",
@@ -9917,14 +10226,15 @@
    "max_amount_yen": 100000000,
    "max_amount_period": "",
    "max_amount_note": "雇用の奨励金",
-   "apply_timing": "",
+   "apply_timing": "設置に着手する前日までに指定申請",
    "valid_until": null,
    "contact": "都城市 企業立地課 0986-23-2753",
    "source_url": "https://www.city.miyakonojo.miyazaki.jp/site/ritti/9586.html",
    "source_updated_on": "2026-05-07",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-45202-callcenter",
@@ -9949,14 +10259,15 @@
    "max_amount_yen": 100000000,
    "max_amount_period": "",
    "max_amount_note": "雇用の奨励金",
-   "apply_timing": "",
+   "apply_timing": "設置に着手する前日までに指定申請",
    "valid_until": null,
    "contact": "都城市 企業立地課 0986-23-2753",
    "source_url": "https://www.city.miyakonojo.miyazaki.jp/site/ritti/9585.html",
    "source_updated_on": "2026-05-07",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-45202-kojo",
@@ -9990,6 +10301,7 @@
    "source_updated_on": "2026-05-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -10022,6 +10334,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10054,6 +10367,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10085,7 +10399,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "令和6年度の案内。今年度も受け付けているか確かめる。"
+   "site_note": "",
+   "needs_check": "令和6年度の案内だけがあり、市の令和8年度の事業者支援ガイドブックに載っていない。"
   },
   {
    "key": "biz-09206-office",
@@ -10118,6 +10433,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10150,6 +10466,7 @@
    "source_updated_on": "2026-02-18",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10182,6 +10499,7 @@
    "source_updated_on": "2026-05-07",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10215,7 +10533,8 @@
    "source_updated_on": "2024-05-13",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年5月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-16206-ritchi",
@@ -10247,7 +10566,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率、上限額、投資額、雇用数の表を読み取れていない。資料に日付と担当課が無い。申請の時期も確かめる。"
+   "site_note": "率、上限額、投資額、雇用の人数は、市の資料の表をご覧ください。資料に日付と担当課の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-17206-it",
@@ -10279,7 +10599,8 @@
    "source_updated_on": "2026-11-09",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "率と条件が2022年の別のページにしかない。今の内容と申請の時期を確かめる。"
+   "site_note": "率と条件は、市の2022年の別のページによります。",
+   "needs_check": ""
   },
   {
    "key": "biz-18204-kojo",
@@ -10311,6 +10632,7 @@
    "source_updated_on": "2026-08-25",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "率、投資額、雇用数、申請の時期がページに無い。"
   },
   {
@@ -10344,6 +10666,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "出典は2008年の条例。今も同じ内容か、担当の電話番号とあわせて確かめる。"
   },
   {
@@ -10378,7 +10701,8 @@
    "source_updated_on": "2026-07-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "助成率、上限額、投資額、雇用数が別の PDF にあり、確認できていない。"
+   "site_note": "助成率、上限額、投資額、雇用の人数は、市のページにある別表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-19207-shien",
@@ -10410,6 +10734,7 @@
    "source_updated_on": "2026-07-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "投資額と雇用数の条件が別の PDF にあり、確認できていない。"
   },
   {
@@ -10442,6 +10767,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "建物の補助の割合が画像の表にあり、読み取れていない。"
   },
   {
@@ -10476,7 +10802,8 @@
    "source_updated_on": "2024-09-17",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年9月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-21383-ritchi",
@@ -10508,6 +10835,7 @@
    "source_updated_on": "2026-07-28",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -10541,7 +10869,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。製造業と情報サービス業のほかの投資額の条件も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。製造業と情報サービス業のほかの投資額の条件は、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-22221-ritchi",
@@ -10575,6 +10904,7 @@
    "source_updated_on": "2026-05-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10608,6 +10938,7 @@
    "source_updated_on": "2024-09-12",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年9月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -10643,6 +10974,7 @@
    "source_updated_on": "2026-06-26",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10674,6 +11006,7 @@
    "source_updated_on": "2026-08-14",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -10707,7 +11040,8 @@
    "source_updated_on": "2023-03-10",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-31202-it",
@@ -10738,7 +11072,8 @@
    "source_updated_on": "2023-03-10",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35204-satellite",
@@ -10770,7 +11105,8 @@
    "source_updated_on": "2022-08-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年8月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35204-ritchi",
@@ -10804,7 +11140,8 @@
    "source_updated_on": "2021-11-29",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2021年11月。今も同じ内容か確かめる。市との協定がすべての業種に必要かと、申請の時期も確かめる。"
+   "site_note": "市との協定がすべての業種に必要かは、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-36207-satellite",
@@ -10835,7 +11172,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-36208-creative",
@@ -10860,14 +11198,15 @@
    "max_amount_yen": 30000000,
    "max_amount_period": "",
    "max_amount_note": "雇用の奨励金の総額",
-   "apply_timing": "",
+   "apply_timing": "事務所を開く30日前までに指定申請",
    "valid_until": null,
    "contact": "三好市 商工政策課 0883-72-7645",
    "source_url": "https://miyoshi-satelliteoffice.jp/support/",
    "source_updated_on": null,
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-36208-callcenter",
@@ -10892,14 +11231,15 @@
    "max_amount_yen": 30000000,
    "max_amount_period": "",
    "max_amount_note": "雇用の奨励金の総額。整備費は1,000万円まで",
-   "apply_timing": "",
+   "apply_timing": "着工の30日前までに指定申請",
    "valid_until": null,
    "contact": "三好市 商工政策課 0883-72-7645",
    "source_url": "https://miyoshi-satelliteoffice.jp/support/",
    "source_updated_on": null,
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-36208-kojo",
@@ -10926,14 +11266,15 @@
    "max_amount_yen": 30000000,
    "max_amount_period": "",
    "max_amount_note": "雇用の奨励金の総額",
-   "apply_timing": "",
+   "apply_timing": "着工の30日前までに指定申請",
    "valid_until": null,
    "contact": "三好市 商工政策課 0883-72-7645",
    "source_url": "https://miyoshi-satelliteoffice.jp/support/",
    "source_updated_on": null,
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-42204-danchi",
@@ -10966,6 +11307,7 @@
    "source_updated_on": "2023-10-18",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年10月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -11000,7 +11342,8 @@
    "source_updated_on": "2023-10-18",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年10月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-42214-ritchi",
@@ -11034,7 +11377,8 @@
    "source_updated_on": "2024-04-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-43482-satellite",
@@ -11066,7 +11410,8 @@
    "source_updated_on": "2019-09-19",
    "verified_on": "2026-12-27",
    "closed_on": null,
-   "needs_check": "ページの更新日が2019年9月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-44214-satellite",
@@ -11097,6 +11442,7 @@
    "source_updated_on": "2026-09-01",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11131,6 +11477,7 @@
    "source_updated_on": "2026-11-16",
    "verified_on": "2026-12-27",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11164,6 +11511,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11197,7 +11545,8 @@
    "source_updated_on": "2025-07-03",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "申請の期限は、市のページにある「申請の流れ」をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-29205-ritchi",
@@ -11229,6 +11578,7 @@
    "source_updated_on": "2023-03-28",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -11261,6 +11611,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11295,6 +11646,7 @@
    "source_updated_on": "2026-01-15",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11326,7 +11678,8 @@
    "source_updated_on": "2026-05-15",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "補助率が画像の表にあり、読み取れていない。来年度の募集も確かめる。"
+   "site_note": "補助率は、市のページの画像の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-29209-ritchi",
@@ -11358,6 +11711,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "手引きに2026年3月31日までに着工とある。その後も続いているか確かめる。"
   },
   {
@@ -11392,6 +11746,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11425,7 +11780,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "ページに更新日が無く、2022年4月の改正の説明がある。今も同じ内容か確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。2022年4月の改正の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-29442-ritchi",
@@ -11458,7 +11814,8 @@
    "source_updated_on": "2021-04-01",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "ページの更新日が2021年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-47205-akibukken",
@@ -11489,6 +11846,7 @@
    "source_updated_on": "2026-06-04",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11522,7 +11880,8 @@
    "source_updated_on": "2026-12-17",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "対象の業種と取得額の条件がページに無い。"
+   "site_note": "対象の業種と取得額の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-47209-multimedia",
@@ -11553,7 +11912,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "ページに日付が無い。空きと募集の時期、入居の条件を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。空きと募集の時期、入居の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-47210-menjo",
@@ -11586,7 +11946,8 @@
    "source_updated_on": "2026-12-21",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "対象の業種と取得額の条件がページに無い。"
+   "site_note": "対象の業種と取得額の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-47211-menjo",
@@ -11620,6 +11981,7 @@
    "source_updated_on": "2026-12-04",
    "verified_on": "2026-12-28",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11653,8 +12015,9 @@
    "source_url": "https://www.city.okinawa.okinawa.jp/k032-001/sangyou/shigoto/koyoutaisaku/3604236043.html",
    "source_updated_on": "2026-06-01",
    "verified_on": "2026-12-28",
-   "closed_on": null,
-   "needs_check": "令和8年度の予算分は受付が終わっている。次の募集の時期を確かめる。"
+   "closed_on": "2026-12-29",
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-47213-koyo",
@@ -11687,7 +12050,8 @@
    "source_updated_on": "2025-03-13",
    "verified_on": "2026-12-28",
    "closed_on": null,
-   "needs_check": "ページの更新日が2025年3月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-29201-keihanna",
@@ -11719,6 +12083,7 @@
    "source_updated_on": "2023-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年4月。今も同じ内容か確かめる。対象の施設と申請の時期も確かめる。"
   },
   {
@@ -11751,6 +12116,7 @@
    "source_updated_on": "2026-06-22",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -11784,6 +12150,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの公開日が2021年4月。今も同じ内容か確かめる。"
   },
   {
@@ -11817,7 +12184,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "県の2026年の立地ガイドで確認した。市の資料で申請の時期を確かめる。"
+   "site_note": "市の資料ではなく、奈良県の2026年の立地ガイドの内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-29322-hosho",
@@ -11849,7 +12217,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "県の2026年の立地ガイドで確認した。町や村の資料で申請の時期を確かめる。対象の業種と施設も確かめる。"
+   "site_note": "村の資料ではなく、奈良県の2026年の立地ガイドの内容です。対象の業種と施設は載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-29342-kojo",
@@ -11880,6 +12249,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "県の2026年の立地ガイドで確認した。町や村の資料で申請の時期を確かめる。"
   },
   {
@@ -11913,7 +12283,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "県の2026年の立地ガイドで確認した。町や村の資料で申請の時期を確かめる。対象の業種と施設も確かめる。"
+   "site_note": "町の資料ではなく、奈良県の2026年の立地ガイドの内容です。対象の業種と施設は載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-29362-ritchi",
@@ -11946,7 +12317,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "県の2026年の立地ガイドで確認した。町や村の資料で申請の時期を確かめる。"
+   "site_note": "町の資料ではなく、奈良県の2026年の立地ガイドの内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-47201-menjo",
@@ -11979,7 +12351,8 @@
    "source_updated_on": "2026-01-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "対象の業種と取得額の条件がページに無い。"
+   "site_note": "対象の業種と取得額の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01204-kogyo",
@@ -12003,10 +12376,10 @@
    "investment_text": "2,500万円以上（コールセンターなどは不要）",
    "jobs_text": "本社機能は3人以上、一般は5人以上",
    "investment_optional": false,
-   "rate": "",
-   "max_amount_yen": null,
+   "rate": "土地の取得費の25%、改修費と環境に配慮した設備の50%、雇用1人30万円以内",
+   "max_amount_yen": 100000000,
    "max_amount_period": "",
-   "max_amount_note": "",
+   "max_amount_note": "土地の助成（工業専用地域などの3,000㎡以上）。改修費は2,000万円まで",
    "apply_timing": "多くは工事や設備投資に着手する前に申請",
    "valid_until": null,
    "contact": "旭川市 企業立地課 0166-25-9172",
@@ -12014,7 +12387,8 @@
    "source_updated_on": "2024-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。助成の額と率も確かめる。"
+   "site_note": "助成の額と率は、市の令和8年度の施策の概要によります。",
+   "needs_check": ""
   },
   {
    "key": "biz-01204-it",
@@ -12045,7 +12419,8 @@
    "source_updated_on": "2024-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。額、率、申請の時期も確かめる。"
+   "site_note": "助成の率と上限額は、公式サイトに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01205-sangyo",
@@ -12080,7 +12455,8 @@
    "source_updated_on": "2024-05-22",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年5月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-01213-ritchi",
@@ -12112,6 +12488,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "投資額、土地の面積、雇用の条件と上限を条例などで確かめる。"
   },
   {
@@ -12143,6 +12520,7 @@
    "source_updated_on": "2026-07-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12177,6 +12555,7 @@
    "source_updated_on": "2026-07-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12208,7 +12587,8 @@
    "source_updated_on": "2026-07-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請を受け付ける期間がページに無い。"
+   "site_note": "申請を受け付ける期間は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01228-ritchi",
@@ -12240,6 +12620,7 @@
    "source_updated_on": "2012-04-13",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2012年4月。今も同じ内容か確かめる。上限、投資と雇用の条件、申請の時期も確かめる。"
   },
   {
@@ -12274,7 +12655,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "対象の業種、投資と雇用の条件、申請の時期を条例などで確かめる。"
+   "site_note": "対象の業種、投資額と雇用の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01234-ritchi",
@@ -12308,7 +12690,8 @@
    "source_updated_on": "2023-03-20",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。申請の時期と対象の業種も確かめる。"
+   "site_note": "対象の業種は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01235-mirai",
@@ -12341,7 +12724,8 @@
    "source_updated_on": "2025-08-28",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-01303-ritchi",
@@ -12376,7 +12760,8 @@
    "source_updated_on": "2022-05-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年5月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03206-sokushin",
@@ -12409,7 +12794,8 @@
    "source_updated_on": "2026-06-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03206-setsubi",
@@ -12440,6 +12826,7 @@
    "source_updated_on": "2026-06-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -12473,7 +12860,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-03209-it",
@@ -12504,7 +12892,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。補助率と申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。補助率は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-03501-koyo",
@@ -12535,6 +12924,7 @@
    "source_updated_on": "2026-12-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12550,26 +12940,27 @@
    "form": "subsidy",
    "title": "名取市の企業立地促進制度",
    "industries": "製造業、修理業、ソフトウェア業、情報処理・提供サービス業、学術・開発研究機関、道路貨物運送業、倉庫業",
-   "summary": "工業系の用途地域に工場や事業所を新設・移設・増設する企業へ、固定資産税と都市計画税にあたる額を交付。市民の新規の常用雇用1人10万円や、用地の取得費の一部の助成もある。",
-   "min_investment_yen": null,
-   "min_new_jobs": null,
-   "sme_min_investment_yen": null,
-   "sme_min_new_jobs": null,
-   "investment_text": "",
-   "jobs_text": "",
+   "summary": "工業系の用途地域に工場や事業所を新設・移設・増設する企業へ、固定資産税などに応じた額を3年間（集積業種は5年間）交付。市民の新規の常用雇用1人10万円と、用地の取得費の5%（集積業種は8.5%、2億円まで）の助成もある。",
+   "min_investment_yen": 100000000,
+   "min_new_jobs": 5,
+   "sme_min_investment_yen": 50000000,
+   "sme_min_new_jobs": 3,
+   "investment_text": "1億円以上（中小企業の工場は5,000万円以上、流通は2億円以上）",
+   "jobs_text": "工場10人以上（中小企業は3人以上）、ソフトウェア業などの事業所5人以上",
    "investment_optional": false,
-   "rate": "固定資産税と都市計画税にあたる額",
-   "max_amount_yen": null,
+   "rate": "固定資産税などに応じた額を3年間、用地の取得費の5%",
+   "max_amount_yen": 200000000,
    "max_amount_period": "",
-   "max_amount_note": "",
-   "apply_timing": "",
+   "max_amount_note": "用地の助成",
+   "apply_timing": "操業開始の2か月前までに指定申請",
    "valid_until": null,
    "contact": "名取市 商工観光課 022-724-7148",
    "source_url": "https://www.city.natori.miyagi.jp/site/buisiness/13820.html",
    "source_updated_on": "2026-04-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "交付の年数、投資額の条件、用地の助成の率、申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-04216-ritchi",
@@ -12603,7 +12994,8 @@
    "source_updated_on": "2021-12-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2021年12月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-05215-ritchi",
@@ -12635,7 +13027,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-07202-ritchi",
@@ -12669,7 +13062,8 @@
    "source_updated_on": "2022-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-07208-kojo",
@@ -12703,7 +13097,8 @@
    "source_updated_on": "2026-01-06",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-07212-ritchi",
@@ -12736,6 +13131,7 @@
    "source_updated_on": "2020-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2020年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -12767,6 +13163,7 @@
    "source_updated_on": "2025-09-02",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12800,6 +13197,7 @@
    "source_updated_on": "2026-05-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12833,6 +13231,7 @@
    "source_updated_on": "2026-10-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12865,7 +13264,8 @@
    "source_updated_on": "2026-11-18",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-14203-ritchi",
@@ -12900,6 +13300,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -12931,7 +13332,8 @@
    "source_updated_on": "2026-11-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "補助率と上限額が画像の表にあり、読み取れていない。"
+   "site_note": "補助率と上限額は、市のページの画像の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-14206-yuchi",
@@ -12966,7 +13368,8 @@
    "source_updated_on": "2026-06-11",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-14206-office",
@@ -12997,7 +13400,8 @@
    "source_updated_on": "2026-05-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期、対象の業種と費用を確かめる。"
+   "site_note": "対象の業種と費用は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-16202-ritchi",
@@ -13029,7 +13433,8 @@
    "source_updated_on": "2026-04-14",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "額、率、上限と投資の条件が画像の表にあり、読み取れていない。"
+   "site_note": "額、率、上限額と投資額の条件は、市のページの画像の表をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-17210-kojo",
@@ -13063,7 +13468,8 @@
    "source_updated_on": "2026-02-13",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-17210-satellite",
@@ -13094,7 +13500,8 @@
    "source_updated_on": "2023-01-20",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年1月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-20432-seizo",
@@ -13126,6 +13533,7 @@
    "source_updated_on": "2019-08-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2019年8月。今も同じ内容か確かめる。"
   },
   {
@@ -13159,7 +13567,8 @@
    "source_updated_on": "2024-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-23362-kojo",
@@ -13191,6 +13600,7 @@
    "source_updated_on": "2024-05-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年5月。今も同じ内容か確かめる。"
   },
   {
@@ -13224,6 +13634,7 @@
    "source_updated_on": "2026-10-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13258,7 +13669,8 @@
    "source_updated_on": "2026-12-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "事業計画の認定を受ける期限と、対象の施設（本社や事務所）を確かめる。"
+   "site_note": "事業計画の認定を受ける期限は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-28208-ritchi",
@@ -13292,7 +13704,8 @@
    "source_updated_on": "2026-06-18",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-28212-kojo",
@@ -13324,6 +13737,7 @@
    "source_updated_on": "2025-11-14",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13357,7 +13771,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。対象の業種、上限、申請の時期を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。対象の業種と上限額は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-36206-ritchi",
@@ -13391,7 +13806,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "更新日が分からない（公開日は2022年9月）。対象の業種と申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。対象の業種は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-38356-ritchi",
@@ -13424,7 +13840,8 @@
    "source_updated_on": "2014-09-02",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2014年9月。今も同じ内容か確かめる。対象の業種、投資の条件、申請の時期も確かめる。"
+   "site_note": "対象の業種と投資額の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-44207-ritchi",
@@ -13457,7 +13874,8 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-12239-ritchi",
@@ -13490,7 +13908,8 @@
    "source_updated_on": "2026-10-30",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "額、率、上限と、投資や雇用の条件が画像にあり、読み取れていない。"
+   "site_note": "額、率、上限額と条件は、市のページの画像をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-23211-seicho",
@@ -13522,6 +13941,7 @@
    "source_updated_on": "2026-09-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -13554,6 +13974,7 @@
    "source_updated_on": "2026-04-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13586,6 +14007,7 @@
    "source_updated_on": "2025-10-23",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13618,6 +14040,7 @@
    "source_updated_on": "2021-08-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2021年8月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -13652,6 +14075,7 @@
    "source_updated_on": "2026-07-03",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13686,7 +14110,8 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-24207-kojo",
@@ -13720,7 +14145,8 @@
    "source_updated_on": "2024-03-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-25203-honsha",
@@ -13752,6 +14178,7 @@
    "source_updated_on": "2026-05-08",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13786,7 +14213,8 @@
    "source_updated_on": "2026-12-24",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-25213-ritchi",
@@ -13820,7 +14248,8 @@
    "source_updated_on": "2025-01-06",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2025年1月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-26202-ritchi",
@@ -13852,6 +14281,7 @@
    "source_updated_on": "2025-04-02",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -13883,7 +14313,8 @@
    "source_updated_on": "2023-01-04",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "要綱の改正が2023年1月。今年度の募集の有無と申請の期日を確かめる。"
+   "site_note": "市の要綱の内容です。今年度の募集の案内は、市のサイトに見つかりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-28202-ritchi",
@@ -13917,7 +14348,8 @@
    "source_updated_on": "2025-06-04",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "奨励金の率と交付の年数を確かめる。"
+   "site_note": "奨励金の率と交付の年数は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-28222-shorei",
@@ -13949,6 +14381,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -13973,14 +14406,15 @@
    "max_amount_yen": 4800000,
    "max_amount_period": "初年度",
    "max_amount_note": "空き家の改修は580万円",
-   "apply_timing": "",
+   "apply_timing": "事業に着手する前に申請",
    "valid_until": null,
    "contact": "養父市 商工観光課 079-664-0285",
    "source_url": "https://www.city.yabu.hyogo.jp/jigyosha/kigyo/3423.html",
    "source_updated_on": "2022-05-23",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年5月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "兵庫県の補助と合わせた額です。市の要綱（2026年4月適用）では、市の分は費用の1/4です。",
+   "needs_check": ""
   },
   {
    "key": "biz-32206-soft",
@@ -14012,7 +14446,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-32207-ritchi",
@@ -14044,7 +14479,8 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-40203-honsha",
@@ -14076,6 +14512,7 @@
    "source_updated_on": "2026-09-17",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14107,7 +14544,8 @@
    "source_updated_on": "2024-04-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-40230-ritchi",
@@ -14142,7 +14580,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-41203-office",
@@ -14174,6 +14613,7 @@
    "source_updated_on": "2025-05-15",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14206,6 +14646,7 @@
    "source_updated_on": "2025-05-15",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14241,7 +14682,8 @@
    "source_updated_on": "2020-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2020年4月。今も同じ内容か確かめる。申請の時期と担当の窓口も確かめる。"
+   "site_note": "担当の窓口は、条例に載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-44202-office",
@@ -14274,7 +14716,8 @@
    "source_updated_on": "2025-01-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2025年1月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-45203-ritchi",
@@ -14289,26 +14732,27 @@
    "form": "subsidy",
    "title": "延岡市企業立地促進条例の優遇",
    "industries": "工場、試験研究施設、観光施設、流通関連施設、情報サービス施設（コールセンター、デザイン、機械設計を含む）",
-   "summary": "施設を新設・増設する企業への優遇。県の優遇制度と併用できる。",
-   "min_investment_yen": null,
-   "min_new_jobs": null,
-   "sme_min_investment_yen": null,
+   "summary": "施設を新設・増設する企業へ、用地の取得費の50%（5,000万円まで）、市民の雇用1人60万円、固定資産税の3年間の免除などで支援。情報サービス施設は、市民の正社員2人以上の新規雇用で、賃料の50%を3年間補助。",
+   "min_investment_yen": 150000000,
+   "min_new_jobs": 2,
+   "sme_min_investment_yen": 50000000,
    "sme_min_new_jobs": null,
-   "investment_text": "",
-   "jobs_text": "",
-   "investment_optional": false,
-   "rate": "",
-   "max_amount_yen": null,
+   "investment_text": "工場などは1億5,000万円以上（中小企業は5,000万円以上）。情報サービス施設は記載なし",
+   "jobs_text": "工場などは15人以上（中小企業は5人以上）、情報サービス施設は2人以上",
+   "investment_optional": true,
+   "rate": "用地の取得費の50%、雇用1人60万円",
+   "max_amount_yen": 50000000,
    "max_amount_period": "",
-   "max_amount_note": "",
+   "max_amount_note": "用地の助成",
    "apply_timing": "操業の開始から1か月以内",
    "valid_until": null,
    "contact": "延岡市 工業振興課 0982-22-7035",
-   "source_url": "https://www.city.nobeoka.miyazaki.jp/site/kigyorichi/1985.html",
-   "source_updated_on": "2021-08-01",
+   "source_url": "https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/28883.pdf",
+   "source_updated_on": "2026-09-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2021年8月。今も同じ内容か確かめる。額、率、上限と条件も確かめる。"
+   "site_note": "市の令和8年度の支援ハンドブックの内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-46218-ritchi",
@@ -14342,7 +14786,8 @@
    "source_updated_on": "2026-04-14",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-01216-shorei",
@@ -14374,6 +14819,7 @@
    "source_updated_on": "2026-09-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14407,6 +14853,7 @@
    "source_updated_on": "2025-03-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "条例の改正が2025年3月。今も同じ内容か、事務所も対象かを確かめる。"
   },
   {
@@ -14438,6 +14885,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
   },
   {
@@ -14472,7 +14920,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01236-ritchi",
@@ -14507,6 +14956,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14539,6 +14989,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
   },
   {
@@ -14572,7 +15023,8 @@
    "source_updated_on": "2022-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年4月。今も同じ内容か確かめる。申請の時期と担当の窓口も確かめる。"
+   "site_note": "担当の窓口は、確認した資料に載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01402-ritchi",
@@ -14604,6 +15056,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
   },
   {
@@ -14637,6 +15090,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
   },
   {
@@ -14671,7 +15125,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01427-kazei",
@@ -14704,7 +15159,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01428-otameshi",
@@ -14735,7 +15191,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "補助率と、今も受け付けているかを確かめる。"
+   "site_note": "予算が残っているかは、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01463-yuchi",
@@ -14768,7 +15225,8 @@
    "source_updated_on": "2012-03-28",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2012年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-01469-ritchi",
@@ -14802,7 +15260,8 @@
    "source_updated_on": "2013-01-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2013年1月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-01543-ritchi",
@@ -14836,6 +15295,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14867,6 +15327,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14900,7 +15361,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01586-ritchi",
@@ -14934,7 +15396,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期と担当課の名前も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。担当課の名前は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01607-koyou",
@@ -14965,6 +15428,7 @@
    "source_updated_on": "2026-02-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -14997,7 +15461,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01631-ritchi",
@@ -15030,7 +15495,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期を確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-01637-yuchi",
@@ -15062,6 +15528,7 @@
    "source_updated_on": "2026-05-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -15094,6 +15561,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期と、事務所も対象かを確かめる。"
   },
   {
@@ -15125,6 +15593,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。"
   },
   {
@@ -15160,7 +15629,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。担当の窓口も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。担当の窓口は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-02446-yuchi",
@@ -15192,6 +15662,7 @@
    "source_updated_on": "2022-06-29",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2022年6月。今も同じ内容か確かめる。条件の表が読み取りにくく、申請の時期も無いので確かめる。"
   },
   {
@@ -15224,6 +15695,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "対象の業種と申請の時期、事務所も対象かを確かめる。"
   },
   {
@@ -15258,7 +15730,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03215-ritchi",
@@ -15284,14 +15757,15 @@
    "max_amount_yen": 300000000,
    "max_amount_period": "",
    "max_amount_note": "",
-   "apply_timing": "",
+   "apply_timing": "着工や取得の30日前までに認定申請（区分で異なる）",
    "valid_until": null,
    "contact": "奥州市 企業立地課 0197-34-2332",
    "source_url": "https://www.city.oshu.iwate.jp/kigyoshien/shien/2029.html",
    "source_updated_on": "2025-04-18",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-03506-ritchi",
@@ -15325,7 +15799,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。特定区域の支援は2023年3月31日までの新設が対象で、ほかも今年度の扱いを確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。特定の区域の支援は2023年3月31日までの新設が対象で、終わっています。",
+   "needs_check": ""
   },
   {
    "key": "biz-04212-ict",
@@ -15357,6 +15832,7 @@
    "source_updated_on": "2025-11-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -15389,6 +15865,7 @@
    "source_updated_on": "2026-06-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "事業者の指定を申請する時期を確かめる。"
   },
   {
@@ -15423,6 +15900,7 @@
    "source_updated_on": "2026-06-30",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -15457,7 +15935,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-04581-ritchi",
@@ -15490,7 +15969,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-05361-kojo",
@@ -15523,6 +16003,7 @@
    "source_updated_on": "2023-06-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年6月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -15555,6 +16036,7 @@
    "source_updated_on": "2026-02-17",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "対象の業種と、投資の条件を確かめる。"
   },
   {
@@ -15586,7 +16068,8 @@
    "source_updated_on": "2023-03-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-06428-ritchi",
@@ -15618,6 +16101,7 @@
    "source_updated_on": "2023-03-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -15649,6 +16133,7 @@
    "source_updated_on": "2024-03-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年3月。今も同じ内容か確かめる。"
   },
   {
@@ -15680,6 +16165,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -15712,6 +16198,7 @@
    "source_updated_on": "2023-05-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年5月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -15743,6 +16230,7 @@
    "source_updated_on": "2026-05-07",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -15774,6 +16262,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "一覧は2024年度の内容。今年度も続いているかと、申請の時期を確かめる。"
   },
   {
@@ -15806,6 +16295,7 @@
    "source_updated_on": "2025-04-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -15838,7 +16328,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か、申請の時期と一緒に確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-08222-kotei",
@@ -15871,7 +16362,8 @@
    "source_updated_on": "2024-01-23",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年1月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-08223-tokurei",
@@ -15905,7 +16397,8 @@
    "source_updated_on": "2024-03-29",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年3月。今も同じ内容か確かめる。対象の業種、申告の期日、担当の窓口も確かめる。"
+   "site_note": "市の条例の内容です。対象の業種、申告の期日、担当の窓口は載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-08228-kojo",
@@ -15936,6 +16429,7 @@
    "source_updated_on": "2025-09-08",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -15969,7 +16463,8 @@
    "source_updated_on": "2024-09-20",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年9月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-08233-ritchi",
@@ -16003,6 +16498,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16035,6 +16531,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16068,7 +16565,8 @@
    "source_updated_on": "2023-12-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年12月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-09215-ritchi",
@@ -16101,7 +16599,8 @@
    "source_updated_on": "2026-07-17",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "3,000万円の限度額が6年間の合計か、年度ごとかを確かめる（ページの表では見出しが「年度」、欄が「合計」）。"
+   "site_note": "3,000万円の限度額が年度ごとか6年間の合計かは、市のページの表では分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-09364-yuchi",
@@ -16134,6 +16633,7 @@
    "source_updated_on": "2025-11-27",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16167,7 +16667,8 @@
    "source_updated_on": "2024-03-06",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-09411-ritchi",
@@ -16200,7 +16701,8 @@
    "source_updated_on": "2025-11-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-10206-yuchi",
@@ -16234,7 +16736,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "サイトに更新日が無い。今も同じ内容か、申請の時期と一緒に確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-10523-yuchi",
@@ -16266,6 +16769,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。担当の窓口と、分譲の残りも確かめる。"
   },
   {
@@ -16297,6 +16801,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16329,6 +16834,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か、対象の業種と一緒に確かめる。"
   },
   {
@@ -16362,6 +16868,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16396,7 +16903,8 @@
    "source_updated_on": "2026-10-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-11218-ritchi",
@@ -16428,6 +16936,7 @@
    "source_updated_on": "2023-03-27",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -16463,7 +16972,8 @@
    "source_updated_on": "2024-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "条例は2024年4月。対象の業種と申請の時期を確かめる。"
+   "site_note": "2024年4月の条例の内容です。対象の業種は、確認した資料では分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-11241-shorei",
@@ -16496,7 +17006,8 @@
    "source_updated_on": "2024-09-03",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年9月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-12210-ritchi",
@@ -16528,6 +17039,7 @@
    "source_updated_on": "2024-09-05",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年9月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -16559,6 +17071,7 @@
    "source_updated_on": "2021-03-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2021年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -16592,6 +17105,7 @@
    "source_updated_on": "2026-07-22",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16625,7 +17139,8 @@
    "source_updated_on": "2023-06-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年6月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-12229-shinki",
@@ -16658,6 +17173,7 @@
    "source_updated_on": "2024-12-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年12月。今も同じ内容か確かめる。"
   },
   {
@@ -16691,6 +17207,7 @@
    "source_updated_on": "2023-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年4月の改正。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -16725,6 +17242,7 @@
    "source_updated_on": "2026-04-13",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -16758,6 +17276,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "指定の申請の期限を確かめる。"
   },
   {
@@ -16790,6 +17309,7 @@
    "source_updated_on": "2023-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -16822,6 +17342,7 @@
    "source_updated_on": "2024-11-07",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年11月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -16854,6 +17375,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16888,7 +17410,8 @@
    "source_updated_on": "2026-07-06",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "指定などの事前の申請の期限と、投資や面積の条件を確かめる。"
+   "site_note": "事前の申請の期限と、投資額や面積の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-14216-toushi",
@@ -16922,6 +17445,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -16953,6 +17477,7 @@
    "source_updated_on": "2025-12-08",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -16985,6 +17510,7 @@
    "source_updated_on": "2024-06-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年6月。今も同じ内容か確かめる。率、投資と雇用の条件、申請の時期も確かめる。"
   },
   {
@@ -17019,7 +17545,8 @@
    "source_updated_on": "2020-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2020年4月。今も同じ内容か確かめる。県の助成金の今の要件と、申請の時期も確かめる。"
+   "site_note": "県の助成金の要件に合わせた制度です。県の要件は県のサイトをご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-20209-yochi",
@@ -17050,6 +17577,7 @@
    "source_updated_on": "2019-08-23",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2019年8月。今も同じ内容か確かめる。申請の時期も確かめる（制度は2026年4月の市の案内にも載っている）。"
   },
   {
@@ -17082,7 +17610,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も受け付けているかを確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-20213-honsha",
@@ -17115,7 +17644,8 @@
    "source_updated_on": "2025-03-31",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2025年3月。今も同じ内容か確かめる。移転と拡充で助成がどう違うかも確かめる。"
+   "site_note": "移転と拡充で助成がどう違うかは、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-20590-setchi",
@@ -17147,7 +17677,8 @@
    "source_updated_on": "2021-12-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2021年12月。今も同じ内容か確かめる。投資や雇用の条件と、申請の時期も確かめる。"
+   "site_note": "投資額と雇用の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-21204-ritchi",
@@ -17181,6 +17712,7 @@
    "source_updated_on": "2026-09-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -17214,7 +17746,8 @@
    "source_updated_on": "2023-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年4月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-21214-setchi",
@@ -17248,7 +17781,8 @@
    "source_updated_on": "2024-09-19",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年9月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-21218-ritchi",
@@ -17280,6 +17814,7 @@
    "source_updated_on": "2024-08-29",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年8月。今も同じ内容か確かめる。"
   },
   {
@@ -17313,7 +17848,8 @@
    "source_updated_on": "2022-06-27",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年6月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-21521-kojo",
@@ -17344,6 +17880,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か、指定の申請の時期と一緒に確かめる。"
   },
   {
@@ -17376,6 +17913,7 @@
    "source_updated_on": "2021-03-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2021年3月。今も同じ内容か確かめる。"
   },
   {
@@ -17408,6 +17946,7 @@
    "source_updated_on": "2021-06-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日は2021年だが、2025年の条例の改正の内容が載っている。今の内容かを確かめる。"
   },
   {
@@ -17439,6 +17978,7 @@
    "source_updated_on": "2024-10-22",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "上限額、投資と雇用の条件、申請の時期がページに無い。"
   },
   {
@@ -17472,6 +18012,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容かを確かめる。"
   },
   {
@@ -17504,7 +18045,8 @@
    "source_updated_on": "2026-02-05",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "対象の業種と、申請の時期を確かめる。"
+   "site_note": "対象の業種は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-22206-ritchi",
@@ -17537,6 +18079,7 @@
    "source_updated_on": "2026-02-05",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -17570,6 +18113,7 @@
    "source_updated_on": "2018-08-27",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2018年8月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -17603,6 +18147,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か、申請の時期と一緒に確かめる。"
   },
   {
@@ -17636,6 +18181,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "2017年12月の改正の内容で、更新日が無い。今も同じ内容か、申請の時期と一緒に確かめる。"
   },
   {
@@ -17669,7 +18215,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期と、投資や雇用の条件を確かめる。"
+   "site_note": "投資額と雇用の条件は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-23210-ritchi",
@@ -17701,6 +18248,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -17733,6 +18281,7 @@
    "source_updated_on": "2022-08-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2022年8月。今も同じ内容か確かめる。投資と雇用の条件、申請の時期も確かめる。"
   },
   {
@@ -17765,6 +18314,7 @@
    "source_updated_on": "2025-07-04",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -17796,6 +18346,7 @@
    "source_updated_on": "2017-01-31",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2017年1月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -17827,6 +18378,7 @@
    "source_updated_on": "2020-05-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2020年5月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -17858,7 +18410,8 @@
    "source_updated_on": "2022-01-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年1月。今も同じ内容か確かめる。先着5社の枠が残っているかも確かめる。"
+   "site_note": "先着5社の枠が残っているかは、確認したページでは分かりません。",
+   "needs_check": ""
   },
   {
    "key": "biz-27205-ritchi",
@@ -17891,7 +18444,8 @@
    "source_updated_on": "2026-12-04",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-28202-office",
@@ -17922,7 +18476,8 @@
    "source_updated_on": "2023-07-20",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年7月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-28446-yuchi",
@@ -17954,6 +18509,7 @@
    "source_updated_on": "2019-06-17",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "条例は2019年6月の改正。今も同じ内容か、指定の地区と窓口を確かめる。"
   },
   {
@@ -17986,6 +18542,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か、申請の時期と一緒に確かめる。"
   },
   {
@@ -18019,6 +18576,7 @@
    "source_updated_on": "2026-05-29",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -18052,6 +18610,7 @@
    "source_updated_on": "2025-12-08",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -18086,7 +18645,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無く、2023年1月までの期間限定の税率が載ったまま。今も続いているかを確かめる。"
+   "site_note": "",
+   "needs_check": "2023年1月までの期間限定の税率が載ったまま。続いていることを示す資料がサイトに見つからない。"
   },
   {
    "key": "biz-26465-ritchi",
@@ -18119,6 +18679,7 @@
    "source_updated_on": "2018-08-16",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2018年8月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -18152,6 +18713,7 @@
    "source_updated_on": "2026-04-17",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "投資や雇用の条件と、申請の時期を確かめる。"
   },
   {
@@ -18183,6 +18745,7 @@
    "source_updated_on": "2025-08-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -18214,6 +18777,7 @@
    "source_updated_on": "2020-03-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2020年3月。今も同じ内容か確かめる。"
   },
   {
@@ -18245,6 +18809,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに日付が無く、令和3年度の記載が残る。今も続いているかを確かめる。"
   },
   {
@@ -18276,6 +18841,7 @@
    "source_updated_on": "2026-03-24",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "対象の業種と、申請の時期を確かめる。"
   },
   {
@@ -18308,6 +18874,7 @@
    "source_updated_on": "2024-10-04",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年10月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -18339,6 +18906,7 @@
    "source_updated_on": "2025-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -18372,6 +18940,7 @@
    "source_updated_on": "2026-08-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "団地と民有地それぞれの投資、雇用、面積の条件と、申請の時期を確かめる。"
   },
   {
@@ -18405,6 +18974,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。"
   },
   {
@@ -18436,6 +19006,7 @@
    "source_updated_on": "2020-12-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2020年12月。今も同じ内容か確かめる。"
   },
   {
@@ -18469,7 +19040,8 @@
    "source_updated_on": "2013-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2013年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35206-kojo",
@@ -18501,6 +19073,7 @@
    "source_updated_on": "2023-05-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年5月。今も同じ内容か確かめる。"
   },
   {
@@ -18532,6 +19105,7 @@
    "source_updated_on": "2026-04-09",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -18567,7 +19141,8 @@
    "source_updated_on": "2026-01-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-35216-kojo",
@@ -18600,6 +19175,7 @@
    "source_updated_on": "2023-08-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年8月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -18633,6 +19209,7 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -18665,7 +19242,8 @@
    "source_updated_on": "2025-06-10",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期と、賃借料、改修費の補助率を確かめる。"
+   "site_note": "賃借料と改修費の補助率は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-36401-ritchi",
@@ -18698,6 +19276,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの公開が2022年1月で、更新日が無い。今も同じ内容か、対象の業種と申請の時期を確かめる。"
   },
   {
@@ -18731,6 +19310,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "条例の最後の改正が2018年3月。今も団地の区画があるか、投資や雇用の条件、申請の時期、窓口を確かめる。"
   },
   {
@@ -18765,7 +19345,8 @@
    "source_updated_on": "2026-12-14",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-37404-ritchi",
@@ -18800,7 +19381,8 @@
    "source_updated_on": "2024-03-14",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-38442-yuchi",
@@ -18835,7 +19417,8 @@
    "source_updated_on": "2022-03-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2022年3月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-38442-otameshi",
@@ -18866,7 +19449,8 @@
    "source_updated_on": "2021-07-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2021年7月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-32501-it",
@@ -18897,7 +19481,8 @@
    "source_updated_on": "2024-07-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年7月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-40212-shorei",
@@ -18929,6 +19514,7 @@
    "source_updated_on": "2023-10-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2023年10月。今も同じ内容か確かめる。対象の業種も確かめる。"
   },
   {
@@ -18964,7 +19550,8 @@
    "source_updated_on": "2023-07-11",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2023年7月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-40223-honsha",
@@ -18998,7 +19585,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。対象の地域と業種も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。対象の地域と業種は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-40226-ritchi",
@@ -19031,6 +19619,7 @@
    "source_updated_on": "2022-03-14",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "要綱の最後の改正が2022年3月。今も続いているかと、窓口を確かめる。"
   },
   {
@@ -19065,6 +19654,7 @@
    "source_updated_on": "2020-06-23",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2020年6月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -19099,6 +19689,7 @@
    "source_updated_on": "2015-06-24",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2015年6月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -19131,7 +19722,8 @@
    "source_updated_on": "2026-04-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "申請の時期を確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-41207-kiban",
@@ -19163,7 +19755,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "補助の内容の資料に日付が無い。今も同じ内容か、申請の時期も確かめる。"
+   "site_note": "補助の内容の資料に日付がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-41341-ritchi",
@@ -19195,6 +19788,7 @@
    "source_updated_on": "2026-06-15",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "業種と投資額の基準が規則にあり、確かめていない。窓口も確かめる。"
   },
   {
@@ -19226,6 +19820,7 @@
    "source_updated_on": "2020-11-20",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2020年11月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -19258,7 +19853,8 @@
    "source_updated_on": "2024-04-02",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-41401-seizo",
@@ -19290,6 +19886,7 @@
    "source_updated_on": "2024-04-02",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2024年4月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -19324,6 +19921,7 @@
    "source_updated_on": "2026-12-01",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -19359,7 +19957,8 @@
    "source_updated_on": "2019-06-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2019年6月。今も同じ内容か確かめる。"
+   "site_note": "",
+   "needs_check": ""
   },
   {
    "key": "biz-43211-ritchi",
@@ -19392,6 +19991,7 @@
    "source_updated_on": "2026-09-24",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -19423,6 +20023,7 @@
    "source_updated_on": "2026-09-24",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   },
   {
@@ -19454,7 +20055,8 @@
    "source_updated_on": "2025-09-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "補助の額と率、申請の時期を確かめる。"
+   "site_note": "補助の率と上限額は、町のページにある交付要綱（Word）をご覧ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-44210-ritchi",
@@ -19488,6 +20090,7 @@
    "source_updated_on": "2021-01-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページの更新日が2021年1月。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -19516,14 +20119,15 @@
    "max_amount_yen": 100000000,
    "max_amount_period": "",
    "max_amount_note": "用地の助成。賃借料は年1,000万円",
-   "apply_timing": "",
+   "apply_timing": "設置に着手する前日までに指定申請",
    "valid_until": null,
    "contact": "日向市役所 0982-52-2111（代表）",
-   "source_url": "https://www.hyugacity.jp/sp/display.php?cont=140323114855",
-   "source_updated_on": "2020-10-21",
+   "source_url": "https://www.hyugacity.jp/reiki_new/reiki_honbun/q607RG00000397.html",
+   "source_updated_on": "2020-06-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2020年10月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "市の条例の内容です。",
+   "needs_check": ""
   },
   {
    "key": "biz-45209-ritchi",
@@ -19557,7 +20161,8 @@
    "source_updated_on": "2026-06-05",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "指定の申請の期限を確かめる。"
+   "site_note": "指定申請の期限は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-45401-ritchi",
@@ -19588,11 +20193,12 @@
    "apply_timing": "",
    "valid_until": null,
    "contact": "高鍋町 地域政策課 0983-26-2015",
-   "source_url": "https://www.town.takanabe.lg.jp/soshiki/chiikiseisaku/6/1/359.html",
-   "source_updated_on": "2018-11-30",
+   "source_url": "https://www.town.takanabe.lg.jp/section/reiki_int/reiki_honbun/q627RG00000690.html",
+   "source_updated_on": "2017-09-25",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページの更新日が2018年11月。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "町の条例の内容です。申請の期限は条例に載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-46206-ritchi",
@@ -19626,7 +20232,8 @@
    "source_updated_on": "2025-08-21",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "特例の対象と率、担当の窓口を確かめる。"
+   "site_note": "市の要綱の内容です。特例の対象と率、担当の窓口は、要綱でご確認ください。",
+   "needs_check": ""
   },
   {
    "key": "biz-46215-office",
@@ -19658,6 +20265,7 @@
    "source_updated_on": "2026-05-26",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -19690,6 +20298,7 @@
    "source_updated_on": "2026-04-24",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "対象の業種、投資や雇用の条件、申請の時期を確かめる。"
   },
   {
@@ -19721,7 +20330,8 @@
    "source_updated_on": "2026-10-29",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "空きと申し込みの方法を確かめる。"
+   "site_note": "申し込みの方法は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-40224-satellite",
@@ -19752,6 +20362,7 @@
    "source_updated_on": "2026-12-28",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -19786,7 +20397,8 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期も確かめる。"
+   "site_note": "公式ページに更新日の記載がありません。",
+   "needs_check": ""
   },
   {
    "key": "biz-46224-ritchi",
@@ -19819,6 +20431,7 @@
    "source_updated_on": null,
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "ページに更新日が無い。今も同じ内容か確かめる。申請の時期も確かめる。"
   },
   {
@@ -19850,7 +20463,8 @@
    "source_updated_on": "2026-06-22",
    "verified_on": "2026-12-29",
    "closed_on": null,
-   "needs_check": "空き、対象の企業、申し込みの方法を確かめる。"
+   "site_note": "空き、対象の企業、申し込みの方法は、確認したページに載っていません。",
+   "needs_check": ""
   },
   {
    "key": "biz-46216-ritchi",
@@ -19883,6 +20497,7 @@
    "source_updated_on": "2025-09-28",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": ""
   },
   {
@@ -19914,6 +20529,7 @@
    "source_updated_on": "2025-09-28",
    "verified_on": "2026-12-29",
    "closed_on": null,
+   "site_note": "",
    "needs_check": "申請の時期を確かめる。"
   }
  ]

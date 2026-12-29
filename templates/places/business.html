@@ -2,14 +2,14 @@
 {% load static %}
 {% block title %}会社の本社移転・地方オフィスに使える補助金を比べる｜AURA移住・多拠点まとめ情報{% endblock %}
 {% block og_title %}会社の移転に使える支援を、条件で比べる｜AURA移住・多拠点まとめ情報{% endblock %}
-{% block description %}本社の移転や地方のオフィス開設に使える国・道府県・市の補助金と税の優遇を、必要な雇用数、投資額、上限額で比べられます。公式の資料で確認した制度だけを、出典と確認日つきで掲載しています。{% endblock %}
+{% block description %}本社の移転や地方のオフィス開設に使える国・都道府県・市区町村の補助金と税の優遇を、必要な雇用数、投資額、上限額で比べられます。公式サイトで確認した制度を、出典と確認日つきで掲載しています。{% endblock %}
 {% block og_description %}本社の移転や地方のオフィス開設に使える補助金と税の優遇を、必要な雇用数、投資額、上限額で比べられます。{% endblock %}
 {% block head %}{{ breadcrumbs }}{% endblock %}
 {% block content %}
 <section class="page-head page-head-eve scene scene-eve">
   <div class="container">
     <h1>会社の移転に使える<br class="br-sp">支援を、<br>条件で比べる。</h1>
-    <p class="lead">本社の移転や地方のオフィス開設に使える、国、道府県、市の補助金と税の優遇です。公式の資料で金額と条件を確認した{{ confirmed_count }}件だけを載せています。</p>
+    <p class="lead">本社の移転や地方のオフィス開設に使える、国、都道府県、市区町村の補助金と税の優遇です。公式サイトで確認した{{ total_count }}件を載せています。</p>
   </div>
 </section>
 <div class="container">
@@ -36,7 +36,10 @@
   <p class="result-count"><strong>{{ programs|length }}</strong>件の制度{% if ended %}<span class="closed-count">ほかに受付終了 {{ ended|length }}件</span>{% endif %}</p>
   <p class="biz-note">{{ sort_note }}{% if pref_note %}<br>{{ pref_note }}{% endif %}</p>
   <div class="biz-list">
-    <div class="pgrid pgrid-2">{% for p in programs %}{% include "places/_business_card.html" %}{% empty %}<p class="empty">条件に合う制度は見つかりませんでした。人数か投資額の条件を外してお試しください。</p>{% endfor %}</div>
+    <div class="pgrid pgrid-2">{% for p in programs|slice:first_slice %}{% include "places/_business_card.html" %}{% empty %}<p class="empty">条件に合う制度は見つかりませんでした。人数か投資額の条件を外してお試しください。</p>{% endfor %}</div>
+    {% if programs|length > first_cards %}<details class="biz-more"><summary>続きの制度を見る</summary>
+      <p class="biz-note">進出先や人数で絞ると、合う制度を見つけやすくなります。</p>
+      <div class="pgrid pgrid-2">{% for p in programs|slice:rest_slice %}{% include "places/_business_card.html" %}{% endfor %}</div></details>{% endif %}
     {% if short %}<details class="biz-more"><summary>人数か投資額が条件に届かない制度 {{ short|length }}件</summary>
       <p class="biz-note">制度の基本の条件より、人数か投資額が少ないものです。区分や地域によって条件が緩くなることがあるため、隠さずに載せています。</p>
       <div class="pgrid pgrid-2">{% for p in short %}{% include "places/_business_card.html" %}{% endfor %}</div></details>{% endif %}
@@ -51,8 +54,8 @@
 </div>
 <section class="section section-alt section-last">
   <div class="container biz-about">
-    <div><h2>載せている制度</h2><p>公式の案内や要綱で金額と条件を確認した{{ confirmed_count }}件です。1件ずつ、出典と確認日を付けています。業種の限定だけ確認できていない制度には、「未確認」と書いています。</p></div>
-    <div><h2>確認中の制度</h2><p>ほかに{{ pending_count }}件を確認中です。申請の時期や金額などを確かめるまで、この一覧には混ぜません。</p></div>
+    <div><h2>載せている制度</h2><p>国や自治体の公式サイトの案内、要綱、条例で確認した{{ total_count }}件です。1件ずつ、出典と確認日を付けています。</p></div>
+    <div><h2>サイトに載っていないこと</h2><p>出典で読み取れない項目は推測で埋めず、「出典に記載なし」「未確認」と書いています。更新日の古いページや、表の一部を読み取れない資料など{{ noted_count }}件には、カードに「出典について」を添えました。申し込みの前に、公式サイトで最新の内容をご確認ください。</p></div>
     <div><h2>社員の引っ越しに使える支援</h2><p>個人が使える移住支援金や住まい、子育ての支援も、合わせてご覧ください。</p><p><a href="{% if pref %}{{ pref.get_absolute_url }}{% else %}{% url 'places:program_search' %}{% endif %}">{% if pref %}{{ pref.name }}の{% endif %}個人向けの支援制度を探す</a></p></div>
   </div>
 </section>

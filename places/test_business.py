@@ -31,14 +31,26 @@ class BusinessPageTests(TestCase):
     def keys(self, group="programs", **query):
         return [p["key"] for p in self.client.get(self.url, query).context[group]]
 
-    def test_only_confirmed_programs_are_shown(self):
-        confirmed, pending = business._load()
-        self.assertTrue(confirmed and pending)
-        self.assertFalse([p["key"] for p in confirmed if p["needs_check"]])
+    def test_programs_that_may_have_ended_are_hidden(self):
+        rows = business._load()
+        self.assertFalse([p["key"] for p in rows if p["needs_check"]])
         res = self.client.get(self.url)
         shown = [p["key"] for g in ("programs", "short", "ended") for p in res.context[g]]
-        self.assertCountEqual(shown, [p["key"] for p in confirmed])
-        self.assertContains(res, f"ほかに{sum(pending.values())}件を確認中です")
+        self.assertCountEqual(shown, [p["key"] for p in rows])
+        self.assertNotIn("biz-40100-building", shown)
+        self.assertContains(res, f"公式サイトで確認した{len(rows)}件")
+
+    def test_what_the_source_does_not_say_is_told(self):
+        programs = {p["key"]: p for p in business._programs()}
+        self.assertEqual(programs["biz-01469-ritchi"]["note"], "公式ページの更新日は2013年1月です。")
+        # 例規集は今の条文なので、最後の改正が古くても知らせない
+        self.assertNotIn("更新日", programs["biz-45206-ritchi"]["note"])
+        self.assertIn("載っていません", programs["biz-08-hq"]["note"])
+        self.assertEqual(programs["biz-07-hq"]["note"], "")
+        self.assertEqual(programs["biz-14203-office"]["missing"], "公式の資料をご覧ください")
+        self.assertContains(self.client.get(self.url), "<dt>申請の時期</dt><dd>出典に記載なし</dd>")
+        self.assertContains(
+            self.client.get(reverse("places:business_compare"), {"k": "biz-08-hq"}), programs["biz-08-hq"]["note"])
 
     def test_amounts_and_sort(self):
         res = self.client.get(self.url)
@@ -56,14 +68,12 @@ class BusinessPageTests(TestCase):
         self.assertIn("biz-19-hq", self.keys(inv="0"))
         self.assertTrue(all(p["form"] == "tax" for p in self.client.get(self.url, {"form": "tax"}).context["programs"]))
 
-    def test_prefecture_includes_national_and_tells_what_is_pending(self):
+    def test_prefecture_includes_national(self):
         res = self.client.get(self.url, {"pref": "01"})
         self.assertEqual({p["pref"] for p in res.context["programs"]}, {"", "01"})
         self.assertContains(res, 'href="/pref/hokkaido/"')
-        confirmed, pending = business._load()
-        code = min(set(pending) - {p["area"][:2] for p in confirmed if p["area"]} - {""})
-        self.assertContains(
-            self.client.get(self.url, {"pref": code}), f"{business.PREF_NAMES[code]}の制度はまだ載せていません")
+        with mock.patch("places.business._load", return_value=[p for p in business._load() if not p["area"]]):
+            self.assertContains(self.client.get(self.url, {"pref": "01"}), "北海道の本社移転・オフィスの制度は、まだ見つかっていません")
 
     def test_unknown_values_are_ignored(self):
         everything = self.keys()

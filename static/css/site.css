@@ -243,6 +243,8 @@ body:has(.page-head-eve) .site-header .badge{background:#fff;color:var(--green)}
 .biz-terms div{display:grid;grid-template-columns:6em minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--line)}
 .biz-terms dt{font-size:14px;color:var(--sub)}
 .biz-card .pcard-summary{padding-top:12px;margin:0;border-top:1px solid var(--line)}
+.biz-source-note{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:#FBF3E0;font-size:14px;line-height:1.7}
+.biz-source-note strong{display:block;font-weight:600;color:#66410B}
 .pcard-foot .biz-pick{margin-left:auto;font-size:15px;font-weight:500;color:var(--green)}
 .biz-more{margin-top:28px}
 .biz-more summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:24px;background:var(--pale);font-weight:500;color:var(--green);cursor:pointer}
