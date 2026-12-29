@@ -22155,9 +22155,9 @@
       "key": "fukushima-jutaku-07521-01",
       "scope": "municipality",
       "municipality": "07521",
-      "category": "housing",
+      "category": "other",
       "title": "三春町賃貸住宅建設促進事業奨励金",
-      "summary": "自己所有の土地を有し、賃貸住宅を建設する方に奨励金を交付する。【補助額】○間取に応じた奨励金・1戸当たり居間が1部屋の間取りの場合：20万円/戸×戸数・1戸当たり居間が2部屋の間取りの場合：20万円/戸×戸数・1戸当たり居間が3部屋以上の間取り場合：30万円/戸×戸数○固定資産税相当額の奨励金・上記の補助を受けた賃貸住宅に対する固定資産税相当額を最初の課税年度から10年間、奨励金として交付（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三春町のページでご確認ください）",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。自己所有の土地を有し、賃貸住宅を建設する方に奨励金を交付する。【補助額】○間取に応じた奨励金・1戸当たり居間が1部屋の間取りの場合：20万円/戸×戸数・1戸当たり居間が2部屋の間取りの場合：20万円/戸×戸数・1戸当たり居間が3部屋以上の間取り場合：30万円/戸×戸数○固定資産税相当額の奨励金・上記の補助を受けた賃貸住宅に対する固定資産税相当額を最初の課税年度から10年間、奨励金として交付（福島県「令和8年度 市町村による住宅建設等への支援制度」の記載。金額や受付期間は出典の三春町のページでご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "single",
@@ -27238,7 +27238,8 @@
         "startup"
       ],
       "source_url": "https://www.city.omitama.lg.jp/0680/info-0000010736-0.html",
-      "verified_on": "2026-12-29"
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "ibaraki-ijuu-shienkin-08310",
@@ -30813,14 +30814,14 @@
       "municipality": "01235",
       "category": "housing",
       "title": "石狩市結婚新生活支援事業（北海道石狩市）",
-      "summary": "石狩市では、婚姻に伴う新規の住宅賃貸費用や住宅取得費用、引越し費用及び住宅リフォーム費用を最大60万円助成しております。対象となる世帯は、次の要件をすべて満たす世帯です。 ①2025年1月1日から2026年3月2日までに婚姻届を提出し、石狩市に住民票がある世帯であること。 ②夫婦ともに婚姻日において、39歳以下であること。 ③夫婦の2024年分の所得合計額が500万円未満であること 予算額に達した時点で受付を終了します。 その場合、本市ホームページ上でお知らせします。（ニッポン移住・交流ナビ（JOIN）の支援制度検索への掲載の記載。最新の要件と受付状況は北海道石狩市にご確認ください）",
+      "summary": "令和8年1月1日から令和9年2月26日までに結婚届を出した夫婦に、住まいや引っ越しの費用を補助する。2人とも29歳以下か、30歳以上で住宅を買うときは60万円、ほかは30万円まで。受付は令和9年2月26日までだが、2026年12月の時点で予算の残りはわずか。申請前に、企画課企画担当（0133-72-3161）で最新の情報をご確認ください。",
       "max_amount_yen": 600000,
       "targets": [
         "young",
         "household"
       ],
       "source_url": "https://www.city.ishikari.hokkaido.jp/iju/josei/1002335.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-01235-02",
@@ -31778,15 +31779,15 @@
       "key": "muni-01430-01",
       "scope": "municipality",
       "municipality": "01430",
-      "category": "housing",
+      "category": "other",
       "title": "民間賃貸住宅建設及びリフォーム補助について（募集）（北海道月形町）",
-      "summary": "月形町では、平成18年度に快適な賃貸住宅を確保し町内への定住と移住促進を図ることを目的として、アパートやマンション、グループホーム（セーフティネット登録住宅含む）など民間賃貸住宅を建設される方（法人を含む）や所有する民間賃貸住宅のリフォームに対しての助成制度を創設しております。 金額は「1棟あたり6000万円を限度に補助します。」「1棟あたり3000万円を限度に補助します。」とある。（北海道月形町の公式ページ（抜粋）の記載。最新の要件と受付状況は北海道月形町にご確認ください）",
-      "max_amount_yen": null,
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。建設は、町内の業者なら1棟6,000万円、町外の業者なら3,000万円まで。リフォームは費用の2分の1で、外装は1棟100万円、室内は1戸50万円まで。申請前に、月形町役場（0126-53-2321）で最新の情報をご確認ください。",
+      "max_amount_yen": 60000000,
       "targets": [
         "household"
       ],
       "source_url": "https://www.town.tsukigata.hokkaido.jp/page/1651.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-01430-05",
@@ -32720,9 +32721,9 @@
       "key": "muni-01485-01",
       "scope": "municipality",
       "municipality": "01485",
-      "category": "housing",
+      "category": "other",
       "title": "民間賃貸住宅建設費補助事業（北海道初山別村）",
-      "summary": "村内に民間の賃貸住宅を建てる費用への補助。金額と条件は公式ページの資料に載っている。申請前に、経済課（0164-67-2211）で最新の情報をご確認ください。",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。村内に民間の賃貸住宅を建てる費用への補助。金額と条件は公式ページの資料に載っている。申請前に、経済課（0164-67-2211）で最新の情報をご確認ください。",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -33095,9 +33096,9 @@
       "key": "muni-01550-04",
       "scope": "municipality",
       "municipality": "01550",
-      "category": "housing",
+      "category": "other",
       "title": "置戸町民間賃貸住宅建設促進支援奨励金（北海道置戸町）",
-      "summary": "町内に民間の賃貸住宅を建てる人への奨励金。金額と条件は公式ページからたどれる制度の案内に載っている。申請前に、置戸町役場（0157-52-3311）で最新の情報をご確認ください。",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。町内に民間の賃貸住宅を建てる人への奨励金。金額と条件は公式ページからたどれる制度の案内に載っている。申請前に、置戸町役場（0157-52-3311）で最新の情報をご確認ください。",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -40365,13 +40366,14 @@
       "municipality": "12221",
       "category": "housing",
       "title": "八千代市空家リフォーム費補助事業（千葉県八千代市）",
-      "summary": "空家の利活用を図るとともに、本市への移住および定住ならびに地域の活性化を促進するため、空家バンクを活用し購入した空家のリフォームにかかる費用の一部を補助します。 金額は「空家の所在地が以下の地区にある場合は、上限額を50万円とします。」とある。（千葉県八千代市の公式ページ（抜粋）の記載。最新の要件と受付状況は千葉県八千代市にご確認ください）",
-      "max_amount_yen": null,
+      "summary": "空家バンクの空家を買って住む人に、リフォーム費用の3分の1を30万円（一部の地区は50万円）まで補助する。子育て世帯や移住する世帯などには加算がある。令和8年度の受付は12月18日で終わった。申請前に、建築指導課（047-421-6773）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
       "targets": [
         "household"
       ],
       "source_url": "https://www.city.yachiyo.lg.jp/soshiki/44/3992.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-12222-00",
@@ -55554,14 +55556,15 @@
       "municipality": "38206",
       "category": "housing",
       "title": "移住者住宅改修支援事業費補助金（西条市）",
-      "summary": "令和3年4月以降に県外から移住した働き手世帯か子育て世帯が、空き家バンク等で買った一戸建てを改修する費用の3分の2を補助する。上限は働き手世帯100万円、子育て世帯400万円。家財道具の搬出等は3分の2で上限20万円。令和8年度の受付は12月1日までで、事前に移住推進課へ相談が必要。（西条市の公式ページの記載。最新の要件と受付状況は西条市にご確認ください）",
+      "summary": "県外から移住した世帯が、空き家バンクなどで買った一戸建てを改修する費用の3分の2を補助する。上限は働き手世帯100万円、子育て世帯400万円。家財道具の搬出などは20万円まで。令和8年度の受付は12月1日で終わった。申請前に、移住推進課（0897-52-1476）で最新の情報をご確認ください。",
       "max_amount_yen": 4000000,
       "targets": [
         "household",
         "with-children"
       ],
       "source_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/iju-kaisyushien.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-38206-01",
@@ -56040,9 +56043,9 @@
       "key": "muni-39202-01",
       "scope": "municipality",
       "municipality": "39202",
-      "category": "housing",
+      "category": "other",
       "title": "室戸市内に民間賃貸住宅を建設する費用を補助します（高知県室戸市）",
-      "summary": "室戸市では、良好な民間賃貸住宅の供給を促進することにより、本市における移住・定住人口の増加を図ることを目的に、民間事業者が実施する賃貸を目的とした住宅の整備に要する経費を、予算の範囲内で補助します。（高知県室戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県室戸市にご確認ください）",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。室戸市では、良好な民間賃貸住宅の供給を促進することにより、本市における移住・定住人口の増加を図ることを目的に、民間事業者が実施する賃貸を目的とした住宅の整備に要する経費を、予算の範囲内で補助します。（高知県室戸市の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県室戸市にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -57011,9 +57014,9 @@
       "key": "muni-39411-02",
       "scope": "municipality",
       "municipality": "39411",
-      "category": "housing",
+      "category": "other",
       "title": "津野町民間賃貸住宅建設補助金（高知県津野町）",
-      "summary": "良好な民間賃貸住宅の供給を促進し、津野町の定住人口の増加を図るため、民間事業者が実施する居住を目的とした賃貸住宅の整備を支援します。（高知県津野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県津野町にご確認ください）",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。良好な民間賃貸住宅の供給を促進し、津野町の定住人口の増加を図るため、民間事業者が実施する居住を目的とした賃貸住宅の整備を支援します。（高知県津野町の公式ページ（抜粋）の記載。最新の要件と受付状況は高知県津野町にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -58181,13 +58184,13 @@
       "municipality": "40402",
       "category": "housing",
       "title": "移住定住促進中古住宅リフォーム補助金（福岡県鞍手町）",
-      "summary": "鞍手町では、定住人口の増加による地域の活性化と空家の活用による住環境の保全を図るため、町外からの移住者を対象に中古住宅のリフォーム工事費用を補助しています。 対象者 令和5年4月1日から令和8年3月31日までに\"町外\"から転入し、中古住宅を取得してリフォーム工事をした方 対象工事 一般改修（屋根・外壁・内装・水回り）、バリアフリー化、省エネ化、耐震化 補助額 工事費の5分の1（上限20万円）。（ニッポン移住・交流ナビ（JOIN）の支援制度検索への掲載の記載。最新の要件と受付状況は福岡県鞍手町にご確認ください）",
+      "summary": "令和5年4月1日よりあとに町外から転入し、中古住宅を買って1年以内にリフォームした人に、工事費の5分の1を20万円まで補助する。入居か工事の完了の遅い方から6か月以内に申請する。公式ページに更新日はない。申請前に、まちづくり課まちづくり戦略係（0949-42-2033）で最新の情報をご確認ください。",
       "max_amount_yen": 200000,
       "targets": [
         "household"
       ],
       "source_url": "https://www.town.kurate.lg.jp/jyutaku/house_reform_r05.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-40402-01",
@@ -58597,15 +58600,15 @@
       "key": "muni-40646-00",
       "scope": "municipality",
       "municipality": "40646",
-      "category": "housing",
+      "category": "other",
       "title": "上毛町民間賃貸住宅建設促進事業補助金（福岡県上毛町）",
-      "summary": "上毛町では、民間賃貸住宅の供給を促進し、住環境の向上と移住・定住人口の確保及び地域経済の活性化を図るため、アパートなどの賃貸住宅を建設する個人または法人に対して、建設費用の一部を補助します。 金額は「補助金の額は、1戸当たり100万円を限度とし、予算の範囲内で交付します。」「ただし、1つの敷地内において、交付する補助金の額は400万円を上限とします。」とある。（福岡県上毛町の公式ページ（抜粋）の記載。最新の要件と受付状況は福岡県上毛町にご確認ください）",
-      "max_amount_yen": null,
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。町内に賃貸の住宅を新築する個人や会社に、1戸100万円、1つの敷地で400万円まで補助する。戸建て2戸以上か、1棟4戸以上の集合住宅が対象。公式ページは2024年4月の更新のため、今の内容は変わっていることがある。申請前に、上毛町役場（0979-72-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": 4000000,
       "targets": [
         "household"
       ],
       "source_url": "https://www.town.koge.lg.jp/ijyu_teiju/4876.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-40646-01",
@@ -59255,9 +59258,9 @@
       "key": "muni-41441-00",
       "scope": "municipality",
       "municipality": "41441",
-      "category": "housing",
+      "category": "other",
       "title": "太良町民間賃貸住宅等建設促進事業補助金（佐賀県太良町）",
-      "summary": "太良町では、町民の住環境の向上及び移住・定住の促進を図ることを目的に、町内に「民間賃貸住宅」又は「従業員宿舎」（以下「民間賃貸住宅等」という）を新築で建設する法人又は個人に対して、町がその建設費用の一部を予算の範囲内において補助します。（佐賀県太良町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県太良町にご確認ください）",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。太良町では、町民の住環境の向上及び移住・定住の促進を図ることを目的に、町内に「民間賃貸住宅」又は「従業員宿舎」（以下「民間賃貸住宅等」という）を新築で建設する法人又は個人に対して、町がその建設費用の一部を予算の範囲内において補助します。（佐賀県太良町の公式ページ（抜粋）の記載。最新の要件と受付状況は佐賀県太良町にご確認ください）",
       "max_amount_yen": null,
       "targets": [
         "household"
@@ -59840,15 +59843,15 @@
       "key": "muni-42383-02",
       "scope": "municipality",
       "municipality": "42383",
-      "category": "housing",
+      "category": "other",
       "title": "小値賀町民間賃貸住宅建設助成事業補助金（長崎県小値賀町）",
-      "summary": "本町では、今年度より民間賃貸住宅の供給を促進し、住環境の向上と移住・定住人口の確保及び地域経済の活性化を図るために、小値賀町内に賃貸住宅を建設する個人及び法人に対して、建設費用の一部を助成することとしています。（長崎県小値賀町の公式ページ（抜粋）の記載。最新の要件と受付状況は長崎県小値賀町にご確認ください）",
-      "max_amount_yen": null,
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。町内に2戸以上の賃貸住宅を新築する個人や会社に、1戸につき費用の2分の1を1,000万円まで補助する。事前の協議は8月末まで。申請前に、建設課（0959-56-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": 10000000,
       "targets": [
         "household"
       ],
       "source_url": "https://www.town.ojika.lg.jp/soshiki/kensetu/1/hozyo_kensetsuka/1357.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-42391-00",
@@ -60567,7 +60570,8 @@
         "household"
       ],
       "source_url": "https://www.town.mashiki.lg.jp/kiji0035412/index.html",
-      "verified_on": "2026-12-29"
+      "verified_on": "2026-12-29",
+      "is_published": false
     },
     {
       "key": "muni-43443-01",
@@ -63721,15 +63725,15 @@
       "key": "muni-47311-01",
       "scope": "municipality",
       "municipality": "47311",
-      "category": "housing",
+      "category": "other",
       "title": "恩納村民間賃貸住宅建設助成事業（沖縄県恩納村）",
-      "summary": "2LDKと3LDKが混在する場合は、それぞれの戸数に応じた補助額（2LDK:85万円/戸、3LDK:100万円/戸）を合算した金額が補助対象となります。 金額は「1事業あたりの上限は1,000万円」とある。（沖縄県恩納村の公式ページ（抜粋）の記載。最新の要件と受付状況は沖縄県恩納村にご確認ください）",
+      "summary": "賃貸住宅を建てる人や会社への補助で、住む人への補助ではない。村内に賃貸住宅を新築する個人や会社に、2LDKは1戸85万円、3LDKは1戸100万円を、1事業1,000万円まで補助する。工事の前に申請する。申請前に、定住促進室（098-966-1201）で最新の情報をご確認ください。",
       "max_amount_yen": 10000000,
       "targets": [
         "household"
       ],
       "source_url": "https://www.vill.onna.okinawa.jp/organize/section/teijuu/1772418124/",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-47315-00",
@@ -80475,15 +80479,15 @@
       "municipality": "01225",
       "category": "housing",
       "title": "中古住宅取得助成事業（滝川市）",
-      "summary": "18歳以下の子がいる世帯か、夫婦のどちらかが1986年4月2日以降生まれの世帯が、市内の宅建業者から中古住宅を買うときに、購入金額の25%を助成する（上限100万円。居住誘導区域内は50万円を加算し、最大150万円）。新耐震基準で床面積70㎡以上、税別200万円以上などの要件がある。受付は2027年2月12日までで、予算に達すると終了する。申請前に、滝川市建築住宅課（電話 0125-28-8040）で最新の情報をご確認ください。",
-      "max_amount_yen": 1500000,
+      "summary": "中古住宅を買う子育て世帯や若い夫婦の世帯に、購入費の25%を100万円まで助成する。令和8年度の受付は令和9年2月12日までで、予算に達すると終わる。新築と改修の助成は、令和8年度の受付が7月に終わった。申請前に、建築保全係（0125-28-8040）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
       "targets": [
         "household",
         "with-children",
         "young"
       ],
       "source_url": "https://www.city.takikawa.lg.jp/site/kosodate/2711.html",
-      "verified_on": "2026-12-27",
+      "verified_on": "2026-12-29",
       "valid_until": "2027-02-12"
     },
     {
@@ -83048,7 +83052,8 @@
         "young"
       ],
       "source_url": "https://www.city.eniwa.hokkaido.jp/kurashi/kosodate_kyoiku/gakko_kyoiku/shugakuenjoseido_shogakukinseido/4756.html",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-01433-kigyo",
@@ -83742,7 +83747,8 @@
         "household"
       ],
       "source_url": "https://www.town.shibayama.lg.jp/0000003385.html",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-20321-shussan",
@@ -84192,7 +84198,8 @@
         "household"
       ],
       "source_url": "https://www.town.shisui.chiba.jp/docs/2020021000016/",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-11324-kashitsuke",
@@ -84538,7 +84545,8 @@
         "young"
       ],
       "source_url": "https://www.city.ibaraki.osaka.jp/hojokin_joseikin/kosodate_kyoiku/gakusei/56509.html",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-27140-funin",
@@ -85047,7 +85055,8 @@
         "with-children"
       ],
       "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/file07_02_00001.html",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-13112-iryouhi",
@@ -85103,7 +85112,8 @@
         "young"
       ],
       "source_url": "https://www.city.adachi.tokyo.jp/gakumu/k-kyoiku/shochu/h30shogakukinhensai.html",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-13122-iryouhi",
@@ -85414,7 +85424,8 @@
         "with-children"
       ],
       "source_url": "http://www.vill.aogashima.tokyo.jp/R8ryugaku.pdf",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-27",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "muni-14130-iryouhi",
@@ -85902,13 +85913,13 @@
       "municipality": "47306",
       "category": "childcare",
       "title": "すこやか子育て支援金（今帰仁村）",
-      "summary": "出生の1年以上前から村に住民登録があり、生まれた子を6か月以上育てる人に支給する。第1子2万円、第2子3万円、第3子7万円、第4子以降10万円。請求は、条件を満たした日から6か月以内。申請前に、今帰仁村福祉・こども課福祉・児童家庭係（電話 0980-56-2198）で最新の情報をご確認ください。",
+      "summary": "生まれた子を6か月以上養育し、出生の1年以上前から村に住む人に、第1子2万円、第2子3万円、第3子7万円、第4子から10万円を贈る。公式ページは2023年9月の更新のため、今の内容は変わっていることがある。申請前に、福祉・こども課福祉・児童家庭係（0980-56-2198）で最新の情報をご確認ください。",
       "max_amount_yen": 100000,
       "targets": [
         "with-children"
       ],
       "source_url": "https://www.nakijin.jp/pagtop/kakuka/somuka/3/6/2/472.html",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-47313-iryouhi",
@@ -91529,14 +91540,14 @@
       "municipality": "11203",
       "category": "housing",
       "title": "結婚新生活支援補助金（埼玉県川口市）",
-      "summary": "2026年1月から2027年3月までに結婚した、39歳以下で所得の合計が500万円未満の夫婦に、住まいと引っ越しの費用の一部を補助する。予算がなくなると終わる。金額は市の案内に書かれている。申請前に、川口市役所で最新の情報をご確認ください。",
-      "max_amount_yen": null,
+      "summary": "令和8年1月から令和9年3月までに結婚した、2人とも39歳以下で所得の合計が500万円未満の夫婦に、住まいと引っ越しの費用を10万円まで補助する。受付は令和9年3月31日までで、予算に達すると終わる。申請前に、青少年対策室（048-258-1115）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
       "targets": [
         "household",
         "young"
       ],
-      "source_url": "https://www.city.kawaguchi.lg.jp/material/files/group/3/2026_08-06.pdf",
-      "verified_on": "2026-12-27"
+      "source_url": "https://www.city.kawaguchi.lg.jp/soshiki/01080/060/kekkonnsinnseikatu/50414.html",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "muni-11219-iryo",
@@ -113403,6 +113414,1270 @@
         "with-children"
       ],
       "source_url": "https://www.town.yusui.kagoshima.jp/soshiki/30/8040.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-01234-iryo",
+      "scope": "municipality",
+      "municipality": "01234",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（北海道北広島市）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。負担は初診のときの医科580円、歯科510円だけで、小学校に入る前の子は市内の医療機関なら無料。所得の制限は令和8年4月になくなった。申請前に、保険年金課（011-372-3311）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00158121.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-01396-iryo",
+      "scope": "municipality",
+      "municipality": "01396",
+      "category": "childcare",
+      "title": "子ども医療費助成（北海道真狩村）",
+      "summary": "高校3年生の年度の末までの子の、入院と通院の自己負担の全額を助成する。入院中の食事代は対象外。申請前に、住民課医療保険係（0136-45-3612）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.makkari.lg.jp/kurashi/kenko_fukushi/iryohijosei/nyuuyouji/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-01397-iryo",
+      "scope": "municipality",
+      "municipality": "01397",
+      "category": "childcare",
+      "title": "子ども医療費助成（北海道留寿都村）",
+      "summary": "18歳になった年度の末までの子の、保険診療の医療費の全額を助成する。申請前に、保健医療課（0136-46-3131）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.rusutsu.lg.jp/kosodate/detail/00001886.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-01561-iryo",
+      "scope": "municipality",
+      "municipality": "01561",
+      "category": "childcare",
+      "title": "子ども医療費助成事業（北海道興部町）",
+      "summary": "高校を卒業する年度までの子の医療費を助成する。負担は初診のときだけで、医科580円、歯科510円。所得の制限はない。公式ページは2024年12月の更新のため、今の内容は変わっていることがある。申請前に、介護支援課保険医療係（0158-82-4140）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.okoppe.lg.jp/cms/section/kaigo/npk8cg0000004272.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-02208-iryo",
+      "scope": "municipality",
+      "municipality": "02208",
+      "category": "childcare",
+      "title": "こども医療費給付制度（青森県むつ市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。申請前に、こども家庭課（0175-22-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.mutsu.lg.jp/kurashi/kosodate/kyufu/kodomoiryouhi.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-02303-iwai",
+      "scope": "municipality",
+      "municipality": "02303",
+      "category": "childcare",
+      "title": "今別町出産祝金（青森県今別町）",
+      "summary": "生まれた子1人につき20万円を贈る。保護者が1年以上町に住んでいることが条件で、出生の翌日から1か月以内に申請する。申請前に、町民福祉課福祉担当（0174-35-3004）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.imabetsu.lg.jp/kurashi/kosodate/2020-0617-1515-1.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-02343-iwai",
+      "scope": "municipality",
+      "municipality": "02343",
+      "category": "childcare",
+      "title": "子宝育成奨励金（青森県西目屋村）",
+      "summary": "2人目からの子が生まれた世帯に贈る。2人目の25万円から、5人目以上の50万円まで。村に3年以上住むことが条件。公式ページは2025年3月の更新のため、今の内容は変わっていることがある。申請前に、住民課保健福祉係（0172-85-2804）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.nishimeya.jp/kosodate_kyoiku/ikuji/131.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-02343-muryo",
+      "scope": "municipality",
+      "municipality": "02343",
+      "category": "childcare",
+      "title": "医療費と保育料の無料化（青森県西目屋村）",
+      "summary": "高校3年生の年齢までの子の医療費と、0歳からの保育料が無料になる。医療費に所得の制限はない。チャイルドシートの購入にも1万円まで助成する。公式ページは2025年3月の更新のため、今の内容は変わっていることがある。申請前に、住民課保健福祉係（0172-85-2804）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.nishimeya.jp/kosodate_kyoiku/ikuji/131.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-02343-shogaku",
+      "scope": "municipality",
+      "municipality": "02343",
+      "category": "childcare",
+      "title": "高校生と大学生の奨学補助（青森県西目屋村）",
+      "summary": "高校生に年10万円の奨学補助金を出す。大学に進む人には年20万円、在学中の人には年10万円の、返さなくてよい奨学金がある。公式ページは2025年3月の更新のため、今の内容は変わっていることがある。申請前に、教育委員会（0172-85-2858）で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.nishimeya.jp/kosodate_kyoiku/ikuji/131.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-02450-iryo",
+      "scope": "municipality",
+      "municipality": "02450",
+      "category": "childcare",
+      "title": "子ども医療費助成（青森県新郷村）",
+      "summary": "小学校に入ってから、18歳になった年度の末までの子の、保険診療の医療費を助成する。県内の医療機関では窓口での支払いがない。公式ページは2025年5月の更新のため、今の内容は変わっていることがある。申請前に、厚生課（0178-61-7555）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.shingo.aomori.jp/live/nenkeihukushi/kodomo-iryo/page-2272/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-03322-iryo",
+      "scope": "municipality",
+      "municipality": "03322",
+      "category": "childcare",
+      "title": "子ども医療費助成事業（岩手県矢巾町）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。3歳未満と住民税がかからない世帯は無料。3歳からの負担は、診療報酬明細書1枚につき、通院が月750円、入院が月2,500円。申請前に、健康長寿課医療給付係（019-611-2823）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.yahaba.iwate.jp/soshiki/kenkou/kenkoufukushi/178902778726449/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-03201-iryo",
+      "scope": "municipality",
+      "municipality": "03201",
+      "category": "childcare",
+      "title": "高校生等医療費の給付（岩手県盛岡市）",
+      "summary": "高校生の年齢の子の医療費を助成する。所得の制限はない。住民税がかかる世帯の負担は、診療報酬明細書1枚につき、通院が750円、入院が2,500円。かからない世帯は無料。申請前に、医療助成年金課医療助成担当（019-626-7528）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.morioka.iwate.jp/kenko_fukushi/kaigoiryo/iryohikyufu/1041583.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04206-iryo",
+      "scope": "municipality",
+      "municipality": "04206",
+      "category": "childcare",
+      "title": "子ども医療費助成（宮城県白石市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。入院中の食事代などは対象外。公式ページは2025年4月の更新のため、今の内容は変わっていることがある。申請前に、健康推進課（0224-22-1362）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/kosodate/843.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04209-iryo",
+      "scope": "municipality",
+      "municipality": "04209",
+      "category": "childcare",
+      "title": "子ども医療費助成（宮城県多賀城市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。申請前に、国保年金課国保庶務係（022-368-1697）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.tagajo.miyagi.jp/kokuho/kosodate/shien/iryohi.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04208-iryo",
+      "scope": "municipality",
+      "municipality": "04208",
+      "category": "childcare",
+      "title": "子ども医療費助成（宮城県角田市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。入院中の食事代などは対象外。公式ページは2024年11月の更新のため、今の内容は変わっていることがある。申請前に、子育て支援課（0224-63-0134）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kakuda.lg.jp/site/kosodate/265.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-06201-iryo",
+      "scope": "municipality",
+      "municipality": "06201",
+      "category": "childcare",
+      "title": "こども医療（子育て支援医療給付制度）（山形県山形市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担が無料になる。入院中の食事代は対象外。申請前に、こども家庭支援課医療係（023-641-1212）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.yamagata-yamagata.lg.jp/kosodatekyoiku/kosodate/1006613/1002149.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-06401-iryo",
+      "scope": "municipality",
+      "municipality": "06401",
+      "category": "childcare",
+      "title": "子育て支援医療給付制度（山形県小国町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の医療費を助成する。入院中の食事代は対象外。公式ページは2022年4月の更新のため、今の内容は変わっていることがある。申請前に、町民課国保医療担当（0238-62-2260）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.oguni.yamagata.jp/soshiki/choumin/1437.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-07446-iwai",
+      "scope": "municipality",
+      "municipality": "07446",
+      "category": "childcare",
+      "title": "出産祝い金と結婚祝い金（福島県昭和村）",
+      "summary": "村に住み続ける人に、子1人につき10万円の出産祝い金と、1組10万円の結婚祝い金を贈る（結婚は5年以上住むことが条件）。18歳以下の子の医療費も無料。公式ページは2024年11月の更新のため、今の内容は変わっていることがある。申請前に、昭和村役場（0241-57-2111）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.showa.fukushima.jp/procedure/148/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-07446-jutaku",
+      "scope": "municipality",
+      "municipality": "07446",
+      "category": "housing",
+      "title": "移住促進住宅取得支援補助金と住宅改修援助金（福島県昭和村）",
+      "summary": "県の外から移り住む人が住宅（中古を含む）を取得する費用の2分の1を補助する。住宅の改修には、費用の3分の2を助成する（対象の費用は150万円まで）。公式ページは2024年11月の更新のため、今の内容は変わっていることがある。申請前に、昭和村役場（0241-57-2111）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.vill.showa.fukushima.jp/procedure/148/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-09345-iwai",
+      "scope": "municipality",
+      "municipality": "09345",
+      "category": "childcare",
+      "title": "出産祝金（栃木県芳賀町）",
+      "summary": "生まれた子1人につき10万円を贈る。父母のどちらかが、続けて1年以上町に住むことが条件。出産の日から6か月以内に申請する。公式ページは2020年4月の更新のため、今の内容は変わっていることがある。申請前に、子育て支援課母子保健係（028-677-6040）で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/syussaniwaikin/syussaniwaikin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-09361-iryo",
+      "scope": "municipality",
+      "municipality": "09361",
+      "category": "childcare",
+      "title": "こども医療費助成制度（栃木県壬生町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。高額療養費などで戻る分は除く。申請前に、こども未来課子育て支援係（0282-81-1864）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.mibu.tochigi.jp/docs/2014121000144",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-03213-kekkon",
+      "scope": "municipality",
+      "municipality": "03213",
+      "category": "housing",
+      "title": "二戸市新婚生活の応援（新居の費用の補助）（岩手県二戸市）",
+      "summary": "市内に新居を取得するか借りる、2人とも39歳以下の新婚世帯に30万円まで補助する。2人とも29歳以下なら70万円まで。所得の合計が500万円未満などの条件がある。令和8年度の受付は終わった。申請前に、まちづくり課（0195-23-3119）で最新の情報をご確認ください。",
+      "max_amount_yen": 700000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ninohe.lg.jp/info/3053",
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
+    },
+    {
+      "key": "muni-12222-iryo",
+      "scope": "municipality",
+      "municipality": "12222",
+      "category": "childcare",
+      "title": "子ども医療費の助成（千葉県我孫子市）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。住民税の所得割がかかる世帯は、県内の通院1回につき300円を負担する。住民税がかからない世帯などは無料。申請前に、子ども支援課（04-7185-1111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.abiko.chiba.jp/kosodate/children/syussanshitara/support_subsidies/kodomoiryohi.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-12234-iryo",
+      "scope": "municipality",
+      "municipality": "12234",
+      "category": "childcare",
+      "title": "子ども医療費助成事業（千葉県南房総市）",
+      "summary": "高校3年生の年齢までの子の医療費を助成する。所得の制限はない。住民税の所得割がかかる世帯の負担は、通院と入院が1回300円で、薬局は無料。ほかの世帯は無料。申請前に、子ども教育課児童福祉係（0470-46-2936）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.minamiboso.chiba.jp/kosodate/0000000789.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-12205-iryo",
+      "scope": "municipality",
+      "municipality": "12205",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（千葉県館山市）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。所得の制限はない。住民税の所得割がかかる世帯の負担は、入院1日と通院1回につき300円で、薬局は無料。ほかの世帯は無料。申請前に、こども課児童福祉係（0470-22-3750）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.tateyama.chiba.jp/kodomo/page100002.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-11214-iryo",
+      "scope": "municipality",
+      "municipality": "11214",
+      "category": "childcare",
+      "title": "こども医療費（埼玉県春日部市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。入院中の食事代などは対象外。申請前に、こども育成課給付担当（048-739-6813）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.kasukabe.lg.jp/kosodate_kyoiku_bunka/kasukabecosodateoensite/kodomonoteate_iryohijosei/6520.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13116-iryo",
+      "scope": "municipality",
+      "municipality": "13116",
+      "category": "childcare",
+      "title": "子どもの医療費助成（東京都豊島区）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。公式ページは2025年9月の更新のため、今の内容は変わっていることがある。申請前に、子育て支援課児童給付グループ（03-3981-1417）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.toshima.lg.jp/261/kosodate/kosodate/teate-jose/015729.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13118-iryo",
+      "scope": "municipality",
+      "municipality": "13118",
+      "category": "childcare",
+      "title": "乳幼児・子ども・高校生等医療費助成（東京都荒川区）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。都内の対象の医療機関では、医療証を見せると無料になる。申請前に、子育て支援課子育て給付係（03-3802-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.arakawa.tokyo.jp/a035/kosodate/teate/iryohijyosei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-12422-iryo",
+      "scope": "municipality",
+      "municipality": "12422",
+      "category": "childcare",
+      "title": "高校生等医療費助成制度（千葉県睦沢町）",
+      "summary": "高校生などの年代（15歳から18歳）の医療費を助成する。自己負担はない。申請前に、福祉課子育て推進班（0475-44-2578）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.mutsuzawa.chiba.jp/kurashi/allowance/allowance-parenting/%E9%AB%98%E6%A0%A1%E7%94%9F%E7%AD%89%E5%8C%BB%E7%99%82%E8%B2%BB%E5%8A%A9%E6%88%90%E5%88%B6%E5%BA%A6.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13305-iryo",
+      "scope": "municipality",
+      "municipality": "13305",
+      "category": "childcare",
+      "title": "高校生等医療費助成制度（東京都日の出町）",
+      "summary": "15歳になったあとの4月から、18歳になった年度の末までの子の医療費を助成する。所得の制限はない。通院の負担は1回200円。申請前に、子育て支援課子育て支援係（042-588-4113）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.hinode.tokyo.jp/0000003378.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13364-shussan",
+      "scope": "municipality",
+      "municipality": "13364",
+      "category": "childcare",
+      "title": "神津島村出産支援特別助成金（東京都神津島村）",
+      "summary": "村に住み、村の外で出産する人に、1回4万円を5回まで助成する。村へ申請する。令和元年6月に改正された要綱の内容で、今の金額は変わっていることがある。申請前に、神津島村役場で最新の情報をご確認ください。",
+      "max_amount_yen": 200000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.kouzushima.tokyo.jp/reiki/reiki_honbun/g159RG00000202.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-18322-iryo",
+      "scope": "municipality",
+      "municipality": "18322",
+      "category": "childcare",
+      "title": "子どもの医療費助成制度（福井県永平寺町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。県内の医療機関では、原則として窓口での支払いがない。公式ページは2025年4月の更新のため、今の内容は変わっていることがある。申請前に、子育て支援課（0776-61-7250）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.eiheiji.lg.jp/1029/1031/p000976.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-19424-iryo",
+      "scope": "municipality",
+      "municipality": "19424",
+      "category": "childcare",
+      "title": "こども医療費助成制度（山梨県忍野村）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。県内の医療機関では、原則として窓口での支払いがない。県外の受診は、支払ったあとに申請する。申請前に、福祉保健課保健係（0555-84-7795）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.oshino.lg.jp/site/kosodate/1910.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-19384-iryo",
+      "scope": "municipality",
+      "municipality": "19384",
+      "category": "childcare",
+      "title": "子育て支援医療費助成制度（山梨県昭和町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。県内の医療機関では、原則として窓口での支払いがない。公式ページは2022年1月の更新のため、今の内容は変わっていることがある。申請前に、町民窓口課（055-275-8264）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.showa.yamanashi.jp/soshiki/5/1646.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-20321-iryo",
+      "scope": "municipality",
+      "municipality": "20321",
+      "category": "childcare",
+      "title": "福祉医療費給付制度（子ども）（長野県軽井沢町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。県内の医療機関では、原則として窓口での支払いがない。申請前に、住民課保険年金係（0267-45-8540）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.karuizawa.lg.jp/page/2298.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-20203-iryo",
+      "scope": "municipality",
+      "municipality": "20203",
+      "category": "childcare",
+      "title": "福祉医療費助成制度（子ども）（長野県上田市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。1つの診療の明細につき500円までは自己負担。申請前に、福祉課医療給付係（0268-23-5130）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.ueda.nagano.jp/soshiki/fukusi/1869.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-20304-iryo",
+      "scope": "municipality",
+      "municipality": "20304",
+      "category": "childcare",
+      "title": "福祉医療費給付制度（子ども）（長野県川上村）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。1つの診療の明細につき500円は自己負担。公式ページは2024年12月の更新のため、今の内容は変わっていることがある。申請前に、保健福祉課保健係（0267-97-3600）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.kawakami.nagano.jp/www/contents/1612053710847/index.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-20307-iwai",
+      "scope": "municipality",
+      "municipality": "20307",
+      "category": "childcare",
+      "title": "北相木村の出産祝い金（長野県北相木村）",
+      "summary": "子どもが生まれた家庭に、社会福祉協議会が10万円を贈る。住んで1年がたったときに渡す。第5子からは、1人10万円の村の祝い金もある。村の令和3年4月の一覧の内容で、今の金額は変わっていることがある。申請前に、北相木村役場で最新の情報をご確認ください。",
+      "max_amount_yen": 100000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "http://www.vill.kitaaiki.nagano.jp/docs/381.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-23100-iryo",
+      "scope": "municipality",
+      "municipality": "23100",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（愛知県名古屋市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。公式ページは2025年12月の更新のため、今の内容は変わっていることがある。申請前に、医療福祉課福祉医療担当（052-972-2574）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.nagoya.jp/kodomo/kosodate/1008992/1009002/1009009.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-23219-iryo",
+      "scope": "municipality",
+      "municipality": "23219",
+      "category": "childcare",
+      "title": "子ども医療（愛知県小牧市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。申請前に、保険医療課医療係（0568-76-1128）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/fukushi/hokeniryou/1/5786.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-23229-iryo",
+      "scope": "municipality",
+      "municipality": "23229",
+      "category": "childcare",
+      "title": "子ども医療費の助成（愛知県豊明市）",
+      "summary": "通院も入院も、18歳になった年度の末までの子の、保険診療の自己負担を助成する。県内の医療機関では、原則として窓口での支払いがない。申請前に、保険医療課（0562-92-8366）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.toyoake.lg.jp/19969.htm",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-25442-iryo",
+      "scope": "municipality",
+      "municipality": "25442",
+      "category": "childcare",
+      "title": "医療費の無料化（高校生世代まで）（滋賀県甲良町）",
+      "summary": "小学1年生から、18歳になった年度の末までの子の、保険診療の自己負担を無料にする。入院中の食事代などは対象外。公式ページは2022年8月の更新のため、今の内容は変わっていることがある。申請前に、住民人権課住民係（0749-38-5063）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.kouratown.jp/cyonososhiki/jyuminka/jyuminkakari/kosodate/2247.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-26204-iryo",
+      "scope": "municipality",
+      "municipality": "26204",
+      "category": "childcare",
+      "title": "子育て支援医療（京都府宇治市）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。所得の制限はない。1つの医療機関につき月200円は自己負担。申請前に、年金医療課福祉医療係（0774-22-3141）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.uji.kyoto.jp/site/kosodate/5539.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-27217-iryo",
+      "scope": "municipality",
+      "municipality": "27217",
+      "category": "childcare",
+      "title": "子ども医療（大阪府松原市）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。負担は、1つの医療機関につき1日500円までで、月に3日目からは無料。公式ページは2024年12月の更新のため、今の内容は変わっていることがある。申請前に、医療支援課（072-334-1550）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.matsubara.lg.jp/docs/page4169.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-29443-iryo",
+      "scope": "municipality",
+      "municipality": "29443",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（奈良県下市町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。2023年8月の診療分から、自己負担はない。公式ページは2025年2月の更新のため、今の内容は変わっていることがある。申請前に、住民保険課（0747-52-0001）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000313.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-29426-iryo",
+      "scope": "municipality",
+      "municipality": "29426",
+      "category": "childcare",
+      "title": "子ども医療（奈良県広陵町）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。負担は、1つの医療機関につき通院500円、入院1,000円（14日未満は500円）。公式ページは2025年12月の更新のため、今の内容は変わっていることがある。申請前に、保険年金課（0745-55-1001）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.koryo.nara.jp/0000006321.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-29424-iryo",
+      "scope": "municipality",
+      "municipality": "29424",
+      "category": "childcare",
+      "title": "乳幼児等医療費助成（奈良県上牧町）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。負担は、1つの医療機関につき月に通院500円、入院1,000円（14日未満は500円）で、薬局は無料。公式ページは2025年4月の更新のため、今の内容は変わっていることがある。申請前に、健康推進課（0745-51-5700）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kanmaki.nara.jp/soshiki/site/1187.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30201-iryo",
+      "scope": "municipality",
+      "municipality": "30201",
+      "category": "childcare",
+      "title": "こども医療費助成制度（和歌山県和歌山市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。入院中の食事代も半額を助成する。申請前に、こども家庭課（073-435-1219）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.wakayama.wakayama.jp/kurashi/kosodate/1001105/1001751.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30401-iryo",
+      "scope": "municipality",
+      "municipality": "30401",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（和歌山県白浜町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。県内の医療機関では、原則として窓口での支払いがない。県外の受診は、あとで申請する。公式ページは2025年8月の更新のため、今の内容は変わっていることがある。申請前に、住民保健課医療保険係（0739-43-6585）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.shirahama.wakayama.jp/kosodate/teate/1456733510992.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30424-iryo",
+      "scope": "municipality",
+      "municipality": "30424",
+      "category": "childcare",
+      "title": "子ども医療費助成（和歌山県古座川町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。入院中の食事代も助成する。申請前に、古座川町役場で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kozagawa.lg.jp/kurashi/sub012.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-32204-iryo",
+      "scope": "municipality",
+      "municipality": "32204",
+      "category": "childcare",
+      "title": "子どもの医療費助成（島根県益田市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。窓口で払う2割または3割の全額が対象。入院中の食事代などは対象外。申請前に、保険課保健・年金係（0856-31-0215）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.masuda.lg.jp/soshikikarasagasu/fukushikankyobu/hokenka/6/2529.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-31201-iryo",
+      "scope": "municipality",
+      "municipality": "31201",
+      "category": "childcare",
+      "title": "特別医療費助成制度（小児）（鳥取県鳥取市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。申請前に、保険年金課医療助成係（0857-22-8111）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.tottori.lg.jp/www/contents/1222827452156/index.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-32205-iryo",
+      "scope": "municipality",
+      "municipality": "32205",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（島根県大田市）",
+      "summary": "小学1年生から18歳になった年度の末までの子の医療費を助成する。負担の額や、小学校に入る前の子の制度は、市へお問い合わせください。申請前に、市民課保険年金係（0854-83-8154）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.oda.lg.jp/ohda_city/city_purpose/135/176/7671",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-36403-iryo",
+      "scope": "municipality",
+      "municipality": "36403",
+      "category": "childcare",
+      "title": "子どもはぐくみ医療費助成事業（徳島県藍住町）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。申請前に、福祉課（088-637-3114）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.aizumi.lg.jp/docs/2024031800048/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37341-iryo",
+      "scope": "municipality",
+      "municipality": "37341",
+      "category": "childcare",
+      "title": "子育て支援医療費制度（香川県三木町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。保険診療の分は無料になる。公式ページは2025年5月の更新のため、今の内容は変わっていることがある。申請前に、こども課（087-891-3322）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=6368",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37341-kyushoku",
+      "scope": "municipality",
+      "municipality": "37341",
+      "category": "childcare",
+      "title": "三木町の学校給食費の助成（香川県三木町）",
+      "summary": "第2子の給食費を半額、第3子からの給食費を全額助成する。公式ページは2025年5月の更新のため、今の内容は変わっていることがある。申請前に、こども課（087-891-3322）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=6368",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-35213-hoiku",
+      "scope": "municipality",
+      "municipality": "35213",
+      "category": "childcare",
+      "title": "美祢市の保育料等軽減事業（山口県美祢市）",
+      "summary": "保育料を、第1子と第2子は半額、第3子からは無料にする。満3歳からのおかずなどの食事代も無料。所得の制限はない。市の令和6年度の案内の内容で、今は変わっていることがある。申請前に、子育て支援課（0837-52-5228）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www2.city.mine.lg.jp/material/files/group/7/6gaidobook.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-35213-taxi",
+      "scope": "municipality",
+      "municipality": "35213",
+      "category": "childcare",
+      "title": "美祢市の出産時タクシー助成（山口県美祢市）",
+      "summary": "出産のときに交通手段がなく、市内から医療機関までタクシーを使った人に、1回1万円まで助成する。市の令和6年度の案内の内容で、今は変わっていることがある。申請前に、健康増進課（0837-53-0304）で最新の情報をご確認ください。",
+      "max_amount_yen": 10000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www2.city.mine.lg.jp/material/files/group/7/6gaidobook.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-40421-iryo",
+      "scope": "municipality",
+      "municipality": "40421",
+      "category": "childcare",
+      "title": "子ども医療（福岡県桂川町）",
+      "summary": "通院は15歳、入院は18歳になった年度の末までの子の医療費を助成する。小学校に入る前は無料。小学1年生からの負担は、医療機関ごとに通院が月600円、入院が月3,500円まで。申請前に、保険環境課医療介護保険係（0948-65-1097）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.keisen.fukuoka.jp/kenkou/tetsuzuki/nyuyouziiryo.php",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-40206-iryo",
+      "scope": "municipality",
+      "municipality": "40206",
+      "category": "childcare",
+      "title": "子ども医療制度（福岡県田川市）",
+      "summary": "15歳になった年度の末までの子の、保険診療の自己負担を無料にする。所得の制限はない。申請前に、田川市役所（0947-44-2000）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.joho.tagawa.fukuoka.jp/kiji0031750/index.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46534-iryo",
+      "scope": "municipality",
+      "municipality": "46534",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（鹿児島県知名町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。県内の医療機関では、原則として窓口での支払いがない。申請前に、子育て支援課（0997-84-3170）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.china.lg.jp/soshiki/1005/3/456.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46535-iryo",
+      "scope": "municipality",
+      "municipality": "46535",
+      "category": "childcare",
+      "title": "子ども医療費助成制度（鹿児島県与論町）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。令和6年4月の診療分から、住民税がかかる世帯も自己負担がなくなった。申請前に、こども未来課（0997-97-2792）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.yoron.jp/kosodate/kiji0032136/index.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46535-kosodate",
+      "scope": "municipality",
+      "municipality": "46535",
+      "category": "childcare",
+      "title": "与論町子育て支援金（鹿児島県与論町）",
+      "summary": "子を養育する人に、第1子10万円、第2子20万円、第3子50万円、第4子60万円、第5子70万円を4回に分けて渡す。請求の1年以上前から町に住み、請求のあとも6年以上住むことが条件。公式ページは2023年4月の更新のため、今の内容は変わっていることがある。申請前に、与論町役場（0997-97-3111）で最新の情報をご確認ください。",
+      "max_amount_yen": 700000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.yoron.jp/kiji0032098/index.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-47382-iryo",
+      "scope": "municipality",
+      "municipality": "47382",
+      "category": "childcare",
+      "title": "こども医療費助成制度（沖縄県与那国町）",
+      "summary": "中学3年生までの子の、保険診療の自己負担を窓口で無料にする。公式ページは2022年11月の公開のため、今の内容は変わっていることがある。申請前に、長寿福祉課（0980-87-3575）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.yonaguni.okinawa.jp/docs/2018042400106/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-47302-iryo",
+      "scope": "municipality",
+      "municipality": "47302",
+      "category": "childcare",
+      "title": "子ども医療費助成（沖縄県大宜味村）",
+      "summary": "0歳から高校を卒業する年度の末までの子の、保険診療の医療費を助成する。村の支援の一覧の内容で、作成の時期は書かれていない。申請前に、大宜味村役場で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.ogimi.okinawa.jp/material/files/group/1/shienitiranhyoupdf.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-47360-tsuin",
+      "scope": "municipality",
+      "municipality": "47360",
+      "category": "childcare",
+      "title": "伊是名村患者等通院費支援事業（沖縄県伊是名村）",
+      "summary": "島の外へ通院する妊産婦、不妊治療の夫婦、難病やがんの患者などに、交通費3,000円と船賃を助成する。治療のために泊まるときは、1泊5,000円まで。医療を受けた月から1年以内に申請する。公式ページは2025年9月の更新のため、今の内容は変わっていることがある。申請前に、伊是名村役場（0980-45-2001）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://vill.izena.okinawa.jp/topics/1756866474/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-47361-shika",
+      "scope": "municipality",
+      "municipality": "47361",
+      "category": "childcare",
+      "title": "久米島町小児歯科治療渡航費助成（沖縄県久米島町）",
+      "summary": "3歳から小学校を卒業するまでの子が、虫歯の治療で島の外の歯科へ通うとき、1回7,000円を助成する。付き添う保護者1人にも1万円を助成する。治療から1年以内に申請する。公式ページは2022年12月の更新のため、今の内容は変わっていることがある。申請前に、福祉課（098-985-7124）で最新の情報をご確認ください。",
+      "max_amount_yen": 10000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kumejima.okinawa.jp/docs/2022111800018/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30422-iwai",
+      "scope": "municipality",
+      "municipality": "30422",
+      "category": "childcare",
+      "title": "太地町の出産祝金（和歌山県太地町）",
+      "summary": "子どもが生まれたとき、1人につき30万円を贈る。公式ページに更新日はない。申請前に、住民福祉課（0735-59-2335）で最新の情報をご確認ください。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.taiji.wakayama.jp/lifestage/syussei/syussei902.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30422-iryo",
+      "scope": "municipality",
+      "municipality": "30422",
+      "category": "childcare",
+      "title": "就学児医療費助成制度（和歌山県太地町）",
+      "summary": "小学1年生から高校3年生までの子を養育する人に、医療費を助成する。小学校に入る前の子には、別の乳幼児医療費助成制度がある。公式ページに更新日はない。申請前に、住民福祉課（0735-59-2335）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.taiji.wakayama.jp/fukushi/kodomo/shuugakuji.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-47306-iryo",
+      "scope": "municipality",
+      "municipality": "47306",
+      "category": "childcare",
+      "title": "こども医療費助成制度（沖縄県今帰仁村）",
+      "summary": "中学3年生までの子の、保険診療の自己負担を助成する。公式ページは2023年5月の更新のため、今の内容は変わっていることがある。申請前に、健康づくり推進課地域保健係（0980-56-1234）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.nakijin.jp/pagtop/kakuka/hukusikodomoka/2/4_1/2/576.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-27100-rishi",
+      "scope": "municipality",
+      "municipality": "27100",
+      "category": "housing",
+      "title": "大阪市新婚・子育て世帯向け分譲住宅購入融資利子補給制度（大阪府大阪市）",
+      "summary": "初めて住宅を買う、40歳未満で結婚5年以内の夫婦か、小学6年生以下の子がいる世帯に、住宅ローンの利子の一部（年0.5%以内、年10万円まで）を最長5年間補給する。合計は50万円まで。申請前に、住宅支援受付窓口（06-6356-0805）で最新の情報をご確認ください。",
+      "max_amount_yen": 500000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000110240.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-35215-chusankan",
+      "scope": "municipality",
+      "municipality": "35215",
+      "category": "moving",
+      "title": "中山間地域移住者受入体制整備事業（空き家の改修）（山口県周南市）",
+      "summary": "市外から中山間地域へ移住する人に、空き家の改修や設備の交換の費用の2分の1（大津島は3分の2）を100万円まで補助する。3年未満で転出すると返すことがある。予算に限りがあり、事前の相談が必要。申請前に、移住交流推進課（0834-22-8341）で最新の情報をご確認ください。",
+      "max_amount_yen": 1000000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.shunan.lg.jp/soshiki/101/4568.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43203-akiyabank",
+      "scope": "municipality",
+      "municipality": "43203",
+      "category": "housing",
+      "title": "人吉市空き家バンク活用促進事業補助金（熊本県人吉市）",
+      "summary": "空き家バンクの物件を借りるか買う人などに、改修の費用の2分の1を80万円まで、不要な物の片付けの2分の1を10万円まで補助する。契約から2年以内で、5年以上住む意思があることなどが条件。予算に達すると終わる。申請前に、地域コミュニティ課自治支援係（0966-22-2111）で最新の情報をご確認ください。",
+      "max_amount_yen": 800000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hitoyoshi.lg.jp/kurashi/bosai_bohan/2482460",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-47381-ninpu",
+      "scope": "municipality",
+      "municipality": "47381",
+      "category": "childcare",
+      "title": "竹富町妊産婦支援事業（沖縄県竹富町）",
+      "summary": "石垣市で健診を受ける妊産婦の船賃（島民割引の額）と、妊娠36週から石垣市で出産を待つ間の宿泊費（1日7,000円まで）を助成する。申請前に、健康づくり課（0980-82-7519）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.taketomi.lg.jp/guide/kosodate/ninshin_shussan/1703052839/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-14213-dannetsu",
+      "scope": "municipality",
+      "municipality": "14213",
+      "category": "housing",
+      "title": "大和市の既存住宅の断熱改修工事への補助（神奈川県大和市）",
+      "summary": "住宅の断熱改修の費用の3分の1を、戸建てで120万円まで、集合住宅で1戸15万円まで補助する。令和8年度の受付は令和9年1月29日までで、予算に達すると終わる。申請前に、環境総務課（046-260-5493）で最新の情報をご確認ください。",
+      "max_amount_yen": 1200000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.yamato.lg.jp/gyosei/soshik/24/sumai/hojo_josei/21788.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-41345-iryo",
+      "scope": "municipality",
+      "municipality": "41345",
+      "category": "childcare",
+      "title": "子どもの医療費の無償化（佐賀県上峰町）",
+      "summary": "18歳までの子の、保険診療の自己負担を無料にする。町の令和5年度の案内の内容で、今は変わっていることがある。申請前に、政策課（0952-52-2182）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kamimine.lg.jp/kiji003755/3_755_shiryou1_k4k75zed.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-41345-nyugaku",
+      "scope": "municipality",
+      "municipality": "41345",
+      "category": "childcare",
+      "title": "上峰町の給食費の無償化と入学祝い金（佐賀県上峰町）",
+      "summary": "小学校と中学校の給食費を無償にする。小学校に入る子には2万円分の地域通貨、中学生には3万円分の学習用クーポンを渡す。町の令和5年度の案内の内容で、今は変わっていることがある。申請前に、政策課（0952-52-2182）で最新の情報をご確認ください。",
+      "max_amount_yen": 30000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kamimine.lg.jp/kiji003755/3_755_shiryou1_k4k75zed.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-12203-kinkyo",
+      "scope": "municipality",
+      "municipality": "12203",
+      "category": "housing",
+      "title": "市川市子育て世帯同居・近居スタート応援補助金（千葉県市川市）",
+      "summary": "小学校に入る前の子がいる世帯が、祖父母の世帯と同居か近居を始めるために住宅を買うとき、10万円を補助する。市外からの転入とZEH（省エネ住宅）にそれぞれ10万円を加え、合計30万円まで。令和8年度の受付は令和9年3月31日まで。申請前に、こども家庭施策課（047-711-0677）で最新の情報をご確認ください。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.ichikawa.lg.jp/chi01/0000464632.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-12211-kekkon",
+      "scope": "municipality",
+      "municipality": "12211",
+      "category": "housing",
+      "title": "成田市の結婚新生活支援の補助（千葉県成田市）",
+      "summary": "令和8年1月から令和9年3月までに結婚した、2人とも39歳以下で所得の合計が500万円未満の夫婦に、住宅の取得、家賃、引っ越しなどの費用を補助する。補助の額は市の案内でご確認ください。令和8年度の受付は令和9年3月31日まで。申請前に、企画政策課（0476-20-1500）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.narita.chiba.jp/content/000217768.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13224-sansedai",
+      "scope": "municipality",
+      "municipality": "13224",
+      "category": "housing",
+      "title": "多摩市三世代近居・同居促進助成金（東京都多摩市）",
+      "summary": "市外から転入し、市内の親と近居か同居をする、18歳未満の子を育てる世帯に、住宅の取得や引っ越しの費用を30万円まで助成する。令和8年度は20世帯の募集で、交付の決定は令和9年3月末まで。予定の登録の受付は12月28日で終わった。申請前に、都市計画課住宅担当（042-338-6817）で最新の情報をご確認ください。",
+      "max_amount_yen": 300000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.tama.lg.jp/kurashi/kankyo/sumai/sansedai/1002397.html",
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13212-taishin",
+      "scope": "municipality",
+      "municipality": "13212",
+      "category": "housing",
+      "title": "日野市の耐震化などの補助（東京都日野市）",
+      "summary": "住宅の耐震診断に費用の3分の2（8万8千円まで）、耐震改修に5分の4（95万円、市内の業者なら115万円まで）を補助する。令和8年度の受付は12月28日で終わった。申請前に、都市計画課住宅政策係（042-514-8371）で最新の情報をご確認ください。",
+      "max_amount_yen": 1150000,
+      "targets": [
+        "household"
+      ],
+      "source_url": "https://www.city.hino.lg.jp/kurashi/annzen/saigai/sonae/taishin/1008357.html",
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13381-ninpu",
+      "scope": "municipality",
+      "municipality": "13381",
+      "category": "childcare",
+      "title": "三宅村の出産の交通費と宿泊費の助成（東京都三宅村）",
+      "summary": "村に住む妊産婦が島の外で健診や出産をするとき、航空賃や船賃の実費を往復5回まで、宿泊費を1泊2,000円まで助成する。公式ページに更新日はない。申請前に、福祉健康課健康係（04994-5-0911）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.miyake.tokyo.jp/kurashi/seikatsu_kankyou/ikuji_kyouiku/ninpu_nyuuyouji/syussan.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-13363-tsuin",
+      "scope": "municipality",
+      "municipality": "13363",
+      "category": "other",
+      "title": "新島村の島外の医療機関への交通費などの助成（東京都新島村）",
+      "summary": "村の診療所の医師の証明を受けて島の外で受診する村民に、交通費と宿泊費をそれぞれ4,000円、1回8,000円まで助成する。年度に12回まで（がんなど三大疾病は24回まで）。受診の翌月から3か月以内に申請する。公式ページに更新日はない。申請前に、民生課福祉介護係（04992-5-0243）で最新の情報をご確認ください。",
+      "max_amount_yen": 8000,
+      "targets": [
+        "single",
+        "household"
+      ],
+      "source_url": "https://www.niijima.com/kurashi/hoken_nenkin/fukushi/seikatsushien/2025-0317-1140-96.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22325-iryo",
+      "scope": "municipality",
+      "municipality": "22325",
+      "category": "childcare",
+      "title": "こども医療費補助制度（静岡県函南町）",
+      "summary": "高校3年生の年齢までの子の、保険診療の医療費を補助する。薬の容器代や健診などは対象外。申請前に、子育て支援課（055-979-8133）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.kannami.shizuoka.jp/soshiki/1010/3/976.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-23227-iryochu",
+      "scope": "municipality",
+      "municipality": "23227",
+      "category": "childcare",
+      "title": "子ども医療費の助成（中学校卒業まで）（愛知県高浜市）",
+      "summary": "中学校を卒業するまでの子の、保険診療の自己負担を助成する。窓口での支払いはない。入院中の食事代などは対象外。公式ページに更新日はない。申請前に、市民窓口グループ（0566-95-9515）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.takahama.lg.jp/soshiki/shimin/2658.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-26367-iryo",
+      "scope": "municipality",
+      "municipality": "26367",
+      "category": "childcare",
+      "title": "子育て支援医療費助成事業（京都府南山城村）",
+      "summary": "中学校を卒業したあと、18歳になった年度の末までの子の、保険診療の自己負担を無料にする。京都府内の歯科と薬局も対象。公式ページは2021年4月の更新のため、今の内容は変わっていることがある。申請前に、保健医療課（0743-93-0104）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.vill.minamiyamashiro.lg.jp/0000002233.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-40213-iryo",
+      "scope": "municipality",
+      "municipality": "40213",
+      "category": "childcare",
+      "title": "子ども医療費支給制度（福岡県行橋市）",
+      "summary": "18歳になった年度の末までの子の医療費を助成する。3歳未満は無料。3歳からの負担は、通院が月600円まで、入院が1日500円（月7日まで）で、薬局は原則無料。申請前に、子ども支援課児童家庭係（0930-55-9626）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.yukuhashi.fukuoka.jp/site/kosodate/11325.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-36204-iryo",
+      "scope": "municipality",
+      "municipality": "36204",
+      "category": "childcare",
+      "title": "こどもの医療費助成制度（徳島県阿南市）",
+      "summary": "18歳になった年度の末までの子の、保険診療の自己負担を助成する。所得の制限はない。入院中の食事代も助成する。公式ページは2022年11月の公開のため、今の内容は変わっていることがある。申請前に、保険年金課（0884-22-1118）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.anan.tokushima.jp/docs/2018032200013/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-36204-iwai",
+      "scope": "municipality",
+      "municipality": "36204",
+      "category": "childcare",
+      "title": "阿南市出産祝金（徳島県阿南市）",
+      "summary": "出産の6か月前から市に住み、そのあとも3か月以上住む見込みの父か母に、新生児1人につき1万円分のデジタルギフトなどを贈る。出生から60日以内に電子申請する。公式ページは2024年4月の公開のため、今の内容は変わっていることがある。申請前に、こども支援課（0884-22-1677）で最新の情報をご確認ください。",
+      "max_amount_yen": 10000,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.city.anan.tokushima.jp/docs/2024041700031/",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-24442-iryo",
+      "scope": "municipality",
+      "municipality": "24442",
+      "category": "childcare",
+      "title": "子ども医療費助成（三重県明和町）",
+      "summary": "生まれてから中学校を卒業するまでの子の、保険診療の医療費を助成する。所得の制限がある。公式ページに更新日はない。申請前に、福祉総合支援課福祉総務係（0596-52-7115）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "with-children"
+      ],
+      "source_url": "https://www.town.meiwa.mie.jp/main/soshiki/kodomo/kodomok_1/4667.html",
       "verified_on": "2026-12-29"
     }
   ]
