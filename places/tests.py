@@ -66,6 +66,8 @@ class ImportTests(TestCase):
             "nagano-listed-20219-08",
             "nagano-listed-20219-09",
             "nagano-listed-20323-06",
+            "nagano-listed-20349-10",
+            "nagano-listed-20386-25",
             "nagano-listed-20403-29",
             "nagano-listed-20409-32",
             "nagano-listed-20412-34",
