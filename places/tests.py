@@ -59,9 +59,21 @@ class ImportTests(TestCase):
         # 県の一覧から入れた制度は、詳細を確かめるまで確認日を入れない（画面で「未確認」と出す）
         listed = SupportProgram.objects.filter(key__startswith="nagano-listed-")
         self.assertGreater(listed.count(), 50)
-        # 筑北村の空き家の補助は、2026-12-27 に村の公式ページで詳細を確かめた
-        checked = ["nagano-listed-20452-56"]
-        self.assertEqual(list(listed.filter(verified_on__isnull=False).values_list("key", flat=True)), checked)
+        # 次の制度は、2026-12-27 と 2026-12-29 に市町村の公式ページで詳細を確かめた
+        checked = [
+            "nagano-listed-20207-63",
+            "nagano-listed-20213-75",
+            "nagano-listed-20219-08",
+            "nagano-listed-20219-09",
+            "nagano-listed-20323-06",
+            "nagano-listed-20403-29",
+            "nagano-listed-20409-32",
+            "nagano-listed-20412-34",
+            "nagano-listed-20425-45",
+            "nagano-listed-20425-46",
+            "nagano-listed-20452-56",
+        ]
+        self.assertEqual(sorted(listed.filter(verified_on__isnull=False).values_list("key", flat=True)), checked)
         self.assertFalse(listed.exclude(municipality__prefecture__code="20").exists())
         # 県の保育士移住支援金は県内すべての自治体に出る
         self.assertTrue(karuizawa.applicable_programs().filter(key="nagano-hoikushi-ijuu-shienkin").exists())
