@@ -15,14 +15,14 @@
   <thead><tr><th scope="col"><span class="sr">項目</span></th>{% for p in programs %}<th scope="col"><span class="muni-pref">{{ p.owner }}</span><span class="cmp-title">{{ p.title }}</span><a class="cmp-remove" href="{{ p.remove_url }}"><span class="sr">{{ p.title }}を</span>外す</a></th>{% endfor %}</tr></thead>
   <tbody>
   <tr><th scope="row">上限額</th>{% for p in programs %}<td>{% include "places/_business_amount.html" %}{{ p.max_amount_note }}</td>{% endfor %}</tr>
-  <tr><th scope="row">補助率・内容</th>{% for p in programs %}<td>{{ p.rate }}</td>{% endfor %}</tr>
+  <tr><th scope="row">補助率・内容</th>{% for p in programs %}<td>{{ p.rate|default:p.missing }}</td>{% endfor %}</tr>
   <tr><th scope="row">増やす人数</th>{% for p in programs %}<td>{{ p.jobs_label }}</td>{% endfor %}</tr>
   <tr><th scope="row">投資額</th>{% for p in programs %}<td>{{ p.investment_label }}</td>{% endfor %}</tr>
-  <tr><th scope="row">申請の時期</th>{% for p in programs %}<td>{{ p.apply_timing }}{% if p.ended %}<br><strong>受付終了</strong>{% elif p.valid_until %}<br>受付期限 {{ p.valid_until|date:"Y.n.j" }}{% endif %}</td>{% endfor %}</tr>
+  <tr><th scope="row">申請の時期</th>{% for p in programs %}<td>{{ p.apply_timing|default:"出典に記載なし" }}{% if p.ended %}<br><strong>受付終了</strong>{% elif p.valid_until %}<br>受付期限 {{ p.valid_until|date:"Y.n.j" }}{% endif %}</td>{% endfor %}</tr>
   <tr><th scope="row">対象の業種</th>{% for p in programs %}<td>{{ p.industries }}</td>{% endfor %}</tr>
   <tr><th scope="row">説明</th>{% for p in programs %}<td>{{ p.summary }}</td>{% endfor %}</tr>
-  <tr><th scope="row">問い合わせ</th>{% for p in programs %}<td>{{ p.contact }}</td>{% endfor %}</tr>
-  <tr><th scope="row">確認日と出典</th>{% for p in programs %}<td>{{ p.verified_on|date:"Y.n.j" }} 確認<br><a href="{{ p.source_url }}" target="_blank" rel="noopener">出典 ↗</a></td>{% endfor %}</tr>
+  <tr><th scope="row">問い合わせ</th>{% for p in programs %}<td>{{ p.contact|default:"出典に記載なし" }}</td>{% endfor %}</tr>
+  <tr><th scope="row">確認日と出典</th>{% for p in programs %}<td>{{ p.verified_on|date:"Y.n.j" }} 確認<br><a href="{{ p.source_url }}" target="_blank" rel="noopener">出典 ↗</a>{% if p.note %}<br>{{ p.note }}{% endif %}</td>{% endfor %}</tr>
   </tbody>
 </table></div>
 <p class="note"><a href="{% url 'places:business' %}">一覧に戻って選び直す</a></p>

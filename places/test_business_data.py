@@ -13,7 +13,7 @@ FIELDS = {
     "key", "scope", "area", "kinds", "form", "title", "industries", "summary", "min_investment_yen", "min_new_jobs",
     "sme_min_investment_yen", "sme_min_new_jobs", "investment_text", "jobs_text", "investment_optional",
     "rate", "max_amount_yen", "max_amount_period", "max_amount_note", "apply_timing", "valid_until", "contact", "source_url", "source_updated_on",
-    "verified_on", "closed_on", "needs_check",
+    "verified_on", "closed_on", "site_note", "needs_check",
 }
 
 
@@ -51,7 +51,8 @@ class BusinessDataTests(SimpleTestCase):
                     self.assertTrue(p[name] is None or (type(p[name]) is int and p[name] > 0), name)
                 self.assertIn(p["max_amount_period"], ("", "年", "初年度"))
                 self.assertIs(type(p["investment_optional"]), bool)
-                self.assertIsNone(re.search(r"確認すること", p["summary"]))
+                self.assertIsNone(re.search(r"確認すること", p["summary"] + p["site_note"]))
+                self.assertFalse(p["site_note"] and p["needs_check"], "画面に出さない制度に site_note は要らない")
 
     def test_keys_are_unique_and_separate_from_personal_programs(self):
         keys = [p["key"] for p in self.programs]

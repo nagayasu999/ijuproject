@@ -7,11 +7,12 @@
     <div><dt>目的</dt><dd>{{ p.kind_labels|join:"、" }}</dd></div>
     <div><dt>増やす人数</dt><dd>{{ p.jobs_label }}</dd></div>
     <div><dt>投資額</dt><dd>{{ p.investment_label }}</dd></div>
-    <div><dt>申請の時期</dt><dd>{{ p.apply_timing }}</dd></div>
+    <div><dt>申請の時期</dt><dd>{{ p.apply_timing|default:"出典に記載なし" }}</dd></div>
     <div><dt>対象の業種</dt><dd>{{ p.industries }}</dd></div>
-    <div><dt>問い合わせ</dt><dd>{{ p.contact }}</dd></div>
+    <div><dt>問い合わせ</dt><dd>{{ p.contact|default:"出典に記載なし" }}</dd></div>
   </dl>
   <p class="pcard-summary">{{ p.summary }}</p>
+  {% if p.note %}<p class="biz-source-note"><strong>出典について</strong>{{ p.note }}</p>{% endif %}
   <footer class="pcard-foot">
     {% if p.ended %}<span class="closed-mark">受付終了</span>{% elif p.valid_until %}<span>受付期限 {{ p.valid_until|date:"Y.n.j" }}</span>{% endif %}
     <span>{{ p.verified_on|date:"Y.n.j" }} 確認</span>

@@ -1,7 +1,6 @@
 """法人向けの移転支援ページ。data/business/ のファイルを直接読み、個人向けの制度（DB）とは混ぜない。"""
 import datetime as dt
 import json
-from collections import Counter
 from functools import lru_cache
 from urllib.parse import urlencode
 
@@ -17,6 +16,7 @@ from .templatetags.ijuu import oku_yen
 
 DATA = settings.BASE_DIR / "data" / "business" / "programs_v1.json"
 COMPARE_LIMIT = 3
+FIRST_CARDS = 30  # 最初に開いておく件数。残りは「続き」に畳む
 PREF_NAMES = dict(PREFECTURES)
 
 GOALS = [("", "すべて"), ("hq", "本社を移す"), ("office", "オフィスを置く"), ("plant", "工場・研究所も置く")]
@@ -37,11 +37,18 @@ SORT_NOTES = {
 
 @lru_cache(maxsize=1)
 def _load():
-    """本社移転とオフィスの制度。(確認が済んだ制度, 都道府県ごとの確認中の件数) を返す。"""
+    """本社移転とオフィスの制度。続いているか確かめられない制度（needs_check あり）は除く。"""
     rows = json.loads(DATA.read_text(encoding="utf-8"))["programs"]
-    rows = [p for p in rows if {"hq", "office"} & set(p["kinds"])]
-    pending = Counter((p["area"] or "")[:2] for p in rows if p["needs_check"])
-    return [p for p in rows if not p["needs_check"]], pending
+    return [p for p in rows if {"hq", "office"} & set(p["kinds"]) and not p["needs_check"]]
+
+
+def _page_note(p, today):
+    """出典のページが前の年度より前から更新されていなければ、その日付を知らせる。例規集は今の条文なので除く。"""
+    updated = dt.date.fromisoformat(p["source_updated_on"]) if p["source_updated_on"] else None
+    last_year = dt.date(today.year - (2 if today.month < 4 else 1), 4, 1)
+    if not updated or updated >= last_year or "/reiki" in p["source_url"]:
+        return ""
+    return f"公式ページの更新日は{updated.year}年{updated.month}月です。"
 
 
 def _condition(text, value, sme_value, fmt, none_text):
@@ -57,6 +64,8 @@ def _view(p, city_names, today):
     area = p["area"] or ""
     dates = {k: dt.date.fromisoformat(p[k]) if p[k] else None for k in ("verified_on", "valid_until", "closed_on")}
     owner = PREF_NAMES.get(area[:2], "国")
+    # 表が読み取れなかった資料は「記載なし」ではないので、資料を見てもらう
+    missing = "公式の資料をご覧ください" if "ご覧" in p["site_note"] else "出典に記載なし"
     return {
         **p, **dates,
         "pref": area[:2],
@@ -64,19 +73,21 @@ def _view(p, city_names, today):
         "form_label": dict(FORMS).get(p["form"], "支援"),
         "kind_labels": [KIND_LABELS[k] for k in p["kinds"] if k in KIND_LABELS],
         "jobs_label": _condition(
-            p["jobs_text"], p["min_new_jobs"], p["sme_min_new_jobs"], lambda n: f"{n}人", "人数の条件は登録なし"),
+            p["jobs_text"], p["min_new_jobs"], p["sme_min_new_jobs"], lambda n: f"{n}人", missing),
         "investment_label": _condition(
-            p["investment_text"], p["min_investment_yen"], p["sme_min_investment_yen"], oku_yen, "金額の条件は登録なし"),
+            p["investment_text"], p["min_investment_yen"], p["sme_min_investment_yen"], oku_yen, missing),
+        "missing": missing,
+        "note": _page_note(p, today) + p["site_note"],
         "ended": bool(dates["closed_on"] or (dates["valid_until"] and dates["valid_until"] < today)),
     }
 
 
 def _programs():
-    confirmed, pending = _load()
-    codes = {p["area"] for p in confirmed if p["scope"] == "municipality"}
+    rows = _load()
+    codes = {p["area"] for p in rows if p["scope"] == "municipality"}
     names = dict(Municipality.objects.filter(code__in=codes).values_list("code", "short_name"))
     today = timezone.localdate()
-    return [_view(p, names, today) for p in confirmed], pending
+    return [_view(p, names, today) for p in rows]
 
 
 def _choice(request, name, choices):
@@ -104,19 +115,14 @@ def _sort_key(sort, sme):
     }[sort]
 
 
-def _pref_note(pref, programs, pending):
-    if not pref:
+def _pref_note(pref, programs):
+    if not pref or any(p["pref"] == pref for p in programs):
         return ""
-    name, waiting = PREF_NAMES[pref], pending[pref]
-    if any(p["pref"] == pref for p in programs):
-        return f"{name}には、ほかに確認中の制度が{waiting}件あります。" if waiting else ""
-    if waiting:
-        return f"{name}の制度はまだ載せていません。{waiting}件を確認中です。全国で使える国の制度は、下でご覧いただけます。"
-    return f"{name}の本社移転・オフィスの制度は、まだ見つかっていません。全国で使える国の制度は、下でご覧いただけます。"
+    return f"{PREF_NAMES[pref]}の本社移転・オフィスの制度は、まだ見つかっていません。全国で使える国の制度は、下でご覧いただけます。"
 
 
 def search(request):
-    programs, pending = _programs()
+    programs = _programs()
     f = {
         "goal": _choice(request, "goal", GOALS),
         "pref": _choice(request, "pref", PREFECTURES),
@@ -159,18 +165,19 @@ def search(request):
         "programs": [p for p in active if fits(p)],
         "short": [p for p in active if not fits(p)],
         "ended": [p for p in found if p["ended"]],
-        "sort_note": SORT_NOTES.get(f["sort"], "条件が登録されていない制度は最後です。"),
-        "pref_note": _pref_note(f["pref"], programs, pending),
-        "confirmed_count": len(programs),
-        "pending_count": sum(pending.values()),
+        "sort_note": SORT_NOTES.get(f["sort"], "条件の記載がない制度は最後です。"),
+        "pref_note": _pref_note(f["pref"], programs),
+        "total_count": len(programs),
+        "noted_count": sum(bool(p["note"]) for p in programs),
         "compare_limit": COMPARE_LIMIT,
+        "first_cards": FIRST_CARDS, "first_slice": f":{FIRST_CARDS}", "rest_slice": f"{FIRST_CARDS}:",
         "pref": Prefecture.objects.filter(code=f["pref"]).first() if f["pref"] else None,
         "breadcrumbs": seo.breadcrumbs(request, [("法人の移転に使える支援", reverse("places:business"))]),
     })
 
 
 def compare(request):
-    programs = {p["key"]: p for p in _programs()[0]}
+    programs = {p["key"]: p for p in _programs()}
     keys = [k for k in dict.fromkeys(request.GET.getlist("k")) if k in programs][:COMPARE_LIMIT]
     url = reverse("places:business_compare")
     chosen = [
