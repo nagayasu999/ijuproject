@@ -44625,7 +44625,8 @@
         "single"
       ],
       "source_url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p007464.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-18481-03",
@@ -62203,7 +62204,8 @@
         "telework"
       ],
       "source_url": "https://www.city.kagoshima.lg.jp/koyosuishin/sangyo/koyo/kohoshi/ijushienkin.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-46203-00",
@@ -62668,7 +62670,8 @@
         "startup"
       ],
       "source_url": "https://www.city.soo.kagoshima.jp/kurashi/kurashisumai/teizyuusokusinn/2023-1218-1602-10.html",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-20",
+      "is_published": false
     },
     {
       "key": "muni-46218-00",
@@ -66767,16 +66770,15 @@
       "municipality": "15204",
       "category": "moving",
       "title": "看護師等就業・移住支援金（三条市）",
-      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が三条市へ移住し、就業、テレワーク、起業、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。令和8年度は予算の上限に達し、受付は終わっている。次の年度の案内が出ることがある。申請前に、三条市の地域経営課コミュニティ推進係（0256-34-5646）で最新の情報をご確認ください。",
-      "max_amount_yen": 1000000,
+      "summary": "転入して看護師、准看護師として市内の医療機関に就業した方又はする予定の方に50万円を支給します。（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は三条市の健康づくり課でご確認ください）",
+      "max_amount_yen": null,
       "targets": [
         "single",
         "household",
         "job-change"
       ],
-      "source_url": "https://www.city.sanjo.niigata.jp/soshiki/shimimbu/chiikikeieika/community/iju_subsidy/19008.html",
-      "verified_on": "2026-12-29",
-      "closed_on": "2026-12-29"
+      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684953_misc.pdf",
+      "verified_on": "2026-12-20"
     },
     {
       "key": "niigata-ui-15204-04",
@@ -66891,7 +66893,7 @@
       "municipality": "15204",
       "category": "moving",
       "title": "移住支援金（三条市）",
-      "summary": "一定の条件を満たして東京圏から移住した方に対し、移住支援金（単身：60万円、世帯：100万円、18歳未満の子ども１人につき100万円）を支給します。（就業、テレワーク、関係人口、起業のいずれかの要件を満たす方）（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は三条市の地域経営課でご確認ください）",
+      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が三条市へ移住し、就業、テレワーク、起業、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。令和8年度は予算の上限に達し、受付は終わっている。次の年度の案内が出ることがある。申請前に、三条市の地域経営課コミュニティ推進係（0256-34-5646）で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -66899,8 +66901,9 @@
         "with-children",
         "telework"
       ],
-      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684953_misc.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.city.sanjo.niigata.jp/soshiki/shimimbu/chiikikeieika/community/iju_subsidy/19008.html",
+      "verified_on": "2026-12-29",
+      "closed_on": "2026-12-29"
     },
     {
       "key": "niigata-ui-15204-12",
@@ -68540,14 +68543,14 @@
       "municipality": "15213",
       "category": "moving",
       "title": "子育て世帯移住支援金（燕市）",
-      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が燕市へ移住し、就業、テレワーク、起業、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。令和8年度の受付は令和9年2月5日までで、予算の上限に達すると早く終わることがある。事前の相談が必要。申請前に、燕市の地域振興課（0256-77-8364）で最新の情報をご確認ください。",
-      "max_amount_yen": 1000000,
+      "summary": "要件を満たして東京圏から移住した子育て世帯に対し、移住支援金を支給します。補助額：1世帯につき50万円（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は燕市の地域振興課でご確認ください）",
+      "max_amount_yen": 500000,
       "targets": [
         "household",
         "with-children"
       ],
-      "source_url": "https://www.city.tsubame.niigata.jp/soshiki/kikaku_zaisei/2/10/100/1285.html",
-      "verified_on": "2026-12-29"
+      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684949_misc.pdf",
+      "verified_on": "2026-12-20"
     },
     {
       "key": "niigata-ui-15213-10",
@@ -68571,15 +68574,15 @@
       "municipality": "15213",
       "category": "moving",
       "title": "移住支援金（燕市）",
-      "summary": "一定の条件を満たして東京圏から移住した方に対し、移住支援金を支給します。補助額：単身60万円、世帯100万円（18歳未満の子1人につき100万円を加算）（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は燕市の地域振興課でご確認ください）",
+      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が燕市へ移住し、就業、テレワーク、起業、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。令和8年度の受付は令和9年2月5日までで、予算の上限に達すると早く終わることがある。事前の相談が必要。申請前に、燕市の地域振興課（0256-77-8364）で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
         "household",
         "with-children"
       ],
-      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684949_misc.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.city.tsubame.niigata.jp/soshiki/kikaku_zaisei/2/10/100/1285.html",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "niigata-ui-15213-12",
@@ -68980,15 +68983,15 @@
       "municipality": "15218",
       "category": "moving",
       "title": "看護師等就業・移住支援金事業（五泉市）",
-      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が五泉市へ移住し、就業、起業、テレワーク、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。早めの相談が勧められている。市の令和7年度のチラシの内容で、今年度の受付や額は変わっていることがある。申請前に、五泉市の企画政策課（0250-43-3911）で最新の情報をご確認ください。",
-      "max_amount_yen": 1000000,
+      "summary": "市内に在住または市外から転入し、看護師等（看護師、准看護士）として市内の医療機関に就業した方または就業予定の方に就業・移住支援金を支給します。・市内在住の方・・・１人につき５年間で60万円支給・市外から転入した方・・・１人につき５年間で120万円支給（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は五泉市の健康福祉課でご確認ください）",
+      "max_amount_yen": null,
       "targets": [
         "single",
         "household",
         "job-change"
       ],
-      "source_url": "https://www.city.gosen.lg.jp/material/files/group/5/R7ijuusiennkintirasi.pdf",
-      "verified_on": "2026-12-29"
+      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684947_misc.pdf",
+      "verified_on": "2026-12-20"
     },
     {
       "key": "niigata-ui-15218-04",
@@ -69105,7 +69108,7 @@
       "municipality": "15218",
       "category": "moving",
       "title": "移住支援金（五泉市）",
-      "summary": "一定の条件を満たして東京圏から移住した方に対し、移住支援金（単身：60万円、世帯：100万円）を支給します。（就業、テレワーク、関係人口、起業のいずれかの要件を満たす方）また、18歳未満の子どもが一緒に移住する場合は18歳未満の者一人につき最大100万円を加算します。（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は五泉市の企画政策課でご確認ください）",
+      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が五泉市へ移住し、就業、起業、テレワーク、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入から1年以内。早めの相談が勧められている。市の令和7年度のチラシの内容で、今年度の受付や額は変わっていることがある。申請前に、五泉市の企画政策課（0250-43-3911）で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -69113,8 +69116,8 @@
         "with-children",
         "telework"
       ],
-      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684947_misc.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.city.gosen.lg.jp/material/files/group/5/R7ijuusiennkintirasi.pdf",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "niigata-ui-15218-12",
@@ -70096,15 +70099,15 @@
       "municipality": "15225",
       "category": "moving",
       "title": "看護師等移住・就業支援金（魚沼市）",
-      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が魚沼市へ移住し、就業、起業、テレワーク、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入後3か月から1年以内。申請前に、魚沼市の地域創生課（025-792-9752）で最新の情報をご確認ください。",
-      "max_amount_yen": 1000000,
+      "summary": "東京圏（東京都、埼玉県、千葉県、神奈川県）以外の県外から市内に転入し、1年以上継続して居住することを条件に、市内の医療機関等で働く人に対して支援金を交付します。〇30万円（申請は1人1回限り）（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は魚沼市の健康増進課地域医療係でご確認ください）",
+      "max_amount_yen": null,
       "targets": [
         "single",
         "household",
         "job-change"
       ],
-      "source_url": "https://www.city.uonuma.lg.jp/site/musubi-uonuma/1403.html",
-      "verified_on": "2026-12-29"
+      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684958_misc.pdf",
+      "verified_on": "2026-12-20"
     },
     {
       "key": "niigata-ui-15225-03",
@@ -70299,7 +70302,7 @@
       "municipality": "15225",
       "category": "moving",
       "title": "移住支援金（魚沼市）",
-      "summary": "一定の条件を満たして東京圏から移住した方に対し、移住支援金（単身：60万円、世帯：100万円、帯同の18歳未満1人につき100万円）を支給します。（就業、テレワーク、関係人口、起業のいずれかの要件を満たす方）（新潟県「令和8年度新潟県・市町村U・Iターン支援策一覧」の記載。金額や受付期間は魚沼市の地域創生課まちづくり係でご確認ください）",
+      "summary": "東京23区に住んでいたか、東京圏に住んで23区へ通勤していた人（通算5年以上などの条件がある）が魚沼市へ移住し、就業、起業、テレワーク、市との関わりのどれかの要件に当てはまると受け取れる。支給額は単身60万円、2人以上の世帯100万円で、18歳未満の世帯員1人につき100万円の加算がある。申請は転入後3か月から1年以内。申請前に、魚沼市の地域創生課（025-792-9752）で最新の情報をご確認ください。",
       "max_amount_yen": 1000000,
       "targets": [
         "single",
@@ -70307,8 +70310,8 @@
         "with-children",
         "telework"
       ],
-      "source_url": "https://www.pref.niigata.lg.jp/uploaded/life/831690_2684958_misc.pdf",
-      "verified_on": "2026-12-20"
+      "source_url": "https://www.city.uonuma.lg.jp/site/musubi-uonuma/1403.html",
+      "verified_on": "2026-12-29"
     },
     {
       "key": "niigata-ui-15226-00",
