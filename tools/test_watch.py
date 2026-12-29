@@ -149,7 +149,7 @@ class WatchTests(unittest.TestCase):
         self.assertFalse(watch.swapped("bbcefda31bcc", "size:10"))
         self.assertTrue(watch.swapped("size:9", "size:10"))
 
-    def run_with(self, check, sites, state=None):
+    def run_with(self, check, sites, state=None, business=(), site=None):
         """check(code) がエラー名を返すサイトだけで run を動かす。外のサイトは読まない。"""
         code = {u: c for c, u in sites.items()}
         seen, busy, most, lock = [], {}, {}, threading.Lock()
@@ -164,14 +164,15 @@ class WatchTests(unittest.TestCase):
             with lock:
                 busy[lane] -= 1
             err = check(code[url])
-            return ({**(before or {}), "error": err} if err else {"hubs": [url], "links": {}}), []
+            return ({**(before or {}), "error": err} if err else {"hubs": [url], "links": {}, **(site or {})}), []
 
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         root = Path(folder.name)
-        (root / "data").mkdir()
+        (root / "data/business").mkdir(parents=True)
         put = lambda f, x: (root / f).write_text(json.dumps(x), encoding="utf-8")
         put("data/programs_v1.json", {"programs": []})
+        put("data/business/programs_v1.json", {"programs": list(business)})
         put("data/municipalities_v1.json", {"points": {c: {"name": c} for c in sites}})
         put("data/official_sites_v1.json", {"sites": sites})
         if state:
@@ -213,3 +214,18 @@ class WatchTests(unittest.TestCase):
         state, _ = watch.check_site(watch.Fetcher(delay=0), self.site.root + "/", None)
         self.assertEqual(state["business"], {self.site.root + "/k": "企業立地促進条例の優遇制度"})
         self.assertEqual(list(state["links"]), [self.site.root + "/1"])
+
+    def test_business_sources_and_new_business_links(self):
+        root = self.site.root
+        self.set(yen=300)
+        old, _ = self.check()
+        self.set(yen=500)
+        row = lambda key, area, path: {"key": key, "area": area, "source_url": root + path}
+        business = [row("biz-20001-a", "20001", "/p"), row("biz-13-a", "13", "/other"), row("biz-nat-a", None, "/nat")]
+        state = {"sources": {root + "/p": old}, "sites": {"20001": {"business": {"https://a.jp/old": "企業立地"}}}}
+        site = {"business": {"https://a.jp/old": "企業立地", "https://a.jp/new": "本社移転の補助"}}
+        report, _, _, _ = self.run_with(lambda c: None, {"20001": "https://a.jp/"}, state, business, site)
+        self.assertEqual([(c["url"], c["programs"]) for c in report["changes"]], [(root + "/p", ["biz-20001-a"])])
+        self.assertEqual(report["sources"], 1)   # 見ていない県と、国の制度は読まない
+        self.assertEqual([x["url"] for x in report["new_business_links"]], ["https://a.jp/new"])
+        self.assertIn("本社移転の補助", watch.summary(report))
