@@ -114738,6 +114738,1770 @@
       ],
       "source_url": "https://www.yurihama.jp/soshiki/7/25332.html",
       "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04202-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04202",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県石巻市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、石巻市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、石巻市の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04205-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04205",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県気仙沼市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、気仙沼市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、気仙沼市の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04207-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04207",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県名取市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、名取市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、名取市の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04209-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04209",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県多賀城市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、多賀城市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、多賀城市の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04214-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04214",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県東松島市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、東松島市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、東松島市の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04361-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04361",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県亘理町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、亘理町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、亘理町の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-04501-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "04501",
+      "category": "work",
+      "title": "地方就職学生支援金（宮城県涌谷町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、涌谷町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1を19,710円まで、引っ越しの費用を81,500円まで支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、涌谷町の移住の窓口か宮城県雇用対策課（022-211-2772）で最新の情報をご確認ください。",
+      "max_amount_yen": 101210,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.miyagi.jp/soshiki/koyou/tihousyusyokugakuseisienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08202-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08202",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県日立市）",
+      "summary": "東京圏の大学などを卒業し、日立市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、日立市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08205-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08205",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県石岡市）",
+      "summary": "東京圏の大学などを卒業し、石岡市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、石岡市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08216-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08216",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県笠間市）",
+      "summary": "東京圏の大学などを卒業し、笠間市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、笠間市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08210-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08210",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県下妻市）",
+      "summary": "東京圏の大学などを卒業し、下妻市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、下妻市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08236-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08236",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県小美玉市）",
+      "summary": "東京圏の大学などを卒業し、小美玉市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、小美玉市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08226-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08226",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県那珂市）",
+      "summary": "東京圏の大学などを卒業し、那珂市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、那珂市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08229-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08229",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県稲敷市）",
+      "summary": "東京圏の大学などを卒業し、稲敷市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、稲敷市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08203-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08203",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県土浦市）",
+      "summary": "東京圏の大学などを卒業し、土浦市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、土浦市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08207-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08207",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県結城市）",
+      "summary": "東京圏の大学などを卒業し、結城市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、結城市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08234-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08234",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県鉾田市）",
+      "summary": "東京圏の大学などを卒業し、鉾田市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、鉾田市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08546-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08546",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県境町）",
+      "summary": "東京圏の大学などを卒業し、境町へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、境町の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08564-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08564",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県利根町）",
+      "summary": "東京圏の大学などを卒業し、利根町へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、利根町の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-08231-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "08231",
+      "category": "work",
+      "title": "地方就職学生支援金（茨城県桜川市）",
+      "summary": "東京圏の大学などを卒業し、桜川市へ移って県内の企業に就職する人に、就職活動の交通費を4,260円まで、引っ越しの費用を支給する。引っ越しの費用は、必要最低限の実費だと証明できない場合は66,000円まで。受付期間は市町村が決める。申請前に、桜川市の移住の窓口か茨城県労働政策課（029-301-3645）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/uij/tihousyuusyokugakusei.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17201-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17201",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県金沢市）",
+      "summary": "東京圏の大学などを卒業し、金沢市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、金沢市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17203-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17203",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県小松市）",
+      "summary": "東京圏の大学などを卒業し、小松市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、小松市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17205-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17205",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県珠洲市）",
+      "summary": "東京圏の大学などを卒業し、珠洲市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、珠洲市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17207-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17207",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県羽咋市）",
+      "summary": "東京圏の大学などを卒業し、羽咋市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、羽咋市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17209-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17209",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県かほく市）",
+      "summary": "東京圏の大学などを卒業し、かほく市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、かほく市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17210-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17210",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県白山市）",
+      "summary": "東京圏の大学などを卒業し、白山市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、白山市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17211-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17211",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県能美市）",
+      "summary": "東京圏の大学などを卒業し、能美市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、能美市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17212-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17212",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県野々市市）",
+      "summary": "東京圏の大学などを卒業し、野々市市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、野々市市の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-17361-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "17361",
+      "category": "work",
+      "title": "地方就職学生支援金（石川県津幡町）",
+      "summary": "東京圏の大学などを卒業し、津幡町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。1年以上住む意思があることが条件で、上限額は市町が決める。令和8年度の申請は令和9年1月29日まで。申請前に、津幡町の移住の窓口か石川県労働企画課（076-225-1532）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.ishikawa.lg.jp/roudou/ilac/documents/r8_tihousyusyokusienkin_flyer.pdf",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22203-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22203",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県沼津市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、沼津市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、沼津市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22205-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22205",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県熱海市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、熱海市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、熱海市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22206-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22206",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県三島市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、三島市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、三島市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22207-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22207",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県富士宮市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、富士宮市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、富士宮市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22208-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22208",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県伊東市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、伊東市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、伊東市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22210-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22210",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県富士市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、富士市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、富士市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22215-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22215",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県御殿場市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、御殿場市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、御殿場市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22219-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22219",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県下田市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、下田市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、下田市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22220-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22220",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県裾野市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、裾野市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、裾野市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22222-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22222",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県伊豆市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、伊豆市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、伊豆市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22304-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22304",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県南伊豆町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、南伊豆町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、南伊豆町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22306-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22306",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県西伊豆町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、西伊豆町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、西伊豆町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22341-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22341",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県清水町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、清水町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、清水町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22342-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22342",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県長泉町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、長泉町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、長泉町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22344-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22344",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県小山町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、小山町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、小山町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22100-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22100",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県静岡市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、静岡市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、静岡市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22209-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22209",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県島田市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、島田市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、島田市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22212-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22212",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県焼津市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、焼津市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、焼津市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22214-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22214",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県藤枝市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、藤枝市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、藤枝市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22226-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22226",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県牧之原市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、牧之原市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、牧之原市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22429-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22429",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県川根本町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、川根本町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、川根本町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22424-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22424",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県吉田町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、吉田町へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、吉田町の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22211-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22211",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県磐田市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、磐田市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、磐田市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22216-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22216",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県袋井市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、袋井市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、袋井市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-22224-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "22224",
+      "category": "work",
+      "title": "地方就職学生支援金（静岡県菊川市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、菊川市へ移って県内の企業に就職する人に、就職活動の交通費を5,940円まで、引っ越しの費用を66,000円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、菊川市の移住の窓口か静岡県産業人材課（054-221-2573）で最新の情報をご確認ください。",
+      "max_amount_yen": 71940,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.shizuoka.jp/sangyoshigoto/shuroshien/1083367/1083385/1063268.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-24471-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "24471",
+      "category": "work",
+      "title": "地方就職学生支援金（三重県大紀町）",
+      "summary": "東京圏の大学などを卒業し、大紀町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1と、引っ越しの費用を支給する。どちらも上限がある。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、大紀町の移住の窓口か三重県雇用対策課（059-224-2465）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.mie.lg.jp/KOYOU/HP/m0139400284.htm",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-24562-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "24562",
+      "category": "work",
+      "title": "地方就職学生支援金（三重県紀宝町）",
+      "summary": "東京圏の大学などを卒業し、紀宝町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1と、引っ越しの費用を支給する。どちらも上限がある。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、紀宝町の移住の窓口か三重県雇用対策課（059-224-2465）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.mie.lg.jp/KOYOU/HP/m0139400284.htm",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-24216-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "24216",
+      "category": "work",
+      "title": "地方就職学生支援金（三重県伊賀市）",
+      "summary": "東京圏の大学などを卒業する人が伊賀市へ移って県内の企業に就職するとき、就職活動の交通費の2分の1を上限の範囲で支給する。申請は、卒業からも就業の開始からも1年以内。受付期間は市町村が決める。申請前に、伊賀市の移住の窓口か三重県雇用対策課（059-224-2465）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.mie.lg.jp/KOYOU/HP/m0139400284.htm",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28201-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28201",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県姫路市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、姫路市へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、姫路市の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28208-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28208",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県相生市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、相生市へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、相生市の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28215-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28215",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県三木市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、三木市へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、三木市の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28222-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28222",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県養父市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、養父市へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、養父市の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28223-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28223",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県丹波市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、丹波市へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、丹波市の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28229-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28229",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県たつの市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、たつの市へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、たつの市の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28365-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28365",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県多可町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、多可町へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、多可町の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28446-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28446",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県神河町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、神河町へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、神河町の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28464-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28464",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県太子町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、太子町へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、太子町の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28481-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28481",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県上郡町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、上郡町へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、上郡町の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-28501-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "28501",
+      "category": "work",
+      "title": "地方就職学生支援金（兵庫県佐用町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、佐用町へ移って県内の企業に就職する人に、就職活動の交通費を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。年度内の受付は2月末日までで、予算の範囲で行う。申請前に、佐用町の移住の窓口か兵庫県労政福祉課（078-362-3227）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://web.pref.hyogo.lg.jp/sr05/hyogo-matching/tihousyusyoku.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30202-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30202",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県海南市）",
+      "summary": "東京圏の大学などを卒業し、海南市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、海南市の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30203-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30203",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県橋本市）",
+      "summary": "東京圏の大学などを卒業し、橋本市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、橋本市の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30205-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30205",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県御坊市）",
+      "summary": "東京圏の大学などを卒業し、御坊市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、御坊市の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30206-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30206",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県田辺市）",
+      "summary": "東京圏の大学などを卒業し、田辺市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、田辺市の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30207-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30207",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県新宮市）",
+      "summary": "東京圏の大学などを卒業し、新宮市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、新宮市の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30209-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30209",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県岩出市）",
+      "summary": "東京圏の大学などを卒業し、岩出市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、岩出市の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30304-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30304",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県紀美野町）",
+      "summary": "東京圏の大学などを卒業し、紀美野町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、紀美野町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30341-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30341",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県かつらぎ町）",
+      "summary": "東京圏の大学などを卒業し、かつらぎ町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、かつらぎ町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30343-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30343",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県九度山町）",
+      "summary": "東京圏の大学などを卒業し、九度山町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、九度山町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30344-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30344",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県高野町）",
+      "summary": "東京圏の大学などを卒業し、高野町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、高野町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30362-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30362",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県広川町）",
+      "summary": "東京圏の大学などを卒業し、広川町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、広川町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30381-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30381",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県美浜町）",
+      "summary": "東京圏の大学などを卒業し、美浜町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、美浜町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30382-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30382",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県日高町）",
+      "summary": "東京圏の大学などを卒業し、日高町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、日高町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30390-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30390",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県印南町）",
+      "summary": "東京圏の大学などを卒業し、印南町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、印南町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30391-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30391",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県みなべ町）",
+      "summary": "東京圏の大学などを卒業し、みなべ町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、みなべ町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30392-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30392",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県日高川町）",
+      "summary": "東京圏の大学などを卒業し、日高川町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、日高川町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30401-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30401",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県白浜町）",
+      "summary": "東京圏の大学などを卒業し、白浜町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、白浜町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30404-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30404",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県上富田町）",
+      "summary": "東京圏の大学などを卒業し、上富田町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、上富田町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30406-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30406",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県すさみ町）",
+      "summary": "東京圏の大学などを卒業し、すさみ町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、すさみ町の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-30427-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "30427",
+      "category": "work",
+      "title": "地方就職学生支援金（和歌山県北山村）",
+      "summary": "東京圏の大学などを卒業し、北山村へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1を16,000円まで、引っ越しの費用を108,000円まで支給する。申請は、卒業からも就業の開始からも1年以内。県のページに年度の記載がないため、今年度の受付は確認が必要。申請前に、北山村の移住の窓口か和歌山県地域振興課（073-441-2371）で最新の情報をご確認ください。",
+      "max_amount_yen": 124000,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00217567.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37201-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37201",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県高松市）",
+      "summary": "東京圏の大学などを卒業し、高松市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、高松市の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37202-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37202",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県丸亀市）",
+      "summary": "東京圏の大学などを卒業し、丸亀市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、丸亀市の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37203-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37203",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県坂出市）",
+      "summary": "東京圏の大学などを卒業し、坂出市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、坂出市の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37204-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37204",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県善通寺市）",
+      "summary": "東京圏の大学などを卒業し、善通寺市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、善通寺市の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37205-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37205",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県観音寺市）",
+      "summary": "東京圏の大学などを卒業し、観音寺市へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、観音寺市の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37322-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37322",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県土庄町）",
+      "summary": "東京圏の大学などを卒業し、土庄町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、土庄町の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37324-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37324",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県小豆島町）",
+      "summary": "東京圏の大学などを卒業し、小豆島町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、小豆島町の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37341-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37341",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県三木町）",
+      "summary": "東京圏の大学などを卒業し、三木町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、三木町の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37386-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37386",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県宇多津町）",
+      "summary": "東京圏の大学などを卒業し、宇多津町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、宇多津町の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37387-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37387",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県綾川町）",
+      "summary": "東京圏の大学などを卒業し、綾川町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、綾川町の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-37406-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "37406",
+      "category": "work",
+      "title": "地方就職学生支援金（香川県まんのう町）",
+      "summary": "東京圏の大学などを卒業し、まんのう町へ移って県内の企業に就職する人に、就職活動の交通費の2分の1まで（1回限り）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は108,000円までで、上限は市町で違う。令和8年度の申請は令和9年2月末日まで。申請前に、まんのう町の移住の窓口か香川県地域活力推進課（087-832-3125）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagawa.lg.jp/chiiki/iju/chihoushuushokusienkin.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-40207-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "40207",
+      "category": "work",
+      "title": "地方就職学生支援金（福岡県柳川市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、柳川市へ移って県内の企業に就職する人に、就職活動の交通費を22,000円まで、引っ越しの費用を113,500円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、柳川市の総合政策課（0944-77-8423）で最新の情報をご確認ください。",
+      "max_amount_yen": 135500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.fukuoka.lg.jp/contents/gakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-40212-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "40212",
+      "category": "work",
+      "title": "地方就職学生支援金（福岡県大川市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、大川市へ移って県内の企業に就職する人に、就職活動の交通費を22,000円まで、引っ越しの費用を113,500円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、大川市の企画課（0944-85-5553）で最新の情報をご確認ください。",
+      "max_amount_yen": 135500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.fukuoka.lg.jp/contents/gakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-40229-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "40229",
+      "category": "work",
+      "title": "地方就職学生支援金（福岡県みやま市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、みやま市へ移って県内の企業に就職する人に、就職活動の交通費を22,000円まで、引っ越しの費用を113,500円まで、それぞれ1回支給する。申請は、卒業からも就業の開始からも1年以内。申請前に、みやま市の総合政策課（0944-64-1550）で最新の情報をご確認ください。",
+      "max_amount_yen": 135500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.fukuoka.lg.jp/contents/gakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43202-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "43202",
+      "category": "work",
+      "title": "地方就職学生支援金（熊本県八代市）",
+      "summary": "東京圏の大学か大学院を卒業してから1年以内に熊本県内の企業へ就職し、八代市へ移る人に、引っ越しの費用を113,500円まで支給する。上限や計算の方法は市町で違い、交通費は対象にならない。予算の上限に達すると受付が終わる。申請前に、八代市の移住の窓口か熊本県商工政策課（096-333-2342）で最新の情報をご確認ください。",
+      "max_amount_yen": 113500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kumamoto.jp/soshiki/58/245830.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43204-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "43204",
+      "category": "work",
+      "title": "地方就職学生支援金（熊本県荒尾市）",
+      "summary": "東京圏の大学か大学院を卒業してから1年以内に熊本県内の企業へ就職し、荒尾市へ移る人に、引っ越しの費用を113,500円まで支給する。上限や計算の方法は市町で違い、交通費は対象にならない。予算の上限に達すると受付が終わる。申請前に、荒尾市の移住の窓口か熊本県商工政策課（096-333-2342）で最新の情報をご確認ください。",
+      "max_amount_yen": 113500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kumamoto.jp/soshiki/58/245830.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43206-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "43206",
+      "category": "work",
+      "title": "地方就職学生支援金（熊本県玉名市）",
+      "summary": "東京圏の大学か大学院を卒業してから1年以内に熊本県内の企業へ就職し、玉名市へ移る人に、引っ越しの費用を113,500円まで支給する。上限や計算の方法は市町で違い、交通費は対象にならない。予算の上限に達すると受付が終わる。申請前に、玉名市の移住の窓口か熊本県商工政策課（096-333-2342）で最新の情報をご確認ください。",
+      "max_amount_yen": 113500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kumamoto.jp/soshiki/58/245830.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43211-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "43211",
+      "category": "work",
+      "title": "地方就職学生支援金（熊本県宇土市）",
+      "summary": "東京圏の大学か大学院を卒業してから1年以内に熊本県内の企業へ就職し、宇土市へ移る人に、引っ越しの費用を113,500円まで支給する。上限や計算の方法は市町で違い、交通費は対象にならない。予算の上限に達すると受付が終わる。申請前に、宇土市の移住の窓口か熊本県商工政策課（096-333-2342）で最新の情報をご確認ください。",
+      "max_amount_yen": 113500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kumamoto.jp/soshiki/58/245830.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43215-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "43215",
+      "category": "work",
+      "title": "地方就職学生支援金（熊本県天草市）",
+      "summary": "東京圏の大学か大学院を卒業してから1年以内に熊本県内の企業へ就職し、天草市へ移る人に、引っ越しの費用を113,500円まで支給する。上限や計算の方法は市町で違い、交通費は対象にならない。予算の上限に達すると受付が終わる。申請前に、天草市の移住の窓口か熊本県商工政策課（096-333-2342）で最新の情報をご確認ください。",
+      "max_amount_yen": 113500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kumamoto.jp/soshiki/58/245830.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-43514-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "43514",
+      "category": "work",
+      "title": "地方就職学生支援金（熊本県あさぎり町）",
+      "summary": "東京圏の大学か大学院を卒業してから1年以内に熊本県内の企業へ就職し、あさぎり町へ移る人に、引っ越しの費用を113,500円まで支給する。上限や計算の方法は市町で違い、交通費は対象にならない。予算の上限に達すると受付が終わる。申請前に、あさぎり町の移住の窓口か熊本県商工政策課（096-333-2342）で最新の情報をご確認ください。",
+      "max_amount_yen": 113500,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kumamoto.jp/soshiki/58/245830.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46201-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46201",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県鹿児島市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、鹿児島市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、鹿児島市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46203-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46203",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県鹿屋市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、鹿屋市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、鹿屋市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46208-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46208",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県出水市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、出水市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、出水市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46214-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46214",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県垂水市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、垂水市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、垂水市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46215-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46215",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県薩摩川内市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、薩摩川内市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、薩摩川内市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46217-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46217",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県曽於市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、曽於市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、曽於市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46218-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46218",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県霧島市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、霧島市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、霧島市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46221-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46221",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県志布志市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、志布志市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、志布志市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46225-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46225",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県姶良市）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、姶良市へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、姶良市の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46404-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46404",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県長島町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、長島町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、長島町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46468-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46468",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県大崎町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、大崎町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、大崎町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46482-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46482",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県東串良町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、東串良町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、東串良町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46490-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46490",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県錦江町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、錦江町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、錦江町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46491-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46491",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県南大隅町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、南大隅町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、南大隅町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46492-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46492",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県肝付町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、肝付町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、肝付町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46502-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46502",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県南種子町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、南種子町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、南種子町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46524-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46524",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県宇検村）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、宇検村へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、宇検村の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
+    },
+    {
+      "key": "muni-46534-chiho-shushoku",
+      "scope": "municipality",
+      "municipality": "46534",
+      "category": "work",
+      "title": "地方就職学生支援金（鹿児島県知名町）",
+      "summary": "東京都内に本部がある大学などの東京圏のキャンパスに通って卒業し、知名町へ移って県内の企業に就職する人に、就職活動の往復の交通費の2分の1まで（1回分）と、引っ越しの費用を支給する。引っ越しの費用は、実費を証明できない場合は113,500円まで。受付期間は市町村が決める。予算の上限に達すると受付が終わる。申請前に、知名町の移住の窓口か鹿児島県産業人材確保・移住促進課（099-286-2990）で最新の情報をご確認ください。",
+      "max_amount_yen": null,
+      "targets": [
+        "young"
+      ],
+      "source_url": "https://www.pref.kagoshima.jp/af23/tihousyusyokugakuseisien.html",
+      "verified_on": "2026-12-29"
     }
   ]
 }
