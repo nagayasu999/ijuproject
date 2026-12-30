@@ -668,6 +668,13 @@ class SeoTests(TestCase):
         # 独自の制度が無い自治体で、移住支援金があるように見せない
         self.assertContains(self.client.get(self.ueda.get_absolute_url()), "<title>長野県上田市の移住支援｜")
 
+    def test_link_card_image(self):
+        """X などにURLを貼ったときの大きな画像。追跡用の文字が付いたURLでも同じ。"""
+        res = self.client.get("/", {"from": "x"})
+        self.assertContains(res, '<meta name="twitter:card" content="summary_large_image">')
+        self.assertContains(res, '<meta property="og:image" content="http://testserver/static/img/og.png">')
+        self.assertContains(res, '<meta property="og:image:width" content="1200">')
+
     def test_canonical_drops_tracking_and_filters_are_noindex(self):
         res = self.client.get(self.matsumoto.get_absolute_url() + "?utm_source=x")
         self.assertContains(res, '<link rel="canonical" href="http://testserver/municipalities/20202/">')
