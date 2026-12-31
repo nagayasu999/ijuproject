@@ -427,6 +427,10 @@ class SiteTests(TestCase):
             self.assertContains(res, text)
             self.assertContains(res, "js/pcard.js")
 
+    def test_x_link_in_footer(self):
+        for url in (reverse("places:home"), self.hakodate.get_absolute_url()):
+            self.assertContains(self.client.get(url), 'href="https://x.com/japan_aura58999"', count=1)
+
     def test_shindan_links(self):
         # 町診断の入り口は # で選ぶ。# は URL の最後に置かないと計測も入り口も効かない
         base = 'href="https://aura.example.com/shindan/?lang=ja&amp;utm_source=ijuproject&amp;utm_medium=referral&amp;utm_content='
