@@ -297,6 +297,8 @@ main:has(>.shindan:last-child,>.section-last:last-child)+.site-footer{margin-top
 .site-footer a{color:#fff}
 .site-footer :focus-visible{outline-color:#fff}
 .brand-footer{color:#fff;margin-bottom:12px}
+.site-footer .footer-x{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;padding:8px 18px;border:1px solid rgba(255,255,255,.45);border-radius:999px;text-decoration:none}
+.footer-x:hover{background:rgba(255,255,255,.12)}
 .footer-bottom{padding-bottom:32px;font-size:13px}
 
 @media (max-width:1000px){
